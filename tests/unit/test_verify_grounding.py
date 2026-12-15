@@ -1,11 +1,14 @@
 from __future__ import annotations
 
+import hashlib
 import importlib.util
 import json
 import sqlite3
 import sys
 from pathlib import Path
 from types import ModuleType
+
+import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -32,7 +35,8 @@ def _database() -> sqlite3.Connection:
             id INTEGER PRIMARY KEY,
             job_id INTEGER NOT NULL,
             content_id INTEGER NOT NULL,
-            evidence_json TEXT NOT NULL
+            supporting_evidence_json TEXT NOT NULL,
+            conflicting_evidence_json TEXT NOT NULL
         );
         CREATE TABLE job_results (
             id INTEGER PRIMARY KEY,
@@ -44,17 +48,40 @@ def _database() -> sqlite3.Connection:
     )
     connection.execute(
         "INSERT INTO job_contents VALUES (?, ?)",
-        (1, "Build Python APIs.\nWork from Costa Rica."),
+        (1, "Build Python APIs.\nLocation: Remote \u2013 Latin America\nHybrid\nCO"),
     )
     return connection
 
 
-def test_verify_accepts_nested_grounded_evidence() -> None:
+def _decision(
+    connection: sqlite3.Connection,
+    supporting: object,
+    conflicting: object,
+    *,
+    raw: bool = False,
+) -> None:
+    connection.execute(
+        "INSERT INTO job_decisions "
+        "(id, job_id, content_id, supporting_evidence_json, "
+        "conflicting_evidence_json) "
+        "VALUES (?, ?, ?, ?, ?)",
+        (
+            1,
+            7,
+            1,
+            supporting if raw else json.dumps(supporting),
+            json.dumps(conflicting),
+        ),
+    )
+
+
+def test_verify_accepts_grounded_buckets_and_nested_result_evidence() -> None:
     module = _load()
     connection = _database()
-    connection.execute(
-        "INSERT INTO job_decisions VALUES (?, ?, ?, ?)",
-        (1, 7, 1, json.dumps(["work  from Costa Rica"])),
+    _decision(
+        connection,
+        ["location: remote - LATIN america"],
+        ["Hybrid CO"],
     )
     connection.execute(
         "INSERT INTO job_results VALUES (?, ?, ?, ?)",
@@ -76,31 +103,46 @@ def test_verify_accepts_nested_grounded_evidence() -> None:
     assert module.verify(connection) == []
 
 
-def test_verify_reports_miss_and_invalid_payload() -> None:
+def test_verify_reports_safe_misses_in_both_buckets_and_invalid_payload() -> None:
     module = _load()
     connection = _database()
-    connection.execute(
-        "INSERT INTO job_decisions VALUES (?, ?, ?, ?)",
-        (1, 7, 1, json.dumps(["Mexico only"])),
-    )
+    _decision(connection, ["Mexico only", "Hybrid\nCO"], ["Canada only"])
     connection.execute(
         "INSERT INTO job_results VALUES (?, ?, ?, ?)",
         (1, 7, 1, "not json"),
     )
     misses = module.verify(connection)
     assert [(miss.source, miss.path) for miss in misses] == [
-        ("decision", "$.evidence[0]"),
+        ("decision", "$.supporting_evidence[0]"),
+        ("decision", "$.conflicting_evidence[0]"),
         ("result", "$"),
     ]
+    digest = hashlib.sha256(b"Mexico only").hexdigest()
+    assert misses[0].detail == f"not_in_posting sha256={digest} chars=11"
+    assert all("Mexico only" not in miss.detail for miss in misses)
+    assert "invalid payload" in misses[2].detail
 
 
-def test_verify_reports_malformed_nested_evidence() -> None:
+@pytest.mark.parametrize(
+    ("supporting", "message"),
+    [("not json", "invalid payload"), ('{"a": 1}', "must be a JSON array")],
+)
+def test_verify_reports_malformed_decision_buckets(
+    supporting: str, message: str
+) -> None:
     module = _load()
     connection = _database()
-    connection.execute(
-        "INSERT INTO job_decisions VALUES (?, ?, ?, ?)",
-        (1, 7, 1, "[]"),
-    )
+    _decision(connection, supporting, [" "], raw=True)
+    misses = module.verify(connection)
+    assert [miss.path for miss in misses] == ["$", "$"]
+    assert message in misses[0].detail
+    assert "nonempty strings" in misses[1].detail
+
+
+def test_verify_reports_malformed_nested_result_evidence() -> None:
+    module = _load()
+    connection = _database()
+    _decision(connection, [], [])
     connection.execute(
         "INSERT INTO job_results VALUES (?, ?, ?, ?)",
         (1, 7, 1, json.dumps({"title": {"evidence": "Python"}})),
@@ -109,7 +151,25 @@ def test_verify_reports_malformed_nested_evidence() -> None:
     assert len(misses) == 1
     assert misses[0].source == "result"
     assert misses[0].path == "$"
-    assert "must be a JSON array" in misses[0].quote
+    assert "must be a JSON array" in misses[0].detail
+
+
+def test_main_prints_no_raw_excerpts(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    module = _load()
+    path = tmp_path / "grounding.db"
+    source = _database()
+    _decision(source, ["SECRET fabricated excerpt"], [])
+    source.commit()
+    disk = sqlite3.connect(path)
+    source.backup(disk)
+    disk.close()
+    assert module.main(["--database", str(path)]) == 1
+    output = capsys.readouterr().out
+    assert "SECRET" not in output
+    assert "path=$.supporting_evidence[0] not_in_posting sha256=" in output
+    assert output.endswith("grounding_misses=1\n")
 
 
 def test_pipeline_queries_execute_against_pipeline_shape() -> None:
@@ -141,7 +201,7 @@ def test_pipeline_queries_execute_against_pipeline_shape() -> None:
             job_id INTEGER NOT NULL,
             decision TEXT NOT NULL,
             reason TEXT NOT NULL,
-            policy_version TEXT NOT NULL,
+            prompt_hash TEXT NOT NULL,
             is_current INTEGER NOT NULL,
             decided_at TEXT NOT NULL
         );
@@ -164,7 +224,7 @@ def test_pipeline_queries_execute_against_pipeline_shape() -> None:
             1,
             'unknown',
             'Location is not stated.',
-            'cr-2026.10.1',
+            'hash',
             1,
             '2026-10-23'
         );

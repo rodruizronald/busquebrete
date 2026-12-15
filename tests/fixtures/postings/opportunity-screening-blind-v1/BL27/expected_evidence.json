@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "BL27",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "c73a5b0ffabd203a57745a041294231665f78b60d4c44b0e2f3ce980497e2083",
+  "decision": "ineligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL27-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "remote based in India"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

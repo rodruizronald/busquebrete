@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "BL24",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "c1edc84709d834d714b8cd7c517464308c6952a95616e0195550e789329a2ad1",
+  "decision": "ineligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL24-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "open to candidates based in the United States who are authorized to work in the U.S.",
+        "Based in the United States and authorized to work in the U.S."
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "BL03",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "527b14c46a3e13131959386f9eba1edb9ed5a585c0ff216b5db9dd837aaea96a",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL03-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "CO-Bogotá | CO-Barranquilla | CR-H-Costa Rica",
+        "CR-H-Costa Rica"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

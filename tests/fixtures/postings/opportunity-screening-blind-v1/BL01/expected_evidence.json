@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "BL01",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "ba96c0371cc32d0ef349f6e3d64df37893b065878ed9d6f36a3e13e29c0a50ec",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL01-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Presencial – San José, Costa Rica",
+        "Residir en San Jose, Costa Rica"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

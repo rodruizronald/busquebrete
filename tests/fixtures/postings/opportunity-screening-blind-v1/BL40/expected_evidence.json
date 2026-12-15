@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "BL40",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "d1de80b4d5f83084f5f6cd786adeba119fc9d007c72574ff0b046b1feb4565fb",
+  "decision": "ineligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL40-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "must be based in the United States",
+        "Must be based in the United States."
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

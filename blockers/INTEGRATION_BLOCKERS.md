@@ -18,7 +18,7 @@ This file tracks boards that cannot ship today. Most are also listed in
 its blocker has an **agreed** unblocking plan and is queued for that work. Each
 entry states its queue file explicitly, so the two never have to be inferred
 from each other. When a board ships, its entry is deleted: the mechanism that
-unblocked it lives in the code and in `TABNINE.md`, and git history keeps the
+unblocked it lives in the code and in `docs/ARCHITECTURE.md`, and git history keeps the
 investigation. Boards merely awaiting integration with no blocker are not
 entries here.
 

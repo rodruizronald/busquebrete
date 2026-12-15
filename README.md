@@ -16,11 +16,17 @@ regression-tested offline across the whole corpus in seconds.
 Only one of the seven discovery strategies drives an agent. The other six talk
 plain HTTP to the ATS or search platform backing the board.
 
-Three sibling packages process discovered postings. `job_eligibility` makes a
-grounded Costa Rica eligibility decision, `job_extractor` validates structured
-job facts, and `job_pipeline` owns content acquisition, model calls, durable
-history, and orchestration. The leaves are pure and the pipeline calls extraction
-only after an eligible decision.
+Three sibling packages process discovered postings. `job_eligibility` exposes the
+one-shot eligibility prompt, a strict four-field response (`decision`, `reason`,
+`supporting_evidence`, `conflicting_evidence`), structural validation, and
+word-level evidence grounding. `job_extractor` validates structured job facts,
+while `job_pipeline` owns content acquisition, model calls, durable decisions,
+history, and orchestration. Extraction runs only for jobs whose current decision
+is eligible.
+
+The project is pre-production and runs on one machine. Its data is disposable, so
+a design is replaced outright instead of kept compatible: there are no version
+tags, legacy columns, or upgrade paths.
 
 > Origin: extracted from the `tw-data` pipeline's `tools/agent_poc/` PoC (HNT-5).
 
@@ -50,8 +56,19 @@ cp .env.example .env                 # then add your OPENAI_API_KEY
 `OPENAI_API_KEY` is required for live discovery agent runs and for pipeline
 `eligibility`, `extraction`, or `reprocess` commands that select an OpenAI model.
 Anthropic pipeline models require `ANTHROPIC_API_KEY`. Both stage dry runs,
-`preview`, `show`, tests, replay callers, API discovery strategies, and
-`pre_filter_urls` companies need no provider key.
+`integrate`, `preview`, `show`, tests, offline `ReplayCaller` and evaluator replay, API
+discovery strategies, and `pre_filter_urls` companies need no provider key.
+`scripts/evaluate_leaf.py --record` and `scripts/replay_eligibility.py run` need a
+provider key only when a required artifact is missing and a live call is needed.
+`scripts/evaluate_leaf.py --reasoning-effort LEVEL` evaluates a reasoning model:
+the caller sends that effort instead of `temperature=0`, and recordings, reason
+reviews, and freeze records are bound to the effort as a separate candidate.
+The pipeline's `eligibility`, `extraction`, and `reprocess` commands accept the same
+option, for example `job-pipeline eligibility --all -m gpt-5.4-mini-2026-03-17
+--reasoning-effort medium`, and record it on the run and each attempt (null means
+`temperature=0`). Eligibility defaults to `gpt-5.4-mini-2026-03-17` at `medium`
+effort; an explicit `--model` drops that default effort. Extraction defaults to
+`gpt-4.1-mini` with no effort.
 
 ## Usage
 
@@ -124,6 +141,90 @@ sqlite3 data/job-discovery.db 'select company_slug, url from job_urls order by c
 sqlite3 data/job-discovery.db 'select company_slug, status, url_count, error_message, started_at, finished_at from company_runs'
 ```
 
+### Reviewing posting acquisition
+
+`job-discovery integrate` validates listing-URL discovery; `job-pipeline integrate`
+captures one explicit posting through eligibility's shared acquisition service.
+It performs no model calls, credential loading, database work, or observation.
+The six pipeline subcommands are `integrate`, `preview`, `eligibility`,
+`extraction`, `reprocess`, and `show`.
+
+The separate `integrate-posting` skill accepts an existing catalog company name,
+uses Playwright to select a current posting from its board, and compares captured
+content with an independent browser-visible reference. No operator URL, context,
+or mandatory human approval is required; explicit overrides are honored and the
+skill defaults to `browser-fallback`. Complete discovery onboarding separately if
+needed; do not blindly use `sample_job_url` or consume `new-companies.json`.
+
+The skill lives in `.claude/skills/integrate-posting/`, with a test protecting
+its separation from discovery onboarding.
+
+***Example: capture a selected posting.*** The skill supplies these CLI arguments
+from its Playwright selection; the target must be a public HTTP(S) URL and the
+output directory must not already exist.
+
+```bash
+uv run job-pipeline integrate -c "<handle>" --url "<public-http(s)-posting-url>" \
+  --output "output/acquisition/<new-case>" --context browser-fallback
+```
+
+Required flags are `-c/--company HANDLE`, `--url`, `--output`, and
+`--context {http-only,browser-fallback,forced-render}`. Optional flags are
+`--timeout-seconds N` (positive integer, default 180), repeatable `-v/--verbose`,
+and `-h/--help`. There are no model, database, approval, or overwrite flags.
+`-v` reports each completed acquisition invocation; `-vv` adds safe step/frame
+metadata. Terminal output never includes posting bodies or HTML.
+
+`http-only` has no browser. `browser-fallback` provisions a browser but first
+tries HTTP; only `empty_content` triggers a second, forced-rendered invocation,
+including another HTTP fetch. `forced-render` starts with that forced invocation;
+it still fetches HTTP and cannot bypass HTTP failures. Each invocation has its
+own timeout after acquiring slots; target-validation preflight is also timed.
+Parity requires equivalent browser availability and effective force state, not
+just the same company. `scripts/probe_posting.py` and `scripts/capture_posting.py`
+call the lower-level ladder directly, so they are diagnostics, not proof of
+production orchestration parity.
+
+Exit 0 means `pending_review`, not approval. Exit 1 distinguishes
+`startup_failed`, `acquisition_failed`, `secret_refusal`, and `publication_error`;
+invalid inputs and preflight destination conflicts exit 2. Ctrl-C prints
+`Interrupted.` and exits 130 without durable work to reap. An acquisition failure
+can publish metadata-only diagnostics when publication succeeds. Artifact refusal
+is not acquisition failure: secret-pattern detection or filesystem publication
+can refuse an otherwise successful acquisition.
+
+Successful bundles contain `page.html`, `content.txt`, `meta.json`, `review.json`,
+and `frame.html` only when selected. Publication scans all payloads for recognized
+secrets; this is refusal, not sanitization or a guarantee of secret-free HTML.
+It stages a complete bundle and uses a cooperative sibling `.<name>.lock`,
+refusing existing destinations (including empty directories and symlinks) rather
+than overwriting. After an uncatchable kill, recovery is manual: ensure no writer
+is running before removing an abandoned lock. Never auto-remove locks; hostile
+parent-directory mutation is outside this guarantee.
+
+The CLI's `pending_review` label remains capture-only; the skill continues to a
+final automated success or failure without requiring human review. It checks the
+title, location (or confirmed source absence), all original headings, and complete
+description passages against the browser reference. Order, heading placement, and
+formatting differences are nonblocking when all original content is present.
+
+Success requires a tracked snapshot under `tests/fixtures/acquisition/<slug>/<case>/`
+and passing integrity/replay tests. The harness accepts human-approved records or
+explicit automated validation with `human_approval=false`, a full `reference.json`,
+and required passages covering that reference in any order. GAP's live automated
+check preserved all original text and headings; accepted order differences and its
+snapshot are recorded at
+`tests/fixtures/acquisition/growth_acceleration_partners/senior_databricks_apps_full_stack_engineer/`.
+This is not human approval or company-wide coverage.
+
+`Company.job_posting_check` is catalog-only metadata with type
+`Literal["unchecked", "passed", "failed"]`, defaulting to `unchecked`. The skill
+sets `passed` only after complete comparison, snapshot, and tests, or `failed` for
+failed/inconclusive checks. It adds no database field or runtime gate and does not
+change `integrate-company`. Record schemas, digests, and frozen selection replay
+are documented in
+[ELIGIBILITY_FLOW.md](docs/ELIGIBILITY_FLOW.md#manual-acquisition-review).
+
 ### Daily processing workflow
 
 Run the stages separately, inspecting the extraction backlog between them:
@@ -136,15 +237,31 @@ uv run job-pipeline eligibility --all
 uv run job-pipeline preview --all --by-company
 uv run job-pipeline extraction --all
 uv run python scripts/verify_grounding.py
+uv run python scripts/replay_eligibility.py run --run RUN_ID --label BASELINE
 ```
 
-`job-pipeline run` is retired: any arguments exit 2 with a message naming
-`eligibility` and `extraction`, without opening a database.
+`eligibility` observes selected discovery URLs, acquires content, and makes one
+model call (`gpt-5.4-mini-2026-03-17` at medium reasoning effort by default) that
+reads the complete posting and returns the decision, a one-line reason,
+supporting evidence, and conflicting evidence. Only the canonical
+missing-information `unknown` may cite no evidence; every other response needs at
+least one supporting excerpt. An excerpt is accepted when its words occur in the
+posting as one unbroken run of whole words in the same order. Case, punctuation,
+symbols, and whitespace are ignored, so an added period or a dropped list dash
+does not reject a correct quote; paraphrases, reordered text, partial words, and
+text stitched from separate passages are rejected. An excerpt cited in both
+buckets is rejected, and repeats inside one bucket are merged. The stored evidence
+is the posting's own text for the matched span. The decision, reason, both
+evidence buckets, and the automatic prompt hash persist atomically with the
+attempt finish and job transition; an eligible decision finishes as
+`ready_for_extraction`, releases the lease, and gives extraction a fresh attempt
+budget. A decision is reused instead of calling the model only when it is current
+for the same content and prompt hash.
 
-`eligibility` observes selected discovery URLs and processes `new` jobs and due
-`retry` jobs at `fetch` or `eligibility`. An eligible decision atomically finishes
-the attempt as `ready_for_extraction`, releases the lease, and resets
-`attempt_count` to 0. It never extracts in the same invocation.
+Grounding proves that each quote exists, not that the model read it correctly.
+The model authors the semantic judgment; semantic quality is established by
+reviewed evidence obligations, five-replay evaluation, and manual reason review,
+not by runtime checks.
 
 `extraction` processes current-snapshot `ready_for_extraction` jobs and due
 `retry` jobs at `extraction`. Snapshot membership is read-only and follows merged
@@ -159,10 +276,8 @@ current decision, or a decision on different content fails immediately with
 `missing_checkpoint`, without a model call or retry.
 
 `preview` reports eligibility work, extraction backlog, in-progress jobs, and
-terminal dispositions, with separate would-process counts capped by `--limit`.
-It observes and syncs the catalog by default; `--no-observe` uses read-only,
-merge-aware membership. Both stage dry runs reuse this preview without HTTP,
-browser, or model clients or provider credentials, but differ in writes:
+terminal dispositions, with separate would-process counts capped by `--limit`. `--no-observe` reads a transactionally consistent SQLite online-backup
+snapshot without copying database or WAL files separately.
 
 ```bash
 uv run job-pipeline eligibility --dry-run --all
@@ -201,19 +316,28 @@ from `extraction` uses stored checkpoints only. Explicit reprocessing can target
 jobs outside the snapshot, but a subsequent ordinary extraction cannot; use
 `reprocess --from-phase extraction` for that case. `show` prints audit metadata
 and accepted results, including attempts in the current stage and each attempt's
-`run_stage`/`run_trigger`, never stored posting bodies.
+`run_stage`/`run_trigger`, never stored posting bodies. Decision reasons and every
+supporting and conflicting excerpt are redacted and truncated for display.
 
 Live stage commands and `reprocess` load `.env` and preflight recognized provider
 credentials before observing, preparing, or claiming work. Missing credentials
-exit 2 without consuming work. Every new `pipeline_runs` row records required
-`stage` (`eligibility` or `extraction`) and `trigger` (`scheduled` or `reprocess`).
-Migrated legacy runs retain `stage=combined`, with their trigger backfilled from
-attempt history. Audit and per-stage usage queries live in
+exit 2 without consuming work. Every run records `stage=eligibility|extraction`
+and `trigger=scheduled|reprocess`. Audit and per-stage usage queries live in
 `scripts/pipeline_queries.sql`.
 
-The live posting corpus, operator review of drafted expectations, live model
-comparison, and production model rollout remain deferred. The configured model
-default and implemented workflow do not claim those rollout steps have occurred.
+There are no version tags. The eligibility prompt hash is an automatic
+fingerprint of the prompt, input wrapper, and response schema: each decision
+stores it, a decision is reused only under the same hash, and evaluation
+recordings are tied to it. Changing the prompt, the grounding rules, or the model
+never blocks the pipeline or re-decides jobs on its own; use
+`reprocess --from-phase eligibility` for that. The prompt carries six synthetic
+examples whose text occurs in no evaluation posting, which
+`tests/unit/test_eligibility_prompt.py` enforces.
+
+The eligibility model was chosen by evaluation on 24 development postings, 8
+held-out postings, and a 51-posting blind set, five replays each.
+`docs/ELIGIBILITY_FLOW.md` has the results, the gates, the known weaknesses, and
+the next steps. It did not pass every blind gate and is used as a starting point.
 
 ### Operating discovery
 
@@ -244,7 +368,7 @@ A full run of the current 116-company corpus takes about 16 minutes and peaks
 around 8 GB of Chromium residency at the default ceiling of 4 concurrent
 browser runs. Raising that ceiling costs proportionally more memory without
 returning measurable throughput at this corpus size, so leave it alone unless
-the corpus grows enough that boards genuinely queue for a slot. `ARCHITECTURE.md`
+the corpus grows enough that boards genuinely queue for a slot. `docs/ARCHITECTURE.md`
 records the measurements behind both ceilings.
 
 Back up the database by copying the file. There is no export step because the
@@ -264,7 +388,11 @@ Companies are integrated through the tracked `new-companies.json` queue plus an
 agent skill, not by editing the catalog directly. The skill reads from the queue,
 measures unfiltered ground truth, runs the live integration, captures the exact
 saved report path, machine-checks that report, captures a regression snapshot,
-gates the quality checks, and commits the result.
+gates the quality checks, and commits the result. `integrate-company` remains the
+original discovery-only workflow with unchanged completion criteria: it neither
+runs nor requires posting acquisition. The separate `integrate-posting` skill
+owns the acquisition review described above; listing counts and matcher snapshots
+do not establish that posting text is complete.
 
 `new-companies.json` is tracked in this repository;
 `new-companies.example.json` documents its schema. If the queue file is missing,
@@ -321,8 +449,7 @@ same gates as the hooks, plus a check that the built wheel installs and runs,
 and it must pass — along with a check that the PR title follows the commit
 convention — before a pull request can merge.
 
-Design documents are kept close to the code. `ARCHITECTURE.md` holds the
-big-picture map and the invariants. `CLAUDE.md` and `TABNINE.md` are guidance
-files for the two AI assistants used on this repo and carry the same project
-facts. `blockers/INTEGRATION_BLOCKERS.md` catalogues the site behaviours that
+Design documents live in `docs/`. `docs/ARCHITECTURE.md` holds the
+big-picture map and the invariants. `CLAUDE.md` is the guidance
+file for the AI assistant used on this repo. `blockers/INTEGRATION_BLOCKERS.md` catalogues the site behaviours that
 resist extraction, referenced as C1–C24 throughout the codebase.

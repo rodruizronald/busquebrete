@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "BL47",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "683b87f9cdd2e9ef101672f5e1a7eb949e8e3fab7a6cefb32172d749ba59640a",
+  "decision": "unknown",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL47-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "availability during 7:00 a.m. to 1:00 p.m. EST"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

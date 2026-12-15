@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "BL16",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "8216b1c994098b36a3ba15583f726cb6b22406c56e31eecb4a1a7a2bbe5ebcf6",
+  "decision": "ineligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL16-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "hybrid position based in Japan"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "BL25",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "ea8ed5ad6bd681c8813c6a2f4319bf898ad5859d262fd8ed7087113661897cf5",
+  "decision": "unknown",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL25-E01",
+      "role": "either",
+      "critical": true,
+      "excerpt_alternatives": [
+        "EMEA"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

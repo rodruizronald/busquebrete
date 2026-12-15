@@ -1,0 +1,247 @@
+{
+  "source": "Independent Playwright visible DOM with explicitly inspected boundaries, not JSON-LD or acquisition",
+  "selected_url": "https://ats.rippling.com/en-GB/sparq/jobs/8e443c24-f2f0-486b-9484-cb3534c6a090",
+  "resolved_url": "https://ats.rippling.com/en-GB/sparq/jobs/8e443c24-f2f0-486b-9484-cb3534c6a090",
+  "observation_started_at": "2026-11-22T03:37:07.117236+00:00",
+  "observation_finished_at": "2026-11-22T03:37:15.537407+00:00",
+  "snapshot": {
+    "title": "Senior MuleSoft Engineer (Integration) (Fixed-Term)",
+    "description": "At Sparq, we help companies solve the right problems—not just build more technology.\n\n\n\n\nWe’re a modern product engineering partner blending strategy, craftsmanship, and speed to help organizations modernize confidently in the age of AI. From data ecosystems to digital products and AI acceleration, we turn complexity into clarity and ideas into impact.\n\n\n\n\nIf you’re driven to build what’s next, lead with empathy, and deliver excellence without ego, you’ll feel right at home at Sparq.\n\n\n\n\nWhy you will enjoy Mondays again:\n\nOpportunity to work alongside a talented, diverse team in a collaborative and creative environment\nOngoing investment in your growth through training, mentorship, and industry certifications\nHands-on exposure to cutting-edge technologies across multiple industries\nRecognition programs and employee awards within an inclusive culture that celebrates great work, including our AI Innovators Program\nRemote work\n\nA Day in the Life:\n\nDesign, develop, and maintain enterprise integrations using MuleSoft Anypoint Platform, Mule 4, and DataWeave to enable reliable data exchange across business systems.\nBuild and extend API-led connectivity solutions to support customer, contact, and activity data synchronization across enterprise systems and external platforms.\nDevelop and maintain a centralized integration adapter to support consistent data lookup, synchronization, and write-back operations.\nImplement automated data write-back processes using a SQL-based outbox pattern, incorporating retry mechanisms, error handling, and failure recovery.\nExecute initial customer and contact data loads, ensuring accurate data mapping, transformation, and validation across integrated systems.\nDesign and consume REST APIs to enable secure and efficient communication between applications and enterprise platforms.\nMonitor and troubleshoot integration workflows, addressing data inconsistencies, API failures, and synchronization issues to maintain data reliability.\nCollaborate with technical and business stakeholders to evaluate and implement additional enterprise document management and SharePoint integrations as needed.\n\nWhat it takes:\n\nConsultative approach and problem solving skills to successfully align digital solutions with long-term business goals of the client\nHands-on experience using AI tools to enhance daily work, or a strong desire to do so, including a willingness to experiment, learn, and champion AI adoption within your role\nClaude Certified Developer or Architect highly preferred; possible opportunity to obtain as a Sparq colleague\nCommitment to understanding and exceeding client expectations\nAbility to perform project oversight and execution of deliverables\nFlexibility to adapt within a high-growth organization\nAbility to lead, mentor and motivate those around them\nHunger for continuous learning and professional development\nIntellectual curiosity to provide creative solutions\nFull understanding of the software development life cycle\nAbility to positively impact fellow colleagues through effective leadership, presentations, coaching, etc. \nDesire to work in a team environment\nGood interpersonal, written and verbal communication skills\n\nRegardless of your specific role, we seek individuals who are excited to explore, adopt, and evangelize AI tools and methodologies. If you have experience in AI or a proven track record of rapidly learning and mentoring others on emerging tech, you’ll fit right in.\n\n\n\n\nEqual Employment Opportunity Policy: Sparq is proud to offer equal employment opportunity without regard to age, color, disability, gender, gender identity, genetic information, marital status, military status, national origin, race, religion, sexual orientation, veteran status, or any other legally protected characteristic.\n\n\n\n\nWe are committed to providing equal employment opportunities and believe in an inclusive workplace. If you require reasonable accommodations to participate in the job application or interview process, please let us know by contacting recruiting@teamsparq.com\n\n\n\n\n\n\n\n\n\n\n#LI-REMOTE",
+    "details_text": "",
+    "location_text": "Mexico\nCosta Rica\nUruguay",
+    "source_location_absent": false,
+    "blocks": [
+      {
+        "tag": "P",
+        "text": "At Sparq, we help companies solve the right problems—not just build more technology."
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "We’re a modern product engineering partner blending strategy, craftsmanship, and speed to help organizations modernize confidently in the age of AI. From data ecosystems to digital products and AI acceleration, we turn complexity into clarity and ideas into impact."
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "If you’re driven to build what’s next, lead with empathy, and deliver excellence without ego, you’ll feel right at home at Sparq."
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "Why you will enjoy Mondays again:"
+      },
+      {
+        "tag": "LI",
+        "text": "Opportunity to work alongside a talented, diverse team in a collaborative and creative environment"
+      },
+      {
+        "tag": "LI",
+        "text": "Ongoing investment in your growth through training, mentorship, and industry certifications"
+      },
+      {
+        "tag": "LI",
+        "text": "Hands-on exposure to cutting-edge technologies across multiple industries"
+      },
+      {
+        "tag": "LI",
+        "text": "Recognition programs and employee awards within an inclusive culture that celebrates great work, including our AI Innovators Program"
+      },
+      {
+        "tag": "LI",
+        "text": "Remote work"
+      },
+      {
+        "tag": "P",
+        "text": "A Day in the Life:"
+      },
+      {
+        "tag": "LI",
+        "text": "Design, develop, and maintain enterprise integrations using MuleSoft Anypoint Platform, Mule 4, and DataWeave to enable reliable data exchange across business systems."
+      },
+      {
+        "tag": "LI",
+        "text": "Build and extend API-led connectivity solutions to support customer, contact, and activity data synchronization across enterprise systems and external platforms."
+      },
+      {
+        "tag": "LI",
+        "text": "Develop and maintain a centralized integration adapter to support consistent data lookup, synchronization, and write-back operations."
+      },
+      {
+        "tag": "LI",
+        "text": "Implement automated data write-back processes using a SQL-based outbox pattern, incorporating retry mechanisms, error handling, and failure recovery."
+      },
+      {
+        "tag": "LI",
+        "text": "Execute initial customer and contact data loads, ensuring accurate data mapping, transformation, and validation across integrated systems."
+      },
+      {
+        "tag": "LI",
+        "text": "Design and consume REST APIs to enable secure and efficient communication between applications and enterprise platforms."
+      },
+      {
+        "tag": "LI",
+        "text": "Monitor and troubleshoot integration workflows, addressing data inconsistencies, API failures, and synchronization issues to maintain data reliability."
+      },
+      {
+        "tag": "LI",
+        "text": "Collaborate with technical and business stakeholders to evaluate and implement additional enterprise document management and SharePoint integrations as needed."
+      },
+      {
+        "tag": "P",
+        "text": "What it takes:"
+      },
+      {
+        "tag": "LI",
+        "text": "Consultative approach and problem solving skills to successfully align digital solutions with long-term business goals of the client"
+      },
+      {
+        "tag": "LI",
+        "text": "Hands-on experience using AI tools to enhance daily work, or a strong desire to do so, including a willingness to experiment, learn, and champion AI adoption within your role"
+      },
+      {
+        "tag": "LI",
+        "text": "Claude Certified Developer or Architect highly preferred; possible opportunity to obtain as a Sparq colleague"
+      },
+      {
+        "tag": "LI",
+        "text": "Commitment to understanding and exceeding client expectations"
+      },
+      {
+        "tag": "LI",
+        "text": "Ability to perform project oversight and execution of deliverables"
+      },
+      {
+        "tag": "LI",
+        "text": "Flexibility to adapt within a high-growth organization"
+      },
+      {
+        "tag": "LI",
+        "text": "Ability to lead, mentor and motivate those around them"
+      },
+      {
+        "tag": "LI",
+        "text": "Hunger for continuous learning and professional development"
+      },
+      {
+        "tag": "LI",
+        "text": "Intellectual curiosity to provide creative solutions"
+      },
+      {
+        "tag": "LI",
+        "text": "Full understanding of the software development life cycle"
+      },
+      {
+        "tag": "LI",
+        "text": "Ability to positively impact fellow colleagues through effective leadership, presentations, coaching, etc. "
+      },
+      {
+        "tag": "LI",
+        "text": "Desire to work in a team environment"
+      },
+      {
+        "tag": "LI",
+        "text": "Good interpersonal, written and verbal communication skills"
+      },
+      {
+        "tag": "P",
+        "text": "Regardless of your specific role, we seek individuals who are excited to explore, adopt, and evangelize AI tools and methodologies. If you have experience in AI or a proven track record of rapidly learning and mentoring others on emerging tech, you’ll fit right in."
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "Equal Employment Opportunity Policy: Sparq is proud to offer equal employment opportunity without regard to age, color, disability, gender, gender identity, genetic information, marital status, military status, national origin, race, religion, sexual orientation, veteran status, or any other legally protected characteristic."
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "We are committed to providing equal employment opportunities and believe in an inclusive workplace. If you require reasonable accommodations to participate in the job application or interview process, please let us know by contacting recruiting@teamsparq.com"
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "#LI-REMOTE"
+      }
+    ],
+    "scope": {
+      "description": ".ATS_htmlPreview",
+      "title": "h1",
+      "location": ".css-1s2iy13 .css-1jugqli:not(:first-child)",
+      "details": null,
+      "excluded": "navigation, application buttons/forms, cookie banners, unrelated recommended jobs and site footer"
+    },
+    "description_boundaries": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "class": "ATS_htmlPreview",
+        "children": [
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "",
+            "chars": 491
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "",
+            "chars": 3583
+          }
+        ]
+      }
+    ]
+  },
+  "stability_reads_equal": true,
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "selected_url": "https://ats.rippling.com/en-GB/sparq/jobs/8e443c24-f2f0-486b-9484-cb3534c6a090",
+      "visible_link_text": "Senior MuleSoft Engineer (Integration) (Fixed-Term)",
+      "started_at": "2026-11-22T03:29:15.732998+00:00",
+      "http_status": 200,
+      "resolved_url": "https://ats.rippling.com/en-GB/sparq/jobs/8e443c24-f2f0-486b-9484-cb3534c6a090",
+      "outcome": "complete_scope_unconfirmed",
+      "finished_at": "2026-11-22T03:29:21.707566+00:00"
+    },
+    {
+      "attempt": 2,
+      "selected_url": "https://ats.rippling.com/en-GB/sparq/jobs/9fa11270-8c3a-489a-b4ed-f885eda16ce0",
+      "visible_link_text": "Senior React Native Mobile Engineer (Fixed-Term)",
+      "started_at": "2026-11-22T03:29:21.707577+00:00",
+      "http_status": 200,
+      "resolved_url": "https://ats.rippling.com/en-GB/sparq/jobs/9fa11270-8c3a-489a-b4ed-f885eda16ce0",
+      "outcome": "complete_scope_unconfirmed",
+      "finished_at": "2026-11-22T03:29:27.728869+00:00"
+    }
+  ],
+  "post_capture_unchanged": true,
+  "comparison_finished_at": "2026-11-22T03:37:19.039902+00:00",
+  "navigation_selected_url": "https://ats.rippling.com/en-GB/sparq/jobs/8e443c24-f2f0-486b-9484-cb3534c6a090",
+  "url_binding_note": "selected_url uses production query-stripped safe identity; navigation_selected_url preserves actual visible listing selection."
+}

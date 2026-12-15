@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "BL22",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "773261774908bba96f6546d5bd48fcb4e0f93599e2134e0a4a1eab25baea8a2a",
+  "decision": "unknown",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL22-E01",
+      "role": "either",
+      "critical": true,
+      "excerpt_alternatives": [
+        "APAC"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

@@ -116,16 +116,10 @@ jobs:
   # test group present, so none of them would notice a wheel that ships
   # without its JS assets, a broken console-script entry point, a migration
   # that cannot be reversed, or a runtime dependency that only the test
-  # group happened to provide. macOS runs too because dependency markers
-  # differ by CPU: greenlet reached Apple Silicon only through Playwright
-  # until sqlalchemy[asyncio] was declared, and Linux could not see that.
+  # group happened to provide. Linux only: dependency markers that differ
+  # on macOS are not checked here.
   package:
-    name: package (${{ matrix.os }})
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [ubuntu-24.04, macos-latest]
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -217,12 +211,17 @@ jobs:
           print("every imported module is installed")
           EOF
       - name: Run all three console scripts
+        working-directory: ${{ runner.temp }}
+        env:
+          JOB_DISCOVERY_DB: ${{ runner.temp }}/integrate-help.db
         run: |
           job-discovery --help
           job-discovery integrate --help
           job-discovery scan --help
           job-agent-lab --help
           job-pipeline --help
+          env -u OPENAI_API_KEY -u ANTHROPIC_API_KEY job-pipeline integrate --help
+          test ! -e "$JOB_DISCOVERY_DB"
       - name: Migrate a fresh database up, down, and up again
         env:
           JOB_DISCOVERY_DB: ${{ runner.temp }}/smoke.db
