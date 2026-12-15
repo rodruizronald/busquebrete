@@ -250,11 +250,48 @@ def _key(text: str) -> str:
     return " ".join(_BULLET.sub("", _line(text)).casefold().split())
 
 
+_LIST_SEPARATOR = re.compile(r"\s+[|·•]\s+|\s*;\s+")
+
+
+def _is_list(text: str) -> bool:
+    """A long line of short separated parts, such as several locations.
+
+    "Remote from A | Remote from B | ..." can exceed ``MAX_HEADER_LINE_CHARS``
+    while being header detail rather than prose: every part is short, and
+    prose rarely separates clauses with ``|``, ``·``, ``•``, or ``;``.
+    """
+    if len(text) > 4 * MAX_HEADER_LINE_CHARS:
+        return False
+    parts = [part.strip() for part in _LIST_SEPARATOR.split(text)]
+    return len(parts) > 1 and all(
+        0 < len(part) <= MAX_HEADER_LINE_CHARS // 2 for part in parts
+    )
+
+
+def _is_label(lines: tuple[PageLine, ...], index: int, *, in_run: bool) -> bool:
+    """A heading that labels one short value in a run of label/value pairs.
+
+    Detail blocks such as "Type / Full time / Location / City" are sometimes
+    marked up with headings as labels. A heading continues the header only
+    when one short non-heading value follows it and either another heading
+    follows that value or the run has already started, so the run's last
+    label is kept too. A section heading followed by prose or a list, outside
+    a run, still ends the header.
+    """
+    if index + 1 >= len(lines):
+        return False
+    value = lines[index + 1]
+    if value.heading or len(value.text) > MAX_HEADER_LINE_CHARS:
+        return False
+    return in_run or (index + 2 < len(lines) and lines[index + 2].heading)
+
+
 def header_lines(signals: PageSignals, title: str) -> tuple[str, ...] | None:
     """Return the short lines after the title, or None when it is not visible.
 
-    The header ends at the next heading, at the first line longer than
-    ``MAX_HEADER_LINE_CHARS`` (description prose), or after
+    The header ends at the next heading that is not a label in a run of
+    label/value pairs, at the first line longer than ``MAX_HEADER_LINE_CHARS``
+    that is not a list of short parts (description prose), or after
     ``MAX_HEADER_LINES`` lines. Repeats of the title are skipped.
     """
     anchor = _key(title)
@@ -271,10 +308,17 @@ def header_lines(signals: PageSignals, title: str) -> tuple[str, ...] | None:
     if start is None:
         return None
     collected: list[str] = []
-    for line in signals.lines[start + 1 :]:
+    lines = signals.lines
+    in_run = False
+    for index in range(start + 1, len(lines)):
+        line = lines[index]
         if _key(line.text) == anchor:
             continue
-        if line.heading or len(line.text) > MAX_HEADER_LINE_CHARS:
+        if line.heading:
+            if not _is_label(lines, index, in_run=in_run):
+                break
+            in_run = True
+        if len(line.text) > MAX_HEADER_LINE_CHARS and not _is_list(line.text):
             break
         collected.append(line.text)
         if len(collected) >= MAX_HEADER_LINES:

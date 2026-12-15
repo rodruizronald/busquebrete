@@ -102,6 +102,10 @@ class AcquiredContent:
     content_hash: str
     acquisition_html: str = ""
     frame_html: str = ""
+    # The posting text came from structured data alone: the page's own text is
+    # shorter than MIN_CONTENT_CHARS, as on script-built boards whose HTTP HTML
+    # is an empty shell. Orchestration renders such a page when it can.
+    structured_only: bool = False
     trace: AcquisitionTrace | None = field(default=None, compare=False)
 
     def __post_init__(self) -> None:

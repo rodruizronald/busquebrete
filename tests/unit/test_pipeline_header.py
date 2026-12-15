@@ -196,3 +196,52 @@ def test_frame_then_parent_headers_are_merged_without_duplicates() -> None:
         locations=("Never used",),
     )
     assert result == "Platform Engineer\nMexicali\nRemote\nBody"
+
+
+def test_long_line_of_short_parts_is_a_header_list() -> None:
+    places = " | ".join(f"Remote from Synthetic Region {index}" for index in range(6))
+    assert len(places) > MAX_HEADER_LINE_CHARS
+    prose = "A long synthetic sentence about the role | " + "x" * 120
+    html = (
+        f"<h1>Product Owner</h1><div>Contract</div><div>{places}</div>"
+        f"<p>{prose}</p><div>Not part of the header</div>"
+    )
+    assert header_lines(page_signals(html), "Product Owner") == ("Contract", places)
+
+
+def test_label_headings_with_short_values_continue_the_header() -> None:
+    html = """
+    <h2>Business Analyst</h2>
+    <h5>Type</h5><div>Full time</div>
+    <h5>Location</h5><div>Synthetic City-Site</div>
+    <h5>Job reference</h5><div>Req-1</div>
+    <h2>About the role</h2>
+    <p>A long synthetic paragraph that describes the role and is clearly prose rather
+    than a header detail, so collection must stop before it reaches this sentence.</p>
+    """
+    assert header_lines(page_signals(html), "Business Analyst") == (
+        "Type",
+        "Full time",
+        "Location",
+        "Synthetic City-Site",
+        "Job reference",
+        "Req-1",
+    )
+
+
+def test_section_heading_followed_by_a_list_still_ends_the_header() -> None:
+    html = """
+    <h1>Data Engineer</h1><div>Remote</div>
+    <h3>Requirements</h3><div>Synthetic skill one</div><div>Synthetic skill two</div>
+    """
+    assert header_lines(page_signals(html), "Data Engineer") == ("Remote",)
+
+
+def test_last_label_of_a_run_is_kept_before_the_description() -> None:
+    pairs = "".join(
+        f"<h3>Label {index}</h3><div>Value {index}</div>" for index in range(5)
+    )
+    html = f"<h1>Range Engineer</h1>{pairs}<p>{'Synthetic prose. ' * 12}</p>"
+    assert header_lines(page_signals(html), "Range Engineer") == tuple(
+        line for index in range(5) for line in (f"Label {index}", f"Value {index}")
+    )

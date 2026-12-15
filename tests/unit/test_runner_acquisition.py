@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import asyncio
 from dataclasses import replace
+from datetime import UTC, datetime
 from typing import cast
 
 import httpx
@@ -9,6 +10,12 @@ import pytest
 
 from job_discovery.settings import CaptureBrowser
 from job_pipeline.content import fetch
+from job_pipeline.content.model import (
+    AcquiredContent,
+    AcquisitionFailure,
+    AcquisitionMethod,
+    hash_content,
+)
 from job_pipeline.runner import acquisition
 from tests.unit.asyncio_harness import run_async
 from tests.unit.test_pipeline_worker import COMPANY
@@ -213,3 +220,88 @@ def test_resources_share_host_slots_across_callers(
             assert len(first.per_host_semaphores) == 1
 
     run_async(scenario())
+
+
+def _content(*, structured_only: bool, method: str = "jsonld") -> AcquiredContent:
+    text = "Synthetic posting text. " * 20
+    return AcquiredContent(
+        text=text,
+        title="Synthetic Analyst",
+        resolved_url=COMPANY.sample_job_url,
+        http_status=200,
+        method=cast(AcquisitionMethod, method),
+        requisition_id=None,
+        jsonld=None,
+        retrieved_at=datetime(2026, 1, 1, tzinfo=UTC),
+        content_hash=hash_content(text),
+        structured_only=structured_only,
+    )
+
+
+def _run_fallback(
+    monkeypatch: pytest.MonkeyPatch,
+    results: dict[bool, AcquiredContent | AcquisitionFailure],
+    *,
+    browser: bool = True,
+) -> tuple[AcquiredContent | AcquisitionFailure, list[bool]]:
+    calls: list[bool] = []
+
+    async def acquire(
+        *args: object, **kwargs: object
+    ) -> AcquiredContent | AcquisitionFailure:
+        forced = bool(kwargs["force_rendered"])
+        assert (kwargs["browser"] is not None) is forced
+        calls.append(forced)
+        return results[forced]
+
+    monkeypatch.setattr(acquisition, "acquire", acquire)
+
+    async def scenario() -> AcquiredContent | AcquisitionFailure:
+        async with httpx.AsyncClient() as client:
+            resources = _resources(client)
+            if not browser:
+                resources = replace(resources, browser=None)
+            return await acquisition.acquire_posting(
+                COMPANY.sample_job_url,
+                company=COMPANY,
+                resources=resources,
+                timeout_seconds=7,
+            )
+
+    return run_async(scenario()), calls
+
+
+def test_structured_only_success_is_rendered_for_its_visible_details(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    shell = _content(structured_only=True)
+    rendered = _content(structured_only=False, method="rendered_jsonld")
+    result, calls = _run_fallback(monkeypatch, {False: shell, True: rendered})
+    assert result is rendered
+    assert calls == [False, True]
+
+
+def test_failed_render_keeps_the_structured_only_success(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    shell = _content(structured_only=True)
+    blocked = AcquisitionFailure("off_site_redirect", "third-party frame")
+    result, calls = _run_fallback(monkeypatch, {False: shell, True: blocked})
+    assert result is shell
+    assert calls == [False, True]
+
+
+def test_structured_only_success_without_a_browser_is_kept(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    shell = _content(structured_only=True)
+    result, calls = _run_fallback(monkeypatch, {False: shell}, browser=False)
+    assert result is shell
+    assert calls == [False]
+
+
+def test_page_text_success_is_never_rendered(monkeypatch: pytest.MonkeyPatch) -> None:
+    page = _content(structured_only=False, method="main_content")
+    result, calls = _run_fallback(monkeypatch, {False: page})
+    assert result is page
+    assert calls == [False]

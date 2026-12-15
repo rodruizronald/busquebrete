@@ -607,9 +607,18 @@ def test_script_built_page_gets_the_structured_location_line() -> None:
     result = _http(html)
     assert isinstance(result, AcquiredContent)
     assert result.method == "jsonld"
+    assert result.structured_only
     assert result.text.startswith(
         "Systems Analyst\nLocation: CRI - Belen, Heredia, Costa Rica\n"
     )
+
+
+def test_page_showing_its_text_is_not_structured_only() -> None:
+    payload = f'{{"@type":"JobPosting","title":"Data Engineer","description":"{LONG}"}}'
+    result = _http(_board(title="Careers", jsonld=payload))
+    assert isinstance(result, AcquiredContent)
+    assert result.method == "jsonld"
+    assert not result.structured_only
 
 
 def test_visible_title_without_location_gets_no_structured_location(

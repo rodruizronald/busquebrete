@@ -172,8 +172,10 @@ def _decide(
     ):
         return _closed_failure("JSON-LD validThrough is in the past", fetched)
 
+    structured_only = False
     if posting is not None and len(posting.description_text) >= MIN_CONTENT_CHARS:
         text = _deduplicate_paragraphs(posting.description_text, main)
+        structured_only = len(main) < MIN_CONTENT_CHARS
     elif len(main) >= MIN_CONTENT_CHARS:
         text = main
         if method == "jsonld":
@@ -198,6 +200,7 @@ def _decide(
         retrieved_at=retrieved_at,
         content_hash=hash_content(text),
         acquisition_html=evaluation.html,
+        structured_only=structured_only,
     )
 
 

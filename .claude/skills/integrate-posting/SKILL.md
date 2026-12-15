@@ -35,7 +35,7 @@ If the content does not stabilize or a distinct posting cannot be identified, st
 
 Use `job-pipeline integrate`; `probe_posting.py` and `capture_posting.py` are lower-level diagnostics and do not prove worker-orchestration parity. Inspect command help when necessary.
 
-Default to `browser-fallback`: HTTP first, with forced rendering and another HTTP fetch only for `empty_content`. The skill chooses this automatically and records it. `http-only` disables browser fallback. `forced-render` starts forced but still cannot bypass HTTP failure. Production parity applies only under equivalent browser availability and effective force.
+Default to `browser-fallback`: HTTP first, with forced rendering and another HTTP fetch for `empty_content` or for a success whose page text is too short, so the posting came from structured data alone (a script-built page); a failed render keeps that HTTP success. The skill chooses this automatically and records it. `http-only` disables browser fallback. `forced-render` starts forced but still cannot bypass HTTP failure. Production parity applies only under equivalent browser availability and effective force.
 
 Choose a fresh directory under `output/`, outside the approved fixture tree. Never overwrite previous evidence.
 

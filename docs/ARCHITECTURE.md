@@ -256,9 +256,18 @@ marks the still-running thread as stopped.
 HTTP acquisition tries JobPosting JSON-LD, then extracted main text, before
 rendering. `force_rendered=True` still fetches but bypasses HTTP content
 selection. The worker normally tries HTTP without a browser, then retries with
-forced rendering only for `empty_content`; a previous `empty_content` attempt
-also forces rendering when a browser is available. Extraction reuses the stored
-checkpoint and never acquires content again.
+forced rendering for `empty_content`; a previous `empty_content` attempt also
+forces rendering when a browser is available. An HTTP success whose page text
+is shorter than `MIN_CONTENT_CHARS` is rendered too: its posting came from
+JSON-LD alone (`AcquiredContent.structured_only`), because the HTTP HTML is a
+script shell, as on Workday, Ashby, and Recruiterflow boards. Those boards draw
+the location and job details under the title (Workday's work mode, time type,
+and requisition id) only in the browser, so the structured-data text would
+lack them. A render that fails, for example on a bot challenge, keeps the HTTP
+success, so this retry can add detail but never cost a posting its content.
+Measured on 2026-12-15 over 48 HTTP-captured boards, the shells had at most 46
+characters of page text and every other page over 2,500. Extraction reuses the
+stored checkpoint and never acquires content again.
 
 `content/render.py:render_page` returns a `RenderedPage` containing top-level
 HTML and captured child documents. `render()` remains a string-returning wrapper.
@@ -361,7 +370,15 @@ roles, conventional hiding classes) and controls (links, buttons, forms,
 navigation, footers), so "Apply" and breadcrumbs never become text. The anchor
 is the resolved title found as a whole line; the header is the lines after it,
 skipping repeats of the title, until the next heading, a line longer than
-`MAX_HEADER_LINE_CHARS = 120`, or `MAX_HEADER_LINES = 8` lines. All header lines
+`MAX_HEADER_LINE_CHARS = 120`, or `MAX_HEADER_LINES = 12` lines. Two shapes
+continue past those stops. Detail blocks that mark labels as headings
+("Location", then "City", then "Job reference") would otherwise end at the
+first label, so a heading followed by one short value and then another heading
+is a label, not a section, and once such a run starts its last label is kept
+too; a section heading followed by prose or a list, outside a run, still ends
+the header. The line cap allows six label/value pairs. A line longer than the limit whose parts, split on `|`, `·`,
+`•`, or `;`, are all short is a list such as several locations, not prose, and
+is kept. All header lines
 are kept, not only locations, because choosing which lines name a place would
 be Python judging geography. Acquisition never clicks, so a collapsed "2
 Locations" control contributes only what it displays. CSS-hidden content cannot
@@ -375,8 +392,9 @@ closure signal. The title (when visible as a line or taken from JSON-LD) and
 each header line the text does not already contain as a whole line are
 prepended; the extracted text follows byte-identically, and the content hash is
 recomputed. Frame results search the selected frame's document, then the
-parent's. Only when no searched document shows the title, as on Workday pages
-whose HTTP HTML is a script shell, is one `Location: A; B` line built from
+parent's. Only when no searched document shows the title, as on a script-shell
+page that could not be rendered (no browser, or a failed render), is one
+`Location: A; B` line built from
 JSON-LD `jobLocation` added. Its wording follows the structured data, not the
 rendered page ("CRI - Belen, Heredia, Costa Rica" rather than "Costa Rica, San
 Jose"). A visible page that shows no location gets none from JSON-LD, whose
