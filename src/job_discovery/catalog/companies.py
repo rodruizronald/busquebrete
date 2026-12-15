@@ -168,7 +168,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="GFT Technologies",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=("gft",),
         job_board_url="https://jobs.gft.com/Costarica/go/costa-rica/4412301/",
         sample_job_url="https://jobs.gft.com/Costarica/job/Heredia-DevOps-&-Network-Engineer-40101/1398973833/",
@@ -353,7 +353,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Techwarely",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://techwarely.com/careers",
         sample_job_url="https://techwarely.com/careers/3fb195e1-5d9d-4d58-b6d5-eca9875f2a2d?name=Okta+Engineer",
@@ -1179,7 +1179,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Edwards Lifesciences",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=("edwards",),
         job_board_url="https://www.edwards.com/careers/jobsearch?country=Costa%20Rica",
         sample_job_url="https://www.edwards.com/job/50732/rep-hr-solutions",

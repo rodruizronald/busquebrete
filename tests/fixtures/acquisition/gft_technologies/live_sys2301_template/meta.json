@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 2.005118792061694,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 1.9661702499724925,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 3228,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:59:03.509205+00:00",
+  "company_slug": "gft_technologies",
+  "content_hash": "1563fad9c682073e5dba3874c438b51033cc9157df4acbed012ae671fd1dd595",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "8c56609c2620cd9f2742d0ea8d170980af56465d18d55009f0a6a61aba8ca0fb",
+    "page.html": "568cce339053bef9104dd4756a279925b0df9640215baaec3de9db0f026cc0b0"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://jobs.gft.com/Costarica/job/Heredia-Senior-Software-Engineer-40101/1465252933/",
+  "retrieved_at": "2026-12-15T21:59:03.357416+00:00",
+  "source_url": "https://jobs.gft.com/Costarica/job/Heredia-Senior-Software-Engineer-40101/1465252933/",
+  "status": "success",
+  "title": "Senior Software Engineer"
+}
