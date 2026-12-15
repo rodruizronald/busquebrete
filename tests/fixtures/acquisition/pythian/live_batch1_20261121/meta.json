@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.5077184999972815,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.4880137920117704,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 5158,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-11-22T03:38:50.363381+00:00",
+  "company_slug": "pythian",
+  "content_hash": "0852a19058d9632ac1a845030348426c3cf07cebf7a56327ccc29426e089c88c",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "d5c243a56c970c93683409049644a59c0f73508b4dc0515d43b32bad7a6ba650",
+    "page.html": "a6659ef1977f599c9d69235b38be0fb97950813236c855899238a1beb6383a05"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://ats.rippling.com/en-GB/pythian/jobs/5e58b1af-3916-4956-8874-3ee738d6f68d",
+  "retrieved_at": "2026-11-22T03:38:50.189524+00:00",
+  "source_url": "https://ats.rippling.com/en-GB/pythian/jobs/5e58b1af-3916-4956-8874-3ee738d6f68d",
+  "status": "success",
+  "title": "Site Reliability Engineer"
+}

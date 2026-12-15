@@ -1,0 +1,216 @@
+{
+  "source": "Independent Playwright visible DOM with explicitly inspected boundaries, not JSON-LD or acquisition",
+  "selected_url": "https://www.careers-page.com/nearshore-business-solutions/job/4R7656V7",
+  "resolved_url": "https://www.careers-page.com/nearshore-business-solutions/job/4R7656V7",
+  "observation_started_at": "2026-11-22T03:35:23.491548+00:00",
+  "observation_finished_at": "2026-11-22T03:35:31.777210+00:00",
+  "snapshot": {
+    "title": "HR & Payroll Manager",
+    "description": "Job Title: HR & Payroll Manager\n\nLocation: Remote – Latin America\nType of Contract: Full-Time\nSalary Range: Market Rates\nLanguage Requirements: Fluent English\n\nOur client is seeking an experienced HR & Payroll Manager with a strong background in US finance, payroll, benefits, and People Operations. This is a hands-on, varied role (70% Finance / 30% HR) supporting their US operations while collaborating with UK-based teams. The ideal candidate enjoys working across multiple functions, managing external providers, and ensuring smooth financial and employee operations.\n\nKey Responsibilities\nOversee US finance operations, including accounts payable, accounts receivable, employee expenses, and outsourced finance providers.\nManage month-end close activities, including journal entries, accruals, and balance sheet reconciliations.\nCoordinate US payroll through JustWorks or similar platforms, reviewing payroll runs and resolving employee queries.\nAdminister employee benefits and coordinate with payroll and benefits providers, ideally supporting employees across multiple US states.\nCoordinate US tax compliance, including sales tax, franchise tax, and federal filings, working closely with external advisers.\nPrepare monthly financial reports, analyze variances, and support UK Finance with reporting and process improvements.\nManage key People Operations activities, including onboarding, offboarding, employee records, HR queries, and manager support.\nMust-Have Qualifications\nApproximately 5–8 years of experience across finance, payroll, and HR/People Operations.\nStrong hands-on US accounting experience, particularly month-end close, journals, accruals, and balance sheet reconciliations.\nPractical experience with US payroll and benefits administration, ideally across multiple states.\nGenuine HR generalist experience, including onboarding, offboarding, employee administration, and handling employee and manager queries.\nExperience coordinating external payroll providers, outsourced finance teams, and tax advisers.\nWorking knowledge of US accounting, tax compliance, and employment requirements.\nExcellent organizational, analytical, and communication skills, with the ability to manage multiple priorities independently.\nPreferred Qualifications\nExperience with JustWorks or similar US payroll and HR platforms.\nExperience supporting international teams, particularly UK-based Finance and HR departments.\nFamiliarity with multi-state US employment, payroll, and benefits requirements.",
+    "details_text": "",
+    "location_text": "Location: Remote – Latin America",
+    "source_location_absent": false,
+    "blocks": [
+      {
+        "tag": "H4",
+        "text": "Job Title: HR & Payroll Manager"
+      },
+      {
+        "tag": "P",
+        "text": "Location: Remote – Latin America\nType of Contract: Full-Time\nSalary Range: Market Rates\nLanguage Requirements: Fluent English"
+      },
+      {
+        "tag": "P",
+        "text": "Our client is seeking an experienced HR & Payroll Manager with a strong background in US finance, payroll, benefits, and People Operations. This is a hands-on, varied role (70% Finance / 30% HR) supporting their US operations while collaborating with UK-based teams. The ideal candidate enjoys working across multiple functions, managing external providers, and ensuring smooth financial and employee operations."
+      },
+      {
+        "tag": "H3",
+        "text": "Key Responsibilities"
+      },
+      {
+        "tag": "LI",
+        "text": "Oversee US finance operations, including accounts payable, accounts receivable, employee expenses, and outsourced finance providers."
+      },
+      {
+        "tag": "LI",
+        "text": "Manage month-end close activities, including journal entries, accruals, and balance sheet reconciliations."
+      },
+      {
+        "tag": "LI",
+        "text": "Coordinate US payroll through JustWorks or similar platforms, reviewing payroll runs and resolving employee queries."
+      },
+      {
+        "tag": "LI",
+        "text": "Administer employee benefits and coordinate with payroll and benefits providers, ideally supporting employees across multiple US states."
+      },
+      {
+        "tag": "LI",
+        "text": "Coordinate US tax compliance, including sales tax, franchise tax, and federal filings, working closely with external advisers."
+      },
+      {
+        "tag": "LI",
+        "text": "Prepare monthly financial reports, analyze variances, and support UK Finance with reporting and process improvements."
+      },
+      {
+        "tag": "LI",
+        "text": "Manage key People Operations activities, including onboarding, offboarding, employee records, HR queries, and manager support."
+      },
+      {
+        "tag": "H3",
+        "text": "Must-Have Qualifications"
+      },
+      {
+        "tag": "LI",
+        "text": "Approximately 5–8 years of experience across finance, payroll, and HR/People Operations."
+      },
+      {
+        "tag": "LI",
+        "text": "Strong hands-on US accounting experience, particularly month-end close, journals, accruals, and balance sheet reconciliations."
+      },
+      {
+        "tag": "LI",
+        "text": "Practical experience with US payroll and benefits administration, ideally across multiple states."
+      },
+      {
+        "tag": "LI",
+        "text": "Genuine HR generalist experience, including onboarding, offboarding, employee administration, and handling employee and manager queries."
+      },
+      {
+        "tag": "LI",
+        "text": "Experience coordinating external payroll providers, outsourced finance teams, and tax advisers."
+      },
+      {
+        "tag": "LI",
+        "text": "Working knowledge of US accounting, tax compliance, and employment requirements."
+      },
+      {
+        "tag": "LI",
+        "text": "Excellent organizational, analytical, and communication skills, with the ability to manage multiple priorities independently."
+      },
+      {
+        "tag": "H3",
+        "text": "Preferred Qualifications"
+      },
+      {
+        "tag": "LI",
+        "text": "Experience with JustWorks or similar US payroll and HR platforms."
+      },
+      {
+        "tag": "LI",
+        "text": "Experience supporting international teams, particularly UK-based Finance and HR departments."
+      },
+      {
+        "tag": "LI",
+        "text": "Familiarity with multi-state US employment, payroll, and benefits requirements."
+      }
+    ],
+    "scope": {
+      "description": ".redactor-styles",
+      "title": "h1",
+      "location": ".redactor-styles > p",
+      "locationLine": "Location:",
+      "details": null,
+      "excluded": "navigation, application buttons/forms, cookie banners, unrelated recommended jobs and site footer"
+    },
+    "description_boundaries": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "class": "redactor-styles",
+        "children": [
+          {
+            "tag": "H4",
+            "id": "",
+            "class": "",
+            "chars": 31
+          },
+          {
+            "tag": "P",
+            "id": "",
+            "class": "",
+            "chars": 125
+          },
+          {
+            "tag": "P",
+            "id": "",
+            "class": "",
+            "chars": 412
+          },
+          {
+            "tag": "H3",
+            "id": "",
+            "class": "",
+            "chars": 20
+          },
+          {
+            "tag": "UL",
+            "id": "",
+            "class": "",
+            "chars": 865
+          },
+          {
+            "tag": "H3",
+            "id": "",
+            "class": "",
+            "chars": 24
+          },
+          {
+            "tag": "UL",
+            "id": "",
+            "class": "",
+            "chars": 753
+          },
+          {
+            "tag": "H3",
+            "id": "",
+            "class": "",
+            "chars": 24
+          },
+          {
+            "tag": "UL",
+            "id": "",
+            "class": "",
+            "chars": 238
+          }
+        ]
+      }
+    ]
+  },
+  "stability_reads_equal": true,
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "selected_url": "https://www.careers-page.com/nearshore-business-solutions/job/4R7656V7",
+      "visible_link_text": "HR & Payroll Manager",
+      "started_at": "2026-11-22T03:22:26.517984+00:00",
+      "http_status": 200,
+      "resolved_url": "https://www.careers-page.com/nearshore-business-solutions/job/4R7656V7",
+      "outcome": "complete_scope_unconfirmed",
+      "finished_at": "2026-11-22T03:22:32.603789+00:00"
+    },
+    {
+      "attempt": 2,
+      "selected_url": "https://www.careers-page.com/nearshore-business-solutions/job/3W78YR8W",
+      "visible_link_text": "Sales Development Representative",
+      "started_at": "2026-11-22T03:22:32.603807+00:00",
+      "http_status": 200,
+      "resolved_url": "https://www.careers-page.com/nearshore-business-solutions/job/3W78YR8W",
+      "outcome": "complete_scope_unconfirmed",
+      "finished_at": "2026-11-22T03:22:38.307816+00:00"
+    },
+    {
+      "attempt": 3,
+      "selected_url": "https://www.careers-page.com/nearshore-business-solutions/job/3W789YX8",
+      "visible_link_text": "Sr Fullstack Developer",
+      "started_at": "2026-11-22T03:22:38.307831+00:00",
+      "http_status": 200,
+      "resolved_url": "https://www.careers-page.com/nearshore-business-solutions/job/3W789YX8",
+      "outcome": "complete_scope_unconfirmed",
+      "finished_at": "2026-11-22T03:22:44.326412+00:00"
+    }
+  ],
+  "post_capture_unchanged": true,
+  "comparison_finished_at": "2026-11-22T03:35:35.011095+00:00",
+  "navigation_selected_url": "https://www.careers-page.com/nearshore-business-solutions/job/4R7656V7",
+  "url_binding_note": "selected_url uses production query-stripped safe identity; navigation_selected_url preserves actual visible listing selection."
+}

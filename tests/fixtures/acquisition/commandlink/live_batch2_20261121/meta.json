@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.5318465000018477,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.5219280840101419,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 5444,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-11-22T03:36:54.089499+00:00",
+  "company_slug": "commandlink",
+  "content_hash": "e5dd3fe87463f7d303b1a18beef53f84458b5da378887f4a84a7d07713871ecc",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "f0589dc25eaa6835ee5b31a0e6626d0b594333b90c3802c8a16ae650ab3124a5",
+    "page.html": "ce34a05268052c3abdce967951bdd358a70445f26339b2117c38e35a800a192b"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://ats.rippling.com/en-GB/commandlink/jobs/743d3003-a8b5-4301-8c1b-8fd0ec52a2f0",
+  "retrieved_at": "2026-11-22T03:36:53.889356+00:00",
+  "source_url": "https://ats.rippling.com/en-GB/commandlink/jobs/743d3003-a8b5-4301-8c1b-8fd0ec52a2f0",
+  "status": "success",
+  "title": "Billing & Collections Specialist"
+}

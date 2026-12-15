@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.4801174160093069,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.4696567080100067,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 4247,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-11-22T03:37:18.659849+00:00",
+  "company_slug": "sparq",
+  "content_hash": "7a3632bd7f291b2a2465a987275847e09cdeae61ef70ca2b3d0484320b85e00c",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "ac68baca4676ce7c6d604bf53433280da778646ee4e2b629a2cfd1881b405770",
+    "page.html": "0489789935add6c167cdb910c86b54423428ae082f441236890a892231bb07c3"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://ats.rippling.com/en-GB/sparq/jobs/8e443c24-f2f0-486b-9484-cb3534c6a090",
+  "retrieved_at": "2026-11-22T03:37:18.483441+00:00",
+  "source_url": "https://ats.rippling.com/en-GB/sparq/jobs/8e443c24-f2f0-486b-9484-cb3534c6a090",
+  "status": "success",
+  "title": "Senior MuleSoft Engineer (Integration) (Fixed-Term)"
+}
