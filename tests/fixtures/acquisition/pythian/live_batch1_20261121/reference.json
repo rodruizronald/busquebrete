@@ -1,0 +1,34 @@
+{
+  "source": "Independent live Playwright visible scoped DOM, no JSON-LD or acquisition reference",
+  "selected_url": "https://ats.rippling.com/en-GB/pythian/jobs/5e58b1af-3916-4956-8874-3ee738d6f68d",
+  "resolved_url": "https://ats.rippling.com/en-GB/pythian/jobs/5e58b1af-3916-4956-8874-3ee738d6f68d",
+  "observation_started_at": "2026-11-22T03:38:47.094589+00:00",
+  "observation_finished_at": "2026-11-22T03:38:47.094624+00:00",
+  "snapshot": {
+    "title": "Site Reliability Engineer",
+    "description": "Why Pythian:\n\n\n\n\nAt Pythian, we are experts in strategic database and analytics services, driving digital transformation and operational excellence. Pythian, a multinational company, was founded in 1997 and started by ensuring the reliability and performance of mission-critical databases. We quickly earned a reputation for solving tough data challenges. We were there when the industry moved from on-premises to cloud environments, and as enterprises sought more from their data, we expanded our competencies to include advanced analytics.\n\n\n\n\nToday, we empower organizations to embrace transformation and leverage advanced technologies, including AI, to stay competitive. We deliver innovative solutions that meet each client’s data goals and have built strong partnerships with Google Cloud, AWS, Microsoft, Oracle, SAP, and Snowflake. The powerful combination of our extensive expertise in data and cloud and our ability to keep on top of the latest bleeding edge technologies make us the perfect partner to help mid and large-sized businesses transform to stay ahead in today’s rapidly changing digital economy.\n\n\n\n\nWhy you:\n\n\n\n\nPythian is building a next-generation Site Reliability Engineering team, and we’re looking for talented, motivated engineers who thrive in fast-paced, problem-solving environments. As an SRE, you’ll design, deploy, and operate large-scale distributed systems across compute, storage, networking, and AI/ML environments. You’ll lead projects from architecture to automation to intelligent monitoring, collaborating with both clients and teammates to build resilient, high-performing infrastructure.\n\n\n\n\nIf this is you, and you wonder what it would be like to work at Pythian, reach out to us and find out!  \n\n\n\n\nIntrigued to see what a life is like at Pythian? Check out #pythianlife on LinkedIn and follow @loveyourdata on Instagram!\n\n\n\n\nNot the right job for you? Check out what other great jobs Pythian has open around the world! Pythian Careers\n\n\n\n\nWhat you will be doing: \n\nOperate and optimize Kubernetes clusters, Istio service mesh, and Linux-based systems.\nAutomate workflows using Go, Python, and Shell scripting.\nBuild monitoring and observability solutions with Prometheus, Grafana, and Loki.\nTroubleshoot complex networking, storage, and system performance issues.\nPartner with AI/ML teams to ensure infrastructure readiness for model training and data pipelines.\nParticipate in on-call rotations and postmortem reviews to improve system resilience.\n\n\n\nWhat we need from you:\n\nExperience with Google Cloud, plus IaC tools (Terraform).\nStrong knowledge of microservices, containers (Kubernetes, Docker), and networking.\nHands-on experience with PKI, service mesh, and Linux systems administration.\nSRE mindset with a focus on automation, scalability, and reliability.\nExperience with Golang is an asset. \n\n\n\n\nWhat you will receive: \n\nLove your career: Competitive total rewards package. Blog during work hours; take a day off and volunteer for your favorite charity.\nLove your coworkers: Collaborate with some of the best and brightest in the industry!\nLove your development: Hone your skills or learn new ones with our substantial training allowance; participate in professional development days, attend training, become certified, whatever you like! \nLove your workspace: We give you all the equipment you need to work from home including a laptop with your choice of OS, and an annual budget to personalize your work environment!  \nLove yourself: Pythian cares about the health and well-being of our team. You will have an annual wellness budget to make yourself a priority (use it on gym memberships, massages, fitness and more). Additionally, you will receive a generous amount of paid vacation and sick days, as well as a day off to volunteer for your favorite charity.\n\n\n\n\nHiring Disclaimer\n\nThe successful applicant will need to fulfill the requirements necessary to obtain a background check.\nAccommodations are available upon request for candidates taking part in any aspect of the selection process.\n\n\n\n\nAI Disclaimer\n\nPythian may utilize Enterprise Generative Artificial Intelligence (AI) tools or features throughout its hiring process. These tools help us manage high volumes of applications efficiently and may be employed to review applications, analyze resumes, and assist with other recruitment steps.  While Pythian uses AI in its hiring process, it does not substitute for human judgment. Our Talent Acquisition Team reviews all AI-generated recommendations, and the system is subject to regular bias audits to ensure fairness and compliance with all applicable employment and human rights laws. All final hiring decisions are made by, and remain the responsibility of, human decision-makers. By applying for this position, you consent to Pythian’s use of these AI tools in the evaluation of your application. You have the right to request a human review of any solely AI-driven decision or to request an accommodation. Should you require further details regarding the processing of your data, please reach out to us.",
+    "location_text": "Costa Rica",
+    "details_text": "",
+    "source_location_absent": false,
+    "scope": {
+      "description": ".ATS_htmlPreview",
+      "title": "h1",
+      "location": "independently inspected short posting geography line"
+    },
+    "sections": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "classes": "ATS_htmlPreview",
+        "characters": 5083,
+        "headings": []
+      }
+    ],
+    "location_confirmed": true
+  },
+  "reference_complete": true,
+  "scope_basis": "Followup site-specific visible DOM structure and complete role-description sections; navigation/forms excluded",
+  "post_capture_unchanged": true,
+  "navigation_selected_url": "https://ats.rippling.com/en-GB/pythian/jobs/5e58b1af-3916-4956-8874-3ee738d6f68d",
+  "url_binding_note": "Safe production URL identity; original independently observed navigation URL retained separately."
+}

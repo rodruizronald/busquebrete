@@ -90,7 +90,7 @@ Run the snapshot integrity and replay checks before setting the company to `pass
 
 ```bash
 uv run --group test pytest tests/unit/test_acquisition_reviews.py tests/unit/test_acquisition_replay.py
-uv run --group test pytest tests/unit/test_skill_sync.py
+uv run --group test pytest tests/unit/test_skills.py
 uv run ruff check .
 uv run ruff format --check .
 uv run mypy
@@ -112,4 +112,4 @@ Report a final success or failure, company, selected posting URL when safe, acqu
 
 Do not ask the user to review content or supply a URL/context during the normal successful workflow. On failure, identify the actual blocker or mismatch so the user can decide the next action. No runtime gate is added to eligibility or extraction. One passing posting validates that observed format and context, not every posting or future site changes.
 
-Do not commit, push, or create a PR unless explicitly requested. Keep this skill byte-identical in `.claude/skills/integrate-posting/` and `.tabnine/agent/skills/integrate-posting/`. Neither copy needs assistant-specific adaptations.
+Do not commit, push, or create a PR unless explicitly requested.
