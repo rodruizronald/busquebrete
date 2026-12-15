@@ -11,6 +11,7 @@ from job_pipeline.cli.common import (
     add_policy_arguments,
     add_selection_arguments,
     open_database,
+    open_read_only_database,
     run_async,
     select_companies,
 )
@@ -80,7 +81,10 @@ def _print_counts(
 
 async def preview(args: argparse.Namespace, companies: Sequence[Company]) -> None:
     now = utc_now()
-    async with open_database(args) as session_factory:
+    # --no-observe must not write, so it reads a transactionally consistent
+    # online backup rather than the live database or a WAL-less file copy.
+    opener = open_read_only_database if args.no_observe else open_database
+    async with opener(args) as session_factory:
         if args.no_observe:
             snapshot_keys = await read_snapshot_keys(session_factory, companies)
         else:

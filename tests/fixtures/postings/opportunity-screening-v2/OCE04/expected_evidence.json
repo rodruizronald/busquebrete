@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "case_id": "OCE04",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "development",
+  "source_content_sha256": "a3382c1007c2a3b964abdddb88ad40fbef0212c1b0e4c70c701edacbcfe3f672",
+  "decision": "unknown",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "OCE04-E01",
+      "role": "either",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Hybrid\nCO\nSenior\nFull Time",
+        "Hybrid\nCO"
+      ]
+    },
+    {
+      "obligation_id": "OCE04-E02",
+      "role": "either",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Fully remote.",
+        "Fully remote"
+      ]
+    }
+  ],
+  "conflict_pairs": [
+    [
+      "OCE04-E01",
+      "OCE04-E02"
+    ]
+  ]
+}

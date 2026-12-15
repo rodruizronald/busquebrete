@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "BL41",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "b8b7c49570634cf3c0f90ffae46800a095580fe3389d582c99cc29903cb54a3d",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL41-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "This role will be based in Costa Rica",
+        "based in Costa Rica"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

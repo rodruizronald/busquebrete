@@ -24,6 +24,9 @@ is the classic source of "attached to a different loop" failures.
 
 from __future__ import annotations
 
+import asyncio
+import hashlib
+import threading
 from datetime import UTC, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -39,6 +42,7 @@ from job_discovery.persistence.engine import (
     create_engine,
     create_session_factory,
     database_url,
+    read_only_database,
 )
 from job_discovery.persistence.timestamps import as_naive_utc, utc_now
 from job_pipeline.persistence import models as pipeline_models
@@ -130,6 +134,115 @@ class TestEnginePragmas:
         assert observed["busy_timeout"] == 5000
         assert observed["synchronous"] == 1  # NORMAL
         assert observed["foreign_keys"] == 1
+
+    def test_read_only_snapshot_sees_wal_without_touching_source(
+        self, tmp_path: Path
+    ) -> None:
+        path = tmp_path / "read-only.db"
+
+        def digests() -> dict[str, str]:
+            return {
+                child.name: hashlib.sha256(child.read_bytes()).hexdigest()
+                for child in tmp_path.iterdir()
+                if child.name != f"{path.name}-shm"
+            }
+
+        async def scenario() -> tuple[int, int]:
+            engine = create_engine(path)
+            try:
+                async with engine.begin() as connection:
+                    await connection.execute(text("PRAGMA wal_autocheckpoint = 0"))
+                    await connection.execute(
+                        text("CREATE TABLE visible (value INTEGER)")
+                    )
+                    await connection.execute(text("INSERT INTO visible VALUES (7)"))
+                assert Path(f"{path}-wal").is_file()
+                before = digests()
+                async with read_only_database(path) as factory, factory() as session:
+                    query_only = (
+                        await session.execute(text("PRAGMA query_only"))
+                    ).scalar_one()
+                    value = (
+                        await session.execute(text("SELECT value FROM visible"))
+                    ).scalar_one()
+                assert digests() == before
+                return query_only, value
+            finally:
+                await engine.dispose()
+
+        assert _run(scenario()) == (1, 7)
+
+    def test_read_only_snapshot_is_consistent_during_concurrent_wal_commit(
+        self, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        path = tmp_path / "consistent.db"
+
+        async def scenario() -> tuple[list[int], list[int]]:
+            engine = create_engine(path)
+            try:
+                async with engine.begin() as connection:
+                    await connection.execute(text("PRAGMA wal_autocheckpoint = 0"))
+                    await connection.execute(
+                        text("CREATE TABLE visible (value INTEGER)")
+                    )
+                    await connection.execute(text("INSERT INTO visible VALUES (1)"))
+                import job_discovery.persistence.engine as engine_module
+
+                started = threading.Event()
+                release = threading.Event()
+                original_backup = engine_module._online_backup
+
+                def blocked_backup(source: Path, destination: Path) -> None:
+                    started.set()
+                    release.wait(timeout=5)
+                    original_backup(source, destination)
+
+                monkeypatch.setattr(engine_module, "_online_backup", blocked_backup)
+                context = read_only_database(path)
+                enter = asyncio.create_task(context.__aenter__())
+                await asyncio.to_thread(started.wait, 5)
+                async with engine.begin() as connection:
+                    await connection.execute(text("INSERT INTO visible VALUES (2)"))
+                release.set()
+                factory = await enter
+                try:
+                    async with factory() as session:
+                        first = list(
+                            (
+                                await session.execute(
+                                    text("SELECT value FROM visible ORDER BY value")
+                                )
+                            ).scalars()
+                        )
+                    async with engine.begin() as connection:
+                        await connection.execute(text("INSERT INTO visible VALUES (3)"))
+                    async with factory() as session:
+                        second = list(
+                            (
+                                await session.execute(
+                                    text("SELECT value FROM visible ORDER BY value")
+                                )
+                            ).scalars()
+                        )
+                finally:
+                    await context.__aexit__(None, None, None)
+                return first, second
+            finally:
+                await engine.dispose()
+
+        assert _run(scenario()) == ([1, 2], [1, 2])
+
+    def test_read_only_nonexistent_path_is_not_created(self, tmp_path: Path) -> None:
+        path = tmp_path / "missing.db"
+
+        async def scenario() -> None:
+            async with read_only_database(path) as factory, factory() as session:
+                await session.execute(text("SELECT 1"))
+
+        with pytest.raises(Exception, match="unable to open database file"):
+            _run(scenario())
+        assert not path.exists()
+        assert list(tmp_path.iterdir()) == []
 
     def test_foreign_keys_are_actually_enforced(self, tmp_path: Path) -> None:
         """Without the pragma, every REFERENCES clause is inert.
@@ -780,433 +893,41 @@ class TestMigrationParity:
         # runs on its own thread for the same reason the async tests do.
         assert run_in_thread(apply_and_diff) == []
 
-    def test_removed_columns_round_trip_one_revision(self, tmp_path: Path) -> None:
-        from alembic import command
-        from alembic.config import Config
-        from sqlalchemy import create_engine as create_sync_engine
-
-        previous = "069dc393ff35"
-        removal = "adc90cfcd42b"
-        database_file = tmp_path / "round-trip.db"
-
-        def assert_rows_and_children_preserved(connection: Any) -> None:
-            assert connection.execute(
-                text("SELECT slug, name FROM companies ORDER BY slug")
-            ).all() == [("acme", "Acme"), ("globex", "Globex")]
-            assert connection.execute(
-                text(
-                    "SELECT id, company_slug, batch_id, status, url_count "
-                    "FROM company_runs ORDER BY id"
-                )
-            ).all() == [
-                (1, "acme", "batch-1", "success", 2),
-                (2, "globex", "batch-1", "failed", None),
-            ]
-            assert connection.execute(
-                text("SELECT id, company_slug, url FROM job_urls ORDER BY id")
-            ).all() == [
-                (1, "acme", "https://acme.test/jobs/1"),
-                (2, "acme", "https://acme.test/jobs/2"),
-                (3, "globex", "https://globex.test/jobs/1"),
-            ]
-            assert connection.execute(text("PRAGMA foreign_key_check")).all() == []
-
-        def round_trip() -> None:
-            config = Config(str(REPO_ROOT / "alembic.ini"))
-            config.set_main_option("script_location", str(REPO_ROOT / "migrations"))
-            config.set_main_option("sqlalchemy.url", database_url(database_file))
-
-            command.upgrade(config, previous)
-            engine = create_sync_engine(f"sqlite:///{database_file}")
-            try:
-                with engine.begin() as connection:
-                    connection.execute(
-                        text(
-                            "INSERT INTO companies "
-                            "(slug, name, job_board_url, strategy, expected_jobs, "
-                            "synced_at) VALUES "
-                            "('acme', 'Acme', 'https://acme.test', 'dom', 2, "
-                            "'2026-10-22 00:00:00'), "
-                            "('globex', 'Globex', 'https://globex.test', 'dom', 1, "
-                            "'2026-10-22 00:00:00')"
-                        )
-                    )
-                    connection.execute(
-                        text(
-                            "INSERT INTO company_runs "
-                            "(id, company_slug, batch_id, status, started_at, "
-                            "finished_at, url_count, verdict, error_message) VALUES "
-                            "(1, 'acme', 'batch-1', 'success', "
-                            "'2026-10-22 00:00:00', '2026-10-22 00:00:01', 2, "
-                            "'match', NULL), "
-                            "(2, 'globex', 'batch-1', 'failed', "
-                            "'2026-10-22 00:00:00', '2026-10-22 00:00:01', NULL, "
-                            "'error', 'board failed')"
-                        )
-                    )
-                    connection.execute(
-                        text(
-                            "INSERT INTO job_urls "
-                            "(id, company_slug, url, captured_at) VALUES "
-                            "(1, 'acme', 'https://acme.test/jobs/1', "
-                            "'2026-10-22 00:00:01'), "
-                            "(2, 'acme', 'https://acme.test/jobs/2', "
-                            "'2026-10-22 00:00:01'), "
-                            "(3, 'globex', 'https://globex.test/jobs/1', "
-                            "'2026-10-22 00:00:01')"
-                        )
-                    )
-            finally:
-                engine.dispose()
-
-            command.upgrade(config, removal)
-            engine = create_sync_engine(f"sqlite:///{database_file}")
-            try:
-                with engine.connect() as connection:
-                    assert "expected_jobs" not in {
-                        column["name"]
-                        for column in inspect(connection).get_columns("companies")
-                    }
-                    assert "verdict" not in {
-                        column["name"]
-                        for column in inspect(connection).get_columns("company_runs")
-                    }
-                    assert_rows_and_children_preserved(connection)
-            finally:
-                engine.dispose()
-
-            command.downgrade(config, previous)
-            engine = create_sync_engine(f"sqlite:///{database_file}")
-            try:
-                with engine.connect() as connection:
-                    company_columns = inspect(connection).get_columns("companies")
-                    run_columns = inspect(connection).get_columns("company_runs")
-                    expected_jobs = next(
-                        column
-                        for column in company_columns
-                        if column["name"] == "expected_jobs"
-                    )
-                    verdict = next(
-                        column for column in run_columns if column["name"] == "verdict"
-                    )
-                    assert expected_jobs["nullable"] is True
-                    assert verdict["nullable"] is True
-                    assert connection.execute(
-                        text("SELECT expected_jobs FROM companies ORDER BY slug")
-                    ).all() == [(None,), (None,)]
-                    assert connection.execute(
-                        text("SELECT verdict FROM company_runs ORDER BY id")
-                    ).all() == [(None,), (None,)]
-                    assert_rows_and_children_preserved(connection)
-            finally:
-                engine.dispose()
-
-            command.upgrade(config, removal)
-            engine = create_sync_engine(f"sqlite:///{database_file}")
-            try:
-                with engine.connect() as connection:
-                    assert "expected_jobs" not in {
-                        column["name"]
-                        for column in inspect(connection).get_columns("companies")
-                    }
-                    assert "verdict" not in {
-                        column["name"]
-                        for column in inspect(connection).get_columns("company_runs")
-                    }
-                    assert_rows_and_children_preserved(connection)
-            finally:
-                engine.dispose()
-
-        run_in_thread(round_trip)
-
-    def test_pipeline_stage_seeded_round_trip_and_checks(self, tmp_path: Path) -> None:
+    def test_the_single_revision_goes_up_down_and_up_again(
+        self, tmp_path: Path
+    ) -> None:
         from alembic import command
         from alembic.config import Config
         from alembic.script import ScriptDirectory
-        from sqlalchemy import MetaData
         from sqlalchemy import create_engine as create_sync_engine
 
-        path = tmp_path / "pipeline-round-trip.db"
+        database_file = tmp_path / "round-trip.db"
+
+        def tables() -> set[str]:
+            engine = create_sync_engine(f"sqlite:///{database_file}")
+            try:
+                with engine.connect() as connection:
+                    return set(inspect(connection).get_table_names())
+            finally:
+                engine.dispose()
 
         def scenario() -> None:
             config = Config(str(REPO_ROOT / "alembic.ini"))
             config.set_main_option("script_location", str(REPO_ROOT / "migrations"))
-            config.set_main_option("sqlalchemy.url", database_url(path))
-            assert ScriptDirectory.from_config(config).get_heads() == ["e7a9b2c4d601"]
-            command.upgrade(config, "c9eded2a94c2")
-            engine = create_sync_engine(f"sqlite:///{path}")
-            now = datetime(2026, 1, 1)
-            metadata = MetaData()
-            metadata.reflect(bind=engine)
-            tables = metadata.tables
-            audit_tables = (
-                "companies",
-                "jobs",
-                "job_sources",
-                "job_contents",
-                "job_attempts",
-                "job_decisions",
-                "job_results",
-                "pipeline_runs",
-            )
-            try:
-                with engine.begin() as connection:
-                    connection.execute(
-                        tables["companies"].insert(),
-                        {
-                            "slug": "acme",
-                            "name": "Acme",
-                            "job_board_url": "https://acme.test",
-                            "strategy": "dom",
-                            "synced_at": now,
-                        },
-                    )
-                    for run_id in ("scheduled", "reprocess", "empty"):
-                        connection.execute(
-                            tables["pipeline_runs"].insert(),
-                            {
-                                "id": run_id,
-                                "started_at": now,
-                                "selection": "all",
-                                "model": "test",
-                            },
-                        )
-                    statuses = [
-                        s
-                        for s in pipeline_models.JOB_STATUSES
-                        if s != "ready_for_extraction"
-                    ]
-                    for job_id, status in enumerate(statuses, 1):
-                        connection.execute(
-                            tables["jobs"].insert(),
-                            {
-                                "id": job_id,
-                                "company_slug": "acme",
-                                "url_key": f"key-{job_id}",
-                                "status": status,
-                                "next_phase": "extraction"
-                                if status in {"retry", "in_progress"}
-                                else "fetch",
-                                "attempt_count": 2,
-                                "next_attempt_after": now
-                                if status == "retry"
-                                else None,
-                                "current_attempt_id": job_id
-                                if status == "in_progress"
-                                else None,
-                                "current_content_id": job_id,
-                                "reprocess_requested": False,
-                                "merged_into_id": 1 if status == "merged" else None,
-                                "first_seen_at": now,
-                                "last_seen_at": now,
-                                "updated_at": now,
-                            },
-                        )
-                        connection.execute(
-                            tables["job_sources"].insert(),
-                            {
-                                "id": job_id,
-                                "job_id": job_id,
-                                "url": f"https://acme.test/{job_id}",
-                                "first_seen_at": now,
-                                "last_seen_at": now,
-                            },
-                        )
-                        connection.execute(
-                            tables["job_contents"].insert(),
-                            {
-                                "id": job_id,
-                                "job_id": job_id,
-                                "content_hash": f"hash-{job_id}",
-                                "fingerprint": f"fp-{job_id}",
-                                "resolved_url": f"https://acme.test/{job_id}",
-                                "method": "http",
-                                "text": "posting",
-                                "retrieved_at": now,
-                            },
-                        )
-                        connection.execute(
-                            tables["job_attempts"].insert(),
-                            {
-                                "id": job_id,
-                                "job_id": job_id,
-                                "run_id": "reprocess" if job_id == 1 else "scheduled",
-                                "trigger": "reprocess" if job_id == 1 else "scheduled",
-                                "model": "test",
-                                "policy_version": "p",
-                                "extractor_version": "e",
-                                "started_at": now,
-                            },
-                        )
-                        connection.execute(
-                            tables["job_decisions"].insert(),
-                            {
-                                "id": job_id,
-                                "job_id": job_id,
-                                "attempt_id": job_id,
-                                "content_id": job_id,
-                                "decision": "eligible",
-                                "reason": "location",
-                                "evidence_json": "[]",
-                                "policy_version": "p",
-                                "is_current": True,
-                                "decided_at": now,
-                            },
-                        )
-                        connection.execute(
-                            tables["job_results"].insert(),
-                            {
-                                "id": job_id,
-                                "job_id": job_id,
-                                "attempt_id": job_id,
-                                "content_id": job_id,
-                                "extractor_version": "e",
-                                "schema_version": 1,
-                                "result_json": "{}",
-                                "is_current": True,
-                                "accepted_at": now,
-                            },
-                        )
-                    before = {
-                        name: connection.execute(select(tables[name])).all()
-                        for name in audit_tables
-                    }
-                command.upgrade(config, "head")
-                with engine.connect() as connection:
-                    for name in audit_tables:
-                        assert (
-                            connection.execute(select(tables[name])).all()
-                            == before[name]
-                        )
-                    assert (
-                        connection.execute(text("PRAGMA foreign_key_check")).all() == []
-                    )
-                    assert connection.execute(
-                        text("SELECT id, stage, trigger FROM pipeline_runs ORDER BY id")
-                    ).all() == [
-                        ("empty", "combined", "scheduled"),
-                        ("reprocess", "combined", "reprocess"),
-                        ("scheduled", "combined", "scheduled"),
-                    ]
-                invalid_updates = [
-                    "UPDATE jobs SET status = 'bogus' WHERE id = 1",
-                    "UPDATE job_attempts SET outcome = 'bogus' WHERE id = 1",
-                    "UPDATE job_attempts SET error_category = 'bogus' WHERE id = 1",
-                    "UPDATE pipeline_runs SET stage = 'bogus'",
-                    "UPDATE pipeline_runs SET trigger = 'bogus'",
-                    "UPDATE pipeline_runs SET stage = NULL",
-                    "UPDATE pipeline_runs SET trigger = NULL",
-                    "UPDATE jobs SET status = 'ready_for_extraction', "
-                    "next_phase = 'fetch' WHERE id = 1",
-                    "UPDATE jobs SET status = 'ready_for_extraction', "
-                    "next_phase = 'extraction', current_attempt_id = 1 WHERE id = 1",
-                ]
-                for statement in invalid_updates:
-                    with pytest.raises(IntegrityError), engine.begin() as connection:
-                        connection.execute(text(statement))
-                metadata = MetaData()
-                metadata.reflect(bind=engine)
-                head_tables = metadata.tables
-                with engine.begin() as connection:
-                    connection.execute(
-                        head_tables["jobs"].insert(),
-                        {
-                            "id": 100,
-                            "company_slug": "acme",
-                            "url_key": "ready",
-                            "status": "ready_for_extraction",
-                            "next_phase": "extraction",
-                            "attempt_count": 0,
-                            "reprocess_requested": False,
-                            "first_seen_at": now,
-                            "last_seen_at": now,
-                            "updated_at": now,
-                        },
-                    )
-                    connection.execute(
-                        text(
-                            "UPDATE job_attempts SET outcome = 'ready_for_extraction' "
-                            "WHERE id = 1"
-                        )
-                    )
-                    connection.execute(
-                        text(
-                            "UPDATE job_attempts "
-                            "SET error_category = 'missing_checkpoint' WHERE id = 2"
-                        )
-                    )
-                    for stage in ("eligibility", "extraction"):
-                        connection.execute(
-                            head_tables["pipeline_runs"].insert(),
-                            {
-                                "id": stage,
-                                "stage": stage,
-                                "trigger": "scheduled",
-                                "model": "test",
-                                "selection": "all",
-                                "started_at": now,
-                            },
-                        )
-                before_downgrade = utc_now()
-                command.downgrade(config, "c9eded2a94c2")
-                after_downgrade = utc_now()
-                with engine.connect() as connection:
-                    row = connection.execute(
-                        text(
-                            "SELECT status, next_phase, next_attempt_after, "
-                            "attempt_count, current_attempt_id FROM jobs WHERE id = 100"
-                        )
-                    ).one()
-                    assert (row[0], row[1], row[3], row[4]) == (
-                        "retry",
-                        "extraction",
-                        0,
-                        None,
-                    )
-                    retry_at = datetime.fromisoformat(row[2])
-                    assert retry_at.tzinfo is None
-                    assert before_downgrade <= retry_at <= after_downgrade
-                    assert len(row[2]) == 26
-                    assert (
-                        connection.execute(
-                            text("SELECT outcome FROM job_attempts WHERE id = 1")
-                        ).scalar_one()
-                        == "retry"
-                    )
-                    assert (
-                        connection.execute(
-                            text("SELECT error_category FROM job_attempts WHERE id = 2")
-                        ).scalar_one()
-                        == "internal"
-                    )
-                    assert not {"stage", "trigger"} & {
-                        column["name"]
-                        for column in inspect(connection).get_columns("pipeline_runs")
-                    }
-                    for name in audit_tables:
-                        if name not in {"jobs", "job_attempts", "pipeline_runs"}:
-                            assert (
-                                connection.execute(select(tables[name])).all()
-                                == before[name]
-                            )
-                    assert (
-                        connection.execute(text("PRAGMA foreign_key_check")).all() == []
-                    )
-                command.upgrade(config, "head")
-                with engine.connect() as connection:
-                    assert (
-                        connection.execute(text("PRAGMA foreign_key_check")).all() == []
-                    )
-                    assert (
-                        connection.execute(
-                            text("SELECT COUNT(*) FROM jobs")
-                        ).scalar_one()
-                        == len(statuses) + 1
-                    )
-                    assert connection.execute(
-                        text("SELECT COUNT(*) FROM job_attempts")
-                    ).scalar_one() == len(statuses)
-            finally:
-                engine.dispose()
+            config.set_main_option("sqlalchemy.url", database_url(database_file))
+            script = ScriptDirectory.from_config(config)
+            # The schema is one squashed revision: no upgrade history is kept.
+            assert script.get_heads() == ["0001"]
+            assert [revision.revision for revision in script.walk_revisions()] == [
+                "0001"
+            ]
+            expected = set(models.Base.metadata.tables)
+            assert set(pipeline_models.Base.metadata.tables) == expected
+            command.upgrade(config, "head")
+            assert tables() - {"alembic_version"} == expected
+            command.downgrade(config, "base")
+            assert tables() - {"alembic_version"} == set()
+            command.upgrade(config, "head")
+            assert tables() - {"alembic_version"} == expected
 
         run_in_thread(scenario)

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "BL06",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "ab09e2a540f1e91158eb321e78c43b9489fbc5717066ce08d3e24f3447c95497",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL06-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Costa Rica/Heredia",
+        "Work From Home 100% of the time"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 1.0450120000023162,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.9434405409992905,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 2760,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-11-22T03:39:39.418888+00:00",
+  "company_slug": "rekluti",
+  "content_hash": "d331aab79d1c7413116577fe92f78509349b01dda27e09196880aecbd9aa4ad8",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "970cafe0154dfcbf68504fa2b8cd8cae6322a4db8721644ff41424ea6e54a136",
+    "page.html": "de0717187c0edf0eaa3038df7a1a415736508027282c49995264fa465049eb37"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "jsonld",
+  "resolved_url": "https://easyapplyrekluti.recruitee.com/o/administrador-de-base-de-datos-oracle",
+  "retrieved_at": "2026-11-22T03:39:39.204359+00:00",
+  "source_url": "https://easyapplyrekluti.recruitee.com/o/administrador-de-base-de-datos-oracle",
+  "status": "success",
+  "title": "ADMINISTRADOR DE BASE DE DATOS ORACLE"
+}

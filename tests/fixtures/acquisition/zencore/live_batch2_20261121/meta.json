@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.5127315830031876,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.49985074999858625,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 5254,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-11-22T03:34:21.284102+00:00",
+  "company_slug": "zencore",
+  "content_hash": "2be7354d2f81f3755dd23e12e8af262122ef05cd27b3b2b846a53602a25f1738",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "fb3541c327f8776f1e8f7eb1b5a24f6185d91d77d1717e361f516927efdc8afd",
+    "page.html": "9ff9e87e824c8ebb5dc5102b255addbabb03c44071eddfd152962d74e92fc40c"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "jsonld",
+  "resolved_url": "https://jobs.lever.co/zencore/abf5abec-66fb-4356-85b0-ae07b59fe695",
+  "retrieved_at": "2026-11-22T03:34:21.142186+00:00",
+  "source_url": "https://jobs.lever.co/zencore/abf5abec-66fb-4356-85b0-ae07b59fe695",
+  "status": "success",
+  "title": "Software Engineer (Short Term Contract)"
+}

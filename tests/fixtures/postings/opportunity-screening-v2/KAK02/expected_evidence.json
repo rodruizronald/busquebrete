@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "case_id": "KAK02",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "development",
+  "source_content_sha256": "9e824bad903f2bbef8e5770a9ab30725b9e3d22773124d9448e78e3de10bc830",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "KAK02-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Latin America Timezone Overlap: 7h of daily overlap with GMT-3 required.",
+        "Latin America Timezone Overlap"
+      ]
+    },
+    {
+      "obligation_id": "KAK02-E02",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Ability to work independently in a remote, fast-paced environment.",
+        "remote, fast-paced environment"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

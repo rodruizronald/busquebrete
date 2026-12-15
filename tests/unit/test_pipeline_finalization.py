@@ -22,8 +22,11 @@ from sqlalchemy.orm import Session
 
 from job_discovery.persistence.engine import create_engine, create_session_factory
 from job_discovery.persistence.timestamps import utc_now
-from job_eligibility import POLICY_VERSION, EligibilityResponse
-from job_extractor import EXTRACTOR_VERSION
+from job_eligibility import (
+    ELIGIBILITY_PROMPT_HASH,
+    MISSING_INFORMATION_REASON,
+    EligibilityResponse,
+)
 from job_pipeline.content import ladder
 from job_pipeline.content.model import AcquiredContent
 from job_pipeline.llm import Completion, StructuredCaller
@@ -80,13 +83,14 @@ class UnknownCaller(IneligibleCaller):
         self, messages: Sequence[Mapping[str, str]], schema: type[T]
     ) -> Completion[T]:
         completion = await super().complete(messages, schema)
-        payload = json.loads(completion.raw_json)
-        payload["decision"] = "eligible"
-        payload["reason"] = "Unsupported eligibility claim."
-        payload["evidence"] = ["Canada"]
-        payload["signals"]["locations_named"] = []
-        payload["signals"]["locations_named_evidence"] = []
-        raw = json.dumps(payload)
+        raw = json.dumps(
+            {
+                "decision": "unknown",
+                "reason": MISSING_INFORMATION_REASON,
+                "supporting_evidence": [],
+                "conflicting_evidence": [],
+            }
+        )
         return replace(completion, parsed=schema.model_validate_json(raw), raw_json=raw)
 
 
@@ -144,8 +148,6 @@ async def _seed_reused(factory: Factory) -> int:
             trigger="scheduled",
             reason=None,
             model="test",
-            policy_version=POLICY_VERSION,
-            extractor_version=EXTRACTOR_VERSION,
             started_at=utc_now(),
         )
     async with factory() as session:
@@ -172,7 +174,11 @@ async def _seed_reused(factory: Factory) -> int:
             attempt_id=attempt_id,
             content_id=content_id,
             decision=decisions_repo.DecisionInput(
-                "ineligible", "Canada", '["Canada"]', POLICY_VERSION
+                "ineligible",
+                "The role requires on-site work in Canada.",
+                '["Canada"]',
+                "[]",
+                ELIGIBILITY_PROMPT_HASH,
             ),
             decided_at=utc_now(),
         )
@@ -234,7 +240,7 @@ async def _build_path(
             1,
             deps,
             decisions_repo,
-            "accept_and_complete",
+            "finalize_eligibility",
             "unknown" if unknown else "completed_ineligible",
             "eligibility",
             tokens=(10, 2),
@@ -246,8 +252,8 @@ async def _build_path(
             name,
             1,
             deps,
-            jobs_repo,
-            "release",
+            decisions_repo,
+            "finalize_eligibility",
             "completed_ineligible",
             "eligibility",
             decision="ineligible",
@@ -357,6 +363,8 @@ async def _committed_state(
         if case.name.startswith("P1-"):
             assert decision.attempt_id == attempt.id
         if case.reused_decision_id is not None:
+            # A compatible decision is reused as-is: no new row, no model call,
+            # and the decision keeps the provenance of the attempt that made it.
             assert decision.id == case.reused_decision_id
             assert decision.attempt_id != attempt.id
             async with factory() as session:
@@ -652,7 +660,7 @@ def test_concurrent_mixed_stages_commit_matching_counts(
                 f"hash-{url}",
             )
 
-        monkeypatch.setattr("job_pipeline.runner.worker.acquire", acquire)
+        monkeypatch.setattr("job_pipeline.runner.acquisition.acquire", acquire)
         engine = track_engine(create_engine(path))
         second = create_session_factory(engine)
         assert factory.kw["bind"] is not second.kw["bind"]
@@ -788,7 +796,7 @@ def test_concurrent_duplicates_finish_merge_without_touching_canonical(
             call = cast(Callable[..., Awaitable[bool]], real_finish)
             return await call(session, attempt_id, **kwargs)
 
-        monkeypatch.setattr("job_pipeline.runner.worker.acquire", acquire)
+        monkeypatch.setattr("job_pipeline.runner.acquisition.acquire", acquire)
         monkeypatch.setattr(jobs_repo, "merge_duplicate", inspect_merge)
         monkeypatch.setattr(attempts_repo, "finish", forbid_duplicate_finish)
         caller = CanonicalCaller()
@@ -1099,8 +1107,6 @@ def test_stale_caller_cannot_finalize(
                                     trigger="scheduled",
                                     reason=None,
                                     model="test",
-                                    policy_version=POLICY_VERSION,
-                                    extractor_version=EXTRACTOR_VERSION,
                                     started_at=utc_now(),
                                     stage=case.deps.stage,
                                 )
@@ -1303,8 +1309,6 @@ def test_stale_repository_boundary_reports_skipped(
                                 trigger="scheduled",
                                 reason=None,
                                 model="test",
-                                policy_version=POLICY_VERSION,
-                                extractor_version=EXTRACTOR_VERSION,
                                 started_at=utc_now(),
                                 stage=case.deps.stage,
                             )

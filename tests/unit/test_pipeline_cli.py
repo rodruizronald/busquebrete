@@ -4,6 +4,8 @@ import _thread
 import argparse
 import asyncio
 import json
+import logging
+import re
 import threading
 import traceback
 from collections.abc import AsyncIterator, Mapping, Sequence
@@ -24,7 +26,10 @@ from job_discovery.domain.company import Company
 from job_discovery.persistence import jobs_repo as discovery_jobs_repo
 from job_discovery.persistence import models as discovery_models
 from job_discovery.persistence.engine import create_engine, create_session_factory
-from job_eligibility import EligibilityResponse
+from job_eligibility import (
+    ELIGIBILITY_PROMPT_HASH,
+    EligibilityResponse,
+)
 from job_extractor import ExtractionResponse
 from job_pipeline.cli import common, eligibility, extraction, reprocess
 from job_pipeline.cli import main as main_module
@@ -41,6 +46,7 @@ from job_pipeline.persistence import (
     runs_repo,
 )
 from tests.unit.asyncio_harness import run_async, track_engine
+from tests.unit.test_pipeline_diagnostics import pipeline_logger as pipeline_logger
 
 COMPANY = Company(
     name="Acme",
@@ -70,18 +76,9 @@ class AcceptedCaller:
             raw = json.dumps(
                 {
                     "decision": "eligible",
-                    "reason": "The role names Costa Rica.",
-                    "evidence": ["Costa Rica"],
-                    "signals": {
-                        "locations_named": ["Costa Rica"],
-                        "locations_named_evidence": ["Costa Rica"],
-                        "remote_scope": "none_stated",
-                        "remote_scope_evidence": [],
-                        "exhaustive_country_list": None,
-                        "exhaustive_country_list_evidence": [],
-                        "work_authorization_required_in": [],
-                        "work_authorization_evidence": [],
-                    },
+                    "reason": "The role is located in Costa Rica.",
+                    "supporting_evidence": ["Costa Rica"],
+                    "conflicting_evidence": [],
                 }
             )
         elif schema is ExtractionResponse:
@@ -171,6 +168,23 @@ def catalog(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr("job_discovery.catalog.find_company", find)
 
 
+@pytest.mark.parametrize("command", ["eligibility", "extraction", "reprocess"])
+@pytest.mark.parametrize("flag,count", [("-v", 1), ("-vv", 2), ("--verbose", 1)])
+def test_stage_verbosity_parser(command: str, flag: str, count: int) -> None:
+    selection = (
+        ["--job", "1", "--reason", "test"] if command == "reprocess" else ["--all"]
+    )
+    assert _args(command, *selection, flag).verbose == count
+    assert _args(command, *selection).verbose == 0
+
+
+@pytest.mark.parametrize("command", ["preview", "show"])
+def test_nonstage_commands_reject_verbosity(command: str) -> None:
+    selection = ["--job", "1"] if command == "show" else ["--all"]
+    with pytest.raises(SystemExit):
+        _args(command, *selection, "-v")
+
+
 def test_dispatcher_and_policy_flags_use_real_parser() -> None:
     parser = build_parser()
     assert {
@@ -178,7 +192,14 @@ def test_dispatcher_and_policy_flags_use_real_parser() -> None:
         for row in __import__(
             "job_pipeline.cli.main", fromlist=["SUBCOMMANDS"]
         ).SUBCOMMANDS
-    } == {"preview", "run", "eligibility", "extraction", "reprocess", "show"}
+    } == {
+        "integrate",
+        "preview",
+        "eligibility",
+        "extraction",
+        "reprocess",
+        "show",
+    }
     args = parser.parse_args(
         [
             "eligibility",
@@ -427,8 +448,6 @@ async def _seed_audit(path: Path) -> tuple[async_sessionmaker[AsyncSession], int
             trigger="scheduled",
             reason=None,
             model="test",
-            policy_version="policy",
-            extractor_version="extractor",
             started_at=datetime(2026, 1, 1),
         )
     async with factory() as session:
@@ -459,7 +478,11 @@ async def _seed_audit(path: Path) -> tuple[async_sessionmaker[AsyncSession], int
             attempt_id=attempt_id,
             content_id=content_id,
             decision=decisions_repo.DecisionInput(
-                "eligible", "Costa Rica.", '["Costa Rica"]', "policy"
+                "eligible",
+                "Costa Rica api_key=top-secret " + "L" * 250 + ".",
+                json.dumps(["y" * 400 + " SECRET FULL POSTING TEXT"]),
+                json.dumps(["Costa Rica token=alternative-secret " + "R" * 250]),
+                ELIGIBILITY_PROMPT_HASH,
             ),
             decided_at=datetime(2026, 1, 1),
         )
@@ -469,7 +492,7 @@ async def _seed_audit(path: Path) -> tuple[async_sessionmaker[AsyncSession], int
             job_id=job_id,
             attempt_id=attempt_id,
             content_id=content_id,
-            result=results_repo.ResultInput("extractor", 1, '{"title":"Engineer"}'),
+            result=results_repo.ResultInput(1, '{"title":"Engineer"}'),
             accepted_at=datetime(2026, 1, 1),
         )
     async with factory() as session:
@@ -502,9 +525,17 @@ def test_show_prints_audit_metadata_without_posting_text(
     output = capsys.readouterr().out
     assert "Content versions" in output
     assert "Attempts" in output
-    assert "evidence" in output
+    assert "supporting_evidence:" in output
+    assert "conflicting_evidence:" in output
+    assert f"prompt_hash: {ELIGIBILITY_PROMPT_HASH}" in output
     assert '"title": "Engineer"' in output
     assert "SECRET FULL POSTING TEXT" not in output
+    assert "top-secret" not in output
+    assert "alternative-secret" not in output
+    assert "L" * 201 not in output
+    assert "R" * 201 not in output
+    assert "y" * 200 in output
+    assert "y" * 201 not in output
     assert '"private":"posting"' not in output
 
 
@@ -729,7 +760,11 @@ def test_completed_reprocess_retains_history_and_replaces_current_rows(
 ) -> None:
     path = tmp_path / "completed-reprocess.db"
     factory, job_id = run_async(_seed_audit(path))
-    monkeypatch.setattr(run, "caller_factory", lambda model, timeout: AcceptedCaller())
+    monkeypatch.setattr(
+        run,
+        "caller_factory",
+        lambda model, timeout, reasoning_effort=None: AcceptedCaller(),
+    )
     monkeypatch.setattr(run, "http_client_factory", _null_http)
     monkeypatch.setattr(run, "browser_factory", lambda enabled: _null_browser(enabled))
 
@@ -923,10 +958,14 @@ def test_run_injects_factories_and_keeps_job_failure_exit_zero(
         async def complete(self, messages: Any, schema: Any) -> Any:
             raise AssertionError("404 must stop before the model")
 
-    def fake_caller(model: str, timeout: float) -> StructuredCaller:
+    def fake_caller(
+        model: str, timeout: float, reasoning_effort: object = None
+    ) -> StructuredCaller:
         constructed["caller"] += 1
-        assert model
+        # Eligibility defaults to the released candidate and its effort.
+        assert model == common.settings.ELIGIBILITY_MODEL
         assert timeout > 0
+        assert reasoning_effort == common.settings.ELIGIBILITY_REASONING_EFFORT
         return UnusedCaller()
 
     @asynccontextmanager
@@ -958,6 +997,150 @@ def test_run_injects_factories_and_keeps_job_failure_exit_zero(
     assert run_async(status()) == "unavailable"
 
 
+@pytest.mark.parametrize("empty", [False, True])
+def test_cli_diagnostics_preserve_stdout_and_exclude_payloads(
+    catalog: None,
+    monkeypatch: pytest.MonkeyPatch,
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+    pipeline_logger: logging.Logger,
+    empty: bool,
+) -> None:
+    from job_pipeline.content import ladder
+    from tests.unit.test_pipeline_worker import _fetch_with_public_dns
+
+    monkeypatch.setattr(ladder, "fetch", _fetch_with_public_dns)
+    monkeypatch.setattr(eligibility, "load_dotenv", lambda: False)
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-test-SECRETVALUE")
+    monkeypatch.setattr(run, "caller_factory", lambda *args: AcceptedCaller())
+    monkeypatch.setattr(run, "browser_factory", _null_browser)
+    source = URL + "?token=abc123#private-fragment"
+    posting = (
+        "<html><main><p>tiny</p></main></html>"
+        if empty
+        else (
+            "<html><main><p>BODY-MARKER-7f3a Costa Rica software engineer. "
+            + "Build reliable systems. " * 40
+            + "</p></main></html>"
+        )
+    )
+    outputs: list[str] = []
+    for verbosity in ([], ["-v"], ["-vv"]):
+        path = tmp_path / f"diagnostic-{len(outputs)}.db"
+        factory = run_async(_seed_snapshot(path))
+
+        async def source_snapshot(
+            factory: async_sessionmaker[AsyncSession] = factory,
+        ) -> None:
+            async with factory() as session:
+                await discovery_jobs_repo.replace_company_urls(
+                    session,
+                    company_slug=COMPANY.slug,
+                    urls=[source],
+                    captured_at=datetime(2026, 1, 1),
+                )
+
+        run_async(source_snapshot())
+        with respx.mock(assert_all_called=True) as router:
+            router.get(source).mock(return_value=httpx.Response(200, text=posting))
+            main(["eligibility", "-c", "acme", "--database", str(path), *verbosity])
+        captured = capsys.readouterr()
+        outputs.append(
+            re.sub(r"\d{8}_\d{6}_[a-f0-9]+|\d+\.\d+s", "VARIABLE", captured.out)
+        )
+        assert "acquire run=" not in captured.out
+        if not verbosity:
+            assert captured.err == ""
+        else:
+            assert "acquire run=" in captured.err
+            assert "job=1" in captured.err
+            assert "page_chars=" in captured.err and "frames=0/0/0" in captured.err
+            assert ("acquire step " in captured.err) == (verbosity == ["-vv"])
+        for forbidden in (
+            "SECRETVALUE",
+            "BODY-MARKER-7f3a",
+            "abc123",
+            "private-fragment",
+            "Authorization",
+            "HTTP Request:",
+        ):
+            assert forbidden not in captured.err
+    assert outputs[0] == outputs[1] == outputs[2]
+
+
+def test_verbose_cli_framed_acquisition_logs_each_call_and_frame(
+    catalog: None,
+    monkeypatch: pytest.MonkeyPatch,
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+    pipeline_logger: logging.Logger,
+) -> None:
+    from typing import cast
+
+    from job_discovery.settings import CaptureBrowser
+    from job_pipeline.content import ladder
+    from job_pipeline.content.render import FrameCapture, RenderedPage
+    from tests.unit.test_pipeline_worker import _fetch_with_public_dns
+
+    path = tmp_path / "framed-cli.db"
+    run_async(_seed_snapshot(path))
+    dom = COMPANY.model_copy(update={"strategy": "dom"})
+    monkeypatch.setattr(common, "find_company", lambda handle: dom)
+    monkeypatch.setattr(ladder, "fetch", _fetch_with_public_dns)
+    monkeypatch.setattr(eligibility, "load_dotenv", lambda: False)
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-test-SECRETVALUE")
+    monkeypatch.setattr(run, "caller_factory", lambda *args: AcceptedCaller())
+    page = "<html><title>software engineer</title><main>Mexicali</main></html>"
+    frame = (
+        "<html><main><p>BODY-MARKER-7f3a Costa Rica software engineer. "
+        + "Build reliable systems. " * 40
+        + "</p></main></html>"
+    )
+
+    async def render_page(*args: object, **kwargs: object) -> RenderedPage:
+        return RenderedPage(
+            page,
+            URL,
+            1,
+            (
+                FrameCapture(
+                    0,
+                    "about:blank",
+                    "about",
+                    "candidate",
+                    "view_html_iframe",
+                    "Job Description",
+                    frame,
+                ),
+            ),
+        )
+
+    @asynccontextmanager
+    async def browser_factory(enabled: bool) -> AsyncIterator[CaptureBrowser]:
+        assert enabled
+        yield cast(CaptureBrowser, object())
+
+    monkeypatch.setattr(run, "browser_factory", browser_factory)
+    monkeypatch.setattr(ladder, "render_page", render_page)
+    with respx.mock(assert_all_called=True) as router:
+        router.get(URL).mock(return_value=httpx.Response(200, text=page))
+        main(["eligibility", "-c", "acme", "--database", str(path), "-vv"])
+    captured = capsys.readouterr()
+    lines = captured.err.splitlines()
+    assert sum("acquire run=" in line for line in lines) == 2
+    assert "outcome=rendered_frame_main" in captured.err
+    assert "frames=1/1/1 selected=0" in captured.err
+    assert 'element_id="view_html_iframe" title="Job Description"' in captured.err
+    assert "acquire run=" not in captured.out
+    for forbidden in (
+        "BODY-MARKER-7f3a",
+        "SECRETVALUE",
+        "Authorization",
+        "HTTP Request:",
+    ):
+        assert forbidden not in captured.err
+
+
 def test_run_accepts_result_and_writes_json(
     catalog: None,
     monkeypatch: pytest.MonkeyPatch,
@@ -974,7 +1157,11 @@ def test_run_accepts_result_and_writes_json(
         f"<html><body><main><h1>Engineer</h1><p>{posting_text}</p></main></body></html>"
     )
 
-    monkeypatch.setattr(run, "caller_factory", lambda model, timeout: AcceptedCaller())
+    monkeypatch.setattr(
+        run,
+        "caller_factory",
+        lambda model, timeout, reasoning_effort=None: AcceptedCaller(),
+    )
     with respx.mock(assert_all_called=True) as router:
         router.get(URL).mock(return_value=httpx.Response(200, text=posting))
         main(
@@ -1004,6 +1191,107 @@ def test_run_accepts_result_and_writes_json(
     assert payload["result"]["title"]["value"] == "software engineer"
 
 
+def test_reasoning_effort_reaches_the_caller_and_is_recorded(
+    catalog: None,
+    monkeypatch: pytest.MonkeyPatch,
+    tmp_path: Path,
+) -> None:
+    import sqlite3
+
+    path = tmp_path / "effort.db"
+    run_async(_seed_snapshot(path))
+    posting_text = (
+        "Costa Rica remote software engineer. "
+        "Python is required. " + "Build reliable software systems in Costa Rica. " * 30
+    )
+    posting = (
+        f"<html><body><main><h1>Engineer</h1><p>{posting_text}</p></main></body></html>"
+    )
+    efforts: list[object] = []
+
+    def fake_caller(
+        model: str, timeout: float, reasoning_effort: object = None
+    ) -> StructuredCaller:
+        efforts.append(reasoning_effort)
+        return AcceptedCaller()
+
+    monkeypatch.setattr(run, "caller_factory", fake_caller)
+    with respx.mock(assert_all_called=True) as router:
+        router.get(URL).mock(return_value=httpx.Response(200, text=posting))
+        main(
+            [
+                "eligibility",
+                "-c",
+                "acme",
+                "-m",
+                "gpt-5.4-mini-2026-03-17",
+                "--reasoning-effort",
+                "medium",
+                "--database",
+                str(path),
+            ]
+        )
+    main(["extraction", "-c", "acme", "--database", str(path)])
+    assert efforts == ["medium", None]
+    connection = sqlite3.connect(path)
+    try:
+        runs = connection.execute(
+            "SELECT stage, model, reasoning_effort FROM pipeline_runs "
+            "ORDER BY started_at"
+        ).fetchall()
+        attempts = connection.execute(
+            "SELECT model, reasoning_effort FROM job_attempts ORDER BY id"
+        ).fetchall()
+    finally:
+        connection.close()
+    assert runs == [
+        ("eligibility", "gpt-5.4-mini-2026-03-17", "medium"),
+        ("extraction", common.settings.DEFAULT_MODEL, None),
+    ]
+    assert attempts == [
+        ("gpt-5.4-mini-2026-03-17", "medium"),
+        (common.settings.DEFAULT_MODEL, None),
+    ]
+
+
+def test_reasoning_effort_choices_match_the_caller_and_schema() -> None:
+    from job_pipeline.llm import REASONING_EFFORTS
+    from job_pipeline.persistence import models as pipeline_models
+
+    assert pipeline_models.REASONING_EFFORTS == REASONING_EFFORTS
+    parser = build_parser()
+    for command in ("eligibility", "extraction"):
+        assert parser.parse_args([command, "--all"]).reasoning_effort is None
+        args = parser.parse_args([command, "--all", "--reasoning-effort", "low"])
+        assert common.build_policy(args).reasoning_effort == "low"
+    with pytest.raises(SystemExit) as exc:
+        parser.parse_args(["eligibility", "--all", "--reasoning-effort", "extreme"])
+    assert exc.value.code == 2
+
+
+def test_stage_defaults_resolve_model_and_effort() -> None:
+    parser = build_parser()
+    settings = common.settings
+    eligibility_args = parser.parse_args(["eligibility", "--all"])
+    common.resolve_model(eligibility_args, "eligibility")
+    assert eligibility_args.model == settings.ELIGIBILITY_MODEL
+    assert eligibility_args.reasoning_effort == settings.ELIGIBILITY_REASONING_EFFORT
+    extraction_args = parser.parse_args(["extraction", "--all"])
+    common.resolve_model(extraction_args, "extraction")
+    assert extraction_args.model == settings.DEFAULT_MODEL
+    assert extraction_args.reasoning_effort is None
+    # An explicit model never inherits the eligibility default effort.
+    explicit = parser.parse_args(["eligibility", "--all", "-m", "gpt-4.1-mini"])
+    common.resolve_model(explicit, "eligibility")
+    assert (explicit.model, explicit.reasoning_effort) == ("gpt-4.1-mini", None)
+    chosen = parser.parse_args(["eligibility", "--all", "--reasoning-effort", "low"])
+    common.resolve_model(chosen, "eligibility")
+    assert (chosen.model, chosen.reasoning_effort) == (
+        settings.ELIGIBILITY_MODEL,
+        "low",
+    )
+
+
 def test_reprocess_requires_reason_and_company_for_status() -> None:
     parser = build_parser()
     with pytest.raises(SystemExit) as exc:
@@ -1013,31 +1301,6 @@ def test_reprocess_requires_reason_and_company_for_status() -> None:
         ["reprocess", "--status", "unknown", "--reason", "policy change"]
     )
     assert args.company is None
-
-
-@pytest.mark.parametrize(
-    "extras",
-    [
-        [],
-        ["--all"],
-        ["-c", "acme", "--dry-run"],
-        ["--bogus"],
-        ["--help"],
-        ["--limit", "bad"],
-    ],
-)
-def test_retired_run_accepts_any_arguments_and_opens_nothing(
-    tmp_path: Path,
-    capsys: pytest.CaptureFixture[str],
-    extras: list[str],
-) -> None:
-    path = tmp_path / "never-created.db"
-    with pytest.raises(SystemExit) as exc:
-        main(["run", *extras, "--database", str(path)])
-    assert exc.value.code == 2
-    assert not path.exists()
-    error = capsys.readouterr().err
-    assert "job-pipeline eligibility" in error and "job-pipeline extraction" in error
 
 
 @pytest.mark.parametrize(
@@ -1081,9 +1344,20 @@ def test_stage_dry_runs_construct_nothing_and_extraction_is_read_only(
             }
 
     before = run_async(counts())
+    files_before = {
+        child.name: child.read_bytes()
+        for child in tmp_path.iterdir()
+        if child.is_file()
+    }
     main([stage, "-c", "acme", "--dry-run", "--database", str(path)])
+    files_after_dry_run = {
+        child.name: child.read_bytes()
+        for child in tmp_path.iterdir()
+        if child.is_file()
+    }
     after = run_async(counts())
     if stage == "extraction":
+        assert files_after_dry_run == files_before
         assert before == after
     else:
         assert after["jobs"] == 1
@@ -1230,7 +1504,7 @@ def test_historical_reprocess_stops_then_requires_explicit_extraction(
             "new-hash",
         )
 
-    monkeypatch.setattr("job_pipeline.runner.worker.acquire", acquire)
+    monkeypatch.setattr("job_pipeline.runner.acquisition.acquire", acquire)
     base = [
         "reprocess",
         "--job",
@@ -1441,5 +1715,6 @@ def test_preview_stage_sections_limit_company_and_merged_alias(
     assert output.count("would process (eligibility) 1") == 2
     assert output.count("would process (extraction) 1") == 2
     assert "ready for extraction   1" in output
-    assert "retry due              1" in output
-    assert "retry waiting          1" in output
+    assert output.count("retry due              1") >= 2
+    assert output.count("retry waiting          1") >= 2
+    assert "contract" not in output

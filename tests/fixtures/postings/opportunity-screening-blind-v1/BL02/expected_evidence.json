@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "BL02",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "83b0a012f203b8f25a16b1eb05cb60081af0ed87e59cb0a943ba2107673375d1",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL02-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Based in Costa Rica"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

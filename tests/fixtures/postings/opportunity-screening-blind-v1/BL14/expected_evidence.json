@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "BL14",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "bebd813390216a6d75df2f464dc6dbc0bafa8a1d59bb7bc73033362418576359",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL14-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Heredia, Provincia de Heredia, Costa Rica"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

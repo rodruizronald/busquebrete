@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "case_id": "BL33",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "479e4a69ab32863865d836d53cfc6440053201187d8ecd3f65b759e8778b096b",
+  "decision": "unknown",
+  "prompt_example": null,
+  "missing_information": true,
+  "obligations": [],
+  "conflict_pairs": []
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "BL46",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "f430c051690177264817b9d83f504f88d95ac5b6642115ac2289e795b766db74",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL46-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Pavas, Costa Rica"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

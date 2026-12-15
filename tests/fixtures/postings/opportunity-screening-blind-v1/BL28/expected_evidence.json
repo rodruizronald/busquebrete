@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "BL28",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "c0900b736c73f0f4de7678373861b182c4587a7f52b543d43346bd50a5eac326",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL28-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Remote (LATAM; El Salvador preferred, other LATAM locations welcome)"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

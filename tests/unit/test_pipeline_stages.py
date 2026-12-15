@@ -15,6 +15,7 @@ from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
 from job_discovery.persistence import jobs_repo as discovery_jobs
 from job_discovery.persistence.engine import database
 from job_discovery.persistence.timestamps import utc_now
+from job_eligibility import ELIGIBILITY_PROMPT_HASH
 from job_pipeline.content.model import AcquiredContent
 from job_pipeline.llm import Completion
 from job_pipeline.persistence import (
@@ -23,7 +24,12 @@ from job_pipeline.persistence import (
     decisions_repo,
     jobs_repo,
 )
-from job_pipeline.persistence.models import Job, JobAttempt, PipelineRun, Stage
+from job_pipeline.persistence.models import (
+    Job,
+    JobAttempt,
+    PipelineRun,
+    Stage,
+)
 from job_pipeline.policy import PipelinePolicy
 from job_pipeline.runner import scheduler
 from job_pipeline.runner.observe import read_snapshot_keys
@@ -56,8 +62,6 @@ async def _ready(factory: Factory, url: str) -> int:
             trigger="scheduled",
             reason=None,
             model="test",
-            policy_version="test",
-            extractor_version="test",
             started_at=utc_now(),
         )
     async with factory() as session:
@@ -84,7 +88,11 @@ async def _ready(factory: Factory, url: str) -> int:
             attempt_id=attempt_id,
             content_id=content_id,
             decision=decisions_repo.DecisionInput(
-                "eligible", "Costa Rica", "[]", "test"
+                "eligible",
+                "The role is located in Costa Rica.",
+                '["Costa Rica"]',
+                "[]",
+                ELIGIBILITY_PROMPT_HASH,
             ),
             decided_at=utc_now(),
         )
@@ -204,7 +212,7 @@ def test_overlapping_stages_use_separate_engines_and_disjoint_leases(
                 "fresh-hash",
             )
 
-        monkeypatch.setattr("job_pipeline.runner.worker.acquire", acquire)
+        monkeypatch.setattr("job_pipeline.runner.acquisition.acquire", acquire)
         async with database(path) as first, database(path) as second:
             track_engine(first.kw["bind"])
             track_engine(second.kw["bind"])
@@ -278,8 +286,6 @@ def test_cross_stage_reaping_and_legacy_recovery(
                 trigger="scheduled",
                 reason=None,
                 model="test",
-                policy_version="test",
-                extractor_version="test",
                 started_at=utc_now() - timedelta(seconds=10),
             )
         assert attempt_id is not None

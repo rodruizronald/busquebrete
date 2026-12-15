@@ -6,7 +6,6 @@ import argparse
 import asyncio
 import json
 import os
-import re
 import shutil
 import tempfile
 from collections.abc import Sequence
@@ -23,19 +22,7 @@ from job_pipeline.content import AcquisitionFailure
 from job_pipeline.content.fetch import FetchResult
 from job_pipeline.content.ladder import acquire
 from job_pipeline.identity import url_key
-
-_SECRET_PATTERNS = (
-    re.compile(
-        r"(?i)(?:access[_-]?token|api[_-]?key|client[_-]?secret|password)\s*[=:]\s*[^\s\"'&<>]+"
-    ),
-    re.compile(
-        r"(?i)(?:[?&](?:token|access_token|api_key|key|secret)=)(?!REDACTED(?:[&#]|$))[^&#\s\"'<>]+"
-    ),
-    re.compile(
-        r"(?i)(?:authorization\s*[=:]\s*(?:bearer|basic)\s+)[A-Za-z0-9._~+/-]+=*"
-    ),
-    re.compile(r"(?i)(?:set-cookie|cookie)\s*:"),
-)
+from job_pipeline.runner.capture import secret_findings
 
 
 def _parser() -> argparse.ArgumentParser:
@@ -59,12 +46,7 @@ def _sanitized_url(url: str) -> str:
 
 
 def _secret_findings(*values: str) -> list[str]:
-    findings: list[str] = []
-    for value in values:
-        for pattern in _SECRET_PATTERNS:
-            if pattern.search(value):
-                findings.append(pattern.pattern)
-    return findings
+    return secret_findings(*values)
 
 
 def _atomic_fixture(
@@ -102,7 +84,7 @@ async def _run(args: argparse.Namespace) -> int:
             finally:
                 await launched.browser.close()
     if isinstance(result, AcquisitionFailure):
-        print(f"capture failed: {result.category}: {result.message}")
+        print(f"capture failed: {result.category}")
         return 1
 
     raw = FetchResult(
@@ -136,12 +118,15 @@ def _write_fixture(
         "requisition_id": result.requisition_id,
         "captured_at": captured_at,
         "content_hash": result.content_hash,
+        "frame": bool(result.frame_html),
     }
     metadata_text = f"{json.dumps(metadata, indent=2, sort_keys=True)}\n"
-    findings = _secret_findings(raw.html, result.text, metadata_text)
+    findings = _secret_findings(raw.html, result.frame_html, result.text, metadata_text)
     if findings:
         raise ValueError("possible secret detected; no fixture was written")
     (output / "page.html").write_text(raw.html, encoding="utf-8")
+    if result.frame_html:
+        (output / "frame.html").write_text(result.frame_html, encoding="utf-8")
     (output / "content.txt").write_text(f"{result.text}\n", encoding="utf-8")
     (output / "meta.json").write_text(metadata_text, encoding="utf-8")
 
