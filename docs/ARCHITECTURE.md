@@ -322,7 +322,9 @@ For frame fallback, stored text is parent **main text first**, then selected
 frame content, with normalized, whitespace-equivalent paragraphs deduplicated
 case-sensitively in first-occurrence order. It is not parent JSON-LD description
 plus every frame. Title precedence is frame JSON-LD title, parent JSON-LD title,
-parent `<title>`, then frame `<title>`. Requisition id and raw JSON-LD come from
+parent `<h1>`, frame `<h1>`, parent `og:title`, frame `og:title`, parent
+`<title>`, then frame `<title>` (see "Role title and visible header" below).
+Requisition id and raw JSON-LD come from
 the frame's chosen posting if present, otherwise the parent's chosen posting;
 these are selected as a record, not filled field by field.
 
@@ -334,6 +336,51 @@ content contains the composed text, not the HTML or acquisition trace.
 `AcquiredContent.acquisition_html` remains the top-level HTML; `frame_html`
 contains only the selected frame's HTML. Traces are attached to successes and
 failures with `compare=False` and do not affect result equality.
+
+### Role title and visible header
+
+The stored title is the role a reader sees, never a board's page-title wrapper.
+Precedence within one document is the JobPosting JSON-LD `title` (HTML entities
+decoded, because Workday double-encodes `&amp;`), then the first non-empty
+`<h1>`, then `og:title`, then `<title>`. A decorated `og:title` or `<title>`
+("Role | Board") is trimmed to the longest visible line it starts with when a
+separator follows. Live captures on 2026-12-15 motivated the order: Greenhouse
+`<title>` reads "Job Application for Role at Company" and is localized per
+board (one came back in Japanese), SuccessFactors appends "Job Details | Company",
+and `og:title` is often suffixed, while the first `<h1>` was the role on every
+sampled posting that had one. `<title>` stays the last resort.
+
+Text extraction keeps a posting's description but drops the short block under
+the title: its location, work mode, and similar details. Because eligibility and
+extraction read only the stored text, a posting whose location appeared only
+there was judged with no location at all. `content/header.py` recovers that
+block structurally, with no site allowlist and only the standard-library HTML
+parser. It splits visible text into block-level lines, skipping invisible
+content (`script`, `style`, `hidden`, `aria-hidden`, live regions and status
+roles, conventional hiding classes) and controls (links, buttons, forms,
+navigation, footers), so "Apply" and breadcrumbs never become text. The anchor
+is the resolved title found as a whole line; the header is the lines after it,
+skipping repeats of the title, until the next heading, a line longer than
+`MAX_HEADER_LINE_CHARS = 120`, or `MAX_HEADER_LINES = 8` lines. All header lines
+are kept, not only locations, because choosing which lines name a place would
+be Python judging geography. Acquisition never clicks, so a collapsed "2
+Locations" control contributes only what it displays. CSS-hidden content cannot
+be detected over HTTP; the caps bound what it can add.
+
+Augmentation runs once per successful result, after qualification, closure,
+method, and frame selection were decided on the extracted text. Added lines can
+therefore neither make boilerplate reach `MIN_CONTENT_CHARS` nor change a
+closure outcome, and a closure phrase appearing only in the header is not a
+closure signal. The title (when visible as a line or taken from JSON-LD) and
+each header line the text does not already contain as a whole line are
+prepended; the extracted text follows byte-identically, and the content hash is
+recomputed. Frame results search the selected frame's document, then the
+parent's. Only when no searched document shows the title, as on Workday pages
+whose HTTP HTML is a script shell, is one `Location: A; B` line built from
+JSON-LD `jobLocation` added. Its wording follows the structured data, not the
+rendered page ("CRI - Belen, Heredia, Costa Rica" rather than "Costa Rica, San
+Jose"). A visible page that shows no location gets none from JSON-LD, whose
+addresses are often an office or a site code rather than the role location.
 
 `scripts/capture_posting.py` writes `page.html`, `content.txt`, and `meta.json`,
 plus `frame.html` when `frame_html` is non-empty. Metadata always records a

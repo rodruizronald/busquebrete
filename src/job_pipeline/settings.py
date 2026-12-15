@@ -15,6 +15,9 @@ most three timed steps and extraction one, so four timeouts safely bound each.
 The retry limit and one-day backoff bound repeated failures. The fetch timeout
 bounds one HTTP request. Minimum content length rejects boilerplate. Frame
 capture bounds top-level candidates, visible dimensions, and each document read.
+The header bounds cap how many short lines under a posting's title (its
+location, work mode, and similar details) are added to the captured text, and
+how long one such line may be before the header is taken to have ended.
 """
 
 from datetime import timedelta
@@ -34,6 +37,8 @@ RETRY_LIMIT = 3
 RETRY_BACKOFF = timedelta(days=1)
 FETCH_TIMEOUT = timedelta(seconds=30)
 MIN_CONTENT_CHARS = 400
+MAX_HEADER_LINES = 8
+MAX_HEADER_LINE_CHARS = 120
 MAX_CAPTURED_FRAMES = 10
 MIN_FRAME_WIDTH_PX = 100
 MIN_FRAME_HEIGHT_PX = 100
@@ -52,6 +57,8 @@ __all__ = [
     "ELIGIBILITY_REASONING_EFFORT",
     "FETCH_TIMEOUT",
     "MIN_CONTENT_CHARS",
+    "MAX_HEADER_LINES",
+    "MAX_HEADER_LINE_CHARS",
     "MAX_CAPTURED_FRAMES",
     "MIN_FRAME_WIDTH_PX",
     "MIN_FRAME_HEIGHT_PX",

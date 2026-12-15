@@ -16,6 +16,13 @@ from job_pipeline.content.fetch import (
     TargetResolutionError,
     fetch,
 )
+from job_pipeline.content.header import (
+    PageSignals,
+    augment_text,
+    header_lines,
+    page_signals,
+    visible_title_prefix,
+)
 from job_pipeline.content.jsonld import JobPostingLd, extract_job_postings
 from job_pipeline.content.model import (
     AcquiredContent,
@@ -60,11 +67,81 @@ class _Evaluation:
     posting: JobPostingLd | None
     main: str
     title: str | None
+    signals: PageSignals
 
 
 def _evaluate(html: str, url: str) -> _Evaluation:
     main, title = main_text(html, url)
-    return _Evaluation(html, _best_posting(extract_job_postings(html)), main, title)
+    return _Evaluation(
+        html,
+        _best_posting(extract_job_postings(html)),
+        main,
+        title,
+        page_signals(html),
+    )
+
+
+def _role_title(*documents: _Evaluation) -> str | None:
+    """Pick the role title: structured data, then heading, then decorated titles.
+
+    ``documents`` lists the posting document first (a selected frame, then its
+    parent). JSON-LD titles follow that order, because the frame's posting is
+    the one whose text is stored. Headings and the decorated ``og:title`` and
+    ``<title>`` follow the reverse, parent first, because a frame's own heading
+    and page title are often a widget label such as "Job Description". A
+    decorated title is trimmed to the visible line it starts with, so a
+    "Role | Board" title stores "Role" when "Role" is on the page.
+    """
+    for document in documents:
+        if document.posting is not None and document.posting.title:
+            return document.posting.title
+    pages = documents[::-1]
+    for document in pages:
+        if document.signals.h1:
+            return document.signals.h1
+    decorated = [
+        candidate for document in pages if (candidate := document.signals.og_title)
+    ] + [candidate for document in pages if (candidate := document.title)]
+    for candidate in decorated:
+        for document in documents:
+            trimmed = visible_title_prefix(candidate, document.signals)
+            if trimmed != candidate:
+                return trimmed
+    return decorated[0] if decorated else None
+
+
+def _finish(
+    content: AcquiredContent,
+    *documents: _Evaluation,
+    posting: JobPostingLd | None,
+) -> AcquiredContent:
+    """Add the title and visible header lines the qualified text lacks.
+
+    Runs only after qualification and closure were decided on the original
+    text, so added lines can neither make boilerplate qualify nor change a
+    closure outcome. The title itself is added only when it is visible as a
+    line or comes from structured data; a page with no visible title instead
+    gets the structured-data location, the only location it offers.
+    """
+    title = content.title
+    headers = tuple(
+        header_lines(document.signals, title) if title else None
+        for document in documents
+    )
+    structured = any(
+        document.posting is not None and document.posting.title == title
+        for document in documents
+    )
+    visible = any(lines is not None for lines in headers)
+    text = augment_text(
+        content.text,
+        title=title if structured or visible else None,
+        headers=headers,
+        locations=posting.locations if posting is not None else (),
+    )
+    if text == content.text:
+        return content
+    return replace(content, text=text, content_hash=hash_content(text))
 
 
 def _closed_failure(
@@ -83,7 +160,7 @@ def _decide(
     retrieved_at: datetime,
     corroborating_body: str,
 ) -> AcquiredContent | AcquisitionFailure | None:
-    posting, main, page_title = evaluation.posting, evaluation.main, evaluation.title
+    posting, main = evaluation.posting, evaluation.main
     if (
         posting is not None
         and posting.is_closed()
@@ -97,7 +174,6 @@ def _decide(
 
     if posting is not None and len(posting.description_text) >= MIN_CONTENT_CHARS:
         text = _deduplicate_paragraphs(posting.description_text, main)
-        title = posting.title or page_title
     elif len(main) >= MIN_CONTENT_CHARS:
         text = main
         if method == "jsonld":
@@ -106,7 +182,6 @@ def _decide(
             method = "rendered_main"
         elif method == "rendered_frame_jsonld":
             method = "rendered_frame_main"
-        title = page_title or (posting.title if posting is not None else None)
     else:
         return None
 
@@ -114,7 +189,7 @@ def _decide(
         return _closed_failure("posting text indicates the job is closed", fetched)
     return AcquiredContent(
         text=text,
-        title=title,
+        title=_role_title(evaluation),
         resolved_url=fetched.final_url,
         http_status=fetched.status,
         method=method,
@@ -134,13 +209,16 @@ def _extract(
     retrieved_at: datetime,
 ) -> AcquiredContent | AcquisitionFailure | None:
     evaluation = _evaluate(html, fetched.final_url)
-    return _decide(
+    result = _decide(
         evaluation,
         fetched=fetched,
         method="rendered_jsonld" if method_prefix else "jsonld",
         retrieved_at=retrieved_at,
         corroborating_body=evaluation.main,
     )
+    if isinstance(result, AcquiredContent):
+        return _finish(result, evaluation, posting=evaluation.posting)
+    return result
 
 
 def _select_rendered(
@@ -222,6 +300,8 @@ def _select_rendered(
         retrieved_at=retrieved_at,
         corroborating_body=chosen[0].text if chosen else evaluation.main,
     )
+    if isinstance(page_result, AcquiredContent):
+        page_result = _finish(page_result, evaluation, posting=evaluation.posting)
     if page_result is not None:
         return page_result, tuple(traces), None
     if chosen is None:
@@ -235,21 +315,20 @@ def _select_rendered(
             None,
         )
     posting = own.posting or evaluation.posting
-    title = (
-        (own.posting.title if own.posting else None)
-        or (evaluation.posting.title if evaluation.posting else None)
-        or evaluation.title
-        or own.title
-    )
-    content = replace(
-        content,
-        text=text,
-        title=title,
-        content_hash=hash_content(text),
-        requisition_id=posting.identifier if posting else None,
-        jsonld=posting.raw if posting else None,
-        acquisition_html=page.html,
-        frame_html=own.html,
+    content = _finish(
+        replace(
+            content,
+            text=text,
+            title=_role_title(own, evaluation),
+            content_hash=hash_content(text),
+            requisition_id=posting.identifier if posting else None,
+            jsonld=posting.raw if posting else None,
+            acquisition_html=page.html,
+            frame_html=own.html,
+        ),
+        own,
+        evaluation,
+        posting=posting,
     )
     traces = [
         replace(trace, outcome="selected") if trace.index == index else trace
