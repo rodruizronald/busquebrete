@@ -39,72 +39,84 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Akurey",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.akurey.com/careers/",
         sample_job_url="https://www.akurey.com/careers/requirements/271/",
     ),
     Company(
         name="Golabs Tech",
+        job_posting_check="failed",
         aliases=("golabs",),
         job_board_url="https://recruitcrm.io/jobs/Golabs_Tech_jobs",
         sample_job_url="https://recruitcrm.io/apply/17760976583210110395Pmz",
     ),
     Company(
         name="Applaudo",
+        job_posting_check="failed",
         aliases=("applaudo",),
         job_board_url="https://www.applaudo.com/en/careers/",
         sample_job_url="https://www.applaudo.com/en/careers/e833c22f-5abb-4b3c-8f3c-63723d223ebe/",
     ),
     Company(
         name="Gorilla Logic",
+        job_posting_check="failed",
         aliases=("gorilla", "gorillalogic"),
         job_board_url="https://gorillalogic.bamboohr.com/careers",
         sample_job_url="https://gorillalogic.bamboohr.com/careers/182",
     ),
     Company(
         name="10Pearls",
+        job_posting_check="failed",
         aliases=("10pearls",),
         job_board_url="https://10pearls.com/latin-america-job-openings/",
         sample_job_url="https://10pearls.com/latin-america-job-openings/4688406005/",
     ),
     Company(
         name="Atmosera",
+        job_posting_check="failed",
         aliases=("atmosera",),
         job_board_url="https://atmosera--careers.multiscreensite.com/career-openings",
         sample_job_url="https://atmosera--careers.multiscreensite.com/career-description/27386fa8-7a4d-4c1c-9760-c5811d93475c",
     ),
     Company(
         name="Zencore",
+        job_posting_check="passed",
         aliases=("zencore",),
         job_board_url="https://jobs.lever.co/zencore",
         sample_job_url="https://jobs.lever.co/zencore/abf5abec-66fb-4356-85b0-ae07b59fe695",
     ),
     Company(
         name="Admios",
+        job_posting_check="failed",
         aliases=("admios",),
         job_board_url="https://job-boards.greenhouse.io/admios",
         sample_job_url="https://job-boards.greenhouse.io/admios/jobs/5322920002",
     ),
     Company(
         name="Elite",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/elitetechnology",
         sample_job_url="https://job-boards.greenhouse.io/elitetechnology/jobs/5235018008",
     ),
     Company(
         name="Launchpad Technologies",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/launchpadtechnologiesinc",
         sample_job_url="https://job-boards.greenhouse.io/launchpadtechnologiesinc/jobs/4269481006",
     ),
     Company(
         name="SMASH",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://smashcr.applytojob.com/apply/",
         sample_job_url="https://smashcr.applytojob.com/apply/t3gt2HeUV0",
     ),
     Company(
         name="Confiz",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://confiz.simplicant.com/?country=CR",
         sample_job_url="https://confiz.simplicant.com/jobs/61335-backend-engineer-level-iii-java-springboot/detail",
@@ -112,18 +124,21 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Acquia",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/acquia",
         sample_job_url="https://job-boards.greenhouse.io/acquia/jobs/7882461",
     ),
     Company(
         name="BAC",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://talento360.csod.com/ux/ats/careersite/4/home?c=talento360&lang=es-MX",
         sample_job_url="https://talento360.csod.com/ux/ats/careersite/4/home/requisition/26974?c=talento360&lang=es-MX",
     ),
     Company(
         name="Sequoia Connect",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://sequoia-connect.com/careers-results/",
         sample_job_url="https://sequoia-connect.com/job-description-details?id=3A.951-84.301&t=Golang%20Developer&st=Senior&i=https%3A%2F%2Fcomeet-euw-app.s3.amazonaws.com%2F1348%2F2d13261c9b51ea49fba770097817ed542bacc26a",
@@ -131,12 +146,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Chainstack",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://chainstack.bamboohr.com/careers",
         sample_job_url="https://chainstack.bamboohr.com/careers/138",
     ),
     Company(
         name="ImagineX",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://imaginexdigital.applytojob.com/apply/",
         sample_job_url="https://imaginexdigital.applytojob.com/apply/gnzjS6G2b2/Android-Architect",
@@ -144,12 +161,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Publicis Sapient",
+        job_posting_check="failed",
         aliases=("publicis", "sapient"),
         job_board_url="https://careers.publicissapient.com/job-search",
         sample_job_url="https://careers.publicissapient.com/job-details/2026-155017-senior-full-stack-ai-engineer-san-jose?trid=fabf8f5c-18fc-43ce-ba06-84dac34b9203",
     ),
     Company(
         name="GFT Technologies",
+        job_posting_check="failed",
         aliases=("gft",),
         job_board_url="https://jobs.gft.com/Costarica/go/costa-rica/4412301/",
         sample_job_url="https://jobs.gft.com/Costarica/job/Heredia-DevOps-&-Network-Engineer-40101/1398973833/",
@@ -157,54 +176,63 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Fractal River",
+        job_posting_check="failed",
         aliases=("fractal",),
         job_board_url="https://fractal-river.breezy.hr/",
         sample_job_url="https://fractal-river.breezy.hr/p/60cec77079df-data-engineer-remote-latin-america",
     ),
     Company(
         name="Kake",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://kake.co/jobs",
         sample_job_url="https://kake.co/jobs/senior-web-player-engineer-dcfa7568a8b7",
     ),
     Company(
         name="Kraken",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.ashbyhq.com/kraken.com?locationId=3ddcfd63-cdf6-4bd1-9d9e-7cb14dd721a2",
         sample_job_url="https://jobs.ashbyhq.com/kraken.com/055adaf0-a15b-40f3-89ab-dc5ab4fa719e?locationId=3ddcfd63-cdf6-4bd1-9d9e-7cb14dd721a2",
     ),
     Company(
         name="Dotdigital",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://careers.dotdigital.com/jobs?country=Costa+Rica",
         sample_job_url="https://careers.dotdigital.com/jobs/7685129-tech-support-specialist-alia",
     ),
     Company(
         name="Experian",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.experian.com/jobs?options=1008&size=100",
         sample_job_url="https://jobs.experian.com/job/hr-operations-manager-in-heredia-costa-rica-jid-5417",
     ),
     Company(
         name="TreviPay",
+        job_posting_check="failed",
         aliases=("trevipay",),
         job_board_url="https://www.careers.trevipay.com/career-openings",
         sample_job_url="https://www.careers.trevipay.com/career-description/9793c3d0-f2fe-4f68-90bf-fd5e96db2d54",
     ),
     Company(
         name="Envista",
+        job_posting_check="failed",
         aliases=("envistaco",),
         job_board_url="https://careers.envistaco.com/jobs?location=Costa%2BRica",
         sample_job_url="https://careers.envistaco.com/job/karlskoga-sweden-director-of-innovation-engineering-r5026642",
     ),
     Company(
         name="Tebra",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/tebra",
         sample_job_url="https://job-boards.greenhouse.io/tebra/jobs/4678340005",
     ),
     Company(
         name="World Kinect",
+        job_posting_check="failed",
         aliases=("worldkinect", "wfs"),
         job_board_url="https://wfscorp.wd5.myworkdayjobs.com/wfscareers/jobs?locations=d9b07447948d10730925087695ee04c3",
         sample_job_url="https://wfscorp.wd5.myworkdayjobs.com/en-US/wfscareers/jobs/details/FinOps-Coordinator-I_R22706?locations=d9b07447948d10730925087695ee04c3",
@@ -212,12 +240,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="OfficeSpace Software",
+        job_posting_check="failed",
         aliases=("officespace", "officespacesoftware"),
         job_board_url="https://job-boards.greenhouse.io/officespacesoftware",
         sample_job_url="https://job-boards.greenhouse.io/officespacesoftware/jobs/5257001008",
     ),
     Company(
         name="Intel",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://intel.wd1.myworkdayjobs.com/External?locations=1e4a4eb3adf101888ff41a77bf81a2cf",
         sample_job_url="https://intel.wd1.myworkdayjobs.com/en-US/External/details/Server-Quality-and-Reliability-Intern_JR0284940?locations=1e4a4eb3adf101888ff41a77bf81a2cf",
@@ -225,6 +255,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Cloudera",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://cloudera.wd5.myworkdayjobs.com/External_Career?locationCountry=99abe7e6bb3f4c108aebebf01a369ec5",
         sample_job_url="https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Costa-Rica--Remote/Senior-Data-Architect_260706-1?locationCountry=99abe7e6bb3f4c108aebebf01a369ec5",
@@ -232,36 +263,42 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Sumo Logic",
+        job_posting_check="failed",
         aliases=("sumologic",),
         job_board_url="https://job-boards.greenhouse.io/sumologic?offices%5B%5D=200553",
         sample_job_url="https://job-boards.greenhouse.io/sumologic/jobs/7819104",
     ),
     Company(
         name="TradeStation",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://careers.tradestation.com/positions",
         sample_job_url="https://careers.tradestation.com/positions/principal-sdet-3300",
     ),
     Company(
         name="Konrad",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.konrad.com/careers",
         sample_job_url="https://www.konrad.com/careers/job/full-stack-developer_7766038003",
     ),
     Company(
         name="Backblaze",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/backblaze?offices%5B%5D=4034410008",
         sample_job_url="https://job-boards.greenhouse.io/backblaze/jobs/5215611008",
     ),
     Company(
         name="Akamai",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.akamai.com/en/sites/CX_1/jobs?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000469120",
         sample_job_url="https://jobs.akamai.com/en/sites/CX_1/job/3387",
     ),
     Company(
         name="West Monroe",
+        job_posting_check="failed",
         aliases=("westmonroe",),
         job_board_url="https://job-boards.greenhouse.io/westmonroe4",
         sample_job_url="https://job-boards.greenhouse.io/westmonroe4/jobs/6014026004",
@@ -269,6 +306,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Movable Ink",
+        job_posting_check="failed",
         aliases=("movableink",),
         job_board_url="https://job-boards.greenhouse.io/movableink",
         sample_job_url="https://job-boards.greenhouse.io/movableink/jobs/7315086",
@@ -276,6 +314,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Zscaler",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/zscaler",
         sample_job_url="https://job-boards.greenhouse.io/zscaler/jobs/5103265007",
@@ -283,6 +322,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Elastic",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/elastic",
         sample_job_url="https://job-boards.greenhouse.io/elastic/jobs/7875644",
@@ -290,6 +330,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Newsela",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/newsela",
         sample_job_url="https://job-boards.greenhouse.io/newsela/jobs/8017802",
@@ -297,6 +338,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Armis",
+        job_posting_check="failed",
         aliases=("armissecurity",),
         job_board_url="https://job-boards.greenhouse.io/armissecurity",
         sample_job_url="https://job-boards.greenhouse.io/armissecurity/jobs/5864252004",
@@ -304,12 +346,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Team Talent",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://teaminternational1234.my.site.com/teamsites/our-openings",
         sample_job_url="https://teaminternational1234.my.site.com/teamsites/job-posting?id=a13UV00000qflt8YAA&jobName=Product%20Designer%20/%20UX%20Researcher",
     ),
     Company(
         name="Techwarely",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://techwarely.com/careers",
         sample_job_url="https://techwarely.com/careers/3fb195e1-5d9d-4d58-b6d5-eca9875f2a2d?name=Okta+Engineer",
@@ -317,6 +361,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Databricks",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.databricks.com/company/careers/open-positions?location=Costa%20Rica",
         sample_job_url="https://www.databricks.com/company/careers/it/executive-assistant-8229672002",
@@ -324,6 +369,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Avionyx",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://careers-avionyx.icims.com/jobs/search?ss=1&hashed=-625979065",
         sample_job_url="https://careers-avionyx.icims.com/jobs/5224/hardware-design-engineer-pcb-designer/job",
@@ -331,30 +377,35 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Teramind",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.lever.co/teramind",
         sample_job_url="https://jobs.lever.co/teramind/66afc89f-d2af-4360-a18f-749502478e8e",
     ),
     Company(
         name="3Pillar",
+        job_posting_check="failed",
         aliases=("3pillar",),
         job_board_url="https://jobs.lever.co/3pillarglobal",
         sample_job_url="https://jobs.lever.co/3pillarglobal/3a8611ed-6048-49e1-9601-9fa564a61da7",
     ),
     Company(
         name="Supabase",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.ashbyhq.com/supabase",
         sample_job_url="https://jobs.ashbyhq.com/supabase/4a85c92b-1d0d-43ee-8dbc-0e45a58be208",
     ),
     Company(
         name="LuRecruiter",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.careers-page.com/lurecruiter#openings",
         sample_job_url="https://www.careers-page.com/lurecruiter/job/W3496689",
     ),
     Company(
         name="Nearshore Business Solutions",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://www.careers-page.com/nearshore-business-solutions?page=1",
         sample_job_url="https://www.careers-page.com/nearshore-business-solutions/job/5W93YR63",
@@ -362,12 +413,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="SimSpace",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.ashbyhq.com/simspace-corporation?locationId=29613d3f-9d2d-49fb-bcc2-b24564dcc347",
         sample_job_url="https://jobs.ashbyhq.com/simspace-corporation/8b4e8d0b-b181-45fb-9813-652e0cdc953d",
     ),
     Company(
         name="APM Terminals",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://maersk.wd3.myworkdayjobs.com/en-US/APMT_Careers",
         sample_job_url="https://maersk.wd3.myworkdayjobs.com/en-US/APMT_Careers/job/Costa-Rica-Limon-70101/Terminal-Operations-Supervisor_R185972-1",
@@ -376,6 +429,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Coloplast",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://careers.coloplast.com/search/?optionsFacetsDD_country=CR",
         sample_job_url="https://careers.coloplast.com/job/Cartago-Quality-Systems-Engineer-Cost/1404074033/",
@@ -384,12 +438,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Luxor",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.ashbyhq.com/luxor?locationId=2a8d4786-5dcc-4e7c-a4c5-d35d8d0ad90f",
         sample_job_url="https://jobs.ashbyhq.com/luxor/710287ed-5596-47a1-b0bc-3fb44ba720b0",
     ),
     Company(
         name="Svitla",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://svitla.com/career?country=10",
         sample_job_url="https://svitla.com/career/job/senior-full-stack-engineer-with-cnet-1782992537",
@@ -398,6 +454,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Boston Consulting Group",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://careers.bcg.com/global/en/search-results",
         sample_job_url="https://careers.bcg.com/global/en/job/58217/Creative-Manager-Hybrid",
@@ -407,6 +464,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Dev.Pro",
+        job_posting_check="failed",
         aliases=("devpro",),
         job_board_url="https://career.dev.pro/open-positions/",
         sample_job_url="https://career.dev.pro/vacancy/4f6939/",
@@ -414,6 +472,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Citi",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.citi.com/search-jobs",
         sample_job_url="https://jobs.citi.com/job/heredia/in-business-risk-lead-analyst/287/93724047344",
@@ -423,6 +482,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Ulteig",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/?w=Costa+Rica&wc=-84.196318439,9.972837179&we=-89.336318439,15.112837179|-79.056318439,4.832837179&wpst=2&o=distance",
         sample_job_url="https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=1a51cd07-eb46-4b66-9120-5a83a3e6e9c7",
@@ -434,6 +494,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="SentinelOne",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.sentinelone.com/jobs/?l=Costa+Rica",
         sample_job_url="https://www.sentinelone.com/jobs/?gh_jid=7766270003",
@@ -448,6 +509,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Jobsity",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://careers.jobsity.com/",
         sample_job_url="https://careers.jobsity.com/opportunities/live-receptionist",
@@ -457,6 +519,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Smarsh",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.lever.co/smarsh?location=Costa%20Rica%20-%20Heredia",
         sample_job_url="https://jobs.lever.co/smarsh/520c2bd4-47d0-414b-b3bf-cf30c59d7712",
@@ -464,6 +527,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="REAP",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://careers.reap.global/jobs",
         sample_job_url="https://careers.reap.global/jobs/8123152-compliance-officer-and-money-laundering-reporting-officer-hong-kong",
@@ -471,6 +535,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Cloudbeds",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/cloudbeds",
         sample_job_url="https://job-boards.greenhouse.io/cloudbeds/jobs/4715584005",
@@ -478,6 +543,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Convera",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.eu.greenhouse.io/convera?offices%5B%5D=4010277101",
         sample_job_url="https://job-boards.eu.greenhouse.io/convera/jobs/4851547101",
@@ -485,6 +551,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="TOMIA",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://luminegrp.wd3.myworkdayjobs.com/en-US/TOMIA?locations=8aa2197b5d571001aa59c2b0b57e0000",
         sample_job_url="https://luminegrp.wd3.myworkdayjobs.com/en-US/TOMIA/details/Operations-Support-Engineer_JR107533",
@@ -493,12 +560,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Oceans Code Experts",
+        job_posting_check="failed",
         aliases=("oceanscode",),
         job_board_url="https://www.oceanscode.com/careers",
         sample_job_url="https://www.oceanscode.com/careers/senior-azure-cloud-engineer-hs-17",
     ),
     Company(
         name="doola",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.lever.co/doola",
         sample_job_url="https://jobs.lever.co/doola/395aff9d-b0c2-453a-a3f6-4fab4ef710b4",
@@ -508,12 +577,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Railway",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://railway.com/careers#open-positions",
         sample_job_url="https://railway.com/careers/orchestration-baremetal",
     ),
     Company(
         name="Babel",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://babelgroup.wd103.myworkdayjobs.com/es/REC_External_Career_Site?locationCountry=99abe7e6bb3f4c108aebebf01a369ec5",
         sample_job_url="https://babelgroup.wd103.myworkdayjobs.com/es/REC_External_Career_Site/details/QA-Analyst-Salesforce_JR108342?locationCountry=99abe7e6bb3f4c108aebebf01a369ec5",
@@ -521,6 +592,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Varicent",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/varicent",
         sample_job_url="https://job-boards.greenhouse.io/varicent/jobs/5362380008",
@@ -528,6 +600,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Find Job Latam",
+        job_posting_check="failed",
         aliases=("findjoblatam",),
         job_board_url="https://find-job-latam.careers-page.com/?countries=Costa+Rica",
         sample_job_url="https://find-job-latam.careers-page.com/jobs/776500f3-8093-4dfc-bc33-60871a01a4bc",
@@ -538,6 +611,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Plan A Technologies",
+        job_posting_check="failed",
         aliases=("plana",),
         job_board_url="https://planatechnologies.peopleforce.io/careers",
         sample_job_url="https://planatechnologies.peopleforce.io/careers/v/172812",
@@ -545,12 +619,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Imprivata",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.jobvite.com/imprivata/search?r=Costa+Rica&nl=1",
         sample_job_url="https://jobs.jobvite.com/imprivata/job/ovQvAfwa",
     ),
     Company(
         name="Movate",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.movate.com/careers-at-movate-costa-rica/?search_keywords=&selected_location=costa-rica&selected_job_level=-1",
         sample_job_url="https://www.movate.com/jobs/outbound-sales-representative-2/",
@@ -558,6 +634,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Hire With Near",
+        job_posting_check="failed",
         aliases=("hirewithnear",),
         job_board_url="https://jobs.hirewithnear.com/#/",
         sample_job_url="https://jobs.hirewithnear.com/jobs/4140",
@@ -566,6 +643,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Sapphire Labs",
+        job_posting_check="failed",
         aliases=("sapphirelabs",),
         job_board_url="https://careers.sapphirelabs.io/jobs",
         sample_job_url="https://careers.sapphirelabs.io/jobs/673426-senior-qa-engineer",
@@ -573,6 +651,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="GreenSlate",
+        job_posting_check="failed",
         aliases=("greenslate",),
         job_board_url="https://gslate.applytojob.com/apply",
         sample_job_url="https://gslate.applytojob.com/apply/uRedT4R3qU/Accounting-Success-Specialist",
@@ -580,6 +659,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="CSC Generation",
+        job_posting_check="passed",
         aliases=("cscgeneration",),
         job_board_url="https://jobs.lever.co/cscgeneration-2?location=Costa%20Rica",
         sample_job_url="https://jobs.lever.co/cscgeneration-2/dc1c9985-49b6-444d-a431-632df72b535a",
@@ -589,6 +669,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Cohesity",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://cohesity.wd5.myworkdayjobs.com/en-US/Cohesity_Careers?locationCountry=99abe7e6bb3f4c108aebebf01a369ec5",
         sample_job_url="https://cohesity.wd5.myworkdayjobs.com/en-US/Cohesity_Careers/details/Senior-Technical-Support-Engineer_R03657",
@@ -597,6 +678,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Fortinet",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000361322",
         sample_job_url="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23140/",
@@ -604,6 +686,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Veeam Software",
+        job_posting_check="failed",
         aliases=("veeam",),
         job_board_url="https://careers.veeam.com/search-jobs",
         sample_job_url="https://careers.veeam.com/job/-/-/22681/97474976224",
@@ -613,6 +696,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Cornelis Networks",
+        job_posting_check="failed",
         aliases=("cornelis",),
         job_board_url="https://cornelisnetworks.bamboohr.com/careers",
         sample_job_url="https://cornelisnetworks.bamboohr.com/careers/236",
@@ -620,6 +704,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="American Express Global Business Travel",
+        job_posting_check="passed",
         aliases=("amexgbt", "gbt"),
         job_board_url="https://travelhrportal.wd1.myworkdayjobs.com/en-US/Jobs/jobs?locations=dfd470ecbdc910a5fa3bc4553ab8236b",
         sample_job_url="https://travelhrportal.wd1.myworkdayjobs.com/en-US/Jobs/jobs/details/PAM-Engineer_J-83503-1",
@@ -628,12 +713,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Definity",
+        job_posting_check="failed",
         aliases=("definity",),
         job_board_url="https://definity.applytojob.com/apply",
         sample_job_url="https://definity.applytojob.com/apply/7jQMoIlS27",
     ),
     Company(
         name="AireSpring",
+        job_posting_check="failed",
         aliases=("airespring",),
         job_board_url="https://jobs.smartrecruiters.com/AireSpring1?locationType=REMOTE",
         sample_job_url="https://jobs.smartrecruiters.com/AireSpring1/744000136109539-network-engineer-juniper-focused-remote",
@@ -643,6 +730,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Nextern",
+        job_posting_check="failed",
         aliases=("nextern",),
         job_board_url="https://apply.workable.com/nextern/?location=Costa%20Rica",
         sample_job_url="https://apply.workable.com/nextern/j/C3DE60B03F/",
@@ -654,6 +742,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="LSEG",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://lseg.wd3.myworkdayjobs.com/en-US/Careers?locationCountry=99abe7e6bb3f4c108aebebf01a369ec5",
         sample_job_url="https://lseg.wd3.myworkdayjobs.com/en-US/Careers/details/Sales-Order-Specialist_R0121803",
@@ -664,6 +753,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Oliver Healthcare Packaging",
+        job_posting_check="failed",
         aliases=("oliver",),
         job_board_url="https://oliver1.csod.com/ux/ats/careersite/1/home?c=oliver1&lq=Costa%20Rica&pl=ChIJJcmsIWLlko8RK5qBNSX3VGI",
         sample_job_url="https://oliver1.csod.com/ux/ats/careersite/1/home/requisition/342?c=oliver1",
@@ -673,6 +763,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Roche",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://careers.roche.com/global/en/search-results",
         sample_job_url="https://careers.roche.com/global/en/job/202605-113325/Senior-Network-Security-Engineer-for-Edge-Network-Security",
@@ -682,6 +773,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Cirtec Medical",
+        job_posting_check="failed",
         aliases=("cirtec",),
         job_board_url="https://cirteccareers.ttcportals.com/search/jobs/in/country/costa-rica",
         sample_job_url="https://cirteccareers.ttcportals.com/jobs/18100382-sr-accountant",
@@ -689,6 +781,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="DXC Technology",
+        job_posting_check="failed",
         aliases=("dxc",),
         job_board_url="https://careers.dxc.com/job-search-results/?compliment=Costa%20Rica",
         sample_job_url="https://careers.dxc.com/job/23651366/software-engineer-assure-commercialization-platform-san-jose-cr/",
@@ -697,6 +790,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Progress",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.progress.com/company/careers/open-positions?location=Costa+Rica",
         sample_job_url="https://www.progress.com/company/careers/open-positions/principal-cloud-security-engineer-oaykafwm",
@@ -706,6 +800,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Vintti",
+        job_posting_check="failed",
         aliases=("vintti",),
         job_board_url="https://careers.vintti.com/#jobs",
         sample_job_url="https://careers.vintti.com/jobs/209",
@@ -713,6 +808,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="UST",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.ust.com/en/jobsearch",
         sample_job_url="https://www.ust.com/jobs/80708213",
@@ -725,6 +821,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Viant Medical",
+        job_posting_check="failed",
         aliases=("viant", "medplast"),
         job_board_url="https://jobs.dayforcehcm.com/es-MX/medplast/COSTARICA",
         sample_job_url="https://jobs.dayforcehcm.com/es-MX/medplast/COSTARICA/jobs/30656",
@@ -732,6 +829,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Boston Scientific",
+        job_posting_check="failed",
         aliases=("bostonsci", "bsci"),
         job_board_url="https://jobs.bostonscientific.com/search/?createNewAlert=false&q=&optionsFacetsDD_country=CR",
         sample_job_url="https://jobs.bostonscientific.com/job/Global-Park%2C-La-Aurora-de-Here-Sr_-Quality-Engineer/1422718400/",
@@ -740,6 +838,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Zimmer Biomet",
+        job_posting_check="failed",
         aliases=("zimmer",),
         job_board_url="https://careers.zimmerbiomet.com/us/en/search-results",
         sample_job_url="https://careers.zimmerbiomet.com/us/en/job/11373/Operations-Project-Manager",
@@ -749,6 +848,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Philips",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.careers.philips.com/global/en/search-results",
         sample_job_url="https://www.careers.philips.com/global/en/job/583860/Finance-Controller-Assistant",
@@ -758,6 +858,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Moody's Corporation",
+        job_posting_check="failed",
         aliases=("moodys",),
         job_board_url="https://careers.moodys.com/en/search-jobs",
         sample_job_url="https://careers.moodys.com/en/job/heredia/fin-rptg-and-acct-policy-accountant/49841/99229266848",
@@ -771,6 +872,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Medtronic",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://medtronic.wd1.myworkdayjobs.com/es/MedtronicCareers?locationCountry=99abe7e6bb3f4c108aebebf01a369ec5",
         sample_job_url="https://medtronic.wd1.myworkdayjobs.com/es/MedtronicCareers/details/Machine-Operator-I_R74658-1?locationCountry=99abe7e6bb3f4c108aebebf01a369ec5",
@@ -781,6 +883,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Concentrix",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.concentrix.com/job-search/?country=Costa+Rica",
         sample_job_url="https://jobs.concentrix.com/job/?id=R1750118",
@@ -790,6 +893,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Terumo Blood and Cell Technologies",
+        job_posting_check="failed",
         aliases=("terumo", "terumobct"),
         job_board_url="https://careers.terumobct.com/search/?createNewAlert=false&q=&locationsearch=costa+rica",
         sample_job_url="https://careers.terumobct.com/job/Cartago-Sr-Quality-Engineer-QMS-C/1422008100/",
@@ -798,12 +902,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Acuity Analytics",
+        job_posting_check="failed",
         aliases=("acuity",),
         job_board_url="https://acuitykp.darwinbox.com/ms/candidatev2/main/careers/allJobs",
         sample_job_url="https://acuitykp.darwinbox.com/ms/candidatev2/main/careers/jobDetails/a6a7501a2c20d4",
     ),
     Company(
         name="Pythian",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://ats.rippling.com/en-GB/pythian/jobs?country=CR",
         sample_job_url="https://ats.rippling.com/en-GB/pythian/jobs/9cd647df-0857-4768-954e-9d71468c311b",
@@ -811,6 +917,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Heraeus",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.heraeus.com/en/search-jobs",
         sample_job_url="https://jobs.heraeus.com/en/job/cartago/quality-engineer-ii/3105/35497250368",
@@ -824,6 +931,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Auxis",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs-auxis.icims.com/jobs/search?ss=1&searchLocation=13002-13006-Costa%20Rica",
         sample_job_url="https://jobs-auxis.icims.com/jobs/4659/forward-deployed-engineer/job",
@@ -835,6 +943,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Emerson",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000228624",
         sample_job_url="https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010327/",
@@ -842,6 +951,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Johnson & Johnson",
+        job_posting_check="failed",
         aliases=("jnj",),
         job_board_url="https://www.careers.jnj.com/en/jobs/?country=Costa%20Rica",
         sample_job_url="https://www.careers.jnj.com/en/jobs/r-078067/sr-data-engineer/",
@@ -850,6 +960,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="CommandLink",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://ats.rippling.com/en-GB/commandlink/jobs?country=CR",
         sample_job_url="https://ats.rippling.com/en-GB/commandlink/jobs/d9f89979-d7e5-4e70-9ebf-0a1b919c0f34",
@@ -857,6 +968,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Speechify",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/speechify",
         sample_job_url="https://job-boards.greenhouse.io/speechify/jobs/5975117004",
@@ -864,6 +976,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Align Technology",
+        job_posting_check="failed",
         aliases=("aligntech",),
         job_board_url="https://jobs.aligntech.com/search-job?location_id=[40486,40341]",
         sample_job_url="https://jobs.aligntech.com/en/postings/e0ec4afb-a180-412c-9e86-684ca248f5e4",
@@ -873,12 +986,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Excel Nearshore",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://excelnearshore.com/careers/",
         sample_job_url="https://excelnearshore.com/job/qa-engineer/",
     ),
     Company(
         name="Accenture",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.accenture.com/cr-en/careers/jobsearch",
         sample_job_url="https://www.accenture.com/cr-en/careers/jobdetails?id=R00355087_en&title=Senior+Manager+%E2%80%93+Value+Architect",
@@ -894,6 +1009,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Fujitsu",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.jobs.global.fujitsu.com/search?searchResultView=LIST&facetFilters=%7B%22jobLocationCountry%22%3A%5B%22Costa%20Rica%22%5D%7D",
         sample_job_url="https://www.jobs.global.fujitsu.com/job/French-Service-Desk-Agent/12171-en_US",
@@ -904,6 +1020,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Perform",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/perform-careers",
         sample_job_url="https://job-boards.greenhouse.io/perform-careers/jobs/4250843009",
@@ -911,6 +1028,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Baja Nearshore",
+        job_posting_check="failed",
         aliases=("baja",),
         job_board_url="https://recruitcrm.io/jobs/View%20Openings",
         sample_job_url="https://recruitcrm.io/apply/17726607186750106969zOp?source=Jobspage&new=yes",
@@ -918,6 +1036,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="ReKluti",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://easyapplyrekluti.recruitee.com/?jobs-9da8b313%5Bsearch%5D=costa%20rica",
         sample_job_url="https://easyapplyrekluti.recruitee.com/o/administrador-de-base-de-datos-oracle",
@@ -927,12 +1046,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Atomic Invest",
+        job_posting_check="failed",
         aliases=("atomicvest",),
         job_board_url="https://jobs.ashbyhq.com/atomic-invest?locationId=d88d1d51-572a-46b3-85a2-a899912a3487",
         sample_job_url="https://jobs.ashbyhq.com/atomic-invest/2dbcd665-1e90-49b0-b164-4776e85fae25",
     ),
     Company(
         name="Appnovation",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://job-boards.greenhouse.io/appnovation",
         sample_job_url="https://job-boards.greenhouse.io/appnovation/jobs/8708667002",
@@ -940,6 +1061,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Tyk",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://tyk.io/tyk-current-vacancies/",
         sample_job_url="https://tyk.io/jobs/site-reliability-engineer/",
@@ -947,6 +1069,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Sparq",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://ats.rippling.com/en-GB/sparq/jobs?country=CR",
         sample_job_url="https://ats.rippling.com/en-GB/sparq/jobs/808bb533-70c8-40a7-86c5-5fdd6d42c31f",
@@ -954,6 +1077,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Power Digital Marketing",
+        job_posting_check="failed",
         aliases=("powerdigital",),
         job_board_url="https://job-boards.greenhouse.io/powerdigitalmarketing",
         sample_job_url="https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5185164007",
@@ -961,6 +1085,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Unisys",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://unisys.wd5.myworkdayjobs.com/External?locationCountry=99abe7e6bb3f4c108aebebf01a369ec5",
         sample_job_url="https://unisys.wd5.myworkdayjobs.com/en-US/External/details/QA-Tester_REQ575669",
@@ -968,6 +1093,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Midland Credit Management",
+        job_posting_check="failed",
         aliases=("midland", "encorecapital"),
         job_board_url="https://careers.encorecapital.com/en/search-jobs",
         sample_job_url="https://careers.encorecapital.com/en/job/san-jose/risk-and-compliance-analyst/29781/100036864432",
@@ -981,6 +1107,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="VML",
+        job_posting_check="failed",
         aliases=("wundermanthompson",),
         job_board_url="https://job-boards.greenhouse.io/wundermanthompson",
         sample_job_url="https://www.vml.com/careers/job/8692067002-cr-associate-qa-analyst",
@@ -988,6 +1115,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Oowlish",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://jobs.lever.co/oowlish?location=Costa%20Rica",
         sample_job_url="https://jobs.lever.co/oowlish/4f805246-8df1-468d-9ba9-fa1dd205e0dc",
@@ -998,6 +1126,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Athenaworks",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://recruiterflow.com/db_84d9b0015205ce7ab8380a53a0ac4024/jobs?location=Remote%20from%20Costa%20Rica",
         sample_job_url="https://recruiterflow.com/db_84d9b0015205ce7ab8380a53a0ac4024/jobs/536",
@@ -1007,6 +1136,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Commit",
+        job_posting_check="failed",
         aliases=("commit",),
         job_board_url="https://www.comeet.com/jobs/comm-it/76.008?location=Costa%20Rica",
         sample_job_url="https://www.comeet.com/jobs/comm-it/76.008/senior-backend-engineer/00.175-F2.50D",
@@ -1014,6 +1144,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Cargill",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://careers.cargill.com/en/search-jobs",
         sample_job_url="https://careers.cargill.com/en/job/alajuela/generalist-process-operator-i/23251/100409215360",
@@ -1027,6 +1158,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="McKinsey & Company",
+        job_posting_check="failed",
         aliases=("mckinsey",),
         job_board_url="https://www.mckinsey.com/careers/search-jobs?cities=San+Jose",
         sample_job_url="https://www.mckinsey.com/careers/search-jobs/jobs/associate-15178",
@@ -1037,6 +1169,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="TD SYNNEX",
+        job_posting_check="failed",
         aliases=("tdsynnex",),
         job_board_url="https://careers.tdsynnex.com/us/en/search-results",
         sample_job_url="https://careers.tdsynnex.com/us/en/job/R55610/Technical-Support-Technician-CR",
@@ -1046,6 +1179,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Edwards Lifesciences",
+        job_posting_check="failed",
         aliases=("edwards",),
         job_board_url="https://www.edwards.com/careers/jobsearch?country=Costa%20Rica",
         sample_job_url="https://www.edwards.com/job/50732/rep-hr-solutions",
@@ -1058,6 +1192,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Deloitte",
+        job_posting_check="failed",
         aliases=("deloitteslatam",),
         job_board_url="https://carrera.deloitteslatam.com/search/?createNewAlert=false&q=&locationsearch=costa+rica",
         sample_job_url="https://carrera.deloitteslatam.com/job/Costa-Rica-Consultor%28a%29-SnrDevOps-Cloud-Centro-Am%C3%A9rica-San-Jos%C3%A9/1377581033/",
@@ -1068,6 +1203,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Hewlett Packard Enterprise",
+        job_posting_check="failed",
         aliases=("hpe",),
         job_board_url="https://careers.hpe.com/us/en/search-results",
         sample_job_url="https://careers.hpe.com/us/en/job/1207481/Technical-Courseware-Developer",
@@ -1077,6 +1213,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Cisco",
+        job_posting_check="failed",
         aliases=(),
         job_board_url="https://careers.cisco.com/global/en/search-results",
         sample_job_url="https://careers.cisco.com/global/en/job/2023794/Renewals-Specialist-Splunk-COE-Hybrid",

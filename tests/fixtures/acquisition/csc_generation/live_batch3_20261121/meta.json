@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.5644531669968273,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.5423846249905182,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 7831,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-11-22T03:31:20.708249+00:00",
+  "company_slug": "csc_generation",
+  "content_hash": "dcbe572b8b395c79cc6a10e188781f68d6007f3ad0571acd00e0837d9a08f91d",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "33824a49a0f7330c42349f73a2535f4e08376f337798bb348ef812c5895f9fd6",
+    "page.html": "0b8ad4580bf0a2defd551f1ee54db33111400ae589f585a3c3be95efa786cfe4"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "jsonld",
+  "resolved_url": "https://jobs.lever.co/cscgeneration-2/dc1c9985-49b6-444d-a431-632df72b535a",
+  "retrieved_at": "2026-11-22T03:31:20.521629+00:00",
+  "source_url": "https://jobs.lever.co/cscgeneration-2/dc1c9985-49b6-444d-a431-632df72b535a",
+  "status": "success",
+  "title": "Lead QA Engineer"
+}

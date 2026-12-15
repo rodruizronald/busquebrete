@@ -1,0 +1,297 @@
+{
+  "source": "Independent Playwright visible DOM with explicitly inspected boundaries, not JSON-LD or acquisition",
+  "selected_url": "https://ats.rippling.com/en-GB/commandlink/jobs/743d3003-a8b5-4301-8c1b-8fd0ec52a2f0",
+  "resolved_url": "https://ats.rippling.com/en-GB/commandlink/jobs/743d3003-a8b5-4301-8c1b-8fd0ec52a2f0",
+  "observation_started_at": "2026-11-22T03:36:42.635436+00:00",
+  "observation_finished_at": "2026-11-22T03:36:50.909647+00:00",
+  "snapshot": {
+    "title": "Billing & Collections Specialist",
+    "description": "About Command|Link\n\n\n\n\nCommand|Link is a global SaaS Platform providing network, voice services, and IT security solutions, helping corporations consolidate their core infrastructure into a single vendor and layering on a proprietary single pane of glass platform. Command|Link has revolutionized the IT industry by tackling the problems our competitors create. In recognition for our unprecedented innovation and dedication, Command|Link was recognized as the SD-WAN Product of the Year, ITSM Visionary Spotlight, UCaaS Product of the Year, NaaS Product of the Year, Supplier of the Year, and the AT&T Strategic Growth Partner. Command|Link has built the only IT platform for scale that solves ISP vendor sprawl and IT headaches. We make it easy for our customers to get more done, maximize uptime and improve the bottom line.\n\n\n\n\nLearn more about us here!\n\n\n\n\nThis is a 100% remote position\n\n\n\n\nAbout your new role:\n\nCommandLink is seeking a Billing & Collections Specialist to join its rapidly growing company and team. The Billing Collections Specialist will work closely with the Senior Billing Manager, finance, and operations teams at CommandLink and be primarily responsible for billing, collections, and accounts receivable activities. You will play a critical role in ensuring a seamless billing experience for our customers and maintaining the financial health of the company through timely and effective collections efforts.\n\n\n\n\nKey Responsibilities:\n\nPromote company core values and foster positive relationships with customers.\nManage billing email inbox, including responding to customer billing inquiries and change requests.\nProcess and post paper checks, deposits, and electronic payments.\nManage service disconnects, customer success, and billing cases within the CommandLink Platform.\nMonitoring overdue accounts and conduct proactive collection calls as necessary.\nManage overage billing review and processing, ensuring accurate identification and application of customer overages within billing cycles.\nApply credit risk data from Creditsafe and Dun & Bradstreet (D&B) reporting tools to collections strategy and account management decisions.\nManage collections escalations including coordination with outside collection agencies and legal teams as needed.\nLeverage AI tools including Claude to automate billing workflows, generate payment and invoice snapshots, improve case documentation, and increase team efficiency.\nTrack and report on customer billing, cases, and payment activity, identifying trends and risks.\nAnalyze billing and collections procedures, identify opportunities for continuous improvement.\nDocument billing and collections processes to support team training and scalability.\nTakes on additional responsibilities and projects as needed to support the success of the team and organization.\n\n\n\n\nWhat you'll need for success:\n\nAssociate’s degree in Finance, Accounting, or similar field or 3-5 years of related experience billing and collections.\nStrong understanding of billing and collections policies and procedures.\nExperience working with a telecom and/or IT services company preferred.\nExperience with processing circuit and service disconnect requests.\nExperience working with billing systems, NetSuite, and/or other similar platforms.\nFamiliarity with credit reporting and risk tools such as Creditsafe or Dun & Bradstreet preferred.\nExperience using AI tools such as Claude or similar platforms to improve workflow efficiency preferred.\nProficient in Microsoft Excel; ability to manipulate and analyze data sets.\nExcellent written and verbal communication skills.\nStrong conflict-resolution and problem-solving skills.\nExceptional attention to detail.\nStrong time management skills with the ability to prioritize and multitask.\nTeam player with respect for colleagues and customers with a collaborative mindset.\nWillingness to assist with additional tasks if/when the need arises.\nAbility to embrace and recommend change and provide new ideas.\nPassion for fast-paced, rapid growth, startup environment.\n Ability to work US Eastern hours preferred\n\n\n\n\n\n\n\nWhy you'll love life at Command|Link\n\nJoin us at CommandLink, where you'll have the opportunity to shape the future of business communication. We value the innovative spirit and seek individuals ready to bring their unique vision and expertise to a team that values bold ideas and strategic thinking. Are you ready to make an impact?\n\nRoom to grow at a high-growth company\nAn environment that celebrates ideas and innovation\nYour work will have a tangible impact\nFlexible time off  \nFun events at cool locations\nEmployee referral bonuses to encourage the addition of great new people to the team\n\n\n\n\nAt CommandLink, we’re committed to creating a fair, consistent, and efficient hiring experience. As part of our process, we use AI-assisted tools to help review and analyze applications. These tools support our recruiting team by identifying qualifications and experience that align with the requirements of each role.\n\n\n\n\nAI tools are used only to assist in the evaluation process — they do not make final hiring decisions. Every application is reviewed by a member of our recruiting or hiring team before any decisions are made.",
+    "details_text": "",
+    "location_text": "Argentina\nBrazil\nChile\nColombia\nCosta Rica\nMexico\nPhilippines",
+    "source_location_absent": false,
+    "blocks": [
+      {
+        "tag": "P",
+        "text": "About Command|Link"
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "Command|Link is a global SaaS Platform providing network, voice services, and IT security solutions, helping corporations consolidate their core infrastructure into a single vendor and layering on a proprietary single pane of glass platform. Command|Link has revolutionized the IT industry by tackling the problems our competitors create. In recognition for our unprecedented innovation and dedication, Command|Link was recognized as the SD-WAN Product of the Year, ITSM Visionary Spotlight, UCaaS Product of the Year, NaaS Product of the Year, Supplier of the Year, and the AT&T Strategic Growth Partner. Command|Link has built the only IT platform for scale that solves ISP vendor sprawl and IT headaches. We make it easy for our customers to get more done, maximize uptime and improve the bottom line."
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "Learn more about us here!"
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "This is a 100% remote position"
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "About your new role:"
+      },
+      {
+        "tag": "P",
+        "text": "CommandLink is seeking a Billing & Collections Specialist to join its rapidly growing company and team. The Billing Collections Specialist will work closely with the Senior Billing Manager, finance, and operations teams at CommandLink and be primarily responsible for billing, collections, and accounts receivable activities. You will play a critical role in ensuring a seamless billing experience for our customers and maintaining the financial health of the company through timely and effective collections efforts."
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "Key Responsibilities:"
+      },
+      {
+        "tag": "LI",
+        "text": "Promote company core values and foster positive relationships with customers."
+      },
+      {
+        "tag": "LI",
+        "text": "Manage billing email inbox, including responding to customer billing inquiries and change requests."
+      },
+      {
+        "tag": "LI",
+        "text": "Process and post paper checks, deposits, and electronic payments."
+      },
+      {
+        "tag": "LI",
+        "text": "Manage service disconnects, customer success, and billing cases within the CommandLink Platform."
+      },
+      {
+        "tag": "LI",
+        "text": "Monitoring overdue accounts and conduct proactive collection calls as necessary."
+      },
+      {
+        "tag": "LI",
+        "text": "Manage overage billing review and processing, ensuring accurate identification and application of customer overages within billing cycles."
+      },
+      {
+        "tag": "LI",
+        "text": "Apply credit risk data from Creditsafe and Dun & Bradstreet (D&B) reporting tools to collections strategy and account management decisions."
+      },
+      {
+        "tag": "LI",
+        "text": "Manage collections escalations including coordination with outside collection agencies and legal teams as needed."
+      },
+      {
+        "tag": "LI",
+        "text": "Leverage AI tools including Claude to automate billing workflows, generate payment and invoice snapshots, improve case documentation, and increase team efficiency."
+      },
+      {
+        "tag": "LI",
+        "text": "Track and report on customer billing, cases, and payment activity, identifying trends and risks."
+      },
+      {
+        "tag": "LI",
+        "text": "Analyze billing and collections procedures, identify opportunities for continuous improvement."
+      },
+      {
+        "tag": "LI",
+        "text": "Document billing and collections processes to support team training and scalability."
+      },
+      {
+        "tag": "LI",
+        "text": "Takes on additional responsibilities and projects as needed to support the success of the team and organization."
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "What you'll need for success:"
+      },
+      {
+        "tag": "LI",
+        "text": "Associate’s degree in Finance, Accounting, or similar field or 3-5 years of related experience billing and collections."
+      },
+      {
+        "tag": "LI",
+        "text": "Strong understanding of billing and collections policies and procedures."
+      },
+      {
+        "tag": "LI",
+        "text": "Experience working with a telecom and/or IT services company preferred."
+      },
+      {
+        "tag": "LI",
+        "text": "Experience with processing circuit and service disconnect requests."
+      },
+      {
+        "tag": "LI",
+        "text": "Experience working with billing systems, NetSuite, and/or other similar platforms."
+      },
+      {
+        "tag": "LI",
+        "text": "Familiarity with credit reporting and risk tools such as Creditsafe or Dun & Bradstreet preferred."
+      },
+      {
+        "tag": "LI",
+        "text": "Experience using AI tools such as Claude or similar platforms to improve workflow efficiency preferred."
+      },
+      {
+        "tag": "LI",
+        "text": "Proficient in Microsoft Excel; ability to manipulate and analyze data sets."
+      },
+      {
+        "tag": "LI",
+        "text": "Excellent written and verbal communication skills."
+      },
+      {
+        "tag": "LI",
+        "text": "Strong conflict-resolution and problem-solving skills."
+      },
+      {
+        "tag": "LI",
+        "text": "Exceptional attention to detail."
+      },
+      {
+        "tag": "LI",
+        "text": "Strong time management skills with the ability to prioritize and multitask."
+      },
+      {
+        "tag": "LI",
+        "text": "Team player with respect for colleagues and customers with a collaborative mindset."
+      },
+      {
+        "tag": "LI",
+        "text": "Willingness to assist with additional tasks if/when the need arises."
+      },
+      {
+        "tag": "LI",
+        "text": "Ability to embrace and recommend change and provide new ideas."
+      },
+      {
+        "tag": "LI",
+        "text": "Passion for fast-paced, rapid growth, startup environment."
+      },
+      {
+        "tag": "LI",
+        "text": " Ability to work US Eastern hours preferred"
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "Why you'll love life at Command|Link"
+      },
+      {
+        "tag": "P",
+        "text": "Join us at CommandLink, where you'll have the opportunity to shape the future of business communication. We value the innovative spirit and seek individuals ready to bring their unique vision and expertise to a team that values bold ideas and strategic thinking. Are you ready to make an impact?"
+      },
+      {
+        "tag": "LI",
+        "text": "Room to grow at a high-growth company"
+      },
+      {
+        "tag": "LI",
+        "text": "An environment that celebrates ideas and innovation"
+      },
+      {
+        "tag": "LI",
+        "text": "Your work will have a tangible impact"
+      },
+      {
+        "tag": "LI",
+        "text": "Flexible time off  "
+      },
+      {
+        "tag": "LI",
+        "text": "Fun events at cool locations"
+      },
+      {
+        "tag": "LI",
+        "text": "Employee referral bonuses to encourage the addition of great new people to the team"
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "At CommandLink, we’re committed to creating a fair, consistent, and efficient hiring experience. As part of our process, we use AI-assisted tools to help review and analyze applications. These tools support our recruiting team by identifying qualifications and experience that align with the requirements of each role."
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      },
+      {
+        "tag": "P",
+        "text": "AI tools are used only to assist in the evaluation process — they do not make final hiring decisions. Every application is reviewed by a member of our recruiting or hiring team before any decisions are made."
+      },
+      {
+        "tag": "P",
+        "text": "\n"
+      }
+    ],
+    "scope": {
+      "description": ".ATS_htmlPreview",
+      "title": "h1",
+      "location": ".css-1s2iy13 .css-1jugqli:not(:first-child)",
+      "details": null,
+      "excluded": "navigation, application buttons/forms, cookie banners, unrelated recommended jobs and site footer"
+    },
+    "description_boundaries": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "class": "ATS_htmlPreview",
+        "children": [
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "",
+            "chars": 892
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "class": "",
+            "chars": 4343
+          }
+        ]
+      }
+    ]
+  },
+  "stability_reads_equal": true,
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "selected_url": "https://ats.rippling.com/en-GB/commandlink/jobs/743d3003-a8b5-4301-8c1b-8fd0ec52a2f0",
+      "visible_link_text": "Billing & Collections Specialist",
+      "started_at": "2026-11-22T03:28:16.027246+00:00",
+      "http_status": 200,
+      "resolved_url": "https://ats.rippling.com/en-GB/commandlink/jobs/743d3003-a8b5-4301-8c1b-8fd0ec52a2f0",
+      "outcome": "complete_scope_unconfirmed",
+      "finished_at": "2026-11-22T03:28:21.995954+00:00"
+    }
+  ],
+  "post_capture_unchanged": true,
+  "comparison_finished_at": "2026-11-22T03:36:54.505476+00:00",
+  "navigation_selected_url": "https://ats.rippling.com/en-GB/commandlink/jobs/743d3003-a8b5-4301-8c1b-8fd0ec52a2f0",
+  "url_binding_note": "selected_url uses production query-stripped safe identity; navigation_selected_url preserves actual visible listing selection."
+}

@@ -28,7 +28,7 @@ collapse to one.
 
 The Python-side rationale (why the function is public, the Lever id-in-path
 vs id-in-query fix, the two-shape match) lives in the JS file's own comments
-and in ``CLAUDE.md``/``TABNINE.md``.
+and in ``CLAUDE.md``.
 """
 
 from importlib.resources import files
