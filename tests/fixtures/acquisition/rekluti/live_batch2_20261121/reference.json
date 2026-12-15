@@ -1,0 +1,221 @@
+{
+  "source": "Independent Playwright visible DOM; site-specific boundaries verified from live structure; not JSON-LD or acquisition",
+  "selected_url": "https://easyapplyrekluti.recruitee.com/o/administrador-de-base-de-datos-oracle",
+  "resolved_url": "https://easyapplyrekluti.recruitee.com/o/administrador-de-base-de-datos-oracle",
+  "observation_started_at": "2026-11-22T03:39:26.569458+00:00",
+  "observation_finished_at": "2026-11-22T03:39:35.710765+00:00",
+  "snapshot": {
+    "title": "ADMINISTRADOR DE BASE DE DATOS ORACLE",
+    "description": "Job description\n\nEn Rekluti, consultora especializada en talento tecnológico en LATAM, buscamos Administrador de Base de Datos Oracle para impulsar los proyectos de software a gran escala de nuestros principales clientes internacionales.\n\nComo DBA Oracle, serás la mente estratégica detrás de la administración, respaldo, recuperación, upgrade y migración de bases de datos en entornos críticos de alta disponibilidad, trabajando remotamente con flexibilidad de viajar a Costa Rica según requiera el proyecto.\n\nTus principales desafíos:\n\nEjecutar y supervisar la instalación, configuración, upgrades y migraciones complejas de bases de datos Oracle garantizando cero pérdida de datos.\n\nDiseñar e implementar políticas robustas de respaldo y recuperación en ambientes de alta disponibilidad utilizando RMAN, Data Pump y Data Guard.\n\nMonitorear y afinar el rendimiento de bases de datos críticas mediante Oracle Enterprise Manager.\n\nAtender y resolver requerimientos e incidentes operativos bajo esquemas de soporte 7x24x365 de acuerdo con las ventanas de servicio.\n\nHard Skills (Requisitos Excluyentes):\n\nBachillerato universitario completo en Ciencias de la Computación (título certificado).\n\nExperiencia de mínimo 1 proyecto dentro de los últimos 2 años cubriendo de forma conjunta: administración, instalación, configuración, respaldo, recuperación, upgrade y migración de base de datos Oracle en entornos de alta disponibilidad (RAC, Stand-by, Data Guard).\n\nDominio de Oracle Database (10g, 11g o superior), RMAN, Data Pump, ETL y Oracle Enterprise Manager.\n\nCertificación Oracle Database 11g Administrator Certified Associate (OCA) o superior vigente en la ruta DBA.\n\nCertificaciones de Scrum y DevOps vigentes y verificables en línea.\n\nPower Skills:\n\nProactividad y Autonomía: Capacidad para identificar preventivamente cuellos de botella en la base de datos y actuar antes de que afecten la operación.\n\nComunicación Asertiva: Habilidad para coordinar migraciones críticas con equipos de desarrollo y redactar reportes post-incidente precisos.\n\nAdaptabilidad al Cambio: Flexibilidad para resolver incidentes imprevistos en sistemas transaccionales dinámicos y demandantes.\n\nHighlights: Proyectos globales de alto impacto. Remoto (con opción de movilización a Costa Rica según necesidades del proyecto), acompañamiento 1:1 de HRBP y desafíos técnicos de alta complejidad. Cultura de alto rendimiento e innovación.",
+    "details_text": "du148",
+    "location_text": "Remote",
+    "source_location_absent": false,
+    "scope": {
+      "description": ".sc-1f4pjtc-3",
+      "title": "h1",
+      "location": "h1 + ul li:first-child",
+      "details": "h1 + ul li:not(:first-child)",
+      "excluded": "navigation, application forms and controls, unrelated site content"
+    },
+    "blocks": [
+      {
+        "tag": "H2",
+        "text": "Job description"
+      },
+      {
+        "tag": "P",
+        "text": "En Rekluti, consultora especializada en talento tecnológico en LATAM, buscamos Administrador de Base de Datos Oracle para impulsar los proyectos de software a gran escala de nuestros principales clientes internacionales."
+      },
+      {
+        "tag": "P",
+        "text": ""
+      },
+      {
+        "tag": "P",
+        "text": "Como DBA Oracle, serás la mente estratégica detrás de la administración, respaldo, recuperación, upgrade y migración de bases de datos en entornos críticos de alta disponibilidad, trabajando remotamente con flexibilidad de viajar a Costa Rica según requiera el proyecto."
+      },
+      {
+        "tag": "P",
+        "text": ""
+      },
+      {
+        "tag": "LI",
+        "text": "Tus principales desafíos:\n\nEjecutar y supervisar la instalación, configuración, upgrades y migraciones complejas de bases de datos Oracle garantizando cero pérdida de datos.\n\nDiseñar e implementar políticas robustas de respaldo y recuperación en ambientes de alta disponibilidad utilizando RMAN, Data Pump y Data Guard.\n\nMonitorear y afinar el rendimiento de bases de datos críticas mediante Oracle Enterprise Manager.\n\nAtender y resolver requerimientos e incidentes operativos bajo esquemas de soporte 7x24x365 de acuerdo con las ventanas de servicio.\n\nHard Skills (Requisitos Excluyentes):\n\nBachillerato universitario completo en Ciencias de la Computación (título certificado).\n\nExperiencia de mínimo 1 proyecto dentro de los últimos 2 años cubriendo de forma conjunta: administración, instalación, configuración, respaldo, recuperación, upgrade y migración de base de datos Oracle en entornos de alta disponibilidad (RAC, Stand-by, Data Guard).\n\nDominio de Oracle Database (10g, 11g o superior), RMAN, Data Pump, ETL y Oracle Enterprise Manager.\n\nCertificación Oracle Database 11g Administrator Certified Associate (OCA) o superior vigente en la ruta DBA.\n\nCertificaciones de Scrum y DevOps vigentes y verificables en línea.\n\nPower Skills:\n\nProactividad y Autonomía: Capacidad para identificar preventivamente cuellos de botella en la base de datos y actuar antes de que afecten la operación.\n\nComunicación Asertiva: Habilidad para coordinar migraciones críticas con equipos de desarrollo y redactar reportes post-incidente precisos.\n\nAdaptabilidad al Cambio: Flexibilidad para resolver incidentes imprevistos en sistemas transaccionales dinámicos y demandantes.\n\nHighlights: Proyectos globales de alto impacto. Remoto (con opción de movilización a Costa Rica según necesidades del proyecto), acompañamiento 1:1 de HRBP y desafíos técnicos de alta complejidad. Cultura de alto rendimiento e innovación."
+      },
+      {
+        "tag": "P",
+        "text": "Tus principales desafíos:"
+      },
+      {
+        "tag": "LI",
+        "text": "Ejecutar y supervisar la instalación, configuración, upgrades y migraciones complejas de bases de datos Oracle garantizando cero pérdida de datos."
+      },
+      {
+        "tag": "P",
+        "text": "Ejecutar y supervisar la instalación, configuración, upgrades y migraciones complejas de bases de datos Oracle garantizando cero pérdida de datos."
+      },
+      {
+        "tag": "LI",
+        "text": "Diseñar e implementar políticas robustas de respaldo y recuperación en ambientes de alta disponibilidad utilizando RMAN, Data Pump y Data Guard."
+      },
+      {
+        "tag": "P",
+        "text": "Diseñar e implementar políticas robustas de respaldo y recuperación en ambientes de alta disponibilidad utilizando RMAN, Data Pump y Data Guard."
+      },
+      {
+        "tag": "LI",
+        "text": "Monitorear y afinar el rendimiento de bases de datos críticas mediante Oracle Enterprise Manager."
+      },
+      {
+        "tag": "P",
+        "text": "Monitorear y afinar el rendimiento de bases de datos críticas mediante Oracle Enterprise Manager."
+      },
+      {
+        "tag": "LI",
+        "text": "Atender y resolver requerimientos e incidentes operativos bajo esquemas de soporte 7x24x365 de acuerdo con las ventanas de servicio."
+      },
+      {
+        "tag": "P",
+        "text": "Atender y resolver requerimientos e incidentes operativos bajo esquemas de soporte 7x24x365 de acuerdo con las ventanas de servicio."
+      },
+      {
+        "tag": "P",
+        "text": ""
+      },
+      {
+        "tag": "P",
+        "text": "Hard Skills (Requisitos Excluyentes):"
+      },
+      {
+        "tag": "LI",
+        "text": "Bachillerato universitario completo en Ciencias de la Computación (título certificado)."
+      },
+      {
+        "tag": "P",
+        "text": "Bachillerato universitario completo en Ciencias de la Computación (título certificado)."
+      },
+      {
+        "tag": "LI",
+        "text": "Experiencia de mínimo 1 proyecto dentro de los últimos 2 años cubriendo de forma conjunta: administración, instalación, configuración, respaldo, recuperación, upgrade y migración de base de datos Oracle en entornos de alta disponibilidad (RAC, Stand-by, Data Guard)."
+      },
+      {
+        "tag": "P",
+        "text": "Experiencia de mínimo 1 proyecto dentro de los últimos 2 años cubriendo de forma conjunta: administración, instalación, configuración, respaldo, recuperación, upgrade y migración de base de datos Oracle en entornos de alta disponibilidad (RAC, Stand-by, Data Guard)."
+      },
+      {
+        "tag": "LI",
+        "text": "Dominio de Oracle Database (10g, 11g o superior), RMAN, Data Pump, ETL y Oracle Enterprise Manager."
+      },
+      {
+        "tag": "P",
+        "text": "Dominio de Oracle Database (10g, 11g o superior), RMAN, Data Pump, ETL y Oracle Enterprise Manager."
+      },
+      {
+        "tag": "LI",
+        "text": "Certificación Oracle Database 11g Administrator Certified Associate (OCA) o superior vigente en la ruta DBA."
+      },
+      {
+        "tag": "P",
+        "text": "Certificación Oracle Database 11g Administrator Certified Associate (OCA) o superior vigente en la ruta DBA."
+      },
+      {
+        "tag": "LI",
+        "text": "Certificaciones de Scrum y DevOps vigentes y verificables en línea."
+      },
+      {
+        "tag": "P",
+        "text": "Certificaciones de Scrum y DevOps vigentes y verificables en línea."
+      },
+      {
+        "tag": "P",
+        "text": ""
+      },
+      {
+        "tag": "P",
+        "text": "Power Skills:"
+      },
+      {
+        "tag": "LI",
+        "text": "Proactividad y Autonomía: Capacidad para identificar preventivamente cuellos de botella en la base de datos y actuar antes de que afecten la operación."
+      },
+      {
+        "tag": "P",
+        "text": "Proactividad y Autonomía: Capacidad para identificar preventivamente cuellos de botella en la base de datos y actuar antes de que afecten la operación."
+      },
+      {
+        "tag": "LI",
+        "text": "Comunicación Asertiva: Habilidad para coordinar migraciones críticas con equipos de desarrollo y redactar reportes post-incidente precisos."
+      },
+      {
+        "tag": "P",
+        "text": "Comunicación Asertiva: Habilidad para coordinar migraciones críticas con equipos de desarrollo y redactar reportes post-incidente precisos."
+      },
+      {
+        "tag": "LI",
+        "text": "Adaptabilidad al Cambio: Flexibilidad para resolver incidentes imprevistos en sistemas transaccionales dinámicos y demandantes."
+      },
+      {
+        "tag": "P",
+        "text": "Adaptabilidad al Cambio: Flexibilidad para resolver incidentes imprevistos en sistemas transaccionales dinámicos y demandantes."
+      },
+      {
+        "tag": "P",
+        "text": ""
+      },
+      {
+        "tag": "P",
+        "text": "Highlights: Proyectos globales de alto impacto. Remoto (con opción de movilización a Costa Rica según necesidades del proyecto), acompañamiento 1:1 de HRBP y desafíos técnicos de alta complejidad. Cultura de alto rendimiento e innovación."
+      }
+    ],
+    "section_boundaries": [
+      {
+        "tag": "DIV",
+        "class": "sc-1f4pjtc-3 hNOlJU",
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "",
+            "chars": 2417
+          }
+        ]
+      }
+    ]
+  },
+  "stability_reads_equal": true,
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "selected_url": "https://easyapplyrekluti.recruitee.com/o/administrador-de-base-de-datos-oracle",
+      "visible_link_text": "ADMINISTRADOR DE BASE DE DATOS ORACLE",
+      "started_at": "2026-11-22T03:28:43.018803+00:00",
+      "http_status": 200,
+      "resolved_url": "https://easyapplyrekluti.recruitee.com/o/administrador-de-base-de-datos-oracle",
+      "outcome": "complete_scope_unconfirmed",
+      "finished_at": "2026-11-22T03:28:49.905508+00:00"
+    },
+    {
+      "attempt": 2,
+      "selected_url": "https://easyapplyrekluti.recruitee.com/o/arquitecto-de-infraestructura-y-ciberseguridad-oracle",
+      "visible_link_text": "ARQUITECTO DE INFRAESTRUCTURA Y CIBERSEGURIDAD ORACLE",
+      "started_at": "2026-11-22T03:28:49.905517+00:00",
+      "http_status": 200,
+      "resolved_url": "https://easyapplyrekluti.recruitee.com/o/arquitecto-de-infraestructura-y-ciberseguridad-oracle",
+      "outcome": "complete_scope_unconfirmed",
+      "finished_at": "2026-11-22T03:28:56.278421+00:00"
+    },
+    {
+      "attempt": 3,
+      "selected_url": "https://easyapplyrekluti.recruitee.com/o/arquitecto-de-software",
+      "visible_link_text": "ARQUITECTO DE SOFTWARE",
+      "started_at": "2026-11-22T03:28:56.278432+00:00",
+      "http_status": 200,
+      "resolved_url": "https://easyapplyrekluti.recruitee.com/o/arquitecto-de-software",
+      "outcome": "complete_scope_unconfirmed",
+      "finished_at": "2026-11-22T03:29:02.678249+00:00"
+    }
+  ],
+  "post_capture_unchanged": true,
+  "comparison_finished_at": "2026-11-22T03:39:40.007310+00:00",
+  "navigation_selected_url": "https://easyapplyrekluti.recruitee.com/o/administrador-de-base-de-datos-oracle",
+  "url_binding_note": "selected_url uses production query-stripped safe identity; navigation_selected_url preserves actual visible listing selection."
+}

@@ -123,7 +123,7 @@ known-first-party = [
 [tool.mypy]
 # A bare ``mypy`` checks this set, and it is what the pre-commit hook and CI
 # run, so the local command, the hook, and the merge gate cannot disagree
-# about which files are type-checked. The skill copies' ground-truth script
+# about which files are type-checked. The skills' ground-truth script
 # stays outside it, as it always has.
 files = ["src", "scripts", "tests", "migrations"]
 python_version = "3.12"
