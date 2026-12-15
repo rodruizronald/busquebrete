@@ -5,7 +5,7 @@ right now. It extracts job-posting URLs from company career sites. This
 document is the big-picture map: the layers, the seams between them, and the
 rules that keep the design from decaying as new sites arrive.
 
-Per-feature semantics and the change history live in `TABNINE.md`. Per-board
+Per-feature semantics live in `CLAUDE.md`. Per-board
 evidence — the catalogue of site behaviours that resist extraction, with the
 ground truth behind each — lives under `blockers/`.
 

@@ -199,9 +199,7 @@ or consume `new-companies.json` for acquisition.
 nor requires acquisition, and its definition of done is unchanged. Complete
 separate discovery onboarding first if the company is not in the catalog.
 
-The `.claude/skills/integrate-posting/` and
-`.tabnine/agent/skills/integrate-posting/` copies must remain byte-identical, with
-tests protecting parity and the discovery-only boundary of `integrate-company`.
+A test protects the discovery-only boundary of `integrate-company`.
 
 [README.md](../README.md#reviewing-posting-acquisition)
 records the exact flags, contexts, exit codes, no-clobber publication, and manual
