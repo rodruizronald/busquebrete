@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://job-boards.greenhouse.io/newsela/jobs/8430641",
+  "observed_url": "https://job-boards.greenhouse.io/newsela/jobs/8430641",
+  "observation_started_at": "2026-12-15T21:57:41.296811+00:00",
+  "observation_finished_at": "2026-12-15T21:58:30.021103+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url (newsela)",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://job-boards.greenhouse.io/newsela/jobs/8430641",
+        "title": "Contractor: Customer Support Representative (Philippines, US hours)"
+      },
+      "outcome": "open; selected earlier today from the visible listing during the SYS-2301 title/location check"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:58:05.708450+00:00",
+      "sha256": "6be6da2c46ebf24b895aa99351d005155307384c42cf6cbd9b6aa1670046ea67"
+    },
+    {
+      "observed_at": "2026-12-15T21:58:30.021039+00:00",
+      "sha256": "6be6da2c46ebf24b895aa99351d005155307384c42cf6cbd9b6aa1670046ea67"
+    }
+  ],
+  "snapshot": {
+    "title": "Contractor: Customer Support Representative (Philippines, US hours)",
+    "description": "Seeking to hire a Remote a Tier 1 Customer Support Representative to join our Customer Experience Department for a 3 Month Contract position. This role is based out of the Philippines.\nWhy you’ll love this role:\nCustomer Engagement & Communication\nAs a Tier 1 CSR, you will build meaningful connections by handling customer interactions across phone, chat and email with professionalism and empathy.\nYou will participate in targeted outbound calling campaigns and project-based outreach initiatives designed to drive customer engagement, product adoption and customer success.\nYou’ll be the voice of our brand, making a direct impact on customer satisfaction while honing your communication and problem solving skills.\nProblem Solving & Case Resolution\nIn this role, you’ll leverage Salesforce and other internal tools to log, track and resolve customer cases efficiently. You’ll love this because you get to be a detective - analysing issues, identifying solutions, and ensuring customers walk away happy and supported.\nTech-Savvy Customer Support\nYou will navigate and utilize various support platforms and tools to assist customers effectively and efficiently. If you enjoy learning new systems and using technology to enhance customer experiences, this role will keep you engaged and growing.\nCollaboration & Internal Communication\nAs a Tier 1 CSR you will work closely with internal teams, providing clear and concise updates to ensure seamless customer experiences. You’ll love this because you will be part of a dynamic team, sharing insights and collaborating to create the best possible customer experience.\nWhy you’re a great fit:\nRequirements\nYou have experience conducting outbound customer calls and are comfortable leading proactive, professional phone conversations.\nYou have the ability to execute structured outreach campaigns, accurately document customer interactions and meet project-specific performance targets.\nYou have 3+ years of customer support, helpdesk, or related experience\nYou have strong verbal and written communication skills\nExperience working US based hours (PHL night shift)\nHours: 8 hours a day Monday - Friday between 8:00am - 8:00pm (Eastern Standard Time - US) / Monday 8:00pm - Saturday 8:00am (Philippines Standard Time) - We are flexible on start time as long as you can do 8 hours a day between these times. Please note that interviews will take place between these times as well.\nCandidates must have access to and be willing to use their personal computer or laptop for this role.\nNice to haves (for future state potential roll over to longer term contractor CSR):\nYou have the ability to troubleshoot and problem solve effectively\nYou have empathy and a customer-first mindset\nYou have strong time management and multitasking skills\nYou have familiarity with supporting educators and schools; or experience in tech support and education technology\nTechstack: You have experience or can learn quickly to utilize Salesforce OneCRM, Google Workspace, Slack Messaging, JIRA and internal home-grown support tools\nExperience working for a US based tech company\nPreferred (but not required):\nAssociate or Bachelor’s degree in related field is preferred but not required\nExperience in EdTech, SaaS, or other fast paced tech environment\nFamiliarity with Clever, Google Classroom and other LMS integrations\nKPIs for Success\nOutbound Outreach Productivity (project-specific targets)\nOutreach Completion and Documentation Accuracy\nFirst Response Time (FRT) < 15 min\nQuality Monitoring (QM) score of 85%+\nCustomer Satisfaction Score (CSAT) of 85%+\nAverage Case Handle Time (AHT) < 15 min\nEscalation rate <10%\nPlease note that given the nature of the contract, this role will not be eligible to participate in company-sponsored benefits. Candidates must have access to and be willing to use their personal computer or laptop for this role.\n#LI-Remote\nFinal compensation will be determined based on the candidate’s individual skills, qualifications, and experience.\nBase Compensation Range\n$3.25 - $3.75 USD",
+    "details_text": "",
+    "location_text": "Remote - Philippines",
+    "scope": {
+      "title": "h1 job title",
+      "description": "job body from the opening paragraph through the compensation range",
+      "location": "location line under the title",
+      "excluded": "Apply button, Create a Job Alert block, application form fields, voluntary self-identification form, footer"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T22:00:15.793545+00:00",
+      "sha256": "6be6da2c46ebf24b895aa99351d005155307384c42cf6cbd9b6aa1670046ea67"
+    },
+    {
+      "observed_at": "2026-12-15T22:00:40.123472+00:00",
+      "sha256": "6be6da2c46ebf24b895aa99351d005155307384c42cf6cbd9b6aa1670046ea67"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://job-boards.greenhouse.io/newsela/jobs/8430641",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T22:00:41.663690+00:00"
+}

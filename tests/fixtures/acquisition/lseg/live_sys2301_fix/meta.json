@@ -1,0 +1,68 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 1.1237259580520913,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 1.1196883750380948,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 15.882500542094931,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.6244699589442462,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 15.24070483399555,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 6439,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T23:03:26.775243+00:00",
+  "company_slug": "lseg",
+  "content_hash": "242d1b5e4a38a57b3c0c8539534e6f8411ab98dc053a0be7814b7f10351a2536",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "6aa882797fce269ed9e449b7a111d7e902a19c2384e02fa7505e674843b40140",
+    "page.html": "23cfe8823022e9cbadee8d90ab9165d9382bff0206a044bec696e2c74023c0f5"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "rendered_jsonld",
+  "resolved_url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/CRI-Lagunilla-de-Heredia-Ultra/Sales-Order-Specialist_R0124276",
+  "retrieved_at": "2026-12-15T23:03:11.402943+00:00",
+  "source_url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/CRI-Lagunilla-de-Heredia-Ultra/Sales-Order-Specialist_R0124276",
+  "status": "success",
+  "title": "Sales Order Specialist"
+}

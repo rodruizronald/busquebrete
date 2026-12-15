@@ -1,0 +1,54 @@
+{
+  "selected_url": "https://www.careers-page.com/lurecruiter/job/7X76X4XX",
+  "observed_url": "https://www.careers-page.com/lurecruiter/job/7X76X4XX",
+  "observation_started_at": "2026-12-15T21:57:29.572162+00:00",
+  "observation_finished_at": "2026-12-15T21:57:40.859671+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url (lurecruiter)",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://www.careers-page.com/lurecruiter/job/7X76X4XX",
+        "title": "Senior Integration Developer (Mulesoft/Informatica)"
+      },
+      "outcome": "open; selected earlier today from the visible listing during the SYS-2301 title/location check"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:57:36.142662+00:00",
+      "sha256": "5a978ef5c72cdc3d00473ebdf2913d249b08bdd7a3bfcf852e8c62368765e57c"
+    },
+    {
+      "observed_at": "2026-12-15T21:57:40.859617+00:00",
+      "sha256": "5a978ef5c72cdc3d00473ebdf2913d249b08bdd7a3bfcf852e8c62368765e57c"
+    }
+  ],
+  "snapshot": {
+    "title": "Senior Integration Developer (Mulesoft/Informatica)",
+    "description": "About the Role\nWe are looking for a Senior Integration Developer to design, build, and maintain enterprise-grade integration solutions for a global organization in the healthcare and life sciences industry.\nThis role focuses on connecting complex business systems, cloud platforms, and enterprise applications using MuleSoft, Informatica, AWS, and Azure integration technologies.\nYou will work on API-led architectures, event-driven integrations, data pipelines, and AI-augmented workflows, ensuring scalability, security, and reliability across enterprise systems.\nWhat You'll Do\nDesign and develop enterprise integration solutions using MuleSoft Anypoint Platform, Informatica IDMC, AWS, and Azure Integration Services.\nBuild reusable APIs, connectors, data transformations, and orchestration workflows.\nImplement REST APIs, event-driven architectures, and real-time or batch integrations.\nDevelop ETL/ELT pipelines connecting cloud, on-premises, and SaaS applications.\nIntegrate enterprise platforms such as SAP, Salesforce, and other business-critical systems.\nIncorporate AI/ML services, including LLMs, intelligent routing, and anomaly detection, into integration workflows.\nImplement API security, contract testing, monitoring, and CI/CD best practices.\nTroubleshoot production integrations, optimize performance, and ensure system reliability.\nCollaborate with enterprise architects, product teams, and business stakeholders on technical solutions.\nWhat We're Looking For\n5+ years of experience developing enterprise integration solutions.\nStrong hands-on experience with MuleSoft Anypoint Platform, including Mule 4, DataWeave, API Manager, and Runtime Fabric.\nExperience with Informatica IDMC, PowerCenter, or Cloud Data Integration.\nSolid experience with AWS integration services, such as Lambda, API Gateway, EventBridge, Step Functions, SQS/SNS, and AWS Glue.\nExperience with Azure Integration Services, including Logic Apps, Service Bus, API Management, or Data Factory.\nStrong understanding of REST APIs, API-led connectivity, microservices, and event-driven architectures.\nExperience with streaming or messaging technologies such as Kafka, AWS Kinesis, or Azure Event Hubs.\nProficiency in at least two programming languages, such as Python, Java, JavaScript/Node.js, or Groovy.\nFamiliarity with AI/ML service integration, including LLM APIs, intelligent data processing, or RAG workflows.\nKnowledge of API security protocols, including OAuth 2.0 and related authentication mechanisms.\nAdvanced English communication skills.\nNice to Have\nExperience in healthcare, pharmaceutical, biotech, or life sciences environments.\nMuleSoft, Informatica, AWS, or Azure certifications.\nExperience with Boomi, Workato, or Talend.\nExposure to generative AI, AWS Bedrock, or AI-assisted development tools.\nWhy Apply?\nWork on complex, enterprise-scale integration solutions for a global organization.\nCompetitive compensation in USD.\nWork remotely from anywhere in LATAM.\n10 days of Paid Time Off (PTO).\nLocal public holidays off.",
+    "details_text": "",
+    "source_location_absent": true,
+    "scope": {
+      "title": "role heading in the page header",
+      "description": "job body from About the Role through the benefits list",
+      "location": "no location shown anywhere on the posting",
+      "excluded": "Company Website link, Apply for Position / Or refer someone buttons, breadcrumb, About the job label, Share, Powered by Manatal"
+    }
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:59:44.527835+00:00",
+      "sha256": "5a978ef5c72cdc3d00473ebdf2913d249b08bdd7a3bfcf852e8c62368765e57c"
+    },
+    {
+      "observed_at": "2026-12-15T21:59:49.163042+00:00",
+      "sha256": "5a978ef5c72cdc3d00473ebdf2913d249b08bdd7a3bfcf852e8c62368765e57c"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://www.careers-page.com/lurecruiter/job/7X76X4XX",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:59:50.725004+00:00"
+}

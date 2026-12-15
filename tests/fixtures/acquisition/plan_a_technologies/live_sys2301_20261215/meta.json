@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.49712758301757276,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.48172266699839383,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 5047,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:58:53.283316+00:00",
+  "company_slug": "plan_a_technologies",
+  "content_hash": "bd5c9e50188400ac454a5a6efb3a5724731974d8369ef250a46212ec41a466b0",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "3a632b8c66b9b6af8d9d4e429b62b63e49b3c4680051419125bcf14a5ce01af3",
+    "page.html": "1b9e05a179045aba6209e83e0a603a20efba08267e20224a83be6b533a85fb7f"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://planatechnologies.peopleforce.io/careers/v/260675-senior-infrastructure-engineer",
+  "retrieved_at": "2026-12-15T21:58:53.145603+00:00",
+  "source_url": "https://planatechnologies.peopleforce.io/careers/v/260675-senior-infrastructure-engineer",
+  "status": "success",
+  "title": "Senior Infrastructure Engineer"
+}

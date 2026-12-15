@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.6789212919538841,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.6669178339652717,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 4176,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:56:06.543192+00:00",
+  "company_slug": "speechify",
+  "content_hash": "630d82b403060dc97061fbd70d8a24a1d3657824ac42b20c8b2d0f84990b3ba8",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "b1bfb9d98c61007be895999b7d75ff589248ea6c138f335e57b679d1a3ae4c11",
+    "page.html": "d4bc002a85088e1f3e52d01a8da20802d0f1a3bd523432027da725442c49f18e"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://job-boards.greenhouse.io/speechify/jobs/6229014004",
+  "retrieved_at": "2026-12-15T21:56:06.409582+00:00",
+  "source_url": "https://job-boards.greenhouse.io/speechify/jobs/6229014004",
+  "status": "success",
+  "title": "Software Engineer, AI Data"
+}

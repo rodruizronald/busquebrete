@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.3567327919881791,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.3473208750365302,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 5134,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:52:03.718397+00:00",
+  "company_slug": "confiz",
+  "content_hash": "1e82cb5ea7ad3b20462b1cd09e2689384369df9e8ffc7adce3849ca16d083476",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "1cfe05e0a12207307c7bae6dc046251b4780ba7cf2cd7427aa3e43fd9212c139",
+    "page.html": "6b2cdf7a48df99b4adb415f7610ac692cd9b316653d070f10607105582afee66"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "jsonld",
+  "resolved_url": "https://confiz.simplicant.com/jobs/63103-data-platform-engineer-python-gcp-airflow-terraform-level-iii-costa-rica-only/detail",
+  "retrieved_at": "2026-12-15T21:52:03.577721+00:00",
+  "source_url": "https://confiz.simplicant.com/jobs/63103-data-platform-engineer-python-gcp-airflow-terraform-level-iii-costa-rica-only/detail",
+  "status": "success",
+  "title": "Data Platform Engineer (Python, GCP, Airflow & Terraform) Level III - Costa Rica Only"
+}

@@ -1,0 +1,68 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.6782626670319587,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.67369666590821,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 15.59359470801428,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.47747216699644923,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 15.09928116609808,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 5640,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T23:02:47.863001+00:00",
+  "company_slug": "cohesity",
+  "content_hash": "e9067a997ca480741308ef9075b83330cf404fbc0ca8fb9a5626d5e259fb9d15",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "e44d8692aa31c05abd1bbfd7cdb1720210d93d30266498a39c23ae5df5924559",
+    "page.html": "39b65e9232daf55d4a0097612ed270e16361d5fc3b0247cee489c2d3683ed18a"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "rendered_jsonld",
+  "resolved_url": "https://cohesity.wd5.myworkdayjobs.com/en-US/Cohesity_Careers/job/Heredia---Costa-Rica-Office/New-College-Graduate---Technical-Support-Engineer_R05253-1",
+  "retrieved_at": "2026-12-15T23:02:32.631486+00:00",
+  "source_url": "https://cohesity.wd5.myworkdayjobs.com/en-US/Cohesity_Careers/job/Heredia---Costa-Rica-Office/New-College-Graduate---Technical-Support-Engineer_R05253-1",
+  "status": "success",
+  "title": "New College Graduate - Technical Support Engineer"
+}

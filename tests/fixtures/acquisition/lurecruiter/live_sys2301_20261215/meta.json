@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.24214887502603233,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.23378733405843377,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 3277,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:58:56.158513+00:00",
+  "company_slug": "lurecruiter",
+  "content_hash": "6580c8295d6fee53a4c37b2857eca148f4251b092f3ff01517ec80340109aca5",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "288a6e57f59ee48486f89c2f56db6816e41689a1ff9af1b180ac4a4ab4a9bca0",
+    "page.html": "c67e70e0294b785c5a742646f8328cf3945d601e2f9d4f90d4f3d35f7eb2a807"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://www.careers-page.com/lurecruiter/job/7X76X4XX",
+  "retrieved_at": "2026-12-15T21:58:56.029239+00:00",
+  "source_url": "https://www.careers-page.com/lurecruiter/job/7X76X4XX",
+  "status": "success",
+  "title": "Senior Integration Developer (Mulesoft/Informatica)"
+}

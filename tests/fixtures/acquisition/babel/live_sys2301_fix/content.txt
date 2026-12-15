@@ -1,0 +1,112 @@
+We are One Team. We make it happen. We are Unstoppable. Babel, enriching people through technology BABEL es una consultora tecnológica multinacional especializada en aplicar sus servicios y conocimiento tecnológico en los procesos de aceleración digital de sus clientes, grandes empresas y organismos públicos. ¿Cuál es nuestro plan estratégico? ¡Miramos hacia el futuro! Nuestro plan estratégico Hiperespacio 2029 promete ser un viaje emocionante, lleno de oportunidades para crecer y desarrollarse profesionalmente. Alcanzar 1000 millones de facturación, un reto que estamos seguros de que con la colaboración y el talento de nuestra gente, será otra historia de éxito que escribiremos juntos y juntas. ¿Qué buscamos? 🎯 Objetivo del rol Buscamos un(a) experto en gobierno de datos con experiencia en el diseño, implementación y evolución de modelos de Gobierno de Datos, que contribuya a fortalecer la calidad, seguridad, trazabilidad y gestión estratégica de la información dentro de las organizaciones. La persona seleccionada será responsable de liderar iniciativas de Data Governance, Data Quality, Metadata Management y Master Data Management (MDM), estableciendo políticas, estándares, procesos y estructuras de responsabilidad que garanticen una gestión eficiente y sostenible de los datos. Este rol requiere una combinación de visión estratégica, conocimiento técnico y habilidades consultivas, así como capacidad para trabajar con equipos multidisciplinarios, identificar oportunidades de mejora e impulsar la adopción de buenas prácticas de Gobierno de Datos. 💻 Principales responsabilidades Diseñar, implementar y evolucionar modelos operativos y frameworks de Gobierno de Datos. Definir políticas, estándares, procedimientos y controles para garantizar una gestión adecuada de la información. Evaluar el nivel de madurez de Gobierno de Datos, identificar brechas y desarrollar planes de mejora. Establecer dominios y subdominios de datos, así como estructuras de responsabilidad mediante figuras como Data Owners y Data Stewards. Liderar iniciativas de Data Quality, incluyendo la definición de reglas, indicadores, controles y procesos de remediación. Participar en proyectos de Master Data Management (MDM) y Metadata Management. Implementar y optimizar catálogos de datos, glosarios de negocio y mecanismos de trazabilidad. Definir KPIs y métricas para monitorear la calidad, el cumplimiento y la madurez del Gobierno de Datos. Participar en la implementación y evolución de herramientas especializadas como Collibra, Informatica o soluciones equivalentes. Facilitar workshops con equipos de negocio, tecnología, riesgo y cumplimiento para definir requerimientos y promover buenas prácticas. Diseñar mecanismos de seguimiento, reporting y control que permitan visualizar avances, riesgos y oportunidades de mejora. Desarrollar roadmaps y planes de evolución de capacidades de Gobierno de Datos. Acompañar y capacitar a los diferentes stakeholders en la adopción de políticas, procesos y responsabilidades. Promover una cultura Data-Driven, fortaleciendo la confianza y el uso estratégico de los datos. 🎓 Formación académica Requisito indispensable: Bachillerato universitario en Ingeniería de Datos, Analítica de Datos, Sistemas de Información, Tecnologías de Información, Gobierno de Datos o carreras afines. 🔎 Requisitos indispensables ✅ Experiencia y conocimientos técnicos Mínimo 5 años de experiencia profesional en Gobierno de Datos, Data Management o disciplinas relacionadas. Experiencia en diseño e implementación de modelos de Data Governance. Conocimiento sólido en: Data Quality Management. Master Data Management (MDM). Metadata Management. Data Ownership & Data Stewardship. Data Domains & Data Lifecycle Management. Data Governance Operating Models. Data Policies, Standards & Controls. Business Glossary & Data Catalog. Experiencia evaluando modelos de madurez de Gobierno de Datos y definiendo planes de mejora. Conocimiento de buenas prácticas y estándares de la industria, especialmente DAMA-DMBOK. Experiencia con herramientas de Gobierno de Datos como Collibra, Informatica o plataformas equivalentes. Conocimientos de SQL para consulta, análisis y validación de información. Manejo de herramientas de análisis y visualización como Power BI. Experiencia documentando procesos, políticas, estándares, matrices de responsabilidad y modelos operativos. Conocimiento en gestión de riesgos, controles e indicadores relacionados con datos. ⭐ Conocimientos deseables Se valorará positivamente experiencia o conocimientos en: COBIT 2019. Data Architecture & Data Lineage. Reference Data Management. Data Privacy, Data Security & Regulatory Compliance. GDPR y otras regulaciones relacionadas con la protección de datos. Cloud Data Governance. Plataformas Cloud: Microsoft Azure y AWS. Ecosistemas empresariales como SAP, SAP HANA y Salesforce. Herramientas colaborativas y de gestión como Jira, Confluence y SharePoint. Aplicación de Inteligencia Artificial en iniciativas de Data Management y Data Governance. Deseable: Maestría en Ciencia de Datos o áreas relacionadas. 📜 Certificaciones deseables Certified Data Management Professional (CDMP). COBIT 2019 Foundation. Certificaciones en Data Governance, Data Quality o Master Data Management. Certificaciones Cloud en Microsoft Azure o AWS. PMP o certificaciones en gestión de proyectos. Certificaciones Agile / Scrum. Las certificaciones no son excluyentes y pueden obtenerse posteriormente. 🤝 Competencias clave Buscamos una persona que destaque por: Comunicación efectiva: capacidad para transmitir conceptos técnicos a diferentes audiencias. Pensamiento analítico: habilidad para identificar problemas y proponer soluciones. Liderazgo y autonomía: capacidad para gestionar iniciativas y tomar decisiones. Orientación consultiva: facilidad para comprender necesidades de negocio y transformarlas en soluciones. Trabajo colaborativo: habilidad para interactuar con equipos multidisciplinarios. Resolución de problemas: enfoque práctico y orientado a resultados. Adaptabilidad: capacidad para desenvolverse en entornos dinámicos. Organización y gestión del tiempo: habilidad para administrar prioridades y cumplir objetivos. #babel ¿Qué ofrecemos? Babel, the great way to achieve the success. ¿Quieres formar parte de un equipo en expansión, comprometido e innovador que hace historia cada día? En Babel te acompañamos en tu camino hacia el éxito. Creemos en el talento de las personas y lo queremos potenciar. Trabajar en Babel es mucho más que trabajar en una empresa, es unirse a un equipo de personas con una misión compartida y a un modelo de compañía centrado en valores. Y lo hacemos promoviendo la diversidad, la equidad y la inclusión, garantizando la igualdad de oportunidades a todas las personas candidatas, en un entorno libre de cualquier tipo de discriminación. Además, • Foco en trabajar con últimas tecnologías y proyectos innovadores, pero sobre todo, acompañamos a la transformación digital y acercamos la tecnología a la sociedad. • Comunicación y transparencia: Siempre estarás informado de las últimas noticias de la compañía. • Contribuimos a la formación constante de nuestros Babelievers. • Programa de promociones profesionales y desarrollo de talento. • Trabajo con proyectos de diversos países lo que nos permite aprender de diferentes culturas. • Contribuimos en tu salud física y emocional (Charlas, competencias deportivas). • Participamos del crecimiento de la compañía, reconocemos la participación de cada persona con nuestro bono solidario. • Apostamos por la flexibilidad laboral – personal. • Bono por referidos. • Convenios comerciales según sede. ¿Aceptas el desafío? ¡Te esperamos! En cumplimiento de la normativa vigente en materia de protección de datos te informamos que el responsable de tus datos personales es GRUPO BABEL (consultar empresas en la política de privacidad), y los utilizará para gestionar tus procesos de selección, tanto actuales como futuros y el resto de finalidades descritas en la web. Este tratamiento está basado en el consentimiento del candidato. Los datos personales recabados no serán en ningún caso cedidos a terceros salvo por obligaciones legales expresas. Puedes ejercer los derechos que te asisten sobre protección de datos en la dirección data.protection@babelgroup.com. Toda la información sobre política de privacidad en nuestra web. En Babel, trabajarás en un entorno laboral único donde prevalece el valor de las personas como equipo, el poder revolucionario de la tecnología y, por supuesto, un gran ambiente. ¡Prometido! Si buscas crecer y trabajar con personas felices y entusiastas que superan sus expectativas, ¡disfrutarás de tu carrera con nosotros! Envíanos tu CV y entraremos en contacto contigo cuando haya un puesto que encaje contigo! Somos Babelievers. Somos un equipo, unido por una cultura de empresa única. Nuestra experiencia laboral es la combinación de todo lo que nos hace únicos: nuestra cultura, nuestros valores, nuestras reuniones de empresa, nuestro compromiso con la sostenibilidad, nuestros programas de reconocimiento, y lo más importante: nuestra gente.
+Consultor en Gobierno de Datos
+- remote type
+- Hybrid
+- locations
+- SAN JOSÉ
+- time type
+- Tiempo completo
+- posted on
+- Publicado hace 6 días
+- job requisition id
+- JR109961
+We are One Team. We make it happen. We are Unstoppable.
+Babel, enriching people through technology
+BABEL es una consultora tecnológica multinacional especializada en aplicar sus servicios y conocimiento tecnológico en los procesos de aceleración digital de sus clientes, grandes empresas y organismos públicos.
+¿Cuál es nuestro plan estratégico?
+¡Miramos hacia el futuro! Nuestro plan estratégico Hiperespacio 2029 promete ser un viaje emocionante, lleno de oportunidades para crecer y desarrollarse profesionalmente. Alcanzar 1000 millones de facturación, un reto que estamos seguros de que con la colaboración y el talento de nuestra gente, será otra historia de éxito que escribiremos juntos y juntas.
+¿Qué buscamos?
+🎯 Objetivo del rol
+Buscamos un(a) experto en gobierno de datos con experiencia en el diseño, implementación y evolución de modelos de Gobierno de Datos, que contribuya a fortalecer la calidad, seguridad, trazabilidad y gestión estratégica de la información dentro de las organizaciones.
+La persona seleccionada será responsable de liderar iniciativas de Data Governance, Data Quality, Metadata Management y Master Data Management (MDM), estableciendo políticas, estándares, procesos y estructuras de responsabilidad que garanticen una gestión eficiente y sostenible de los datos.
+Este rol requiere una combinación de visión estratégica, conocimiento técnico y habilidades consultivas, así como capacidad para trabajar con equipos multidisciplinarios, identificar oportunidades de mejora e impulsar la adopción de buenas prácticas de Gobierno de Datos.
+💻 Principales responsabilidades
+- • Diseñar, implementar y evolucionar modelos operativos y frameworks de Gobierno de Datos.
+- • Definir políticas, estándares, procedimientos y controles para garantizar una gestión adecuada de la información.
+- • Evaluar el nivel de madurez de Gobierno de Datos, identificar brechas y desarrollar planes de mejora.
+- • Establecer dominios y subdominios de datos, así como estructuras de responsabilidad mediante figuras como Data Owners y Data Stewards.
+- • Liderar iniciativas de Data Quality, incluyendo la definición de reglas, indicadores, controles y procesos de remediación.
+- • Participar en proyectos de Master Data Management (MDM) y Metadata Management.
+- • Implementar y optimizar catálogos de datos, glosarios de negocio y mecanismos de trazabilidad.
+- • Definir KPIs y métricas para monitorear la calidad, el cumplimiento y la madurez del Gobierno de Datos.
+- • Participar en la implementación y evolución de herramientas especializadas como Collibra, Informatica o soluciones equivalentes.
+- • Facilitar workshops con equipos de negocio, tecnología, riesgo y cumplimiento para definir requerimientos y promover buenas prácticas.
+- • Diseñar mecanismos de seguimiento, reporting y control que permitan visualizar avances, riesgos y oportunidades de mejora.
+- • Desarrollar roadmaps y planes de evolución de capacidades de Gobierno de Datos.
+- • Acompañar y capacitar a los diferentes stakeholders en la adopción de políticas, procesos y responsabilidades.
+- • Promover una cultura Data-Driven, fortaleciendo la confianza y el uso estratégico de los datos.
+🎓 Formación académica
+Requisito indispensable:
+- • Bachillerato universitario en Ingeniería de Datos, Analítica de Datos, Sistemas de Información, Tecnologías de Información, Gobierno de Datos o carreras afines.
+🔎 Requisitos indispensables
+✅ Experiencia y conocimientos técnicos
+- • Mínimo 5 años de experiencia profesional en Gobierno de Datos, Data Management o disciplinas relacionadas.
+- • Experiencia en diseño e implementación de modelos de Data Governance.
+- • Conocimiento sólido en: Data Quality Management. Master Data Management (MDM). Metadata Management. Data Ownership & Data Stewardship. Data Domains & Data Lifecycle Management. Data Governance Operating Models. Data Policies, Standards & Controls. Business Glossary & Data Catalog.
+- • Experiencia evaluando modelos de madurez de Gobierno de Datos y definiendo planes de mejora.
+- • Conocimiento de buenas prácticas y estándares de la industria, especialmente DAMA-DMBOK.
+- • Experiencia con herramientas de Gobierno de Datos como Collibra, Informatica o plataformas equivalentes.
+- • Conocimientos de SQL para consulta, análisis y validación de información.
+- • Manejo de herramientas de análisis y visualización como Power BI.
+- • Experiencia documentando procesos, políticas, estándares, matrices de responsabilidad y modelos operativos.
+- • Conocimiento en gestión de riesgos, controles e indicadores relacionados con datos.
+⭐ Conocimientos deseables
+Se valorará positivamente experiencia o conocimientos en:
+- • COBIT 2019.
+- • Data Architecture & Data Lineage.
+- • Reference Data Management.
+- • Data Privacy, Data Security & Regulatory Compliance.
+- • GDPR y otras regulaciones relacionadas con la protección de datos.
+- • Cloud Data Governance.
+- • Plataformas Cloud: Microsoft Azure y AWS.
+- • Ecosistemas empresariales como SAP, SAP HANA y Salesforce.
+- • Herramientas colaborativas y de gestión como Jira, Confluence y SharePoint.
+- • Aplicación de Inteligencia Artificial en iniciativas de Data Management y Data Governance.
+Deseable:
+- • Maestría en Ciencia de Datos o áreas relacionadas.
+📜 Certificaciones deseables
+- • Certified Data Management Professional (CDMP).
+- • COBIT 2019 Foundation.
+- • Certificaciones en Data Governance, Data Quality o Master Data Management.
+- • Certificaciones Cloud en Microsoft Azure o AWS.
+- • PMP o certificaciones en gestión de proyectos.
+- • Certificaciones Agile / Scrum.
+Las certificaciones no son excluyentes y pueden obtenerse posteriormente.
+🤝 Competencias clave
+Buscamos una persona que destaque por:
+- • Comunicación efectiva: capacidad para transmitir conceptos técnicos a diferentes audiencias.
+- • Pensamiento analítico: habilidad para identificar problemas y proponer soluciones.
+- • Liderazgo y autonomía: capacidad para gestionar iniciativas y tomar decisiones.
+- • Orientación consultiva: facilidad para comprender necesidades de negocio y transformarlas en soluciones.
+- • Trabajo colaborativo: habilidad para interactuar con equipos multidisciplinarios.
+- • Resolución de problemas: enfoque práctico y orientado a resultados.
+- • Adaptabilidad: capacidad para desenvolverse en entornos dinámicos.
+- • Organización y gestión del tiempo: habilidad para administrar prioridades y cumplir objetivos.
+#babel
+¿Qué ofrecemos?
+Babel, the great way to achieve the success.
+¿Quieres formar parte de un equipo en expansión, comprometido e innovador que hace historia cada día? En Babel te acompañamos en tu camino hacia el éxito. Creemos en el talento de las personas y lo queremos potenciar.
+Trabajar en Babel es mucho más que trabajar en una empresa, es unirse a un equipo de personas con una misión compartida y a un modelo de compañía centrado en valores.
+Y lo hacemos promoviendo la diversidad, la equidad y la inclusión, garantizando la igualdad de oportunidades a todas las personas candidatas, en un entorno libre de cualquier tipo de discriminación.
+Además,
+• Foco en trabajar con últimas tecnologías y proyectos innovadores, pero sobre todo, acompañamos a la transformación digital y acercamos la tecnología a la sociedad.
+• Comunicación y transparencia: Siempre estarás informado de las últimas noticias de la compañía.
+• Contribuimos a la formación constante de nuestros Babelievers.
+• Programa de promociones profesionales y desarrollo de talento.
+• Trabajo con proyectos de diversos países lo que nos permite aprender de diferentes culturas.
+• Contribuimos en tu salud física y emocional (Charlas, competencias deportivas).
+• Participamos del crecimiento de la compañía, reconocemos la participación de cada persona con nuestro bono solidario.
+• Apostamos por la flexibilidad laboral – personal.
+• Bono por referidos.
+• Convenios comerciales según sede.
+¿Aceptas el desafío? ¡Te esperamos!
+En cumplimiento de la normativa vigente en materia de protección de datos te informamos que el responsable de tus datos personales es GRUPO BABEL (consultar empresas en la política de privacidad), y los utilizará para gestionar tus procesos de selección, tanto actuales como futuros y el resto de finalidades descritas en la web. Este tratamiento está basado en el consentimiento del candidato. Los datos personales recabados no serán en ningún caso cedidos a terceros salvo por obligaciones legales expresas. Puedes ejercer los derechos que te asisten sobre protección de datos en la dirección data.protection@babelgroup.com. Toda la información sobre política de privacidad en nuestra web.
+Puestos similares (5)
+- MADRID
+- Publicado hace 4 días
+- CIUDAD DE MÉXICO
+- Publicado hace más de 30 días
+- LISBOA
+¿Por qué trabajar aquí?
+Ponte en contacto
+Envíanos tu CV y entraremos en contacto contigo cuando haya un puesto que encaje contigo!

@@ -1,0 +1,57 @@
+{
+  "selected_url": "https://careers.envistaco.com/job/fatima-costa-rica-graphic-designer-r5027860",
+  "final_browser_url": "https://careers.envistaco.com/job/fatima-costa-rica-graphic-designer-r5027860",
+  "observation_started_at": "2026-12-15T21:50:58.861765+00:00",
+  "observation_finished_at": "2026-12-15T21:51:04.413469+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board": "https://careers.envistaco.com/jobs?location=Costa%2BRica",
+      "url": "https://careers.envistaco.com/job/fatima-costa-rica-graphic-designer-r5027860",
+      "observed_at": "2026-12-15",
+      "outcome": "first open posting in listing document order, selected earlier today during title/location check"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:51:00.395537+00:00",
+      "sha256": "00aabae93c3afeea81744c12974f99e60453ad572d5b4cdb5df6442b395dc968"
+    },
+    {
+      "observed_at": "2026-12-15T21:51:02.411244+00:00",
+      "sha256": "00aabae93c3afeea81744c12974f99e60453ad572d5b4cdb5df6442b395dc968"
+    }
+  ],
+  "snapshot": {
+    "title": "Graphic Designer",
+    "description": "Job description\nABOUT ENVISTA HOLDINGS CORPORATION\nEnvista is a global leader in the dental industry, uniting more than 30 trusted brands—including DEXIS, Kerr, Nobel Biocare, and Ormco—under one mission: partnering with dental professionals to improve patients’ lives. With a heritage of category-defining innovation, our brands have shaped modern dentistry: Nobel Biocare introduced the first dental implant, Ormco is a pioneer in both traditional and digital orthodontics, DEXIS has long been at the forefront of 2D, 3D and intraoral imaging, and Kerr has supported clinicians for over 135 years. Our high-performing culture is underpinned by our CIRCLe Values and the Envista Business System. Guided by these, we deliver a comprehensive portfolio of technologies, consumables, and services that empower clinicians to provide confident, efficient care—today and for the future. Learn more at http://envistaco.com.\nYOUR ATTENTION PLEASE: This position is based ON SITE and requires FIVE days per week in the office for the first THREE months. After those, THREE days per week ON SITE in the AURORA DE HEREDIA office to support collaboration and business needs.\nPOSITION SUMMARY:\nKerr is seeking a Graphic Designer to create compelling, on-brand visual assets for marketing campaigns, product launches, sales initiatives, digital communications, and events. Working closely with Marketing and cross-functional partners, this role translates business needs into high-quality print and digital creative work.\nESSENTIAL DUTIES AND RESPONSIBILITIES:\nDesign sales collateral, digital advertisements, social media graphics, presentations, event materials, product launch assets, and promotional materials.\nPartner with Marketing and internal stakeholders to translate business objectives into effective creative solutions.\nMaintain consistency with established brand guidelines across print and digital channels.\nPrepare final artwork and production-ready files for print and digital use.\nIncorporate feedback, protect design quality, and deliver work to deadlines.\nOrganize design files, image libraries, and shared creative assets.\nManage multiple concurrent projects and shifting priorities.\nSafeguard confidential and proprietary company and product information.\nStay current with design trends, tools, and best practices.\nJob requirements\nQUALIFICATIONS:\nBachelor's degree in Graphic Design, Visual Communications, Digital Media, or related field, with 2+ years of professional design experience, or equivalent education and experience.\nPortfolio demonstrating print and digital design work.\nProficiency with Adobe Creative Cloud, especially Illustrator, InDesign, Photoshop, and Acrobat.\nStrong command of typography, layout, color, composition, and visual hierarchy.\nExperience producing designs for print and digital channels.\nStrong PowerPoint skills, including professional presentation design.\nAttention to detail, organization, time management, and ability to manage multiple deadlines.\nEffective communication, collaboration, and ability to work independently and in teams.\nPREFERRED SKILLS:\nExperience designing in a marketing, corporate, or agency environment.\n#LI-JN1\nOperating Company:\nKerr\nEnvista and its family of companies (Envista) will not accept unsolicited resumes from any source other than directly from a candidate. Envista will consider unsolicited referrals and/or resumes submitted by vendors such as search firms, staffing agencies, professional recruiters, fee-based referral services and recruiting agencies (Agency) to have been referred by the Agency free of charge and Envista will not pay a fee for any placement resulting from the receipt such unsolicited resumes. An Agency must obtain advance written approval from Envista's internal Talent Acquisition or Human Resources team to submit resumes, and then only in conjunction with a valid fully-executed contract approved by the Global Talent Acquisition leader and in response to a specific job opening. Envista will not pay a fee to any Agency that does not have such agreement and written approval in place.",
+    "details_text": "Operating Company:\nKerr\nLocation:\nHeredia, Heredia, Costa Rica\nDate Posted:\nReq Number:\nR5027860",
+    "location_text": "Heredia, Heredia, Costa Rica",
+    "source_location_absent": false,
+    "scope": {
+      "title": "#jd-title h1 (visible role heading)",
+      "description": ".job-desc-wrapper .text-jd after clicking the visible 'Read more' expander (complete job description and job requirements blocks)",
+      "location": "header location line beside the title (#jd-title ~ div .line-clamp-2)",
+      "details": "right-column 'Job details' block (Operating Company, Location, Date Posted, Req Number)",
+      "excluded": "top menu, breadcrumbs, Apply now buttons, Similar jobs, site-wide Benefits carousel, 'Our hiring process', job-category grid, footer, chat widget"
+    },
+    "non_blocking_observations": [
+      {
+        "kind": "client_rendered_date_format",
+        "visible_text": "December 14 , 2026",
+        "field": "Job details / Date Posted value",
+        "note": "The visible Date Posted value is reformatted client-side in the observer's local timezone (America/Costa_Rica, UTC-6); the same field is a raw ISO date in the served markup and the capture stores it as 2026-12-15 under 'Date Posted:'. Excluded from required excerpts as a presentation/timezone difference, not a missing passage. Stability hashes cover the visible text including this line."
+      }
+    ]
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:51:20.207329+00:00",
+      "sha256": "00aabae93c3afeea81744c12974f99e60453ad572d5b4cdb5df6442b395dc968"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://careers.envistaco.com/job/fatima-costa-rica-graphic-designer-r5027860",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:51:53.069680+00:00"
+}

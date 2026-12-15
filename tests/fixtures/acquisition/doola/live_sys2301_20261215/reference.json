@@ -1,0 +1,61 @@
+{
+  "selected_url": "https://jobs.lever.co/doola/999a0f10-0738-42f7-a9f6-5c7192e74873",
+  "final_browser_url": "https://jobs.lever.co/doola/999a0f10-0738-42f7-a9f6-5c7192e74873",
+  "observation_started_at": "2026-12-15T21:54:36.405934+00:00",
+  "observation_finished_at": "2026-12-15T21:54:48.458459+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url (lever doola)",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://jobs.lever.co/doola/999a0f10-0738-42f7-a9f6-5c7192e74873",
+        "title": "Customer Care Agent"
+      },
+      "outcome": "open; selected earlier today from the visible listing during the SYS-2301 title/location check"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:54:42.439653+00:00",
+      "sha256": "61976f7096b432f60c2ba9369f6c1b9f4edf7a2ab1df97008a1f2d48610efdc3"
+    },
+    {
+      "observed_at": "2026-12-15T21:54:44.444544+00:00",
+      "sha256": "61976f7096b432f60c2ba9369f6c1b9f4edf7a2ab1df97008a1f2d48610efdc3"
+    },
+    {
+      "observed_at": "2026-12-15T21:54:46.454364+00:00",
+      "sha256": "61976f7096b432f60c2ba9369f6c1b9f4edf7a2ab1df97008a1f2d48610efdc3"
+    }
+  ],
+  "stable": true,
+  "snapshot": {
+    "title": "Customer Care Agent",
+    "description": "About doola\ndoola is a dynamic company committed to simplifying the complexities of business formation, payment setup, compliance, taxes, and more. We empower entrepreneurs and businesses of all sizes to navigate the intricate landscape of financial and regulatory requirements with ease, allowing them to focus on what truly matters - building and growing their ventures.\nAbout the Role\nWe're looking for a proactive and reliable Customer Care Agent to join our growing team. In this role, you'll be the front line of communication with our customers, delivering fast, helpful, and empathetic support. The ideal candidate has experience working in a customer support role, thrives in a fast-paced environment, and is comfortable navigating ambiguity while staying focused on delivering results.\nKey responsibilities\nProvide real-time support to customers via email and phone\nManage and resolve customer inquiries in a timely, friendly, and professional manner\nMaintain accurate records of customer interactions and follow-ups\nEscalate complex issues appropriately while keeping the customer informed\nMeet response time, resolution, and customer satisfaction KPIs\nTake initiative to improve internal processes and customer experiences\nStay up-to-date on product updates, policies, and procedures\nSkills and qualifications\n2+ year of experience in a customer service role (chat or phone support preferred)\nStrong written and verbal communication skills\nAbility to stay organized and meet deadlines in a dynamic, often ambiguous environment\nComfortable handling multiple conversations or tasks simultaneously\nExcellent problem-solving skills and attention to detail\nSelf-starter with a strong sense of ownership and follow-through\nBonus qualifications\nExperience working with HubSpot, Intercom, or other help desk software\nStartup or high-growth environment experience\nWhy join us\n• Opportunity to work with a dynamic and innovative company at the forefront of the industry.\n• Collaborative and supportive team environment with opportunities for growth and development.\n• Competitive compensation package with insane opportunity for growth.\nOur values and non-values\n• Establishing team values is critical. We believe it’s equally essential to identify team non-values. We’re stronger in driving our mission home with both values and non-values taken into account. Note: Our goal in sharing these up front and transparently is to be as straightforward with people as possible. Our goal is not to be combative in our language; it’s to be straightforward.\n• Action Item: If you read these values and non-values and get more fired up about working at doola, lets talk: https://www.doola.com/careers/\nIf you are passionate about helping businesses succeed and thrive, and you possess the skills and experience outlined above, we want to hear from you. Join us at doola and be part of a team dedicated to simplifying the path to business success.\ndoola is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.",
+    "details_text": "Remote in Chile / Remote in Philippines / Remote in Latin America / Remote in Argentina\nCustomer Success /\nFull-time /\nRemote",
+    "location_text": "Remote in Chile / Remote in Philippines / Remote in Latin America / Remote in Argentina",
+    "scope": {
+      "title": ".posting-headline h2 (visible role heading)",
+      "description": "Lever description sections below the header (About, Key responsibilities, Skills, Bonus, Why join us, values, EEO), one block per line",
+      "details": ".posting-categories (location, team, commitment, work mode)",
+      "location": "first .posting-category in the header (location list)",
+      "excluded": "APPLY FOR THIS JOB buttons, footer 'Jobs powered by Lever'"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:55:00.611811+00:00",
+      "sha256": "61976f7096b432f60c2ba9369f6c1b9f4edf7a2ab1df97008a1f2d48610efdc3"
+    },
+    {
+      "observed_at": "2026-12-15T21:55:02.623247+00:00",
+      "sha256": "61976f7096b432f60c2ba9369f6c1b9f4edf7a2ab1df97008a1f2d48610efdc3"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://jobs.lever.co/doola/999a0f10-0738-42f7-a9f6-5c7192e74873",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:55:23.790869+00:00"
+}

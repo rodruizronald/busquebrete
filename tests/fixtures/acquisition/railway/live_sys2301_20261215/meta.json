@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.4902155000017956,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.46964529203251004,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 5872,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T22:02:46.297468+00:00",
+  "company_slug": "railway",
+  "content_hash": "7304cd24b25c13ea294ac154e93f475e5949068395dcb2d75cac6be4fe569d50",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "5a95def82a3d040a4e76c4011ba87c8afdbd47fb66f4745ab29cd2ef4fba7089",
+    "page.html": "90b9fa705c8bbece21e4c66fdda52c2482ca1a5579ec32ee391f7fa5515a9fc0"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://railway.com/careers/infra-platform",
+  "retrieved_at": "2026-12-15T22:02:46.152792+00:00",
+  "source_url": "https://railway.com/careers/infra-platform",
+  "status": "success",
+  "title": "Senior Infra Engineer: Platform"
+}

@@ -1,0 +1,54 @@
+{
+  "selected_url": "https://job-boards.greenhouse.io/launchpadtechnologiesinc/jobs/4725497006",
+  "browser_final_url": "https://job-boards.greenhouse.io/launchpadtechnologiesinc/jobs/4725497006",
+  "observation_started_at": "2026-12-15T21:50:02.960835+00:00",
+  "observation_finished_at": "2026-12-15T21:50:12.577071+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://job-boards.greenhouse.io/launchpadtechnologiesinc/jobs/4725497006"
+      },
+      "outcome": "first listed posting Accountant (4725497006): open, used"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:50:09.569075+00:00",
+      "sha256": "da309e731c62b41de034286c203d9c708eb20e60eda9f47575bbd1f7c75f6596"
+    },
+    {
+      "observed_at": "2026-12-15T21:50:12.577050+00:00",
+      "sha256": "da309e731c62b41de034286c203d9c708eb20e60eda9f47575bbd1f7c75f6596"
+    }
+  ],
+  "stable_before_capture": true,
+  "snapshot": {
+    "title": "Accountant",
+    "description": "Who We Are\nLaunchpad Technologies Inc. is a global technology partner connecting top talent with high-impact projects across North America and beyond. We specialize in Staff Augmentation and product development, helping companies scale with agility while empowering professionals to grow in meaningful, remote-first environments.\nWhat we are looking for\nWe are looking for a detail-oriented and motivated Accountant (Bilingual – English & Mandarin) to join our Vancouver-based Finance Team.\nIn this role, you will support the day-to-day accounting operations of an international organization, working closely with management, internal accounting teams, external financial partners, and subsidiaries and related entities across Canada, the United States, Chile, Asia-Pacific (APAC), and Europe.\nYou will play an important role in ensuring accurate financial records, maintaining compliance, supporting financial reporting, and contributing to the continuous improvement of our accounting processes.\nThis is an excellent opportunity for an accounting professional who enjoys working in a dynamic, multicultural environment and is looking to further develop their career while gaining exposure to international financial operations.\nCurrently pursuing your CPA designation? We'd love to hear from you! We welcome CPA students and candidates who are actively working toward their professional certification.\n📅Start date: ASAP\n🖋️Contract type: Full Time Employee\n🕘Work hours: Monday to Friday, 7 AM – 4 PM PST\n💻Work mode: 100% remote\nWhat You’ll Be Doing\nManage day-to-day Accounts Payable (AP) and Accounts Receivable (AR) activities, ensuring timely and accurate processing of transactions.\nPerform general ledger, bank, and balance sheet account reconciliations to maintain financial accuracy and integrity.\nMaintain accurate accounting records using QuickBooks and other financial management systems.\nAssist with month-end and year-end closing activities, including journal entries, reconciliations, and supporting documentation.\nSupport the preparation of financial statements, management reports, and financial analyses.\nContribute to budgeting, expense tracking, and financial planning activities.\nAssist with payroll processing and related accounting responsibilities.\nSupport internal and external audit activities by preparing documentation and ensuring compliance with established accounting policies and internal controls.\nCoordinate with internal stakeholders, external financial partners, and international entities to resolve accounting discrepancies and ensure consistent financial reporting.\nIdentify opportunities to streamline accounting workflows, strengthen internal controls, and improve overall operational efficiency.\nMaintain organized and accurate financial records while ensuring confidentiality and compliance with applicable regulations.\nWhat You Need to Succeed\nMust-haves\nPrevious experience in an accounting position involving intermediate-level responsibilities, ideally within a corporate or multi-entity environment.\nProfessional fluency in both English and Mandarin Chinese (required), with strong written and verbal communication skills.\nSolid understanding of accounting principles, bookkeeping, financial reporting, and general ledger management.\nHands-on experience with QuickBooks and familiarity with other accounting or financial management platforms.\nPractical experience with accounts payable, accounts receivable, bank reconciliations, and account analysis.\nFamiliarity with payroll processes, budgeting, and financial controls.\nStrong proficiency in Microsoft Excel and confidence working with financial data.\nExcellent attention to detail, organizational skills, and the ability to manage competing priorities effectively.\nStrong analytical and problem-solving skills, with a proactive and collaborative approach.\nAbility to work independently while contributing to a geographically distributed team.\nFor this particular position, we require you to be permanently based in Canada.\nEducation & Professional Development\nA degree or diploma in Accounting, Finance, or a related field is considered an asset, but is not mandatory.\nCPA students and candidates are strongly encouraged to apply. A completed CPA designation is not required.\nNice to Have\nExperience working with international organizations, subsidiaries, or multiple legal entities.\nFamiliarity with Canadian accounting practices and financial reporting requirements.\nExposure to cross-border transactions, multi-currency accounting, or intercompany reconciliations.\nExperience supporting audits, financial reporting, or accounting process improvements in a growing organization.\nWhat to Expect from Our Hiring Process\nWe believe in a transparent, thoughtful, and candidate-friendly recruitment experience. Our process is designed to help us get to know you while giving you the opportunity to learn more about Launchpad, our team, and the role.\nHR Screening (60 minutes): An initial conversation with our Talent Acquisition team to learn about your professional background, accounting experience, technical skills, language proficiency, and career aspirations. We'll also discuss the role, employment conditions, and mutual expectations.\nFollow-Up Conversation (30 minutes | If Needed): Depending on the outcome of the initial screening, we may schedule a brief follow-up session to explore specific aspects of your experience, clarify any outstanding questions, or discuss additional role-related details.\nFinal Interview with our CEO (60 minutes): A final conversation with Launchpad's CEO to discuss your experience, approach to work, alignment with our company values, and potential contribution to our international finance operations. This is also an opportunity for you to learn more about our business, leadership, and long-term vision.\nOur Commitment to You\nWe value your time and appreciate your interest in joining Launchpad. Throughout the process, our Talent Acquisition team will keep you informed about next steps and provide a welcoming, respectful, and transparent recruitment experience.\nWhy You’ll Love Working at Launchpad\n100% remote from anywhere\nSalary Range CAD $68,000–$78,000 gross annually, depending on experience and qualifications.\nFull-time, permanent employment with Launchpad Technologies Inc.\nStatutory employment benefits and entitlements in accordance with applicable British Columbia employment legislation.\nPaid vacation and statutory holidays in accordance with provincial requirements.\nOpportunities for professional growth and continued development, including valuable experience for professionals pursuing their CPA designation.\nExposure to international accounting operations and collaboration with teams across multiple countries.\nA supportive, multicultural, and collaborative work environment.\nThe opportunity to make a meaningful contribution to the financial operations of a growing global technology company.\nCompliance & Equal Opportunity\nLaunchpad is an equal opportunity employer committed to creating an inclusive environment for all applicants. We do not discriminate on the basis of race, color, religion, gender identity, sexual orientation, age, disability, or any other protected status under applicable laws in Canada and British Columbia.\nAll candidate information will be handled confidentially and used solely for recruitment purposes in accordance with applicable privacy regulations.\nReady to make your mark? Apply now and be part of something exciting!",
+    "details_text": "",
+    "scope": {
+      "title": ".job__title h1 (visible role heading)",
+      "description": ".job__description (full visible job description container)",
+      "location": ".job__location (visible location line under the title)",
+      "excluded": "Back to jobs link, Apply button, application form (.application--container), Greenhouse footer"
+    },
+    "location_text": "Canada",
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:50:45.498212+00:00",
+      "sha256": "da309e731c62b41de034286c203d9c708eb20e60eda9f47575bbd1f7c75f6596"
+    },
+    {
+      "observed_at": "2026-12-15T21:50:48.512057+00:00",
+      "sha256": "da309e731c62b41de034286c203d9c708eb20e60eda9f47575bbd1f7c75f6596"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://job-boards.greenhouse.io/launchpadtechnologiesinc/jobs/4725497006",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:50:50.148283+00:00"
+}

@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://www.konrad.com/careers/job/associate-consultant_8234847003",
+  "observed_url": "https://www.konrad.com/careers/job/associate-consultant_8234847003",
+  "observation_started_at": "2026-12-15T21:54:12.250715+00:00",
+  "observation_finished_at": "2026-12-15T21:57:42.151365+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://www.konrad.com/careers/job/associate-consultant_8234847003",
+        "title": "Associate Consultant"
+      },
+      "outcome": "open; posting chosen from the listing earlier today during the SYS-2301 title/location check, re-opened for full-description verification"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:54:21.417464+00:00",
+      "sha256": "0aee0f6b3e87ebe3ec6a303b6b972a13f19c1b52bb742dfef1c888c6b6c6676a"
+    },
+    {
+      "observed_at": "2026-12-15T21:57:42.151365+00:00",
+      "sha256": "0aee0f6b3e87ebe3ec6a303b6b972a13f19c1b52bb742dfef1c888c6b6c6676a"
+    }
+  ],
+  "snapshot": {
+    "title": "Associate Consultant",
+    "description": "Who We Are\nKonrad is a global leader in AI and digital innovation consulting. We help the world’s top businesses and brands succeed in the AI era. We are dedicated to solving complex business problems for our global clients with creative, forward-thinking solutions and AI-enabled products. Our employees enjoy a culture built on innovation and a commitment to creating best-in-class, AI-driven digital products used by hundreds of millions of consumers around the world. We hire exceptionally smart, analytical, and hardworking people who are lifelong learners.\nAbout The Role\nAs an Associate Consultant on our Strategy team, you will work in a multifaceted role with global organizations as they embrace digital transformation and innovate for the AI era. Collaborating closely with our Design and Technology teams, you will help solve complex business problems by creating smart, intuitive, and human-centered experiences. You will support senior team members on our projects as you build your consulting experience, identifying how emerging technologies like AI can be leveraged to build best-in-class digital products and reshape our clients' capabilities.\nWhat You'll Do\nAssist the broader team in understanding our clients' business models, goals, and competitive pressures, recognizing where AI and emerging tech can materially change how they perform\nSupport the creation of AI-forward digital solutions and target-state operating models for a variety of clients and industries, contributing to AI strategy and product strategy work\nGather information on our clients' business processes, critical success factors, and market standing through stakeholder interviews and research\nContribute to our advisory work on digital transformation, including exploring how AI is reshaping intelligent products, customer experiences, and competitive dynamics\nCollaborate closely with our Design and Technology teams to bridge the gap between business strategy and elegant, human-centered user experiences\nCoordinate and participate in user experience design thinking workshops, technology architecture sessions, and project planning activities\nStructure and author presentations, documentation, Request for Proposal (RFP) responses, and other collateral to a standard expected by a senior audience\nTrack the evolving AI, digital, and product innovation landscape, sharing insights that strengthen our internal expertise and client deliverables\nQualifications\nBachelor's degree in any discipline or equivalent professional experience; we hire from business, engineering, math, statistics, science, economics, and beyond, and prior consulting experience is not required\nPrevious experience in consulting, user experience, product management, and/or engineering is a strong asset\nA demonstrable passion for and understanding of great user experiences, product innovation, and the rapidly evolving AI technology landscape\nAbility to help structure complex, ambiguous business problems and communicate a clear, analytical point of view\nExcellent writing competency and communication skills, with a professional presence suited for collaborating with enterprise stakeholders\nStrong problem-solving ability, excellent attention to detail, and the capacity to support multiple workstreams concurrently\nA self-motivated individual with a constant desire to learn more about the latest technology trends\nAbility to thrive in a highly collaborative team environment as well as work independently\nComfort with presenting and public speaking is an asset\nGenuine enthusiasm for in-person work and collaboration; this role follows a hybrid model with four or more days per week in the office\nWillingness to travel globally for client work as required\nPerks and Benefits\nMentorship Program\nComprehensive Health & Wellness Benefits Package\nRetirement Planning\nParental Leave Program\nFlexible Working Hours\nWork from Home Flexibility\nService Recognition Programs\nSocials, Outings & Retreats\nCulture of Learning & Development\nKonrad Group is committed to maintaining a diverse work environment and is proud to be an equal opportunity employer. All qualified applicants, regardless of race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status will receive consideration for employment. If you have any accessibility requirements or concerns regarding the hiring process or employment with us, please notify us so we can provide suitable accommodation.\nThe estimated compensation for this position is $75,000 to $85,000. This is an estimate and a compensation offer will vary based on applicant’s education, experience, skills, abilities and alignment with market data.\nWhile we sincerely appreciate all applications, only those candidates selected for an interview will be contacted.\n#LI-Hybrid",
+    "details_text": "Strategy\nFull-time",
+    "scope": {
+      "title": "CAREERS header role heading",
+      "description": "job body from 'Who We Are' through #LI-Hybrid",
+      "location": "office line under the title in the job header",
+      "excluded": "site navigation and office clock widget, Apply Now buttons and application form, 'View Full Gallery' link, section index side nav (01-05), Have a Project for Us CTA, footer"
+    },
+    "location_text": "New York",
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:57:53.683833+00:00",
+      "sha256": "0aee0f6b3e87ebe3ec6a303b6b972a13f19c1b52bb742dfef1c888c6b6c6676a"
+    },
+    {
+      "observed_at": "2026-12-15T21:58:02.416901+00:00",
+      "sha256": "0aee0f6b3e87ebe3ec6a303b6b972a13f19c1b52bb742dfef1c888c6b6c6676a"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://www.konrad.com/careers/job/associate-consultant_8234847003",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:58:03.986950+00:00"
+}

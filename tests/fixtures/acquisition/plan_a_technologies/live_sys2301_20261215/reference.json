@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://planatechnologies.peopleforce.io/careers/v/260675-senior-infrastructure-engineer",
+  "observed_url": "https://planatechnologies.peopleforce.io/careers/v/260675-senior-infrastructure-engineer",
+  "observation_started_at": "2026-12-15T21:57:18.708574+00:00",
+  "observation_finished_at": "2026-12-15T21:57:29.101455+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url (plan_a_technologies)",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://planatechnologies.peopleforce.io/careers/v/260675-senior-infrastructure-engineer",
+        "title": "Senior Infrastructure Engineer"
+      },
+      "outcome": "open; selected earlier today from the visible listing during the SYS-2301 title/location check"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:57:24.263078+00:00",
+      "sha256": "086b33c94a225500c2ce41c78488ff60b92e74c0ec1376c83caa95ece7f0a556"
+    },
+    {
+      "observed_at": "2026-12-15T21:57:29.101393+00:00",
+      "sha256": "086b33c94a225500c2ce41c78488ff60b92e74c0ec1376c83caa95ece7f0a556"
+    }
+  ],
+  "snapshot": {
+    "title": "Senior Infrastructure Engineer",
+    "description": "JOB OVERVIEW\nPlan A Technologies is looking for an outstanding Senior Infrastructure Engineer with strong experience in Linux and Windows systems administration and network infrastructure management.\nThe ideal candidate will be responsible for maintaining, supporting, and optimizing IT infrastructure, ensuring system availability, performance, security, and reliability. This role requires strong technical expertise, excellent troubleshooting skills, and the ability to manage complex infrastructure environments.\nPlease note: You must have at least 7 years of experience in IT infrastructure engineering or systems administration, with strong hands-on experience in Linux and Windows environments, as well as networking, to be considered for this role.\nJOB RESPONSIBILITY\nInstall, configure, administer, and maintain Linux and Windows Server environments.\nConfigure, manage, and troubleshoot network infrastructure and connectivity.\nMonitor system and network performance, availability, and reliability.\nTroubleshoot and resolve complex infrastructure, operating system, and networking issues.\nPerform system upgrades, patch management, and security hardening.\nManage Active Directory, DNS, DHCP, and other essential infrastructure services.\nMaintain physical and virtual server environments.\nImplement and maintain backup and recovery procedures.\nPerform root cause analysis and implement preventive measures to minimize infrastructure disruptions.\nAutomate routine systems administration and infrastructure maintenance tasks.\nMaintain technical documentation, infrastructure configurations, and operational procedures.\nIdentify and implement improvements to infrastructure performance, security, and stability.\nCollaborate with cross-functional technical teams to support business and operational requirements.\nEXPERIENCE\n7+ years of professional experience in infrastructure engineering, systems administration, or similar roles.\nStrong hands-on experience with Linux systems administration, including installation, configuration, maintenance, and troubleshooting.\nStrong hands-on experience with Windows Server administration.\nStrong experience in network administration, configuration, and troubleshooting.\nSolid knowledge of networking protocols and technologies, including TCP/IP, DNS, DHCP, VLANs, routing, switching, NAT, and VPNs.\nExperience configuring and managing firewalls, routers, and switches.\nExperience with Active Directory, Group Policies, and user access management.\nExperience with virtualization technologies.\nExperience with system and network monitoring tools.\nExperience with scripting and automation using Bash, PowerShell, or Python.\nGood understanding of infrastructure security best practices.\nExperience with backup, recovery, and disaster recovery procedures.\nStrong familiarity with AI and experience using AI tools to improve technical workflows and troubleshooting.\nExcellent analytical, troubleshooting, and problem-solving skills.\nExcellent verbal and written English communication skills.\nStrong sense of ownership, initiative, and attention to detail.\nAbility to work independently and collaboratively within a distributed team.\nInitiative and drive to do great things.\nNice to have:\nExperience with cloud or hybrid infrastructure environments.\nExperience with infrastructure automation and configuration management tools.\nRelevant Linux, Microsoft, or networking certifications.\nABOUT THE COMPANY/BENEFITS\nPlan A Technologies is a global engineering firm created to solve the toughest tech challenges facing today’s businesses. Founded by software entrepreneurs Aron Ezra and Slav Kulik, Plan A helps organizations analyze their tech ecosystem to identify exactly what needs to be improved across their products and infrastructure—and then builds the solutions to fix it.\nRather than offering theoretical ideas or software that never launches, Plan A combines elite engineering talent with custom-built, proprietary AI agents to deliver fast, secure, production-ready solutions. Its capabilities span proprietary AI agent deployment, custom software development, application modernization, data platforms, cloud migrations, systems integration, and practical technical advice.\nWith more than 500 successful product deployments completed worldwide, Plan A helps organizations of every size — from ambitious startups to global enterprises — modernize their systems, automate complex operations, and stay ahead of the technology curve.\nRead more about us here: www.PlanAtechnologies.com .\nLocation: On-site (Gurugram, India).\nGreat colleagues and an upbeat work environment: You'll join an excellent team of supportive engineers and project managers who work hard but don't ever compete with each other.\nBenefits: You’ll get a generous vacation schedule, Brand New Laptop, and other goodies.\nIf this sounds like you, we'd love to hear from you!",
+    "details_text": "Regular",
+    "location_text": "India/Gurugram",
+    "scope": {
+      "title": "h1-level role heading under Job openings",
+      "description": "job body from JOB OVERVIEW through the closing call to action",
+      "location": "location line beside the employment type under the title",
+      "excluded": "Job openings link, Apply now button, Share button, bullet separators"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:59:31.088503+00:00",
+      "sha256": "086b33c94a225500c2ce41c78488ff60b92e74c0ec1376c83caa95ece7f0a556"
+    },
+    {
+      "observed_at": "2026-12-15T21:59:35.914586+00:00",
+      "sha256": "086b33c94a225500c2ce41c78488ff60b92e74c0ec1376c83caa95ece7f0a556"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://planatechnologies.peopleforce.io/careers/v/260675-senior-infrastructure-engineer",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:59:37.683280+00:00"
+}

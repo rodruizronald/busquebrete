@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://job-boards.greenhouse.io/sumologic/jobs/8431087",
+  "observed_url": "https://job-boards.greenhouse.io/sumologic/jobs/8431087",
+  "observation_started_at": "2026-12-15T21:56:56.696072+00:00",
+  "observation_finished_at": "2026-12-15T21:57:21.856754+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://job-boards.greenhouse.io/sumologic/jobs/8431087",
+        "title": "Consultant II"
+      },
+      "outcome": "open; selected earlier today from the visible listing during the SYS-2301 title/location check"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:57:20.345010+00:00",
+      "sha256": "dd85856a8f27efd25f0b1414a2ef5abb536ac6e9e39edf562f754e07b3589b0d"
+    },
+    {
+      "observed_at": "2026-12-15T21:57:21.856754+00:00",
+      "sha256": "dd85856a8f27efd25f0b1414a2ef5abb536ac6e9e39edf562f754e07b3589b0d"
+    }
+  ],
+  "snapshot": {
+    "title": "Consultant II",
+    "description": "Consultant II, Professional Services\nAs a Consultant II on our Professional Services team (under the Customer Success umbrella) you will be helping customers adopt and implement our next generation Log Analytics, SIEM, and Observability solutions. You will be responsible for enabling customers on Sumo Logic’s platform, guiding customers through data pipeline architectures for collecting logs, metrics, and traces; and configuring and building content including searches, dashboards, monitors, parsers, and rules.\nIn addition to interfacing with customers you will also collaborate with other members of the organization, including Technical Account Engineers, Support, Engineering, Product Management, and Sales.\nThe successful candidate will have 2+ years of relevant experience.\nResponsibilities\nPerform technical onboarding for customers, accelerating their adoption path on the Sumo Logic platform\nDeliver training and enablement on our solutions, guiding customers towards best practices, and building customer champions\nProvide data collection design and configuration guidance to customers so that all required telemetry (logs, metrics, traces) from customer’s applications, services and infrastructure are captured and processed\nDevelop custom searches, dashboards, and monitors according to customer’s use cases\nWrite custom parsers and SIEM rules per customer’s specification\nBecome a trusted advisor to customers and be the voice of the customer within Sumo Logic\nWork closely with Product Management and Engineering teams to improve overall customer experience and our products\nRequired Qualifications and Skills\nFamiliarity with log analytics, security intelligence, and observability platforms such as Sumo Logic, Splunk, Datadog, New Relic, Grafana\nFamiliarity with monitoring and configuration of AWS, GCP, or Azure services\nExcellent communication and interpersonal skills\nThe ability to thrive in a fast paced, high growth and rapidly changing environment\nMust be willing to do occasional travel, about 10% of the time\nDesirable\nExperience in a customer-facing role as a Consultant, Technical Trainer, or Technical Account Manager\nHands-on experience working with log analytics, security intelligence, and observability platforms such as Sumo Logic, Splunk, Datadog, New Relic, Grafana\nExperience with parsing and querying logs relevant to security, applications, infrastructure\nHands-on experience with monitoring and configuration of AWS, GCP, or Azure services\nExperience in configuring and deploying OpenTelemetry\nExperience with collection and querying of metrics relevant to infrastructure or services monitoring (ie Prometheus, CloudWatch)\nExperience with configuration, deployment, and monitoring of Kubernetes\nAn understanding of APM solutions\nExperience with Python scripting and REST APIs\nExperience in software development and modern application stacks\nBS/B.Tech/M.Tech in Computer Science or Engineering\nAbout Us\nSumo Logic, Inc. helps make the digital world secure, fast, and reliable by unifying critical security and operational data through its Intelligent Operations Platform. Built to address the increasing complexity of modern cybersecurity and cloud operations challenges, we empower digital teams to move from reaction to readiness—combining agentic AI-powered SIEM and log analytics into a single platform to detect, investigate, and resolve modern challenges. Customers around the world rely on Sumo Logic for trusted insights to protect against security threats, ensure reliability, and gain powerful insights into their digital environments. For more information, visit www.sumologic.com.\nCandidates must be legally authorized to work in Costa Rica. Sumo Logic is unable to provide visa sponsorship or work permit support for this role.",
+    "details_text": "",
+    "location_text": "San José, Costa Rica",
+    "scope": {
+      "title": "visible role title heading",
+      "description": "visible job description block, one block/list item per line",
+      "location": "visible location string in the job header",
+      "excluded": "Back to jobs link, Apply button, Create a Job Alert block, application form, footer"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T22:00:52.401006+00:00",
+      "sha256": "dd85856a8f27efd25f0b1414a2ef5abb536ac6e9e39edf562f754e07b3589b0d"
+    },
+    {
+      "observed_at": "2026-12-15T22:00:53.912694+00:00",
+      "sha256": "dd85856a8f27efd25f0b1414a2ef5abb536ac6e9e39edf562f754e07b3589b0d"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://job-boards.greenhouse.io/sumologic/jobs/8431087",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T22:02:42.865222+00:00"
+}

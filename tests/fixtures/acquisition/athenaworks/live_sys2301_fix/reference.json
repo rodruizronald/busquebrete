@@ -1,0 +1,56 @@
+{
+  "selected_url": "https://recruiterflow.com/db_84d9b0015205ce7ab8380a53a0ac4024/jobs/551",
+  "observed_url": "https://recruiterflow.com/db_84d9b0015205ce7ab8380a53a0ac4024/jobs/551",
+  "observation_started_at": "2026-12-15T23:06:36.136+00:00",
+  "observation_finished_at": "2026-12-15T23:06:43.546+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://recruiterflow.com/db_84d9b0015205ce7ab8380a53a0ac4024/jobs/551",
+        "title": "Senior Product Owner"
+      },
+      "outcome": "open; first listed posting chosen from the listing earlier today during the SYS-2301 title/location check, re-opened for the fix verification"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:06:39.593+00:00",
+      "sha256": "2caea74c4e89ab5404b8eccfe95ec3dfded508290aeae9068f1d28c7291b3bbf"
+    },
+    {
+      "observed_at": "2026-12-15T23:06:43.546+00:00",
+      "sha256": "2caea74c4e89ab5404b8eccfe95ec3dfded508290aeae9068f1d28c7291b3bbf"
+    }
+  ],
+  "snapshot": {
+    "title": "Senior Product Owner",
+    "description": "Senior Product Owner\nJob Description\nWe're hiring a Product Owner to take ownership of two of our client´s most strategically important product portfolios: Location Performance Optimization (LPO) and Analytics. Depending on experience, this may be filled at Senior Product Manager level.\nAnalytics is the reporting and insights layer of our client´s platform. It is a technically deep product line, and the more challenging of the two areas. You'll bring product clarity to a complex domain and define what a best-in-class analytics experience looks like for multi-location marketers. This is where the sharpest product thinking is required, and it is the primary focus of the role.\nLPO is a conversion-focused, SEO-driven portfolio that helps multi-location brands turn local search visibility into measurable foot traffic, leads, and revenue. It sits at the commercial core of the platform and is central to how customers prove ROI on their local marketing investment.\nThis is a high-visibility role. You'll operate with strong independence, set direction across two intertwined product areas, and act as a credible technical and strategic counterpart to engineering, data, and go-to-market leadership. The right person reduces management overhead rather than requiring close oversight.\nWe are looking for someone with experience in :\n•\nAnalytics / Data Product experience\nTechnical Product Management\nAPIs & Integrations experience\nData pipelines / ingestion / ETL exposure\n0-to-1 product development\nWorking directly with Engineering teams\nCustomer-facing requirements gathering\nRoadmap prioritization & product execution\nAI / ML product exposure\nReporting / dashboard products\nThird-party data providers / vendor integrations\nWeb scraping / external data acquisition\nE-commerce / retail data experience\nTechnical architecture understanding\nCross-functional leadership (Engineering, Design, Sales, CS, Data)\nEnglish communication with technical customers\nSecondary / Nice to Have:\n• Experience with conversion optimization, SEO, or local search. This is secondary to analytics product experience, not a core requirement.\n• Experience with location-based marketing or local SEO.\n• Background as a Technical PM, Data PM, or experience with Data products..\n• SQL fluency or hands-on experience with BI tools such as Looker or Tableau.\n• Experience leading a product area through a strategic repositioning or replatforming.\nWhat Sets the Right Candidate Apart:\nThis role has a high bar, and years of experience alone will not clear it. We are prioritizing a specific profile: sharp, curious, pragmatic, low-ego, and comfortable challenging assumptions. Candidates will be assessed directly against the following:\n• Concise executive communication. You can convince leadership and executive stakeholders of an idea with substance and brevity. You get to the point, land the argument, and don't ramble. Strong presentation skills under scrutiny are essential.\n• Analytics product sense. You have genuine product intuition for analytics and BI products, including how to build reporting and visualization experiences that end users actually understand and act on. This will be probed in depth.\n• Critical thinking under pressure. You hold up when your reasoning is questioned. You can defend prioritization and design decisions with clear logic, not just credentials.\n• Parallel-portfolio operating maturity. You've owned multiple product areas or squads in parallel, and you context-switch without dropping balls.\n• Independent execution. You move things forward on your own and require handholding rarely, if at all.\n• Storytelling with data. You turn data into a clear narrative that drives decisions across technical and non-technical audiences.\nA happy team makes all the difference. That’s why we offer:\nPayment in USD\nA truly flexible work schedule\nA Non-Working Pay Days Policy\nLearning Budget\nAn opportunity for you to help create change in the industry\nAnd more!\nAthenaworks is an inclusive and safe organization that values your technical skills, work experience, collaboration abilities, and potential to grow in your career. We proudly welcome self-taught individuals, as we focus solely on your ability to deliver exceptional work. We will never consider any irrelevant personal or professional aspects of your life.",
+    "details_text": "Contract",
+    "location_text": "Remote from Mexico | Remote from Costa Rica | Remote from Colombia | Remote from Argentina | Remote from Peru | Remote from Brazil | Remote from Uruguay | Remote from Chile",
+    "scope": {
+      "title": "Recruiterflow .description-header .header-title",
+      "description": "Recruiterflow .rf-careers-job-description-container body (paragraphs and list items, one per line)",
+      "location": ".location-text line under the title (full pipe-delimited list; line-clamped on screen with a Show more toggle, full text present in the DOM)",
+      "details": "employment-type badge .description-tag under the title, in DOM casing (Contract; CSS text-transform renders it as CONTRACT)",
+      "excluded": "Recruiterflow careers header/logo, Apply To Job buttons, Show more location toggle, Share this job social links, application form, cookie banner, Powered by Recruiterflow footer"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:07:20.942+00:00",
+      "sha256": "2caea74c4e89ab5404b8eccfe95ec3dfded508290aeae9068f1d28c7291b3bbf"
+    },
+    {
+      "observed_at": "2026-12-15T23:07:25.398+00:00",
+      "sha256": "2caea74c4e89ab5404b8eccfe95ec3dfded508290aeae9068f1d28c7291b3bbf"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://recruiterflow.com/db_84d9b0015205ce7ab8380a53a0ac4024/jobs/551",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T23:07:27.900505+00:00"
+}
