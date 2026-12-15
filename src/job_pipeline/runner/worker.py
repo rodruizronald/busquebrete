@@ -9,9 +9,7 @@ import re
 from collections.abc import Awaitable, Mapping
 from dataclasses import dataclass, field
 from datetime import datetime
-from time import monotonic
 from typing import Literal, cast
-from urllib.parse import urlsplit
 
 import httpx
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
@@ -20,7 +18,6 @@ from job_discovery.domain.company import Company
 from job_discovery.persistence.timestamps import utc_now
 from job_discovery.settings import CaptureBrowser
 from job_eligibility import (
-    POLICY_VERSION,
     EligibilityResponse,
 )
 from job_eligibility import (
@@ -30,7 +27,6 @@ from job_eligibility import (
     validate as validate_eligibility,
 )
 from job_extractor import (
-    EXTRACTOR_VERSION,
     ExtractionResponse,
 )
 from job_extractor import (
@@ -39,7 +35,6 @@ from job_extractor import (
 from job_extractor import (
     validate as validate_extraction,
 )
-from job_pipeline.content.ladder import acquire
 from job_pipeline.content.model import AcquiredContent, AcquisitionFailure
 from job_pipeline.identity import fingerprint
 from job_pipeline.llm import StructuredCaller
@@ -57,6 +52,7 @@ from job_pipeline.policy import (
     classify_failure,
     next_state,
 )
+from job_pipeline.runner import acquisition
 from job_pipeline.runner.diagnostics import redact_message, redact_url
 
 SessionFactory = async_sessionmaker[AsyncSession]
@@ -148,15 +144,6 @@ class _Progress:
 async def _job(deps: WorkerDeps, job_id: int) -> jobs_repo.JobRecord | None:
     async with deps.session_factory() as session:
         return await jobs_repo.get(session, job_id)
-
-
-async def _host_semaphore(deps: WorkerDeps, host: str) -> asyncio.Semaphore:
-    async with deps.per_host_lock:
-        semaphore = deps.per_host_semaphores.get(host)
-        if semaphore is None:
-            semaphore = asyncio.Semaphore(deps.policy.per_host_concurrency)
-            deps.per_host_semaphores[host] = semaphore
-        return semaphore
 
 
 async def _timed[T](deps: WorkerDeps, step: Awaitable[T]) -> T:
@@ -284,53 +271,33 @@ async def _acquire_content(
     if deps.http_client is None:
         raise RuntimeError("eligibility requires an HTTP client")
 
-    http_client = deps.http_client
-
-    async def acquire_logged(
-        *, browser: CaptureBrowser | None, force_rendered: bool
-    ) -> AcquiredContent | AcquisitionFailure:
-        started = monotonic()
-        try:
-            result = await _timed(
-                deps,
-                acquire(
-                    url,
-                    company=company,
-                    http=http_client,
-                    browser=browser,
-                    force_rendered=force_rendered,
-                ),
-            )
-        except TimeoutError:
-            result = AcquisitionFailure(
-                "timeout", "acquisition timed out", resolved_url=url
-            )
+    def log_attempt(attempt: acquisition.AcquisitionAttempt) -> None:
         _log_acquisition(
             deps,
             job_id,
             company,
             url,
-            result,
-            force_rendered=force_rendered,
-            elapsed_s=monotonic() - started,
+            attempt.result,
+            force_rendered=attempt.force_rendered,
+            elapsed_s=attempt.elapsed_s,
         )
-        return result
 
-    host = urlsplit(url).hostname or ""
-    host_semaphore = await _host_semaphore(deps, host)
-    if force_rendered and deps.browser is not None:
-        async with deps.http_semaphore, host_semaphore, deps.browser_semaphore:
-            return await acquire_logged(browser=deps.browser, force_rendered=True)
-    async with deps.http_semaphore, host_semaphore:
-        acquired = await acquire_logged(browser=None, force_rendered=False)
-    if (
-        isinstance(acquired, AcquisitionFailure)
-        and acquired.category == "empty_content"
-        and deps.browser is not None
-    ):
-        async with deps.http_semaphore, host_semaphore, deps.browser_semaphore:
-            return await acquire_logged(browser=deps.browser, force_rendered=True)
-    return acquired
+    return await acquisition.acquire_posting(
+        url,
+        company=company,
+        resources=acquisition.AcquisitionResources(
+            http_client=deps.http_client,
+            browser=deps.browser,
+            http_semaphore=deps.http_semaphore,
+            browser_semaphore=deps.browser_semaphore,
+            per_host_semaphores=deps.per_host_semaphores,
+            per_host_lock=deps.per_host_lock,
+            per_host_concurrency=deps.policy.per_host_concurrency,
+        ),
+        timeout_seconds=deps.policy.job_timeout,
+        force_rendered=force_rendered,
+        on_attempt=log_attempt,
+    )
 
 
 async def _skipped(
@@ -557,127 +524,61 @@ async def _run_eligibility(
         if content is None:
             raise RuntimeError("eligibility phase has no stored content checkpoint")
         async with deps.session_factory() as session:
-            checkpoint_decision = await decisions_repo.current(session, job.id)
-        if (
-            checkpoint_decision is not None
-            and checkpoint_decision.content_id == content.id
-        ):
-            progress.decision = checkpoint_decision.decision
-            if checkpoint_decision.decision == "eligible":
-                return await _hand_off(
-                    deps, job, attempt_id, content.id, None, progress
-                )
-            else:
-                checkpoint_status: JobStatus = (
-                    "completed_ineligible"
-                    if checkpoint_decision.decision == "ineligible"
-                    else "unknown"
-                )
-                released = await _release(
-                    deps,
-                    job.id,
-                    attempt_id,
-                    progress,
-                    status=checkpoint_status,
-                )
-                if released:
-                    return _report(
-                        job.id,
-                        job.company_slug,
-                        job.url_key,
-                        progress,
-                        checkpoint_status,
-                    )
-                return await _skipped(
-                    deps, job.id, job.company_slug, job.url_key, attempt_id, progress
-                )
-        if progress.decision is None:
+            compatible = await decisions_repo.current_compatible(
+                session, job_id=job.id, content_id=content.id
+            )
+        decision_input: decisions_repo.DecisionInput | None = None
+        if compatible is None:
             async with deps.model_semaphore:
-                eligibility_completion = await _timed(
+                completion = await _timed(
                     deps,
                     deps.caller.complete(
                         build_eligibility_messages(content.text),
                         EligibilityResponse,
                     ),
                 )
-            progress.add_tokens(
-                eligibility_completion.prompt_tokens,
-                eligibility_completion.completion_tokens,
-            )
-            decision = validate_eligibility(eligibility_completion.parsed, content.text)
-            progress.decision = decision.decision
-            decision_input = decisions_repo.DecisionInput(
-                decision=decision.decision,
-                reason=decision.reason,
-                evidence_json=json.dumps(decision.evidence),
-                policy_version=decision.policy_version,
-            )
-            decision_status: JobStatus = (
-                "completed_ineligible"
-                if decision.decision == "ineligible"
-                else "unknown"
-            )
-            if decision.decision == "eligible":
-                return await _hand_off(
-                    deps, job, attempt_id, content.id, decision_input, progress
-                )
+            progress.add_tokens(completion.prompt_tokens, completion.completion_tokens)
+            verdict = validate_eligibility(completion.parsed, content.text)
+            progress.decision = verdict.decision
+            decision_input = decisions_repo.from_verdict(verdict)
+        else:
+            progress.decision = compatible.decision
+        try:
             async with deps.session_factory() as session:
-                checkpoint_id = await decisions_repo.accept_and_complete(
+                checkpoint = await decisions_repo.finalize_eligibility(
                     session,
                     job_id=job.id,
                     attempt_id=attempt_id,
                     content_id=content.id,
                     decision=decision_input,
-                    status=decision_status,
                     decided_at=utc_now(),
                     prompt_tokens=progress.prompt_tokens or None,
                     completion_tokens=progress.completion_tokens or None,
                 )
-            if checkpoint_id is None:
-                return await _skipped(
-                    deps,
-                    job.id,
-                    job.company_slug,
-                    job.url_key,
-                    attempt_id,
-                    progress,
-                )
-            return _report(
-                job.id, job.company_slug, job.url_key, progress, decision_status
+        except decisions_repo.CheckpointError as exc:
+            raise MissingCheckpointError(str(exc)) from exc
+        if checkpoint is None:
+            return await _skipped(
+                deps,
+                job.id,
+                job.company_slug,
+                job.url_key,
+                attempt_id,
+                progress,
             )
+        _, decided = checkpoint
+        progress.decision = decided
+        decision_status = cast(
+            JobStatus,
+            {
+                "eligible": "ready_for_extraction",
+                "ineligible": "completed_ineligible",
+                "unknown": "unknown",
+            }[decided],
+        )
+        return _report(job.id, job.company_slug, job.url_key, progress, decision_status)
 
     raise RuntimeError("eligibility received an unsupported phase")
-
-
-async def _hand_off(
-    deps: WorkerDeps,
-    job: jobs_repo.JobRecord,
-    attempt_id: int,
-    content_id: int,
-    decision: decisions_repo.DecisionInput | None,
-    progress: _Progress,
-) -> JobOutcome:
-    try:
-        async with deps.session_factory() as session:
-            accepted = await decisions_repo.hand_off_to_extraction(
-                session,
-                job_id=job.id,
-                attempt_id=attempt_id,
-                content_id=content_id,
-                decision=decision,
-                decided_at=utc_now(),
-                prompt_tokens=progress.prompt_tokens or None,
-                completion_tokens=progress.completion_tokens or None,
-            )
-    except decisions_repo.CheckpointError as exc:
-        raise MissingCheckpointError(str(exc)) from exc
-    if accepted is None:
-        return await _skipped(
-            deps, job.id, job.company_slug, job.url_key, attempt_id, progress
-        )
-    return _report(
-        job.id, job.company_slug, job.url_key, progress, "ready_for_extraction"
-    )
 
 
 async def _run_extraction(
@@ -716,7 +617,6 @@ async def _run_extraction(
             attempt_id=attempt_id,
             content_id=content.id,
             result=results_repo.ResultInput(
-                extractor_version=result.extractor_version,
                 schema_version=result.schema_version,
                 result_json=result.model_dump_json(),
             ),
@@ -750,8 +650,7 @@ async def process_job(job_id: int, *, deps: WorkerDeps) -> JobOutcome:
             trigger=deps.trigger,
             reason=deps.reason,
             model=deps.policy.model,
-            policy_version=POLICY_VERSION,
-            extractor_version=EXTRACTOR_VERSION,
+            reasoning_effort=deps.policy.reasoning_effort,
             started_at=utc_now(),
             stage=deps.stage,
         )

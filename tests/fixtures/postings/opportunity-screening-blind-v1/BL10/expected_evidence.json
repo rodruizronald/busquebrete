@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "BL10",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "b0fea6a869d3d0c0ca0f98b320027280c3f71492c345d6f2e6b5d36353ba6b26",
+  "decision": "unknown",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL10-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "San Jose"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

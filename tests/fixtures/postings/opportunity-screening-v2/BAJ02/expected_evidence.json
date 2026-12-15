@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "BAJ02",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "development",
+  "source_content_sha256": "b12e923adcd1f8ce77384e5702bb711baca3d872260ed5f8e4c9a2fceb88a199",
+  "decision": "ineligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BAJ02-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Remote, based in Mexico.",
+        "based in Mexico"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

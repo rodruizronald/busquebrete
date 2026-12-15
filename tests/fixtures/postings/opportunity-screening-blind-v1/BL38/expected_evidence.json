@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "BL38",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "c271879a9df325368860cf63dad77d4274404e6916c5ebd3a78512073c958b35",
+  "decision": "unknown",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL38-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Este empleador participa en el programa federal E-Verify",
+        "E-Verify"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

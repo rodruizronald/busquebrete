@@ -3,7 +3,7 @@ Alembic migrations for the job_discovery persistence layer.
 The connection URL is built by env.py from job_discovery.settings.DATABASE_PATH;
 sqlalchemy.url in alembic.ini is deliberately left empty so there is one
 source of truth for where the database lives. The schema's rationale and
-the day-to-day commands are documented in TABNINE.md under "The database".
+the day-to-day commands are documented in `CLAUDE.md` under "The database".
 
     uv run alembic upgrade head                        # create or migrate the database
     uv run alembic revision --autogenerate -m "..."    # new revision from models.py

@@ -7,7 +7,14 @@ import sys
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass
 
-from job_pipeline.cli import eligibility, extraction, preview, reprocess, run, show
+from job_pipeline.cli import (
+    eligibility,
+    extraction,
+    integrate,
+    preview,
+    reprocess,
+    show,
+)
 
 
 @dataclass(frozen=True, slots=True)
@@ -17,24 +24,22 @@ class Subcommand:
     description: str
     add_arguments: Callable[[argparse.ArgumentParser], None]
     execute: Callable[[argparse.Namespace], None]
-    passthrough: bool = False
 
 
 SUBCOMMANDS: tuple[Subcommand, ...] = (
+    Subcommand(
+        "integrate",
+        integrate.INTEGRATE_SUMMARY,
+        integrate.INTEGRATE_DESCRIPTION,
+        integrate.add_arguments,
+        integrate.execute,
+    ),
     Subcommand(
         "preview",
         preview.PREVIEW_SUMMARY,
         preview.PREVIEW_DESCRIPTION,
         preview.add_arguments,
         preview.execute,
-    ),
-    Subcommand(
-        "run",
-        run.RUN_SUMMARY,
-        run.RUN_DESCRIPTION,
-        run.add_arguments,
-        run.execute,
-        passthrough=True,
     ),
     Subcommand(
         "eligibility",
@@ -79,7 +84,6 @@ def build_parser() -> argparse.ArgumentParser:
             command.name,
             help=command.summary,
             description=command.description,
-            add_help=not command.passthrough,
         )
         command.add_arguments(subparser)
     return parser
@@ -87,18 +91,16 @@ def build_parser() -> argparse.ArgumentParser:
 
 def main(argv: Sequence[str] | None = None) -> None:
     parser = build_parser()
-    args, extras = parser.parse_known_args(argv)
-    if extras and not _BY_NAME[args.command].passthrough:
-        parser.error(f"unrecognized arguments: {' '.join(extras)}")
+    args = parser.parse_args(argv)
     try:
         _BY_NAME[args.command].execute(args)
     except KeyboardInterrupt:
-        # The run was cancelled and unwound; jobs left in progress are
-        # released to retry by the next run's reaper.
-        print(
-            "Interrupted. In-progress jobs will be reaped by the next run.",
-            file=sys.stderr,
+        message = (
+            "Interrupted."
+            if args.command == "integrate"
+            else "Interrupted. In-progress jobs will be reaped by the next run."
         )
+        print(message, file=sys.stderr)
         raise SystemExit(130) from None
 
 

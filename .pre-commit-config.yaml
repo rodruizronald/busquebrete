@@ -33,7 +33,9 @@ repos:
     rev: v5.0.0
     hooks:
       - id: trailing-whitespace
+        exclude: '^tests/fixtures/acquisition/.*\.html$'
       - id: end-of-file-fixer
+        exclude: '^tests/fixtures/acquisition/.*\.html$'
       - id: check-merge-conflict
       - id: check-added-large-files
         args: [--maxkb=5000]
@@ -49,8 +51,8 @@ repos:
         # Every package under src/, not just the matcher's: cli/, batch/
         # and persistence/ are exercised only by this suite, and a
         # migration that drifts from models.py is caught only here too.
-        # The skill copies are in the trigger because test_skill_sync.py is
-        # the only thing that notices an edit landing in just one of them.
+        # The skills are in the trigger because test_skills.py guards the
+        # discovery-only boundary of integrate-company.
         # scripts/ is loaded by path from its unit tests, and pyproject.toml
         # and uv.lock decide which dependency versions everything runs on.
-        files: '^(src/.*|migrations/.*|scripts/.*|tests/.*|\.claude/skills/.*|\.tabnine/agent/skills/.*|pyproject\.toml|uv\.lock)$'
+        files: '^(src/.*|migrations/.*|scripts/.*|tests/.*|\.claude/skills/.*|pyproject\.toml|uv\.lock)$'

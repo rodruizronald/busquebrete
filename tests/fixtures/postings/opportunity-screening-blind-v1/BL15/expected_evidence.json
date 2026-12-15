@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "BL15",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "0372551e7d187663a1f7aaa528f880e8b541f704d0306800d7f33cd62616f1df",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL15-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Mexico, Colombia, Argentina, Peru, Ecuador, Chile, Costa Rica",
+        "Remote (Latin America)"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

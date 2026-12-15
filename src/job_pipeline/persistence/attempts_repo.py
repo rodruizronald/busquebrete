@@ -10,7 +10,11 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from job_discovery.persistence.timestamps import as_naive_utc
 from job_pipeline.persistence.jobs_repo import claimable
-from job_pipeline.persistence.models import Job, JobAttempt, Stage
+from job_pipeline.persistence.models import (
+    Job,
+    JobAttempt,
+    Stage,
+)
 
 
 @dataclass(frozen=True, slots=True)
@@ -27,10 +31,9 @@ class AttemptRecord:
     model: str
     prompt_tokens: int | None
     completion_tokens: int | None
-    policy_version: str
-    extractor_version: str
     started_at: datetime
     finished_at: datetime | None
+    reasoning_effort: str | None = None
 
 
 def _record(attempt: JobAttempt) -> AttemptRecord:
@@ -47,10 +50,9 @@ def _record(attempt: JobAttempt) -> AttemptRecord:
         model=attempt.model,
         prompt_tokens=attempt.prompt_tokens,
         completion_tokens=attempt.completion_tokens,
-        policy_version=attempt.policy_version,
-        extractor_version=attempt.extractor_version,
         started_at=attempt.started_at,
         finished_at=attempt.finished_at,
+        reasoning_effort=attempt.reasoning_effort,
     )
 
 
@@ -62,11 +64,11 @@ async def claim_and_start(
     trigger: str,
     reason: str | None,
     model: str,
-    policy_version: str,
-    extractor_version: str,
     started_at: datetime,
     stage: Stage,
+    reasoning_effort: str | None = None,
 ) -> int | None:
+    """Claim the job and start an attempt that owns it."""
     eligible = claimable(stage, started_at, reprocess=trigger == "reprocess")
 
     moment = as_naive_utc(started_at)
@@ -92,8 +94,7 @@ async def claim_and_start(
             trigger=trigger,
             reason=reason,
             model=model,
-            policy_version=policy_version,
-            extractor_version=extractor_version,
+            reasoning_effort=reasoning_effort,
             started_at=moment,
         )
         session.add(attempt)
@@ -122,9 +123,8 @@ async def start(
     trigger: str,
     reason: str | None,
     model: str,
-    policy_version: str,
-    extractor_version: str,
     started_at: datetime,
+    reasoning_effort: str | None = None,
 ) -> int:
     attempt = JobAttempt(
         job_id=job_id,
@@ -132,8 +132,7 @@ async def start(
         trigger=trigger,
         reason=reason,
         model=model,
-        policy_version=policy_version,
-        extractor_version=extractor_version,
+        reasoning_effort=reasoning_effort,
         started_at=as_naive_utc(started_at),
     )
     async with session.begin():

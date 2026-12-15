@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "RAI01",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "development",
+  "source_content_sha256": "c63ae4819f93d4a09e022f57bcb1f0eb055ebeeb41c50af9fae0894f562a5b4e",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "RAI01-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Remote (anywhere)"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

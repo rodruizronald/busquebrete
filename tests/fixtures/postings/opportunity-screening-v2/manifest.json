@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "corpus_id": "opportunity-screening-v2",
+  "status": "frozen_eligibility_expectations",
+  "evidence_obligations": {
+    "filename": "expected_evidence.json",
+    "status": "operator_reviewed",
+    "derivation": "Drafted for SYS-2028 from the operator-reviewed must_cite quotes in expected_eligibility.json, plus exact minimal-core substrings; role assignment and conflict pairs require operator review before any evaluation result counts toward a gate.",
+    "development": {
+      "cases": 24,
+      "files": 24
+    },
+    "exposed_regression": {
+      "cases": 8,
+      "files": 0,
+      "status": "not_authored"
+    },
+    "review_provenance": {
+      "operator": "user",
+      "approval_source": "user conversation",
+      "approval_recorded_date_utc": "2026-11-15",
+      "basis": "Operator approved the drafted obligations, prompt examples, and noted choices (minimal-core alternatives; NBS03/OCE04 either-bucket conflict pairs; KAK01/KAK02 split permissions)."
+    }
+  },
+  "prompt_examples": {
+    "source": "synthetic",
+    "authorization": "user decision recorded after the SYS-2028 development evaluation",
+    "patterns": {},
+    "primary_development_score": "all 24 development cases",
+    "secondary_development_score": "none"
+  },
+  "lineage": {
+    "source_evaluation_id": "opportunity-screening-v1",
+    "source_status": "frozen",
+    "source_cases_path": "output/eligibility-replay/opportunity-screening-v1/cases.json",
+    "source_manifest_path": "output/eligibility-replay/opportunity-screening-v1/manifest.json",
+    "v1_observed_hashes": {
+      "cases_json_sha256": "1fb35e4cb7d07fb2545352ae75e04f858452d08c6ecc956bb69a165424561d6d",
+      "manifest_json_sha256": "9ad2acde29eaa5347dfd9f94acc846bf6a4045374451e85787067dcff9998eef"
+    },
+    "v1_declared_cases_sha256": "1fb35e4cb7d07fb2545352ae75e04f858452d08c6ecc956bb69a165424561d6d"
+  },
+  "provenance": {
+    "source_kind": "human-reviewed public job posting corpus",
+    "approval_source": "user conversation",
+    "approval_recorded_date_utc": "2026-11-02",
+    "text_contract": "Literal UTF-8 captured text. RecruitCRM parent and iframe blocks joined by two LF characters; board context remains separate. Labels, rationale and quotes are evaluation metadata, never model input.",
+    "eligibility_expectations_reviewed": true,
+    "model_artifacts_included": false,
+    "partition_change": "The v1 test IDs are preserved and renamed exposed_regression because the cases are not blind.",
+    "evidence_obligations_reviewed": true,
+    "prompt_examples_authorized": true
+  },
+  "source_hashes": {
+    "algorithm": "sha256",
+    "encoding": "UTF-8 bytes of each v1 fullpostingtext value",
+    "per_case_content_sha256": {
+      "GOL01": "b8a8f88f46c713825787228c26e296c21b9959e966ec1b296932d662043cc4f2",
+      "GOL02": "5884aa4ad78b1c7f02e1300800e8affa0d68cd04a27494d04993b3e67f4e5288",
+      "GOL03": "cfc0f9bb5efea1f101c2da4fa7af0a38352984b884035bbfe75adfdfcd5da519",
+      "GOL04": "cd894581ccffe0d709677b377a0e58260e3479fb490e1333064c8a997c5acfa9",
+      "BAJ01": "6f2651d6bd1a9bd677f2179dc49bda5505b9e0fe466e48a75cfd6908af04b3e4",
+      "BAJ02": "b12e923adcd1f8ce77384e5702bb711baca3d872260ed5f8e4c9a2fceb88a199",
+      "BAJ03": "f65ce3b8c5ce93ebb73c781c3ddb295aa3763e127722870ba4bf9b6f82068b6b",
+      "BAJ04": "0aa7ed20135783136c8452a0b96172a4adc0dc3db26c15f60ecec7137ff8d6fe",
+      "AKU01": "c7285d93253c810768e1c6f9199ce288eda68e6067f35cd9f52f47016937adb5",
+      "AKU02": "5710056ddf1300d52bc8ecc31c2d8db93b04940bc3e4fb750320f860a0b5846f",
+      "AKU03": "d5e705d0dfb83fe8128caf1e4f555f42c8a7d50ced17f2dfecf0e8f5d66b5b4c",
+      "AKU04": "5204f02dcd8357d9afb6cc14c9619646c3623b131dab4a5ed886cfc2c879e7ac",
+      "KAK01": "73d2cae9c3cee412a8717c7cb434ae2772a6c29956ae3d35b26cc0f7bee93837",
+      "KAK02": "9e824bad903f2bbef8e5770a9ab30725b9e3d22773124d9448e78e3de10bc830",
+      "KAK03": "4dc23037d84363422fd021833b299d7bbf78a244e3db8cc4a1f4ac9703561bc8",
+      "KAK04": "d0edb564f7fe2ce2c83896debb6aaf68173871ed0c4a38c36d40f5da6b47a064",
+      "NBS01": "6fe3ee0738ea1ce37a7d19d72f9107867ed8401af66f6426d7247080501d0bc2",
+      "NBS02": "2c7938ea792b9976f187ad6cabd6d1aa73823956967567cf95a5fedb94d9302f",
+      "NBS03": "7b170f627779189a15cc0999cf911c29345aaeed00655dd96fac5a51d0ceac49",
+      "NBS04": "2b1495bdfe255dd28c4349ce066dde8592fea778c0eb18719ed002df2221e4ee",
+      "JOB01": "130caf185cebbfe8bfbfbce5ef31cf873e8e6c79097145bf1ae5b5d9c9f5c4ba",
+      "JOB02": "ac469025bf1665383faf604ebd25bfe23b4c61064fb0c30ec9fe438dd89503b8",
+      "JOB03": "9c493202270a1d34736bec7f73404e9fc1a047a218c44c60fe9dd8c6f035f515",
+      "JOB04": "4e93263b06f8083d5d72068041e4762382cf5d675f052a00496e2fb488ace997",
+      "RAI01": "c63ae4819f93d4a09e022f57bcb1f0eb055ebeeb41c50af9fae0894f562a5b4e",
+      "RAI02": "6983caf1c405db014ce20539c6a6846d07afab4333b042c72df6d6ef2523b9eb",
+      "RAI03": "76b65d4d7bdeb3f6e4dcefdb6ce5c655a20eb46f32a95b035822db38c1308770",
+      "RAI04": "380ca0d38ecc0b32f2ef3b4d992e0ebbf013359815a6be85bf26ba478b959305",
+      "OCE01": "9c5a8cecb46e91dec44c35e4ec90722b5854cc5c4a03ef3517073a4d2238f8b0",
+      "OCE02": "3de5f7bc8b70281e4380610e62b49d7a2a187767aa9af25243080781d1ab2346",
+      "OCE03": "a3d4e0ab55d84cf8b6ee1600527e35830b1e506fb6ad6ab1c0d1dc19c2cbef64",
+      "OCE04": "a3382c1007c2a3b964abdddb88ad40fbef0212c1b0e4c70c701edacbcfe3f672"
+    }
+  },
+  "literal_file_hashes": {
+    "algorithm": "sha256",
+    "files": {
+      "AKU01/content.txt": "c7285d93253c810768e1c6f9199ce288eda68e6067f35cd9f52f47016937adb5",
+      "AKU01/expected_eligibility.json": "0ae4b0873fb7d3d0486c01d460b5068533ec715f74dd4193cb55ffb8eb80cf38",
+      "AKU01/expected_evidence.json": "4b96262fd967c1f735ef7e72f22265e0924b624e2f7b5f30990e97f31f8d298e",
+      "AKU02/content.txt": "5710056ddf1300d52bc8ecc31c2d8db93b04940bc3e4fb750320f860a0b5846f",
+      "AKU02/expected_eligibility.json": "e1d543e8f96ccf24b7daf35cf96ce8e77e21fe888a14013e314fb5cb759e84c8",
+      "AKU03/content.txt": "d5e705d0dfb83fe8128caf1e4f555f42c8a7d50ced17f2dfecf0e8f5d66b5b4c",
+      "AKU03/expected_eligibility.json": "25d367dcf2b7632cc60af863c4c153c3103c16b967721b3d0497943facfc35b2",
+      "AKU03/expected_evidence.json": "afb1c681fdd1bc28b24a532e4dc2c473533008cf4862848da7139d74fc1e3851",
+      "AKU04/content.txt": "5204f02dcd8357d9afb6cc14c9619646c3623b131dab4a5ed886cfc2c879e7ac",
+      "AKU04/expected_eligibility.json": "c059d5e61b0f264240ed38706386ccbb0428f890ab086ce1a327638e3d7465b6",
+      "AKU04/expected_evidence.json": "f8dd9569c401bd05b539078a9cf5c3a1ba8a60527eb4d27f11265ae26cc671fe",
+      "BAJ01/content.txt": "6f2651d6bd1a9bd677f2179dc49bda5505b9e0fe466e48a75cfd6908af04b3e4",
+      "BAJ01/expected_eligibility.json": "75e1add4a0eb11b18dc1814f9b552dd5bca5b15b4bc42230bbd6b4c7c8bc6e50",
+      "BAJ02/content.txt": "b12e923adcd1f8ce77384e5702bb711baca3d872260ed5f8e4c9a2fceb88a199",
+      "BAJ02/expected_eligibility.json": "0083f9ee6958d06f6c6892f908d62096e228f1aca2f414198b8ce920a34e70fe",
+      "BAJ02/expected_evidence.json": "43ff0a253a3db14966e0b94f7abeecfcc4901ae5b4411650edfccea9f23e8579",
+      "BAJ03/content.txt": "f65ce3b8c5ce93ebb73c781c3ddb295aa3763e127722870ba4bf9b6f82068b6b",
+      "BAJ03/expected_eligibility.json": "601159ca8e80f90e4611f6360c62b3eaa796602d6434a9945bf07ef3ed0e21ce",
+      "BAJ03/expected_evidence.json": "ec6af9e0c8549b47f129f9cb2bdc2eb16438ed78fa29841d9e6461e4db4bba3e",
+      "BAJ04/content.txt": "0aa7ed20135783136c8452a0b96172a4adc0dc3db26c15f60ecec7137ff8d6fe",
+      "BAJ04/expected_eligibility.json": "a88d08d341699b3870fb3c12cc6e0f1aba05240d88004251d104449312e6a1ee",
+      "BAJ04/expected_evidence.json": "0cd90ab44141ebe9dbf13b8e342a0a367f69bb6eb6d98ae70d43a491d3c69c47",
+      "GOL01/content.txt": "b8a8f88f46c713825787228c26e296c21b9959e966ec1b296932d662043cc4f2",
+      "GOL01/expected_eligibility.json": "2deec0e2a65f46fa5e053fa57fb14faad8b684cf282808e7ef029c3295d859d0",
+      "GOL01/expected_evidence.json": "974bd30171cb09f139ae15a7c356f0bc8eb3848738848e71afb549b86ad9491c",
+      "GOL02/content.txt": "5884aa4ad78b1c7f02e1300800e8affa0d68cd04a27494d04993b3e67f4e5288",
+      "GOL02/expected_eligibility.json": "bc27df93e3bba811734b6c0a550efbb23d2e68ad51ebf06b5d375474e391a04b",
+      "GOL02/expected_evidence.json": "b201576bf2139c6f38881b350f75a04a208922b380ab0d58c0f6997a371bd160",
+      "GOL03/content.txt": "cfc0f9bb5efea1f101c2da4fa7af0a38352984b884035bbfe75adfdfcd5da519",
+      "GOL03/expected_eligibility.json": "6c3768ceed67b46fae7ddab1c7de72485a49e483c2cb3a6785ce0b311b1b083d",
+      "GOL03/expected_evidence.json": "0f3fff019149bdb4bd8850510f368ddfeb91e600b221cc36a456d66cddf20bd7",
+      "GOL04/content.txt": "cd894581ccffe0d709677b377a0e58260e3479fb490e1333064c8a997c5acfa9",
+      "GOL04/expected_eligibility.json": "de3be58e68a362f46094c0a87fe9e893eea1c30a6f9da4364702372ac802371e",
+      "JOB01/content.txt": "130caf185cebbfe8bfbfbce5ef31cf873e8e6c79097145bf1ae5b5d9c9f5c4ba",
+      "JOB01/expected_eligibility.json": "e37bc04432b76ccb61fbc59990e97c607e4d1e7eeeb6a0f98322e825848a7223",
+      "JOB01/expected_evidence.json": "4582467c95993842860c248ddfa87b3d1f2750b8900a48e72801ac9401999d1e",
+      "JOB02/content.txt": "ac469025bf1665383faf604ebd25bfe23b4c61064fb0c30ec9fe438dd89503b8",
+      "JOB02/expected_eligibility.json": "ebffe5191f777f20e14a355cb9a1992a977d74b016ce39912eb306245caae880",
+      "JOB02/expected_evidence.json": "40ff79e7da7b05f7add90e58906a713b90235d69b994d519b646c850486457f0",
+      "JOB03/content.txt": "9c493202270a1d34736bec7f73404e9fc1a047a218c44c60fe9dd8c6f035f515",
+      "JOB03/expected_eligibility.json": "193d164ba58f064de8e5f1053b88a6c7edbb486092005b3b4d6bfed49b376749",
+      "JOB03/expected_evidence.json": "3f903e02f7dc941c329cee1ba7b33f28ba183de6aa208a1a46034a4a71d97e0b",
+      "JOB04/content.txt": "4e93263b06f8083d5d72068041e4762382cf5d675f052a00496e2fb488ace997",
+      "JOB04/expected_eligibility.json": "b28b9403a05b1bee33425718b44ccc12097361632417aa4545d756bb43e9f5f0",
+      "KAK01/content.txt": "73d2cae9c3cee412a8717c7cb434ae2772a6c29956ae3d35b26cc0f7bee93837",
+      "KAK01/expected_eligibility.json": "343969d1bd6aa6e1958b6d60d4945dbf39af94cd28dd60d99d43c81a9d19ee5c",
+      "KAK01/expected_evidence.json": "01cf13ba1798df628a16ad80c06c4d6ca65b57beeb59355ceb4ce72864a81022",
+      "KAK02/content.txt": "9e824bad903f2bbef8e5770a9ab30725b9e3d22773124d9448e78e3de10bc830",
+      "KAK02/expected_eligibility.json": "cbc136bdcde0e2b630dcc46f70d2cd0e8c90dd05937ca96d41c724e5105194ba",
+      "KAK02/expected_evidence.json": "8bab3ea13bc6232b1278bebd0ec4146f13423a5651ffc002d6d6142e63232513",
+      "KAK03/content.txt": "4dc23037d84363422fd021833b299d7bbf78a244e3db8cc4a1f4ac9703561bc8",
+      "KAK03/expected_eligibility.json": "9e5aeec34fb497df08d434425ff6614497c6c5d0ca17897a03205e3373407a48",
+      "KAK03/expected_evidence.json": "6a883f1e48c22c9963877520676c293502ad0c4587e125ecd393d7029753fdb3",
+      "KAK04/content.txt": "d0edb564f7fe2ce2c83896debb6aaf68173871ed0c4a38c36d40f5da6b47a064",
+      "KAK04/expected_eligibility.json": "7ca55b8413b073553619c1860a3f29b3e8a2ee4b90137b8c9fd5c19de6e96961",
+      "NBS01/content.txt": "6fe3ee0738ea1ce37a7d19d72f9107867ed8401af66f6426d7247080501d0bc2",
+      "NBS01/expected_eligibility.json": "5f740d429993f8fd2a3625af194428f06aa1f94896e75a712ddaa113b1766797",
+      "NBS02/content.txt": "2c7938ea792b9976f187ad6cabd6d1aa73823956967567cf95a5fedb94d9302f",
+      "NBS02/expected_eligibility.json": "b18d05fd0cb950a0349c3616b0d52ef887caffed07a3383ec5ae2a0892e7f752",
+      "NBS02/expected_evidence.json": "82ef2c591c6b9a03866c2858e6900113840224ca006fb121fabb232dba073b11",
+      "NBS03/content.txt": "7b170f627779189a15cc0999cf911c29345aaeed00655dd96fac5a51d0ceac49",
+      "NBS03/expected_eligibility.json": "31f8026bb812c5056e692e3560c4ca12db5499c5f42daef1af80242ecc738e1b",
+      "NBS03/expected_evidence.json": "e02fb89f91313fd386a1db6d4212d8e3d4019468881267c2125dd78f8d3c932b",
+      "NBS04/content.txt": "2b1495bdfe255dd28c4349ce066dde8592fea778c0eb18719ed002df2221e4ee",
+      "NBS04/expected_eligibility.json": "5a89663506678a047706b4fd55941feaca914af39178789158b907dc8e7f949e",
+      "NBS04/expected_evidence.json": "787f8b6c909d68c1ae858534862613f8c16eb2d29cb7ff82298840a601665778",
+      "OCE01/content.txt": "9c5a8cecb46e91dec44c35e4ec90722b5854cc5c4a03ef3517073a4d2238f8b0",
+      "OCE01/expected_eligibility.json": "3835211b62a240d98d344e36de37023864ee5c692d18e9c349e823f4166e2533",
+      "OCE01/expected_evidence.json": "36824e3342be3580b82a90c10704946a0b12601e29523bd18e60eb97243070a4",
+      "OCE02/content.txt": "3de5f7bc8b70281e4380610e62b49d7a2a187767aa9af25243080781d1ab2346",
+      "OCE02/expected_eligibility.json": "dd65df119dea2a30961dd64a03f14e1e35b22a310db19bc363af21bd4e77c395",
+      "OCE02/expected_evidence.json": "4025d6c4bea4da7000c12cb9b6add286eaec6f16e38d35d884e4d7cc152b5ff5",
+      "OCE03/content.txt": "a3d4e0ab55d84cf8b6ee1600527e35830b1e506fb6ad6ab1c0d1dc19c2cbef64",
+      "OCE03/expected_eligibility.json": "3470d383edc410d534680a4459e2ec87566b58011fc5e92eda5449a133c700f8",
+      "OCE04/content.txt": "a3382c1007c2a3b964abdddb88ad40fbef0212c1b0e4c70c701edacbcfe3f672",
+      "OCE04/expected_eligibility.json": "98fd68323604053f89f3229581575760d51222cf3ddc81474f36d38a165fbf53",
+      "OCE04/expected_evidence.json": "b42dbc24b697588546eb8cfb0e35e980dbad00cb4d20c7539df7a7cd795a16ce",
+      "RAI01/content.txt": "c63ae4819f93d4a09e022f57bcb1f0eb055ebeeb41c50af9fae0894f562a5b4e",
+      "RAI01/expected_eligibility.json": "88433d6931f6293b3b027367ac49bf5d0933a68535ba2ca673f53da26977c0fd",
+      "RAI01/expected_evidence.json": "b630584546e3014c92b224ee60a7cdf1b49d76c5b35ca86206fe4dd91742eaad",
+      "RAI02/content.txt": "6983caf1c405db014ce20539c6a6846d07afab4333b042c72df6d6ef2523b9eb",
+      "RAI02/expected_eligibility.json": "c605ea3d34dd1989d04b1d35c4682d783504ccbee771f957325611f5817ff341",
+      "RAI02/expected_evidence.json": "2ff9c4ce5df90e1f09b4b7287f5c74d0060045686a48adc26d9b03a84d207261",
+      "RAI03/content.txt": "76b65d4d7bdeb3f6e4dcefdb6ce5c655a20eb46f32a95b035822db38c1308770",
+      "RAI03/expected_eligibility.json": "c57041f40139ee5a5891910e4be195e596453d2b37d6ce1f53b64be503fe3713",
+      "RAI03/expected_evidence.json": "c8f619cb5ee4e6423b495cbfdd313529e418b00b7c80af2e4e565283d13d80e5",
+      "RAI04/content.txt": "380ca0d38ecc0b32f2ef3b4d992e0ebbf013359815a6be85bf26ba478b959305",
+      "RAI04/expected_eligibility.json": "c017d2727e44bd6a5a922299bfff7e182c4351affbce4ec40408ed4c8a2ef91c"
+    }
+  },
+  "corpus_hash": {
+    "algorithm": "sha256",
+    "value": "1cb5db293ea719c00ffa2b5d2de19b011ac1bfcfc759ad69c8df9c65a0051449",
+    "encoding": "For each sorted fixture-relative path: UTF-8 path, NUL, literal file bytes, NUL; manifest.json excluded."
+  },
+  "v2_change": {
+    "changed_case_ids": [
+      "OCE03"
+    ],
+    "decision_change": {
+      "case_id": "OCE03",
+      "from": "ineligible",
+      "to": "unknown"
+    },
+    "reason": "A foreign title or header is not restrictive without explicit residence, work-location, authorization, or on-site wording.",
+    "all_other_decisions_unchanged": true
+  },
+  "case_count": 32,
+  "label_counts": {
+    "eligible": 19,
+    "ineligible": 7,
+    "unknown": 6
+  },
+  "partitions": {
+    "development": [
+      "GOL01",
+      "GOL02",
+      "GOL03",
+      "BAJ02",
+      "BAJ03",
+      "BAJ04",
+      "AKU01",
+      "AKU03",
+      "AKU04",
+      "KAK01",
+      "KAK02",
+      "KAK03",
+      "NBS02",
+      "NBS03",
+      "NBS04",
+      "JOB01",
+      "JOB02",
+      "JOB03",
+      "RAI01",
+      "RAI02",
+      "RAI03",
+      "OCE01",
+      "OCE02",
+      "OCE04"
+    ],
+    "exposed_regression": [
+      "GOL04",
+      "BAJ01",
+      "AKU02",
+      "KAK04",
+      "NBS01",
+      "JOB04",
+      "RAI04",
+      "OCE03"
+    ]
+  },
+  "security": {
+    "secret_pattern_scan_required": true,
+    "symlinks_allowed": false,
+    "model_artifact_directories_allowed": false
+  },
+  "history": [
+    {
+      "change": "SYS-2028 deleted the SYS-2027 reviewed atomic-fact expectations by explicit user decision.",
+      "removed_filename": "expected_facts.json",
+      "removed_files": 24,
+      "facts_version": "geographic-facts-v10",
+      "facts_prompt_hash": "a1f18f4ac271b995c483b019dcaecd2235c3df0ac0e87ae1a7711cdd82574399",
+      "screening_policy_version": "opportunity-screening-v2",
+      "pre_removal_corpus_sha256": "e37dd023e41430a667f00b1c385df52d3ec1a364653d05683423855fd46a43c9",
+      "pre_removal_manifest_sha256": "50c737d702e69a22bebb5e65977b236b3cecd24e734a53cee9645529cfcfa1d2"
+    },
+    {
+      "change": "Prompt examples replaced by synthetic examples written from the policy; no corpus case backs a prompt example, so all 24 development cases return to the primary score.",
+      "previous_example_cases": {
+        "GOL01": "bare remote with no exclusion",
+        "GOL03": "explicit remote limited to foreign-only alternatives",
+        "JOB02": "foreign base and foreign authorization with contextual travel",
+        "NBS03": "broad LATAM permission conflicting with a concrete foreign location",
+        "OCE04": "ambiguous location code with a hybrid and remote conflict",
+        "JOB03": "timezone requirement without residence permission"
+      },
+      "obligation_content_changed": false,
+      "pre_change_corpus_sha256": "72d011f4198f4620d6bf744994efd5e22b8eab3cb4f24aa8c905d1e9a01270b8",
+      "pre_change_manifest_sha256": "e0003a1ee5ac57bada08c58fc164d4e6161d14abe868446f0a68b1cf99859f4d"
+    },
+    {
+      "change": "Evidence obligations for KAK01 and OCE04 aligned with the v2 policy text: KAK01 accepts any one role remote or global permission statement, and OCE04 accepts the fully remote statement without its final period.",
+      "authorization": "user decision recorded after the SYS-2028 v2 model comparison",
+      "decision_date_utc": "2026-11-15",
+      "changed_obligation_files": [
+        "KAK01/expected_evidence.json",
+        "OCE04/expected_evidence.json"
+      ],
+      "decisions_changed": false,
+      "obligation_content_changed": true,
+      "pre_change_corpus_sha256": "a0f8628edd5d55388b135958bb01c7cb987755b55e7f43041f0b3b751e7a6a93",
+      "pre_change_manifest_sha256": "efc56669b38f072eb8eb32efc961a89e7174309d9e0fecac1b5d6de5910c761a"
+    }
+  ]
+}

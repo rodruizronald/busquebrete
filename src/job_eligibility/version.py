@@ -1,15 +1,22 @@
-"""Eligibility policy version and prompt/schema contract hash."""
+"""Automatic fingerprint of the eligibility prompt and response schema.
+
+``ELIGIBILITY_PROMPT_HASH`` changes whenever the prompt, input wrapper, or
+response-schema bytes change. Nothing sets it by hand. Each stored decision
+records it, and evaluation recordings are tied to it, so answers produced by one
+prompt are never scored or reused as if another prompt had produced them.
+"""
 
 from __future__ import annotations
 
 import hashlib
 import json
 
-from job_eligibility.prompt import SYSTEM_PROMPT
+from job_eligibility.prompt import INPUT_TEMPLATE, SYSTEM_PROMPT
 from job_eligibility.schema import EligibilityResponse
 
-POLICY_VERSION = "cr-2026.10.1"
 _SCHEMA_JSON = json.dumps(
     EligibilityResponse.model_json_schema(), sort_keys=True, separators=(",", ":")
 )
-PROMPT_HASH = hashlib.sha256(f"{SYSTEM_PROMPT}\n{_SCHEMA_JSON}".encode()).hexdigest()
+ELIGIBILITY_PROMPT_HASH = hashlib.sha256(
+    f"{SYSTEM_PROMPT}\n{INPUT_TEMPLATE}\n{_SCHEMA_JSON}".encode()
+).hexdigest()
