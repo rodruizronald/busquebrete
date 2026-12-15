@@ -26,13 +26,17 @@ import job_pipeline.persistence.runs_repo as runs_repo
 from job_discovery.domain.company import Company
 from job_discovery.persistence import models as discovery_models
 from job_discovery.persistence.engine import create_engine, create_session_factory
-from job_eligibility import EligibilityResponse
+from job_eligibility import (
+    ELIGIBILITY_PROMPT_HASH,
+    EligibilityResponse,
+)
 from job_extractor import ExtractionResponse
 from job_pipeline.content import ladder
 from job_pipeline.content.fetch import AddressResolver, FetchResult, fetch
 from job_pipeline.content.model import AcquisitionFailure
 from job_pipeline.llm import Completion, ModelCallError
 from job_pipeline.policy import PipelinePolicy
+from job_pipeline.runner import acquisition
 from job_pipeline.runner.worker import WorkerDeps, process_job
 from tests.unit.asyncio_harness import run_async, track_engine
 from tests.unit.test_pipeline_cli import _seed_audit
@@ -57,21 +61,14 @@ class IneligibleCaller:
     ) -> Completion[T]:
         self.calls += 1
         assert schema is EligibilityResponse
-        raw = """{
-          "decision": "ineligible",
-          "reason": "The role is based in Canada.",
-          "evidence": ["Canada"],
-          "signals": {
-            "locations_named": ["Canada"],
-            "locations_named_evidence": ["Canada"],
-            "remote_scope": "none_stated",
-            "remote_scope_evidence": [],
-            "exhaustive_country_list": null,
-            "exhaustive_country_list_evidence": [],
-            "work_authorization_required_in": [],
-            "work_authorization_evidence": []
-          }
-        }"""
+        raw = json.dumps(
+            {
+                "decision": "ineligible",
+                "reason": "The role requires on-site work in Canada.",
+                "supporting_evidence": ["Canada"],
+                "conflicting_evidence": [],
+            }
+        )
         return Completion(
             parsed=schema.model_validate_json(raw),
             raw_json=raw,
@@ -95,18 +92,9 @@ def _eligible_json() -> str:
     return json.dumps(
         {
             "decision": "eligible",
-            "reason": "The role names Costa Rica.",
-            "evidence": ["Costa Rica"],
-            "signals": {
-                "locations_named": ["Costa Rica"],
-                "locations_named_evidence": ["Costa Rica"],
-                "remote_scope": "none_stated",
-                "remote_scope_evidence": [],
-                "exhaustive_country_list": None,
-                "exhaustive_country_list_evidence": [],
-                "work_authorization_required_in": [],
-                "work_authorization_evidence": [],
-            },
+            "reason": "The role is located in Costa Rica.",
+            "supporting_evidence": ["Costa Rica"],
+            "conflicting_evidence": [],
         }
     )
 
@@ -262,7 +250,6 @@ def test_framed_content_checkpoint_stage_separation_and_provenance(
     from job_pipeline.cli.main import main
     from job_pipeline.content.render import FrameCapture, RenderedPage
     from job_pipeline.persistence import contents_repo
-    from job_pipeline.runner import worker
 
     path = tmp_path / "framed.db"
     page_html = "<html><title>Software Engineer</title><main>Mexicali</main></html>"
@@ -308,7 +295,7 @@ def test_framed_content_checkpoint_stage_separation_and_provenance(
         )
 
     monkeypatch.setattr(ladder, "render_page", render_page)
-    monkeypatch.setattr(worker, "acquire", acquire)
+    monkeypatch.setattr(acquisition, "acquire", acquire)
     caplog.set_level(logging.DEBUG, logger="job_pipeline")
 
     async def scenario() -> None:
@@ -332,11 +319,11 @@ def test_framed_content_checkpoint_stage_separation_and_provenance(
                 async def empty(*args: object, **kwargs: object) -> AcquisitionFailure:
                     return AcquisitionFailure("empty_content", "too short")
 
-                monkeypatch.setattr(worker, "acquire", empty)
+                monkeypatch.setattr(acquisition, "acquire", empty)
                 assert (
                     await process_job(1, deps=replace(deps, browser=None))
                 ).status == "retry"
-                monkeypatch.setattr(worker, "acquire", acquire)
+                monkeypatch.setattr(acquisition, "acquire", acquire)
             with respx.mock(assert_all_called=True) as router:
                 router.get(COMPANY.sample_job_url).mock(
                     return_value=httpx.Response(200, text=page_html)
@@ -356,7 +343,7 @@ def test_framed_content_checkpoint_stage_separation_and_provenance(
             async def forbidden(*args: object, **kwargs: object) -> object:
                 pytest.fail("extraction acquired content")
 
-            monkeypatch.setattr(worker, "acquire", forbidden)
+            monkeypatch.setattr(acquisition, "acquire", forbidden)
             completed = await process_job(
                 1,
                 deps=replace(
@@ -380,6 +367,223 @@ def test_framed_content_checkpoint_stage_separation_and_provenance(
     assert "FRAME-DESCRIPTION" not in caplog.text
 
 
+@pytest.mark.parametrize(
+    "browser_available,force_rendered,first_category,expected_forces",
+    [
+        (False, False, None, [False]),
+        (True, False, None, [False]),
+        (False, False, "empty_content", [False]),
+        (False, True, "empty_content", [False]),
+        (True, False, "empty_content", [False, True]),
+        (True, True, None, [True]),
+        (True, True, "empty_content", [True]),
+        (True, False, "blocked", [False]),
+        (True, False, "not_found", [False]),
+        (True, False, "closed", [False]),
+        (True, False, "off_site_redirect", [False]),
+        (True, False, "transport", [False]),
+        (True, False, "server_error", [False]),
+        (True, False, "malformed", [False]),
+        (True, False, "timeout", [False]),
+        (True, True, "blocked", [True]),
+        (True, True, "not_found", [True]),
+        (True, True, "off_site_redirect", [True]),
+    ],
+)
+def test_acquisition_sequence_contract(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    browser_available: bool,
+    force_rendered: bool,
+    first_category: str | None,
+    expected_forces: list[bool],
+) -> None:
+    from job_discovery.settings import CaptureBrowser
+    from job_pipeline.content.model import (
+        AcquiredContent,
+        FailureCategory,
+        hash_content,
+    )
+    from job_pipeline.runner import worker
+
+    content = AcquiredContent(
+        text=POSTING_TEXT,
+        title="Software Engineer",
+        resolved_url=COMPANY.sample_job_url,
+        http_status=200,
+        method="main_content",
+        requisition_id=None,
+        jsonld=None,
+        retrieved_at=datetime(2026, 1, 1, tzinfo=UTC),
+        content_hash=hash_content(POSTING_TEXT),
+    )
+    first = (
+        content
+        if first_category is None
+        else AcquisitionFailure(cast(FailureCategory, first_category), "test failure")
+    )
+    calls: list[tuple[CaptureBrowser | None, bool]] = []
+    browser = cast(CaptureBrowser, object()) if browser_available else None
+
+    async def acquire(
+        url: str,
+        *,
+        company: Company,
+        http: httpx.AsyncClient,
+        browser: CaptureBrowser | None,
+        force_rendered: bool,
+    ) -> AcquiredContent | AcquisitionFailure:
+        assert url == COMPANY.sample_job_url
+        assert company is COMPANY
+        assert not http.is_closed
+        calls.append((browser, force_rendered))
+        return first if len(calls) == 1 else content
+
+    monkeypatch.setattr(acquisition, "acquire", acquire)
+
+    async def scenario() -> None:
+        factory = await _database(tmp_path / "acquisition-sequence.db")
+        async with httpx.AsyncClient() as client:
+            deps = WorkerDeps(
+                session_factory=factory,
+                stage="eligibility",
+                http_client=client,
+                browser=browser,
+                caller=EligibleCaller(),
+                policy=PipelinePolicy(model="test"),
+                run_id="run-1",
+                trigger="scheduled",
+                reason=None,
+                companies={COMPANY.slug: COMPANY},
+            )
+            result = await worker._acquire_content(
+                deps, COMPANY, COMPANY.sample_job_url, 1, force_rendered=force_rendered
+            )
+            assert result is (content if len(expected_forces) == 2 else first)
+            assert calls == [
+                (browser if forced else None, forced) for forced in expected_forces
+            ]
+            assert not deps.http_semaphore.locked()
+            assert not deps.browser_semaphore.locked()
+            assert all(not slot.locked() for slot in deps.per_host_semaphores.values())
+
+    run_async(scenario())
+
+
+@pytest.mark.parametrize("force_rendered", [False, True])
+def test_acquisition_cancellation_releases_slots(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    force_rendered: bool,
+) -> None:
+    from job_discovery.settings import CaptureBrowser
+    from job_pipeline.runner import worker
+
+    async def scenario() -> None:
+        entered = asyncio.Event()
+        cancelled = asyncio.Event()
+
+        async def acquire(*args: object, **kwargs: object) -> AcquisitionFailure:
+            entered.set()
+            try:
+                await asyncio.Event().wait()
+            finally:
+                cancelled.set()
+            raise AssertionError("unreachable")
+
+        monkeypatch.setattr(acquisition, "acquire", acquire)
+        factory = await _database(tmp_path / "acquisition-cancellation.db")
+        async with httpx.AsyncClient() as client:
+            deps = WorkerDeps(
+                session_factory=factory,
+                stage="eligibility",
+                http_client=client,
+                browser=cast(CaptureBrowser, object()),
+                caller=EligibleCaller(),
+                policy=PipelinePolicy(model="test", per_host_concurrency=1),
+                run_id="run-1",
+                trigger="scheduled",
+                reason=None,
+                companies={COMPANY.slug: COMPANY},
+            )
+            task = asyncio.create_task(
+                worker._acquire_content(
+                    deps,
+                    COMPANY,
+                    COMPANY.sample_job_url,
+                    1,
+                    force_rendered=force_rendered,
+                )
+            )
+            try:
+                await asyncio.wait_for(entered.wait(), timeout=2)
+                assert deps.http_semaphore.locked()
+                assert deps.browser_semaphore.locked() is force_rendered
+                assert all(slot.locked() for slot in deps.per_host_semaphores.values())
+            finally:
+                task.cancel()
+                with pytest.raises(asyncio.CancelledError):
+                    await task
+            assert cancelled.is_set()
+            assert not deps.http_semaphore.locked()
+            assert not deps.browser_semaphore.locked()
+            assert all(not slot.locked() for slot in deps.per_host_semaphores.values())
+
+    run_async(scenario())
+
+
+def test_acquisition_fallback_has_separate_timeout_budgets(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from collections.abc import Awaitable
+
+    from job_discovery.settings import CaptureBrowser
+    from job_pipeline.runner import worker
+
+    calls: list[bool] = []
+    budgets: list[float] = []
+
+    async def acquire(*args: object, **kwargs: object) -> AcquisitionFailure:
+        calls.append(cast(bool, kwargs["force_rendered"]))
+        return AcquisitionFailure("empty_content", "test failure")
+
+    monkeypatch.setattr(acquisition, "acquire", acquire)
+
+    async def scenario() -> None:
+        factory = await _database(tmp_path / "acquisition-budgets.db")
+        async with httpx.AsyncClient() as client:
+            deps = WorkerDeps(
+                session_factory=factory,
+                stage="eligibility",
+                http_client=client,
+                browser=cast(CaptureBrowser, object()),
+                caller=EligibleCaller(),
+                policy=PipelinePolicy(model="test", job_timeout=7),
+                run_id="run-1",
+                trigger="scheduled",
+                reason=None,
+                companies={COMPANY.slug: COMPANY},
+            )
+
+            async def timed[T](step: Awaitable[T], *, timeout: float) -> T:
+                assert deps.http_semaphore.locked()
+                assert deps.browser_semaphore.locked() is bool(calls)
+                budgets.append(timeout)
+                return await step
+
+            monkeypatch.setattr(acquisition, "wait_for", timed)
+            result = await worker._acquire_content(
+                deps, COMPANY, COMPANY.sample_job_url, 1, force_rendered=False
+            )
+            assert isinstance(result, AcquisitionFailure)
+            assert result.category == "empty_content"
+
+    run_async(scenario())
+    assert calls == [False, True]
+    assert budgets == [7, 7]
+
+
 @pytest.mark.parametrize("force_rendered", [False, True])
 def test_acquisition_timeout_logs_once_after_slot_wait(
     tmp_path: Path,
@@ -398,7 +602,7 @@ def test_acquisition_timeout_logs_once_after_slot_wait(
         await asyncio.Event().wait()
         raise AssertionError("unreachable")
 
-    monkeypatch.setattr(worker, "acquire", hang)
+    monkeypatch.setattr(acquisition, "acquire", hang)
 
     async def scenario() -> None:
         factory = await _database(tmp_path / "acquisition-timeout.db")
@@ -526,7 +730,7 @@ def test_worker_errors_and_recovery_warning_never_emit_exception_payload(
     async def broken_release(*args: object, **kwargs: object) -> object:
         raise RuntimeError(payload)
 
-    monkeypatch.setattr(worker, "acquire", broken_acquire)
+    monkeypatch.setattr(acquisition, "acquire", broken_acquire)
     if not record_failure:
         monkeypatch.setattr(worker, "_release", broken_release)
 
@@ -635,13 +839,314 @@ def test_ineligible_stops_before_extraction_and_accounts_tokens(tmp_path: Path) 
     )
 
 
+def _eligibility_deps(
+    factory: async_sessionmaker[AsyncSession],
+    client: httpx.AsyncClient,
+    caller: object,
+    *,
+    model: str = "test",
+) -> WorkerDeps:
+    return WorkerDeps(
+        session_factory=factory,
+        stage="eligibility",
+        http_client=client,
+        browser=None,
+        caller=cast(EligibleCaller, caller),
+        policy=PipelinePolicy(model=model, retry_backoff=timedelta(0)),
+        run_id="run-1",
+        trigger="scheduled",
+        reason=None,
+        companies={COMPANY.slug: COMPANY},
+    )
+
+
+async def _due_for_eligibility_again(
+    factory: async_sessionmaker[AsyncSession], run_id: str
+) -> None:
+    """Make a decided job due at eligibility again, as a reaped retry would be."""
+    async with factory() as session, session.begin():
+        await session.execute(
+            update(models.Job)
+            .where(models.Job.id == 1)
+            .values(
+                status="retry",
+                next_phase="eligibility",
+                next_attempt_after=datetime.now(UTC) - timedelta(days=1),
+                attempt_count=1,
+            )
+        )
+    async with factory() as session:
+        await runs_repo.start_run(
+            session,
+            run_id=run_id,
+            stage="eligibility",
+            trigger="scheduled",
+            selection=COMPANY.slug,
+            model="test",
+            started_at=datetime.now(UTC),
+        )
+
+
+def test_eligibility_decision_persists_prompt_hash_evidence_and_tokens(
+    tmp_path: Path,
+) -> None:
+    class ConflictCaller(EligibleCaller):
+        async def complete(
+            self,
+            messages: Sequence[Mapping[str, str]],
+            schema: type[T],
+        ) -> Completion[T]:
+            completion = await super().complete(messages, schema)
+            raw = json.dumps(
+                {
+                    "decision": "eligible",
+                    "reason": "The role is located in Costa Rica.",
+                    "supporting_evidence": ["Software Engineer in Costa Rica."],
+                    "conflicting_evidence": ["Python is required."],
+                }
+            )
+            return replace(
+                completion, parsed=schema.model_validate_json(raw), raw_json=raw
+            )
+
+    async def scenario() -> None:
+        factory = await _database(tmp_path / "decision-audit.db")
+        caller = ConflictCaller()
+        with respx.mock:
+            respx.get("https://acme.example/jobs/1").mock(
+                return_value=httpx.Response(200, text=POSTING_HTML)
+            )
+            async with httpx.AsyncClient() as client:
+                outcome = await process_job(
+                    1,
+                    deps=_eligibility_deps(
+                        factory, client, caller, model="configured-model"
+                    ),
+                )
+        assert outcome.status == "ready_for_extraction"
+        assert outcome.decision == "eligible"
+        assert caller.eligibility_calls == 1
+        async with factory() as session:
+            decision = await decisions_repo.current(session, 1)
+            attempt = (await attempts_repo.history(session, 1))[-1]
+        assert decision is not None
+        assert decision.prompt_hash == ELIGIBILITY_PROMPT_HASH
+        assert attempt.model == "configured-model"
+        assert decision.reason == "The role is located in Costa Rica."
+        supporting = json.loads(decision.supporting_evidence_json)
+        assert supporting == ["Software Engineer in Costa Rica"]
+        # Stored evidence is the posting's own words, without the model's period.
+        assert decision.conflicting_evidence_json == '["Python is required"]'
+        assert decision.attempt_id == attempt.id
+        assert attempt.model == "configured-model"
+        assert attempt.outcome == "ready_for_extraction"
+        assert (attempt.prompt_tokens, attempt.completion_tokens) == (2, 3)
+
+    run_async(scenario())
+
+
+def test_compatible_decision_reuse_skips_model_and_semaphore(tmp_path: Path) -> None:
+    async def scenario() -> None:
+        factory = await _database(tmp_path / "decision-reuse.db")
+        caller = EligibleCaller()
+        with respx.mock:
+            respx.get("https://acme.example/jobs/1").mock(
+                return_value=httpx.Response(200, text=POSTING_HTML)
+            )
+            async with httpx.AsyncClient() as client:
+                deps = _eligibility_deps(factory, client, caller)
+                assert (
+                    await process_job(1, deps=deps)
+                ).status == "ready_for_extraction"
+                await _due_for_eligibility_again(factory, "run-2")
+                forbidden = asyncio.Semaphore(0)
+                reused = await process_job(
+                    1,
+                    deps=replace(
+                        deps,
+                        caller=HangingCaller(),
+                        model_semaphore=forbidden,
+                        run_id="run-2",
+                    ),
+                )
+        assert reused.status == "ready_for_extraction"
+        assert reused.decision == "eligible"
+        assert caller.eligibility_calls == 1
+        assert forbidden.locked()
+        async with factory() as session:
+            decisions = await decisions_repo.history(session, 1)
+            attempts = await attempts_repo.history(session, 1)
+            job = await jobs_repo.get(session, 1)
+        assert len(decisions) == 1 and decisions[0].is_current
+        assert decisions[0].attempt_id == attempts[0].id
+        assert attempts[-1].outcome == "ready_for_extraction"
+        assert attempts[-1].prompt_tokens is None
+        assert attempts[-1].completion_tokens is None
+        assert job is not None and job.attempt_count == 0
+
+    run_async(scenario())
+
+
+def test_decision_from_another_prompt_forces_a_model_call(tmp_path: Path) -> None:
+    async def scenario() -> None:
+        factory = await _database(tmp_path / "decision-incompatible.db")
+        caller = EligibleCaller()
+        with respx.mock:
+            respx.get("https://acme.example/jobs/1").mock(
+                return_value=httpx.Response(200, text=POSTING_HTML)
+            )
+            async with httpx.AsyncClient() as client:
+                deps = _eligibility_deps(factory, client, caller)
+                assert (
+                    await process_job(1, deps=deps)
+                ).status == "ready_for_extraction"
+                async with factory() as session, session.begin():
+                    await session.execute(
+                        update(models.JobDecision)
+                        .where(models.JobDecision.job_id == 1)
+                        .values(prompt_hash="old-hash")
+                    )
+                await _due_for_eligibility_again(factory, "run-2")
+                second = await process_job(1, deps=replace(deps, run_id="run-2"))
+        assert second.status == "ready_for_extraction"
+        assert caller.eligibility_calls == 2
+        async with factory() as session:
+            history = await decisions_repo.history(session, 1)
+        assert len(history) == 2
+        assert not history[0].is_current and history[0].prompt_hash == "old-hash"
+        assert history[-1].is_current
+        assert history[-1].prompt_hash == ELIGIBILITY_PROMPT_HASH
+
+    run_async(scenario())
+
+
+@pytest.mark.parametrize(
+    ("payload", "category", "message"),
+    [
+        (
+            {
+                "decision": "eligible",
+                "reason": "The role is located in Costa Rica.",
+                "supporting_evidence": ["fabricated geography"],
+                "conflicting_evidence": [],
+            },
+            "ungrounded_evidence",
+            "ungrounded evidence",
+        ),
+        (
+            {
+                "decision": "eligible",
+                "reason": "The role is located in Costa Rica.",
+                "supporting_evidence": ["Costa Rica"],
+                "conflicting_evidence": ["Costa Rica"],
+            },
+            "validation_failed",
+            "$.conflicting_evidence[0] appears in both evidence buckets",
+        ),
+        (
+            {
+                "decision": "eligible",
+                "reason": "No geography.",
+                "supporting_evidence": [],
+                "conflicting_evidence": [],
+            },
+            "validation_failed",
+            "eligible requires supporting evidence; "
+            "empty evidence requires the missing-information reason",
+        ),
+    ],
+)
+def test_invalid_verdicts_retry_without_a_decision(
+    tmp_path: Path, payload: dict[str, object], category: str, message: str
+) -> None:
+    class InvalidCaller(EligibleCaller):
+        async def complete(
+            self,
+            messages: Sequence[Mapping[str, str]],
+            schema: type[T],
+        ) -> Completion[T]:
+            completion = await super().complete(messages, schema)
+            raw = json.dumps(payload)
+            return replace(
+                completion, parsed=schema.model_validate_json(raw), raw_json=raw
+            )
+
+    async def scenario() -> None:
+        factory = await _database(tmp_path / "invalid-verdict.db")
+        with respx.mock:
+            respx.get("https://acme.example/jobs/1").mock(
+                return_value=httpx.Response(200, text=POSTING_HTML)
+            )
+            async with httpx.AsyncClient() as client:
+                outcome = await process_job(
+                    1, deps=_eligibility_deps(factory, client, InvalidCaller())
+                )
+        assert outcome.status == "retry"
+        assert outcome.error is not None
+        assert outcome.error.category == category
+        assert outcome.error.message == message
+        async with factory() as session:
+            assert await decisions_repo.current(session, 1) is None
+            attempt = (await attempts_repo.history(session, 1))[-1]
+        assert attempt.outcome == "retry"
+        assert (attempt.prompt_tokens, attempt.completion_tokens) == (2, 3)
+
+    run_async(scenario())
+
+
+def test_missing_information_unknown_persists_empty_evidence(tmp_path: Path) -> None:
+    from job_eligibility import MISSING_INFORMATION_REASON
+
+    class MissingCaller(EligibleCaller):
+        async def complete(
+            self,
+            messages: Sequence[Mapping[str, str]],
+            schema: type[T],
+        ) -> Completion[T]:
+            completion = await super().complete(messages, schema)
+            raw = json.dumps(
+                {
+                    "decision": "unknown",
+                    "reason": MISSING_INFORMATION_REASON,
+                    "supporting_evidence": [],
+                    "conflicting_evidence": [],
+                }
+            )
+            return replace(
+                completion, parsed=schema.model_validate_json(raw), raw_json=raw
+            )
+
+    async def scenario() -> None:
+        factory = await _database(tmp_path / "missing-information.db")
+        with respx.mock:
+            respx.get("https://acme.example/jobs/1").mock(
+                return_value=httpx.Response(200, text=POSTING_HTML)
+            )
+            async with httpx.AsyncClient() as client:
+                outcome = await process_job(
+                    1, deps=_eligibility_deps(factory, client, MissingCaller())
+                )
+        assert outcome.status == "unknown"
+        async with factory() as session:
+            decision = await decisions_repo.current(session, 1)
+            job = await jobs_repo.get(session, 1)
+        assert decision is not None and decision.decision == "unknown"
+        assert decision.reason == MISSING_INFORMATION_REASON
+        assert decision.supporting_evidence_json == "[]"
+        assert decision.conflicting_evidence_json == "[]"
+        assert job is not None and job.status == "unknown"
+        assert job.next_phase == "eligibility"
+
+    run_async(scenario())
+
+
 def test_hand_off_checkpoint_error_is_terminal(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     async def reject_hand_off(*args: object, **kwargs: object) -> int | None:
         raise decisions_repo.CheckpointError("eligible checkpoint disappeared")
 
-    monkeypatch.setattr(decisions_repo, "hand_off_to_extraction", reject_hand_off)
+    monkeypatch.setattr(decisions_repo, "finalize_eligibility", reject_hand_off)
 
     async def scenario() -> None:
         factory = await _database(tmp_path / "handoff-error.db")
@@ -694,7 +1199,7 @@ def test_cancellation_is_left_open_for_reaper(
         async def cancel(*args: object, **kwargs: object) -> object:
             raise asyncio.CancelledError
 
-        monkeypatch.setattr("job_pipeline.runner.worker.acquire", cancel)
+        monkeypatch.setattr("job_pipeline.runner.acquisition.acquire", cancel)
         async with httpx.AsyncClient() as client:
             deps = WorkerDeps(
                 session_factory=factory,
@@ -928,7 +1433,7 @@ def test_queue_wait_is_not_charged_against_the_job_timeout(
             await asyncio.sleep(step_seconds)
             return await real_acquire(*args, **kwargs)  # type: ignore[arg-type]
 
-        monkeypatch.setattr("job_pipeline.runner.worker.acquire", slow_acquire)
+        monkeypatch.setattr("job_pipeline.runner.acquisition.acquire", slow_acquire)
         policy = PipelinePolicy(model="test", job_timeout=step_seconds + 0.3)
         first_html = (
             "<html><main><h1>Engineer</h1><p>" + "Canada " * 100 + "</p></main></html>"
@@ -982,7 +1487,13 @@ def test_queue_wait_is_not_charged_against_the_job_timeout(
 
 
 @pytest.mark.parametrize(
-    "missing", ["content", "decision", "ineligible", "old_content"]
+    "missing",
+    [
+        "content",
+        "decision",
+        "ineligible",
+        "old_content",
+    ],
 )
 def test_missing_extraction_checkpoint_is_terminal_without_model_calls(
     tmp_path: Path,
@@ -1100,7 +1611,7 @@ def test_retry_budgets_and_backoff_restart_at_stage_boundary(
                 "hash",
             )
 
-        monkeypatch.setattr("job_pipeline.runner.worker.acquire", acquire)
+        monkeypatch.setattr("job_pipeline.runner.acquisition.acquire", acquire)
         async with httpx.AsyncClient() as client:
             deps = WorkerDeps(
                 session_factory=factory,

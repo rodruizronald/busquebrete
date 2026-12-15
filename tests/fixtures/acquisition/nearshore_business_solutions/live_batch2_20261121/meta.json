@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.2907589160022326,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.28272962500341237,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 2639,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-11-22T03:35:34.657880+00:00",
+  "company_slug": "nearshore_business_solutions",
+  "content_hash": "2b0a7cad4a65a2f90cbcc659751033c5c377c09b72c98b8a9a462514ea3efcb5",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "dd69e6c95d743324c36007ba0dcaac0fa2ca6ec3cdc790ff258103f51f9de4f5",
+    "page.html": "4534b5e73708e0318fc7f04d2d31ade829fc94d93e50bbbdba23ceed40f3ef3f"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "jsonld",
+  "resolved_url": "https://www.careers-page.com/nearshore-business-solutions/job/4R7656V7",
+  "retrieved_at": "2026-11-22T03:35:34.527801+00:00",
+  "source_url": "https://www.careers-page.com/nearshore-business-solutions/job/4R7656V7",
+  "status": "success",
+  "title": "HR & Payroll Manager"
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "AKU01",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "development",
+  "source_content_sha256": "c7285d93253c810768e1c6f9199ce288eda68e6067f35cd9f52f47016937adb5",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "AKU01-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Job Location\nLATAM"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

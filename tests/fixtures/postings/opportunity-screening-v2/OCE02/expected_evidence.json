@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "OCE02",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "development",
+  "source_content_sha256": "3de5f7bc8b70281e4380610e62b49d7a2a187767aa9af25243080781d1ab2346",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "OCE02-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "100% Remote\nAll LatAm",
+        "All LatAm"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

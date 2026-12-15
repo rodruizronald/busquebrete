@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "NBS04",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "development",
+  "source_content_sha256": "2b1495bdfe255dd28c4349ce066dde8592fea778c0eb18719ed002df2221e4ee",
+  "decision": "ineligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "NBS04-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Candidates must currently reside in Querétaro, Mexico.",
+        "reside in Querétaro, Mexico"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

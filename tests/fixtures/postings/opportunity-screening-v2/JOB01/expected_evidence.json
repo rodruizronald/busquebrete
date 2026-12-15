@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "case_id": "JOB01",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "development",
+  "source_content_sha256": "130caf185cebbfe8bfbfbce5ef31cf873e8e6c79097145bf1ae5b5d9c9f5c4ba",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "JOB01-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "LOCATION: LATAM & US",
+        "LATAM & US"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

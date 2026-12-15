@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "BL11",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "blind",
+  "source_content_sha256": "ce484edebd159ffcc8b6122191ede7ca91e53c13f7eb43c2bd07ee931b118212",
+  "decision": "unknown",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "BL11-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "North Carolina Region"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}

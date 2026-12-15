@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "case_id": "KAK01",
+  "reviewed": true,
+  "review_status": "reviewed",
+  "partition": "development",
+  "source_content_sha256": "73d2cae9c3cee412a8717c7cb434ae2772a6c29956ae3d35b26cc0f7bee93837",
+  "decision": "eligible",
+  "prompt_example": null,
+  "missing_information": false,
+  "obligations": [
+    {
+      "obligation_id": "KAK01-E01",
+      "role": "supporting",
+      "critical": true,
+      "excerpt_alternatives": [
+        "Senior AI/LLM Engineer (Python) - Remote",
+        "Fully Remote: Simply put, we trust you.",
+        "Fully Remote",
+        "Competitive Pay in USD: Work globally, get paid globally.",
+        "Work globally, get paid globally"
+      ]
+    }
+  ],
+  "conflict_pairs": []
+}
