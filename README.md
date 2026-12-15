@@ -156,9 +156,8 @@ or mandatory human approval is required; explicit overrides are honored and the
 skill defaults to `browser-fallback`. Complete discovery onboarding separately if
 needed; do not blindly use `sample_job_url` or consume `new-companies.json`.
 
-The skill lives in `.claude/skills/integrate-posting/` and
-`.tabnine/agent/skills/integrate-posting/`. Both copies must remain byte-identical,
-with tests protecting parity and separation from discovery onboarding.
+The skill lives in `.claude/skills/integrate-posting/`, with a test protecting
+its separation from discovery onboarding.
 
 ***Example: capture a selected posting.*** The skill supplies these CLI arguments
 from its Playwright selection; the target must be a public HTTP(S) URL and the
@@ -451,7 +450,6 @@ and it must pass — along with a check that the PR title follows the commit
 convention — before a pull request can merge.
 
 Design documents live in `docs/`. `docs/ARCHITECTURE.md` holds the
-big-picture map and the invariants. `CLAUDE.md` and `TABNINE.md` are guidance
-files for the two AI assistants used on this repo and carry the same project
-facts. `blockers/INTEGRATION_BLOCKERS.md` catalogues the site behaviours that
+big-picture map and the invariants. `CLAUDE.md` is the guidance
+file for the AI assistant used on this repo. `blockers/INTEGRATION_BLOCKERS.md` catalogues the site behaviours that
 resist extraction, referenced as C1–C24 throughout the codebase.
