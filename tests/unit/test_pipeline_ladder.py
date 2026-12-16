@@ -15,7 +15,11 @@ from job_discovery.domain.company import Company
 from job_discovery.settings import CaptureBrowser
 from job_pipeline.content.fetch import FetchResult
 from job_pipeline.content.ladder import _extract, _extract_rendered, acquire
-from job_pipeline.content.model import AcquiredContent, AcquisitionFailure
+from job_pipeline.content.model import (
+    AcquiredContent,
+    AcquisitionFailure,
+    hash_content,
+)
 from job_pipeline.content.render import FrameCapture, RenderedPage
 from job_pipeline.settings import MIN_CONTENT_CHARS
 from tests.unit.asyncio_harness import run_async
@@ -494,3 +498,202 @@ def test_past_valid_through_with_closure_phrase_is_closed() -> None:
     )
     assert isinstance(result, AcquisitionFailure)
     assert result.category == "closed"
+
+
+# Header recovery. Text extraction is stubbed to its observed live behavior
+# (dropping the block under the title), because trafilatura keeps that block on
+# small synthetic pages and so cannot reproduce the defect deterministically.
+
+
+def _drop_header(monkeypatch: pytest.MonkeyPatch, body: str = LONG) -> None:
+    def extracted(html: str, _url: str) -> tuple[str, str | None]:
+        title = (
+            html.split("<title>", 1)[1].split("</title>", 1)[0]
+            if ("<title>" in html)
+            else None
+        )
+        return body, title
+
+    monkeypatch.setattr("job_pipeline.content.ladder.main_text", extracted)
+
+
+def _board(
+    *, title: str, header: str = "", jsonld: str = "", h1: str = "Data Engineer"
+) -> str:
+    script = f'<script type="application/ld+json">{jsonld}</script>' if jsonld else ""
+    heading = f"<h1>{h1}</h1>" if h1 else ""
+    return (
+        f"<html><head><title>{title}</title>{script}</head><body>"
+        f'<div class="job__header">{heading}{header}'
+        '<a href="#apply">Apply</a></div>'
+        f"<div><h2>About the role</h2><p>{LONG}</p></div></body></html>"
+    )
+
+
+def _http(html: str) -> AcquiredContent | AcquisitionFailure | None:
+    return _extract(html, fetched=FETCHED, method_prefix="", retrieved_at=NOW)
+
+
+@pytest.mark.parametrize(
+    "wrapper",
+    [
+        "Job Application for Data Engineer at Example",
+        "ExampleのData Engineerの求人応募",
+    ],
+)
+def test_heading_replaces_wrapper_title_and_header_location_is_kept(
+    monkeypatch: pytest.MonkeyPatch, wrapper: str
+) -> None:
+    _drop_header(monkeypatch)
+    html = _board(
+        title=wrapper, header='<div class="job__location">Remote - Valley</div>'
+    )
+    result = _http(html)
+    assert isinstance(result, AcquiredContent)
+    assert result.method == "main_content"
+    assert result.title == "Data Engineer"
+    assert result.text == f"Data Engineer\nRemote - Valley\n{LONG}"
+    assert result.content_hash == hash_content(result.text)
+
+
+def test_decorated_title_is_trimmed_to_the_visible_role_line(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    _drop_header(monkeypatch)
+    html = (
+        "<html><head><title>Example careers</title>"
+        '<meta property="og:title" content="Backend Developer | Example Board">'
+        "</head><body><div>Backend Developer</div><div>San José, Costa Rica</div>"
+        f"<p>{LONG}</p></body></html>"
+    )
+    result = _http(html)
+    assert isinstance(result, AcquiredContent)
+    assert result.title == "Backend Developer"
+    assert result.text.startswith("Backend Developer\nSan José, Costa Rica\n")
+
+
+def test_page_title_remains_the_last_resort(monkeypatch: pytest.MonkeyPatch) -> None:
+    _drop_header(monkeypatch)
+    result = _http(f"<html><head><title>Lone title</title></head><p>{LONG}</p>")
+    assert isinstance(result, AcquiredContent)
+    assert result.title == "Lone title"
+    assert result.text == LONG
+
+
+def test_structured_title_wins_and_is_added_to_the_text(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    _drop_header(monkeypatch)
+    payload = (
+        '{"@type":"JobPosting","title":"Security Engineer (AI &amp; Copilot)",'
+        f'"description":"{LONG}"}}'
+    )
+    result = _http(_board(title="Careers", jsonld=payload))
+    assert isinstance(result, AcquiredContent)
+    assert result.title == "Security Engineer (AI & Copilot)"
+    assert result.text.startswith("Security Engineer (AI & Copilot)\n")
+
+
+def test_script_built_page_gets_the_structured_location_line() -> None:
+    payload = (
+        '{"@type":"JobPosting","title":"Systems Analyst",'
+        f'"description":"{LONG}","jobLocation":{{"address":'
+        '{"addressLocality":"CRI - Belen, Heredia","addressCountry":"Costa Rica"}}}'
+    )
+    html = (
+        f'<html><head><title>Careers</title><script type="application/ld+json">'
+        f"{payload}</script></head><body><div id='root'></div></body></html>"
+    )
+    result = _http(html)
+    assert isinstance(result, AcquiredContent)
+    assert result.method == "jsonld"
+    assert result.structured_only
+    assert result.text.startswith(
+        "Systems Analyst\nLocation: CRI - Belen, Heredia, Costa Rica\n"
+    )
+
+
+def test_page_showing_its_text_is_not_structured_only() -> None:
+    payload = f'{{"@type":"JobPosting","title":"Data Engineer","description":"{LONG}"}}'
+    result = _http(_board(title="Careers", jsonld=payload))
+    assert isinstance(result, AcquiredContent)
+    assert result.method == "jsonld"
+    assert not result.structured_only
+
+
+def test_visible_title_without_location_gets_no_structured_location(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    _drop_header(monkeypatch)
+    payload = (
+        '{"@type":"JobPosting","title":"Data Engineer",'
+        f'"description":"{LONG}","jobLocation":"Headquarters"}}'
+    )
+    result = _http(_board(title="Careers", jsonld=payload))
+    assert isinstance(result, AcquiredContent)
+    assert result.text == f"Data Engineer\n{LONG}"
+    assert "Headquarters" not in result.text
+
+
+def test_text_already_holding_the_header_is_unchanged(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    body = f"Data Engineer\nRemote - Valley\n{LONG}"
+    _drop_header(monkeypatch, body)
+    html = _board(
+        title="Data Engineer", header='<div class="job__location">Remote - Valley</div>'
+    )
+    result = _http(html)
+    assert isinstance(result, AcquiredContent)
+    assert result.text == body
+    assert result.content_hash == hash_content(body)
+
+
+def test_header_lines_cannot_make_chrome_qualify(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    _drop_header(monkeypatch, "short body")
+    header = "".join(
+        f"<div>Synthetic detail line {index} padded with words to be long</div>"
+        for index in range(8)
+    )
+    html = _board(title="Data Engineer", header=header)
+    assert _http(html) is None
+    result, _ = _run(html)
+    assert isinstance(result, AcquisitionFailure)
+    assert result.category == "empty_content"
+
+
+def test_closure_is_decided_on_the_extracted_text_only(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    _drop_header(monkeypatch)
+    html = _board(
+        title="Data Engineer", header="<div>This position has been filled.</div>"
+    )
+    result = _http(html)
+    assert isinstance(result, AcquiredContent)
+    assert result.text.startswith("Data Engineer\nThis position has been filled.\n")
+
+
+def test_frame_posting_uses_the_parent_header(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    def extracted(html: str, _url: str) -> tuple[str, str | None]:
+        return (LONG if LONG in html else "More Jobs", None)
+
+    monkeypatch.setattr("job_pipeline.content.ladder.main_text", extracted)
+    page = (
+        "<html><head><title>Platform Engineer</title></head><body><main>"
+        "<p>More Jobs</p><h1>Platform Engineer</h1><p>Mexicali</p>"
+        "<a>Apply To This Job</a></main></body></html>"
+    )
+    frame = replace(
+        _frame(0, LONG),
+        html=f"<html><head><title>Job Description</title></head><p>{LONG}</p>",
+    )
+    result = _selected(page, frame)
+    assert isinstance(result, AcquiredContent)
+    assert result.method == "rendered_frame_main"
+    assert result.title == "Platform Engineer"
+    assert result.text == f"Platform Engineer\nMexicali\nMore Jobs\n{LONG}"

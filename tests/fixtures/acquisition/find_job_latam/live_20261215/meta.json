@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.5074566249968484,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.4954750830074772,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 3531,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:59:37.610097+00:00",
+  "company_slug": "find_job_latam",
+  "content_hash": "d59688f970e400c5c957af0aed7add0a4a9cb19bf3c4e346c7360d60f1d875a0",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "48e6c5ec2def77d32eb5c4edac530cfaaf30fe6e0c4c56e165690e4d1f666e8c",
+    "page.html": "a58dc281c186b7737ff15ed74d6d51bfa86f36a9a7446a9288abacedf0b2fc89"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "jsonld",
+  "resolved_url": "https://find-job-latam.careers-page.com/jobs/b3bf3bfe-4b9b-41db-ba62-ea6e81e8b36e",
+  "retrieved_at": "2026-12-15T21:59:37.459791+00:00",
+  "source_url": "https://find-job-latam.careers-page.com/jobs/b3bf3bfe-4b9b-41db-ba62-ea6e81e8b36e",
+  "status": "success",
+  "title": "Sr Account Executive OC-61"
+}

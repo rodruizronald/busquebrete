@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://kake.co/jobs/director-of-software-engineering-b04cb0342113",
+  "observed_url": "https://kake.co/jobs/director-of-software-engineering-b04cb0342113",
+  "observation_started_at": "2026-12-15T21:53:52.664407+00:00",
+  "observation_finished_at": "2026-12-15T21:56:16.732274+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://kake.co/jobs/director-of-software-engineering-b04cb0342113",
+        "title": "Director of Software Engineering"
+      },
+      "outcome": "open; posting chosen from the listing earlier today during the earlier title/location check, re-opened for full-description verification"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:54:01.639729+00:00",
+      "sha256": "77e9babf133ce530063d10d1ed291f3afe7e0ff1a0f8f8fb0cc6a7578cfddd34"
+    },
+    {
+      "observed_at": "2026-12-15T21:56:16.732274+00:00",
+      "sha256": "77e9babf133ce530063d10d1ed291f3afe7e0ff1a0f8f8fb0cc6a7578cfddd34"
+    }
+  ],
+  "snapshot": {
+    "title": "Director of Software Engineering",
+    "description": "We're looking for an experienced Director of Software Engineering to lead the technology organization of a company transforming the moving, storage, and last-mile delivery industry. This role combines technical leadership, strategic thinking, and people management, overseeing a team of 7–10 engineers across platform, mobile, and web. The ideal candidate brings extensive hands-on engineering experience, a strong track record of leading engineering teams, and the ability to drive product innovation, technical excellence, and business results.\nKey Responsibilities\n• Define and lead architecture decisions and the technology roadmap across the company's product suite, balancing long-term initiatives with short-term improvements.\n• Hire, manage, mentor, and retain top engineering talent, building a high-performing and collaborative team.\n• Lead and support engineers through technical challenges, making effective prioritization decisions and removing blockers.\n• Establish and continuously raise standards for software quality, architecture, and engineering practices.\n• Collaborate closely with Product, Design, Data, and other internal teams to maximize product value and deliver business outcomes.\n• Maintain strong communication with internal stakeholders and external integration partners.\n• Oversee complex projects throughout the entire development lifecycle, from ideation to delivery and measurable business impact.\nCore Requirements\n• 8+ years of hands-on software engineering experience, with technical depth and expertise comparable to a Principal Architect.\n• 5+ years of engineering people management experience, including leadership at the Head or Director of Engineering level.\n• Experience leading engineering teams responsible for core consumer-facing products.\n• Strong understanding of software engineering principles, including system design, architecture, code quality, data structures, and technical problem-solving.\n• Proficiency in at least part of the following technology stack: React, React Native, Next.js, and Python.\n• Proven ability to manage and deliver complex projects from ideation through execution, achieving measurable business results.\n• Strong strategic and tactical thinking, with the ability to balance long-term vision and day-to-day execution.\n• Experience developing engineering talent, mentoring senior engineers, and building future technology leaders.\n•Experience managing geographically distributed engineering teams.\n• Excellent written and verbal communication skills in English.\n• Ability to work independently in a remote, fast-paced environment.\nNice-to-Have\n• Experience building products on both sides of a marketplace platform.\n• Experience integrating with CRM, CDP, and customer service platforms.\n• Experience building and managing enterprise-level integrations.\n• Previous experience leading engineering organizations at a company level or directing engineering for core consumer-facing products at a large company.\nAdditional\n• Location: Remote within the United States.\n• US Timezone Overlap: EST working hours required.\n• Travel: Occasional, need-based travel to company offices.\n• Reporting: Reports directly to the Chief Product and Technology Officer.",
+    "details_text": "",
+    "scope": {
+      "title": "h1 'Apply for the <role>' (role part)",
+      "description": "job body from intro through Additional bullets",
+      "location": "'Location: ...' bullet in the Additional section (page shows no separate location field value)",
+      "excluded": "site header/navigation links, Apply-for heading prefix, AI-in-recruiting application notice, Location/Upload CV/Apply Now application form, footer links, cookie consent banner"
+    },
+    "location_text": "Remote within the United States.",
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:56:28.537904+00:00",
+      "sha256": "77e9babf133ce530063d10d1ed291f3afe7e0ff1a0f8f8fb0cc6a7578cfddd34"
+    },
+    {
+      "observed_at": "2026-12-15T21:56:37.666200+00:00",
+      "sha256": "77e9babf133ce530063d10d1ed291f3afe7e0ff1a0f8f8fb0cc6a7578cfddd34"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://kake.co/jobs/director-of-software-engineering-b04cb0342113",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:56:42.630757+00:00"
+}

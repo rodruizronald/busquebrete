@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.2895232499577105,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.2794748329324648,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 2709,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:48:51.296736+00:00",
+  "company_slug": "admios",
+  "content_hash": "543a8f42b75fe9ae16bd4b036dfa145eb159ac2864c4e72bb3198119aebfc9d9",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "9964fdb4f98f9c8e5764db814f1f73ac5a9d3f60b31a2166db2dd282a33be9ea",
+    "page.html": "3fe9c119d96fad91a19eea5d6c10730766298942650c1f0b3c8ffa678c631fec"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://job-boards.greenhouse.io/admios/jobs/5322920002",
+  "retrieved_at": "2026-12-15T21:48:51.167337+00:00",
+  "source_url": "https://job-boards.greenhouse.io/admios/jobs/5322920002",
+  "status": "success",
+  "title": "Fullstack JavaScript Engineer"
+}

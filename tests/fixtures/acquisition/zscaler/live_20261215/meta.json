@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.38070412492379546,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.3646045420318842,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 7183,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:51:08.346854+00:00",
+  "company_slug": "zscaler",
+  "content_hash": "cebcde2151649b6ea9371c61e0e6f372cb2c4bbc77c785589cc03ebb6bb91468",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "c6c0694dd0fb80694d7841495c6711e8d7bc749eed60b563264cabeb6764dc42",
+    "page.html": "4e464e2d209c71db1b98bbb2386156dcd49c91525e6aed54548de4e8e29f1a79"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://job-boards.greenhouse.io/zscaler/jobs/5291928007",
+  "retrieved_at": "2026-12-15T21:51:08.203521+00:00",
+  "source_url": "https://job-boards.greenhouse.io/zscaler/jobs/5291928007",
+  "status": "success",
+  "title": "Principal Machine Learning Engineer"
+}

@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://careers.terumobct.com/job/Cartago-Production-Engineer-II-C/1450654600/",
+  "observed_url": "https://careers.terumobct.com/job/Cartago-Production-Engineer-II-C/1450654600/",
+  "observation_started_at": "2026-12-15T21:56:30.067898+00:00",
+  "observation_finished_at": "2026-12-15T21:56:56.244292+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://careers.terumobct.com/job/Cartago-Production-Engineer-II-C/1450654600/",
+        "title": "Production Engineer II"
+      },
+      "outcome": "open; selected earlier today from the visible listing during the earlier title/location check"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:56:54.736237+00:00",
+      "sha256": "5cb24adf1c1cf0b29635f6cd1f1c8232fcaa08eb75bca7de359d44fd399b8307"
+    },
+    {
+      "observed_at": "2026-12-15T21:56:56.244292+00:00",
+      "sha256": "5cb24adf1c1cf0b29635f6cd1f1c8232fcaa08eb75bca7de359d44fd399b8307"
+    }
+  ],
+  "snapshot": {
+    "title": "Production Engineer II",
+    "description": "Our ability to grow, develop new capabilities and serve even more patients around the world depends on associates like you, who are passionate about our mission. Thank you for considering this new opportunity to further unlock your potential.\nResumen del puesto:\nLiderar la investigación, resolución y prevención de problemas de calidad y desempeño de Producción mediante CAPA, investigación de causa raíz y mejora continua de procesos y sistemas de producción. La posición estará integrada a Producción y trabajará directamente en el piso de manufactura para convertir datos, observaciones del proceso y requisitos del Sistema de Calidad en acciones correctivas y preventivas sostenibles, verificables y alineadas con las necesidades operativas y regulatorias.\nTareas esenciales:\nLiderar o contribuir de manera sustancial a CAPA relacionadas con procesos y sistemas de producción, asegurando una definición clara del problema, investigación documentada, análisis de causa raíz, plan de acciones, implementación y verificación de efectividad.\nInvestigar no conformidades, desviaciones, tendencias de proceso y problemas recurrentes de manufactura; documentar la evidencia y recomendar acciones basadas en datos.\nAplicar metodologías estructuradas de resolución de problemas y causa raíz, tales como DMAIC, A3, 5 Why, Ishikawa, análisis de Pareto y herramientas estadísticas apropiadas.\nTrabajar diariamente con Producción, Calidad, Ingeniería, Mantenimiento, Materiales y otras funciones para contener problemas, eliminar causas sistémicas y prevenir recurrencias.\nAnalizar datos de manufactura y calidad, identificar tendencias y presentar conclusiones, riesgos y recomendaciones en los foros técnicos y de liderazgo apropiados.\nDiseñar e implementar mejoras en métodos de trabajo, flujo, controles de proceso, documentación, capacitación, equipos y sistemas de producción, según corresponda.\nPreparar y revisar documentos técnicos y del Sistema de Calidad (investigaciones, informes, procedimientos, instrucciones de trabajo y evidencia de cierre), y apoyar las actividades de preparación para auditorías internas y externas.\nAsegurar que las soluciones cumplan con políticas y procedimientos de la compañía, requisitos GMP y regulaciones aplicables a dispositivos médicos.\nParticipar o liderar proyectos de mejora continúa enfocados en seguridad, calidad, entrega, costo, eficiencia, capacidad, reducción de desperdicio y estabilidad de los procesos.\nMantener una presencia activa en el piso de producción, observar el trabajo real y colaborar con supervisores, líderes y asociados para asegurar que las acciones sean prácticas, sostenibles y efectivas.\nEducación:\nBachillerato universitario en Ingeniería Industrial, Producción, Manufactura, Mecánica, Electromecánica, Química, Biomédica o carrera afín.\nPuede considerarse una combinación equivalente de educación y experiencia suficiente para realizar con éxito las funciones esenciales del puesto.\nDeseable: Lean Six Sigma Yellow Belt o formación equivalente en mejora continua y resolución estructurada de problemas.\nIngles B2 – Intermedio.\nExperiencia:\nMínimo 3 años de experiencia profesional en manufactura regulada, preferiblemente en la industria de dispositivos médicos.\nExperiencia práctica liderando o ejecutando investigaciones de causa raíz, CAPA, no conformidades o proyectos de mejora de procesos.\nExperiencia trabajando directamente en piso de producción y colaborando con equipos operativos y multifuncionales.\nExperiencia analizando datos de proceso y calidad.\nTerumo Blood and Cell Technologies is part of Terumo Group, founded in 1921 and headquartered in Tokyo, Japan.\nIn 2024, Terumo Blood and Cell Technologies reached $1.5 billion in revenue.\nWe employ nearly 8,000 associates globally, with global headquarters in Lakewood, CO, U.S., and regional headquarters in Brussels, Buenos Aires, Singapore and Tokyo.\nWe manufacture devices, disposable sets and solutions at our facilities in Belgium, India, Japan, Northern Ireland, the U.S. and Vietnam. Our global presence enables us to serve customers in more than 130 countries.\nOur core values help set our direction, guide our actions and keep us true to our corporate mission of contributing to society through healthcare.\nRespect – Appreciative of others\nIntegrity – Guided by our mission\nCare – Empathetic to patients\nQuality – Committed to excellence\nCreativity – Striving for innovation",
+    "details_text": "Location: Cartago, C, CR\nCompany: Terumo BCT, Inc.\nJob Segment: Six Sigma, Lean Six Sigma, Industrial, CAPA, Manufacturing Engineer, Management, Manufacturing, Engineering",
+    "location_text": "Cartago, C, CR",
+    "scope": {
+      "title": "visible role title heading",
+      "description": "visible job description block, one block/list item per line",
+      "location": "visible location string in the job header",
+      "excluded": "site navigation, job-alert controls, Apply now buttons, 'Date:' posted-date stamp, Find similar jobs links, footer/privacy links"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T22:00:26.754096+00:00",
+      "sha256": "5cb24adf1c1cf0b29635f6cd1f1c8232fcaa08eb75bca7de359d44fd399b8307"
+    },
+    {
+      "observed_at": "2026-12-15T22:00:28.263668+00:00",
+      "sha256": "5cb24adf1c1cf0b29635f6cd1f1c8232fcaa08eb75bca7de359d44fd399b8307"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://careers.terumobct.com/job/Cartago-Production-Engineer-II-C/1450654600/",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T22:02:41.117837+00:00"
+}

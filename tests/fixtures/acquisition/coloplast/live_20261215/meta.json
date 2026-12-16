@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 2.125171500025317,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 2.0993230839958414,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 2537,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:52:03.483456+00:00",
+  "company_slug": "coloplast",
+  "content_hash": "5f212181d760495ec09d29d12573d3eff30a86c05038d81d5daa5bfa0d8347d9",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "f19207c7632ccc7490d19fb4789c3f65629a7299f9356e237d7073e2196ccabe",
+    "page.html": "3aa102c772d158c5a23c4d19c7b46451227bddfbfbacf290f16ccad224702f8b"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://careers.coloplast.com/job/Cartago-Supervisor%28a%29-de-Producci%C3%B3n-Cost/1408105133/",
+  "retrieved_at": "2026-12-15T21:52:03.330974+00:00",
+  "source_url": "https://careers.coloplast.com/job/Cartago-Supervisor%28a%29-de-Producci%C3%B3n-Cost/1408105133/",
+  "status": "success",
+  "title": "Supervisor(a) de Producción"
+}

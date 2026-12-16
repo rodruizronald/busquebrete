@@ -1,0 +1,68 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.9649679580470547,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.959734124946408,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 15.978974958066829,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.4524563750019297,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 15.49654299998656,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 9311,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T23:05:42.067093+00:00",
+  "company_slug": "babel",
+  "content_hash": "a7b0ea6a567daadd6225f7c6f2f0ecad5d2025500fae34b11df5d7dd229b6513",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "5704bade629ca68fea081712b5a2b78083d6b47af1c076319cd8c03694c2227e",
+    "page.html": "f3c406b0ef9292b7041e8a738110dfe9ab7f50dd6028ced4d218734d816483c8"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "rendered_jsonld",
+  "resolved_url": "https://babelgroup.wd103.myworkdayjobs.com/es/REC_External_Career_Site/job/SAN-JOS/Consultor-en-Gobierno-de-Datos_JR109961",
+  "retrieved_at": "2026-12-15T23:05:26.433492+00:00",
+  "source_url": "https://babelgroup.wd103.myworkdayjobs.com/es/REC_External_Career_Site/job/SAN-JOS/Consultor-en-Gobierno-de-Datos_JR109961",
+  "status": "success",
+  "title": "Consultor en Gobierno de Datos"
+}

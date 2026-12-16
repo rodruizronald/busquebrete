@@ -1,0 +1,56 @@
+{
+  "selected_url": "https://maersk.wd3.myworkdayjobs.com/en-US/APMT_Careers/job/India-Chennai-600116/Talent-Acquisition-Manager_R196387-1",
+  "observed_url": "https://maersk.wd3.myworkdayjobs.com/en-US/APMT_Careers/job/India-Chennai-600116/Talent-Acquisition-Manager_R196387-1",
+  "observation_started_at": "2026-12-15T23:00:01+00:00",
+  "observation_finished_at": "2026-12-15T23:02:35.966+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://maersk.wd3.myworkdayjobs.com/en-US/APMT_Careers/job/India-Chennai-600116/Talent-Acquisition-Manager_R196387-1",
+        "title": "Talent Acquisition Manager"
+      },
+      "outcome": "open; first listed posting chosen from the listing earlier today during the earlier title/location check, re-opened for the fix verification"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:02:01.022+00:00",
+      "sha256": "9bc445a7c61bfec3528121e2600e90e3a6b70d4bbb2adfc6dbeaa505cf50c346"
+    },
+    {
+      "observed_at": "2026-12-15T23:02:35.966+00:00",
+      "sha256": "9bc445a7c61bfec3528121e2600e90e3a6b70d4bbb2adfc6dbeaa505cf50c346"
+    }
+  ],
+  "snapshot": {
+    "title": "Talent Acquisition Manager",
+    "description": "Overview:\nThe Talent Acquisition Manager will play a key role in enabling business growth by attracting and bringing in the right talent to support current and future business needs. Reporting to the Head of TAA, the role will be expected to work closely with business and HR stakeholders to understand evolving talent requirements and translate these into effective sourcing and hiring strategies.\nThe Talent Acquisition Manager will provide market insights, sourcing expertise and strategic hiring support to deliver high-quality hiring outcomes across multiple functions and geographies. The role will also be expected to enhance the candidate experience, support diversity hiring ambitions and contribute to employer branding initiatives that strengthen Maersk’s ability to attract and engage the right talent.\nWhat You Can Expect:\nDeliver timely and high-quality hiring outcomes through effective sourcing and talent attraction strategies.\nPartner closely with business leaders and HR stakeholders to understand hiring requirements, workforce capabilities, and talent gaps.\nDrive end-to-end recruitment activities, ensuring a seamless and positive experience for both candidates and hiring managers.\nBuild and nurture talent pipelines through relevant hiring communities, professional networks, industry forums, and events.\nLeverage market insights and talent intelligence to advise stakeholders on talent availability, competitor landscapes, and hiring trends.\nSupport and advocate diversity hiring initiatives to help achieve Maersk's diversity and inclusion ambitions.\nContribute to employer branding and talent attraction initiatives that enhance Maersk's visibility and reputation as an employer of choice.\nUtilize innovative sourcing approaches and candidate engagement strategies to identify and attract top talent.\nSupport continuous improvement of recruitment processes and hiring practices to drive efficiency and effectiveness.\nCritical Competencies:\n10-12+ years of recruitment and talent acquisition experience.\nProven expertise in sourcing, talent attraction, and candidate engagement strategies.\nExperience driving employer branding and digital talent attraction campaigns.\nStrong stakeholder management and consulting skills.\nTalent market intelligence and workforce planning awareness.\nExcellent communication, influencing, and relationship-building capabilities.\nResults orientation, attention to detail, and strong problem-solving skills\nKey Stakeholders:\nInternal Stakeholders\nBusiness Leaders\nHR Business Partners\nPeople Partners\nPeople Advisors\nTalent Acquisition & Attraction Teams\nEmployees and Hiring Managers\nExternal Stakeholders\nRecruitment Partners and Vendors\nPotential Candidates\nProfessional Networks and Recruitment Communities\nUniversities and Campus Partners\nMaersk is committed to a diverse and inclusive workplace, and we embrace different styles of thinking. Maersk is an equal opportunities employer and welcomes applicants without regard to race, colour, gender, sex, age, religion, creed, national origin, ancestry, citizenship, marital status, sexual orientation, physical or mental disability, medical condition, pregnancy or parental leave, veteran status, gender identity, genetic information, or any other characteristic protected by applicable law. We will consider qualified applicants with criminal histories in a manner consistent with all legal requirements.\nWe are happy to support your need for any adjustments during the application and hiring process. If you need special assistance or an accommodation to use our website, apply for a position, or to perform a job, please contact us by emailing accommodationrequests@maersk.com.",
+    "details_text": "remote type\nSite Based\nlocations\nIndia, Chennai, 600116\ntime type\nFull time\njob requisition id\nR196387",
+    "location_text": "India, Chennai, 600116",
+    "scope": {
+      "title": "Workday jobPostingHeader h2 heading",
+      "description": "Workday jobPostingDescription body (paragraphs and list items, one per line)",
+      "location": "locations value in the job-details block under the title",
+      "details": "job-details block labels (Workday screen-reader dt labels) and values on separate lines, except the posted-on stamp",
+      "excluded": "site header/navigation, legal-notice cookie banner, Sign In, language menu, Apply button, 'posted on' label and 'Posted 30+ Days Ago' stamp (volatile), jobSidebar side card (company image and Read More rich text), Follow Us footer and social icons, privacy link, Workday copyright"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:03:38.702+00:00",
+      "sha256": "9bc445a7c61bfec3528121e2600e90e3a6b70d4bbb2adfc6dbeaa505cf50c346"
+    },
+    {
+      "observed_at": "2026-12-15T23:03:44.326+00:00",
+      "sha256": "9bc445a7c61bfec3528121e2600e90e3a6b70d4bbb2adfc6dbeaa505cf50c346"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://maersk.wd3.myworkdayjobs.com/en-US/APMT_Careers/job/India-Chennai-600116/Talent-Acquisition-Manager_R196387-1",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T23:03:54.495964+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.29057379195000976,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.27558916702400893,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 5018,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:51:09.383815+00:00",
+  "company_slug": "acquia",
+  "content_hash": "61b9cae2a25236833fc460b53750b9a9a5a6ed3c646e3278e34eea1f7722968e",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "b5051a3e6b56b8d5417996252de4dc1b41208630e6316532c2fc17540392c418",
+    "page.html": "5b76be7055f8f92a9afb95fb109cc83526e900f612e47d39a8004b8f777dd23c"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://job-boards.greenhouse.io/acquia/jobs/8359890",
+  "retrieved_at": "2026-12-15T21:51:09.234722+00:00",
+  "source_url": "https://job-boards.greenhouse.io/acquia/jobs/8359890",
+  "status": "success",
+  "title": "Global Account Manager"
+}

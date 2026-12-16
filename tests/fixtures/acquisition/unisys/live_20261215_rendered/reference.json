@@ -1,0 +1,56 @@
+{
+  "selected_url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/San-Jose-Costa-Rica/Soporte-y-Mantenimiento-de-Aplicaciones---Future-Project-_REQ575677",
+  "observed_url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/San-Jose-Costa-Rica/Soporte-y-Mantenimiento-de-Aplicaciones---Future-Project-_REQ575677",
+  "observation_started_at": "2026-12-15T23:03:59.544+00:00",
+  "observation_finished_at": "2026-12-15T23:04:11.024+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/San-Jose-Costa-Rica/Soporte-y-Mantenimiento-de-Aplicaciones---Future-Project-_REQ575677",
+        "title": "Soporte y Mantenimiento de Aplicaciones ( Future Project)"
+      },
+      "outcome": "open; first listed posting chosen from the listing earlier today during the earlier title/location check, re-opened for the fix verification"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:04:05.990+00:00",
+      "sha256": "2c7d406fbd28fbf88e41b16aabacf5591a94ad82c9217d556635afbc5f92274f"
+    },
+    {
+      "observed_at": "2026-12-15T23:04:11.024+00:00",
+      "sha256": "2c7d406fbd28fbf88e41b16aabacf5591a94ad82c9217d556635afbc5f92274f"
+    }
+  ],
+  "snapshot": {
+    "title": "Soporte y Mantenimiento de Aplicaciones ( Future Project)",
+    "description": "What success looks like in this role:\nUbicación: Costa Rica\nModalidad: Híbrida\nContrato: Término indefinido\nDescripción del cargo\nBuscamos un(a) Profesional en Ingeniería de Sistemas o carreras afines responsable de administrar, configurar y mantener la infraestructura tecnológica de la compañía, garantizando la disponibilidad, seguridad, rendimiento y continuidad operativa de plataformas, servidores y sistemas.\nResponsabilidades\nAdministrar y mantener servidores, sistemas operativos y plataformas tecnológicas.\nInstalar, configurar y actualizar software y hardware.\nMonitorear el desempeño de la infraestructura para asegurar su disponibilidad y estabilidad.\nGestionar incidentes, problemas y solicitudes de soporte técnico.\nImplementar controles de acceso y medidas de seguridad.\nEjecutar respaldos (backups) y apoyar planes de recuperación ante desastres (DRP).\nAutomatizar tareas operativas y procesos recurrentes.\nCoordinar actividades con equipos de desarrollo, redes y soporte.\nAplicar parches, actualizaciones y mejoras de infraestructura.\nDocumentar configuraciones, procedimientos y cambios realizados.\nParticipar en iniciativas de optimización de recursos y capacidad.\nYou will be successful in this role if you have:\nRequisitos\nTítulo universitario obligatorio en Ingeniería de Sistemas, Ingeniería Informática o carreras afines.\nExperiencia de 3 a 6 años en administración de sistemas e infraestructura.\nConocimientos en sistemas operativos Windows y/o Linux.\nExperiencia en virtualización, redes y administración de servidores.\nManejo de herramientas de monitoreo y automatización.\nConocimientos en seguridad informática y gestión de respaldos.\nInglés intermedio (deseable).\nCompetencias\nAnálisis y resolución de problemas.\nOrientación al servicio.\nTrabajo en equipo.\nProactividad.\nOrganización y atención al detalle.\nUnisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status, national origin, parental status, pregnancy, race, religion, sex, sexual orientation, transgender status, veteran status or any other category protected by law.\nThis commitment includes our efforts to provide for all those who seek to express interest in employment the opportunity to participate without barriers. If you are a US job seeker unable to review the job opportunities herein, or cannot otherwise complete your expression of interest, without additional assistance and would like to discuss a request for reasonable accommodation, please contact our Global Recruiting organization at GlobalRecruiting@unisys.com or alternatively Toll Free: 888-560-1782 (Prompt 4). US job seekers can find more information about Unisys’ EEO commitment here.",
+    "details_text": "locations\nSan Jose, Costa Rica\njob requisition id\nREQ575677",
+    "location_text": "San Jose, Costa Rica",
+    "scope": {
+      "title": "Workday jobPostingHeader h2 heading",
+      "description": "Workday jobPostingDescription body (paragraphs and list items, one per line)",
+      "location": "locations value in the job-details block under the title",
+      "details": "job-details block labels (Workday screen-reader dt labels) and values on separate lines, except the posted-on stamp",
+      "excluded": "site header/navigation, legal-notice cookie banner, Sign In, language menu, Apply button, 'posted on' label and 'Posted 30+ Days Ago' stamp (volatile), jobSidebar side card, footer/social links, Workday copyright"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:04:47.718+00:00",
+      "sha256": "2c7d406fbd28fbf88e41b16aabacf5591a94ad82c9217d556635afbc5f92274f"
+    },
+    {
+      "observed_at": "2026-12-15T23:04:52.799+00:00",
+      "sha256": "2c7d406fbd28fbf88e41b16aabacf5591a94ad82c9217d556635afbc5f92274f"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/San-Jose-Costa-Rica/Soporte-y-Mantenimiento-de-Aplicaciones---Future-Project-_REQ575677",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T23:04:55.052272+00:00"
+}

@@ -1,0 +1,56 @@
+{
+  "selected_url": "https://jobs.ashbyhq.com/simspace-corporation/b5f51280-cf9a-4cd5-a224-724d4f5d13e2",
+  "observed_url": "https://jobs.ashbyhq.com/simspace-corporation/b5f51280-cf9a-4cd5-a224-724d4f5d13e2",
+  "observation_started_at": "2026-12-15T23:09:32.227236+00:00",
+  "observation_finished_at": "2026-12-15T23:09:34.746000+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://jobs.ashbyhq.com/simspace-corporation/b5f51280-cf9a-4cd5-a224-724d4f5d13e2",
+        "title": "Senior Cyber Range Engineer"
+      },
+      "outcome": "open; posting chosen from the visible listing earlier on 2026-12-15 during the earlier title/location check, re-opened for the acquisition-fix verification"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:09:32.237000+00:00",
+      "sha256": "8b99b89c46c715551ae964ee26f22b8cea2c42f2457ed0ff50834d12b376dbbd"
+    },
+    {
+      "observed_at": "2026-12-15T23:09:34.746000+00:00",
+      "sha256": "8b99b89c46c715551ae964ee26f22b8cea2c42f2457ed0ff50834d12b376dbbd"
+    }
+  ],
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:09:53.380000+00:00",
+      "sha256": "8b99b89c46c715551ae964ee26f22b8cea2c42f2457ed0ff50834d12b376dbbd"
+    },
+    {
+      "observed_at": "2026-12-15T23:09:55.892000+00:00",
+      "sha256": "8b99b89c46c715551ae964ee26f22b8cea2c42f2457ed0ff50834d12b376dbbd"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "snapshot": {
+    "title": "Senior Cyber Range Engineer",
+    "description": "The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security: clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI). The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester). SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life.\nFounded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries. The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world. The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners. SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an open platform for the InfoSec ecosystem to train, validate and operationalize their agentic capabilities before committing to production.\nWhy join SimSpace?\nWe are a team united by a shared purpose and four core values: Serve to Protect, Acquire Understanding, Teamwork without Borders, and Operate as Innovators. We value candid, constructive feedback and create opportunities for personal, professional, and financial growth. Our vision, “Defend the Free World,” drives our mission: “Defeat Any Adversary in Any Cyber Terrain at Machine Speed.”\nHow Do We Work?\nWe listen to customers and colleagues, challenge assumptions, and turn ideas into meaningful results. We expect everyone to embrace emerging technologies, simplify and automate work, and use AI to learn, solve problems, and help deliver quality with speed. We apply human judgment and take responsibility for outcomes. Whether remote or office-based, we collaborate across teams and time zones.\nWe invite you to apply today!\nWe are looking for: A Senior Cyber Range Engineer who will architect, deploy, and maintain cloud-based cyber ranges and training environments. You will be responsible for designing and implementing scalable, realistic training infrastructures that emulate enterprise environments across multiple cloud platforms. Working alongside security researchers and training specialists, you'll create the technical foundation that enables high-fidelity security simulations and exercises. As a Senior Cyber Range Engineer, you will ensure our ranges provide authentic cloud experiences while maintaining isolation, monitoring capabilities, and resource efficiency.\nWhat will you be doing as a Senior Cyber Range Engineer?\nDesign, implement and maintain local and cloud-based cyber range architectures that support multiple concurrent training scenarios and user sessions\nDevelop automation frameworks for rapid deployment, teardown, and reset of range environments using Infrastructure as Code (IaC) principles\nCreate emulated cloud services and resources when direct cloud integration isn't feasible or cost-effective\nMaintain security controls and network isolation to prevent range escape or resource abuse\nCollaborate with content developers to translate training requirements into technical specifications\nBe an expert on SimSpace software providing guidance and documentation for many different use cases\nDevelop and maintain documentation for range architectures, deployment procedures, and troubleshooting guides\nDeliver customized knowledge transfer sessions to customer and partner personnel, including platform training curriculum\nOccasional travel to other customer or partner locations (estimated 10%) may be required in the future\nWhat are the qualifications to apply? To be successful as a Senior Cyber Range Engineer, you need to have:\nStrong bilingual proficiency in English and Spanish skills required across written, virtual, and in-person interactions\nExpertise in advanced networking knowledge including:\nVirtual networking architecture and segmentation (VPCs, VNets, subnets, routing)\nNetwork security and access control (firewalls, security groups, NACLs)\nSecure connectivity solutions (VPN and direct connectivity solutions)\nNetwork engineering certification a plus\nPractical experience with cloud architecture and implementation solutions\nProficiency with Infrastructure as Code tools, including Puppet and Ansible\nPractical experience with containerization technologies (Docker, Kubernetes) and virtual machine deployment at scale\nPractical experience with monitoring and logging solutions\nExperience with of cloud cost management and resource optimization techniques\nExperience with enterprise IT architectures and common business applications\nKnowledge of security concepts and best practices for isolated environments\nExperience with version control systems (Git) and CI/CD pipelines\nStrong problem-solving skills and ability to debug complex infrastructure issues\nExemplary documentation and technical communication abilities\nStrong customer interaction skills\nWe’re proud to offer a competitive and comprehensive package designed to support your well-being, growth, and success:\n• Compensation. Base monthly pay range: 1,500,000 CRC - 2,500,000 CRC reflecting our confidence in your expertise and impact, with the opportunity for annual bonuses tied to company performance and individual contributions.\n• Health & Wellness. Private medical, dental, vision, and life benefits.\n• Mental Health Support. Access to company-paid counseling, coaching, and resources for you and your family through Spring Health.\n• Parental Leave. Paid leave plans to support you and your loved ones during life’s most important moments.\n• Ownership Opportunities. Equity stock options at hire, with annual performance-based grants—become an invested stakeholder in our shared success.\n• Continuous Learning. Access a LinkedIn Learning membership to prioritize your personal and professional development.\n• Social Connections. Monthly reimbursements for meaningful connections with teammates through our SocialSpace Community.\nSimSpace is an Equal Opportunity Employer:\nIn compliance with federal law, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility verification document form upon hire.\nSimSpace is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, pregnancy, genetic information, disability, status as a protected veteran, or any other protected category under applicable federal, state, and local laws. We are committed to providing an inclusive and welcoming environment for all members of our staff, clients, volunteers, subcontractors, vendors, and clients.\nResearch shows that women and people from underrepresented groups only apply to jobs if they meet all of the qualifications. However, no one ever meets 100% of the qualifications. SimSpace encourages you to break that statistic and to apply. We look forward to your application!\nWe also consider qualified applicants regardless of criminal histories, in accordance with applicable law. We are committed to providing reasonable accommodations for qualified individuals with disabilities in our job application procedures. If you need assistance or accommodation due to a disability, please contact careers@simspace.com.\nSimSpace does not accept unsolicited resumes from employment agencies.\nActual compensation for the position is based on a variety of factors, including, but not limited to affordability, skills, qualifications and experience, and may vary from the range.",
+    "details_text": "Location\nRemote - Costa Rica\nAddress\nSan Jose, Costa Rica\nEmployment Type\nFull time\nLocation Type\nRemote\nDepartment\nProfessional Services",
+    "location_text": "Remote - Costa Rica",
+    "scope": {
+      "title": "h1 posting title above the Ashby details/overview panes",
+      "description": "#overview .ashby-job-posting-description (Overview tab body), one block/list item per line (DOM text, no CSS text-transform present)",
+      "details": ".ashby-job-posting-left-pane heading/value sections (Location, Address, Employment Type, Location Type, Department)",
+      "location": "value of the left-pane Location section",
+      "excluded": "Ashby header/logo navigation, Overview/Application tabs, Apply for this Job link/button, Powered by Ashby footer with Privacy Policy/Security/Vulnerability Disclosure links"
+    },
+    "source_location_absent": false
+  },
+  "resolved_url": "https://jobs.ashbyhq.com/simspace-corporation/b5f51280-cf9a-4cd5-a224-724d4f5d13e2",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T23:10:02.505929+00:00"
+}

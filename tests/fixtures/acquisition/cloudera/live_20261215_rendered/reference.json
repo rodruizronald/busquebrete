@@ -1,0 +1,56 @@
+{
+  "selected_url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Ireland-Remote/Sr-Staff-Platform-Operations-Engineer_261367-1",
+  "observed_url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Ireland-Remote/Sr-Staff-Platform-Operations-Engineer_261367-1",
+  "observation_started_at": "2026-12-15T23:00:07.740000+00:00",
+  "observation_finished_at": "2026-12-15T23:01:17.670000+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Ireland-Remote/Sr-Staff-Platform-Operations-Engineer_261367-1",
+        "title": "Sr. Staff Platform Operations Engineer (with OpenStack)"
+      },
+      "outcome": "open; posting chosen from the listing earlier on 2026-12-15 during the earlier title/location check, re-opened for verification of the script-shell render fix"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:01:03.968000+00:00",
+      "sha256": "2947f27c30494638f3ddba96004cf21e9877d81e329b02363412ba73326056ba"
+    },
+    {
+      "observed_at": "2026-12-15T23:01:17.670000+00:00",
+      "sha256": "2947f27c30494638f3ddba96004cf21e9877d81e329b02363412ba73326056ba"
+    }
+  ],
+  "snapshot": {
+    "title": "Sr. Staff Platform Operations Engineer (with OpenStack)",
+    "description": "Business Area:\nSeniority Level:\nMid-Senior level\nJob Description:\nAt Cloudera, we empower people to transform complex data into clear and actionable insights. With as much data under management as the hyperscalers, we're the preferred data partner for the top companies in almost every industry. Powered by the relentless innovation of the open source community, Cloudera advances digital transformation for the world’s largest enterprises.\nThe Cloudera IT team is looking for a talented, motivated, and passionate Sr. Staff Platform Operations Engineer to join our Technical Operations organization. In this role, you will help design and run the internal platform that our engineers and business teams rely on every day, owning the deployment, reliability, and automated management of our Linux-based infrastructure and core IT services across on‑premise and cloud. As a technical leader and subject matter expert, you’ll combine deep Linux systems experience with infrastructure-as-code, automation, and security-first thinking to build a highly available, compliant, and scalable foundation for the company.\nAs a Sr. Staff Platform Operations Engineer you will:\nArchitect, deploy, and provide senior-level operational support for our on-premise and cloud-based Linux infrastructure and core IT services (e.g., virtualization, baremetal, storage, DNS), ensuring high availability and reliability.\nDevelop, maintain, and champion our Infrastructure-as-Code (IaC) and automation frameworks using tools like Terraform, Ansible, and Foreman/MaaS to manage and deploy platform services.\nImplement and automate system-level security best practices, including patching, hardening, and configuration management, ensuring compliance and resilience from the ground up.\nBuild and automate deployment pipelines for IT infrastructure services (e.g., system images, configuration, platform services) using tools like GitHub/Git, Ansible, and scripting tools.\nServe as a technical Subject Matter Expert (SME), working with IT Systems, CloudOps, Security, and Engineering teams to design and implement robust, scalable, and optimal solutions.\nParticipate in a shared on-call rotation to support mission-critical IT services (with clear documentation and runbooks provided).\nCreate and maintain accurate documentation for automation, operational audits, and compliance.\nDesign, implement, and administer enterprise storage platforms, including Dell PowerStore and Pure Storage arrays, ensuring capacity, performance, data protection, and high availability for critical workloads.\nMentor junior team members.\nWe are excited if you have (Required Qualifications):\nBachelor’s degree in Computer Science or 8+ years of equivalent experience in a large-scale enterprise environment.\nSolid experience managing hybrid infrastructure, with deep expertise in on-premise environments (virtualization, OpenStack, networking) and a strong understanding of core public cloud services (AWS/Azure/GCP) and containerized platforms (Kubernetes).\nDeep, expert-level Linux systems administration experience (e.g., Red Hat, Rocky, Ubuntu) and mastery of common Command Line Interface (CLI) tools and services.\nStrong hands-on skills with Python and shell scripting, used for systems automation, tooling, and integration.\nProven experience with Infrastructure-as-Code (e.g., Terraform, Ansible) and version control (GitHub/Git).\nHands-on experience administering enterprise storage arrays, ideally including Dell PowerStore and Pure Storage FlashArray (provisioning, performance tuning, upgrades, and troubleshooting).\nA security-first mindset and experience designing, building, and operating secure, automated infrastructure.\nStrong networking fundamentals (TCP/IP, DNS, DHCP, routing, firewalls), including public cloud equivalents.\nYou may also have:\nCertifications such as Red Hat (RHCE), Terraform, or public cloud (AWS, Azure, GCP).\nKnowledge of enterprise security principles, cryptography, PKI, and operational security practices.\nExperience operating in regulated/high-governance/compliance environments (e.g., FedRAMP, PCI, ISO27001, SOC2, etc.).\nFamiliarity with monitoring and observability tools.\nExperience with containerization (Docker) and orchestration (Kubernetes).\nProject management experience.\nPrevious experience mentoring junior team members.\nThis role is not eligible for immigration sponsorship.\nWhat you can expect from us:\nGenerous PTO Policy\nSupport work life balance with Unplugged Days\nFlexible WFH Policy\nMental & Physical Wellness programs\nPhone and Internet Reimbursement program\nAccess to Continued Career Development\nComprehensive Benefits and Competitive Packages\nPaid Volunteer Time\nEmployee Resource Groups\nEEO/VEVRAA\n#LI-REMOTE\n#LI-AC1",
+    "details_text": "remote type\nRemote\nlocations\nIreland-Remote\nItaly-Remote\nCosta Rica-Remote\nSouth Africa-Remote\nChina-Remote\ntime type\nFull time\njob requisition id\n261367",
+    "location_text": "Ireland-Remote",
+    "scope": {
+      "title": "Workday jobPostingHeader h2 (innerText; no CSS text-transform present)",
+      "description": "Workday jobPostingDescription body, one block/paragraph/list item per line from rendered innerText (no CSS text-transform present)",
+      "location": "first location displayed in the jobDetailsMetadata locations block under the title; all five locations displayed without clicking (Ireland-Remote, Italy-Remote, Costa Rica-Remote, South Africa-Remote, China-Remote) are separate required lines of details_text",
+      "details": "jobDetailsMetadata label/value lines as displayed: remote type, locations (five shown without clicking), time type, job requisition id",
+      "excluded": "legal notice/cookie banner, site header/navigation, Sign In, Apply button, 'View All 9 Locations' expand control (not clicked; the four collapsed locations are not displayed), 'posted on' label with its volatile 'Posted 26 Days Ago' stamp, jobSidebar company side cards with collapsed Read more, Follow Us footer, privacy link, Workday logo/copyright"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:02:11.618000+00:00",
+      "sha256": "2947f27c30494638f3ddba96004cf21e9877d81e329b02363412ba73326056ba"
+    },
+    {
+      "observed_at": "2026-12-15T23:02:19.058000+00:00",
+      "sha256": "2947f27c30494638f3ddba96004cf21e9877d81e329b02363412ba73326056ba"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Ireland-Remote/Sr-Staff-Platform-Operations-Engineer_261367-1",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T23:02:27.483153+00:00"
+}

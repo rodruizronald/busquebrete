@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.5076849579345435,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.4893002089811489,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 4061,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:59:34.347444+00:00",
+  "company_slug": "sumo_logic",
+  "content_hash": "2296755c468ac4238de12dec54bfcda4f6318bf785a87ec694c0dbe41efec686",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "18a32a12aff42aab575c6449b3f6da132ece98654ab2b4ab820dc6314bc83739",
+    "page.html": "fe9a0c5a4c43e9c9cdeaddd53977d531f6cf45b1bd87db516e609be1f170ed77"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://job-boards.greenhouse.io/sumologic/jobs/8431087",
+  "retrieved_at": "2026-12-15T21:59:34.207116+00:00",
+  "source_url": "https://job-boards.greenhouse.io/sumologic/jobs/8431087",
+  "status": "success",
+  "title": "Consultant II"
+}

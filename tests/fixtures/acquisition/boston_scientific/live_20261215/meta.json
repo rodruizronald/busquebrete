@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.7987364169675857,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.7744982080766931,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 2851,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:58:50.376153+00:00",
+  "company_slug": "boston_scientific",
+  "content_hash": "78ad053e218716936f1d7369f3af745dcf29b8ba24d183728f29164ce5084f21",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "30b6732084515125cdcae454d9b60908085a7746fc70d0a6d4a4a6f1c5fa31f0",
+    "page.html": "c0bf025090b9aaf1101918b3413084a24807b9a1ae7eb98b8f96455df3b86417"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://jobs.bostonscientific.com/job/Plaza-Roble%2C-Escaz%C3%BA-Marketing-Intern-Costa-Rica/1439653300/",
+  "retrieved_at": "2026-12-15T21:58:50.235901+00:00",
+  "source_url": "https://jobs.bostonscientific.com/job/Plaza-Roble%2C-Escaz%C3%BA-Marketing-Intern-Costa-Rica/1439653300/",
+  "status": "success",
+  "title": "Marketing Intern | Costa Rica"
+}

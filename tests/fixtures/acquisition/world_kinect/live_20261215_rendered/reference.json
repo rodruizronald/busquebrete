@@ -1,0 +1,56 @@
+{
+  "selected_url": "https://wfscorp.wd5.myworkdayjobs.com/en-US/wfscareers/job/SAN-JOSE-COSTA-RICA/IT-Cloud-Engineer-III_R23191",
+  "observed_url": "https://wfscorp.wd5.myworkdayjobs.com/en-US/wfscareers/job/SAN-JOSE-COSTA-RICA/IT-Cloud-Engineer-III_R23191",
+  "observation_started_at": "2026-12-15T23:03:41.680000+00:00",
+  "observation_finished_at": "2026-12-15T23:03:50.554000+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://wfscorp.wd5.myworkdayjobs.com/en-US/wfscareers/job/SAN-JOSE-COSTA-RICA/IT-Cloud-Engineer-III_R23191",
+        "title": "IT Cloud Engineer III"
+      },
+      "outcome": "open; posting chosen from the visible listing earlier on 2026-12-15 during the earlier title/location check, re-opened for the acquisition-fix verification"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:03:48.048000+00:00",
+      "sha256": "d9970a215721a6898fb4ce0f9c9a8bf2ab66a292ce0f74b15bc084187fb98d2f"
+    },
+    {
+      "observed_at": "2026-12-15T23:03:50.554000+00:00",
+      "sha256": "d9970a215721a6898fb4ce0f9c9a8bf2ab66a292ce0f74b15bc084187fb98d2f"
+    }
+  ],
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:04:28.905000+00:00",
+      "sha256": "d9970a215721a6898fb4ce0f9c9a8bf2ab66a292ce0f74b15bc084187fb98d2f"
+    },
+    {
+      "observed_at": "2026-12-15T23:04:31.408000+00:00",
+      "sha256": "d9970a215721a6898fb4ce0f9c9a8bf2ab66a292ce0f74b15bc084187fb98d2f"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "snapshot": {
+    "title": "IT Cloud Engineer III",
+    "description": "At World Fuel, our employees are the key to our global success. We are industry leaders due to the innumerable talents of our approximately 5000 strong professional team. Our people thrive in an entrepreneurial and culturally-diverse environment, where innovative thinking, collaboration and efficient execution are highly valued. Our high-performance culture is what allows us to drive sustained growth. Stronger together, we promote an environment where individuals can thrive.\nAbout the Role\nThe IT Cloud Engineer III is a senior individual contributor (IC) on the Cloud Platform Governance team. You'll maintain and evolve the company's multi-cloud (AWS and Azure) platform governance, technology and services using modern software engineering practices. you'll build, automate and run the guardrails, tooling and APIs that keep a large multi account environment secure, compliant, cost efficient and easy for engineering teams to consume. The role uses software driven methods, including cloud automation, CI/CD pipelines and Infrastructure as code (IAC). The goals are to simplify, standardize and optimize platform operations, shorten cycle times, and improve security, availability, service agility and user experience.\nWhat You’ll Do\nYou’ll lead the design and development of complex cloud platform automation solutions, from requirements through production support.\nYou’ll build, deploy, and maintain high-performance APIs using TypeScript and GraphQL, that expose governance, inventory and compliance data to internal customers.\nDevelop and maintain IaC (OpenTofu, Terraform or equivalent) and CI/CD pipelines with automated testing, policy checks and safe rollout practices.\nImplement and improve preventive and detective guardrails: SCPs, Azure Policy, Security hub and defender for Cloud, and automated remediations.\nMaintain hardened, standardized images and the patching automation that keeps them current.\nTroubleshoot and resolve advanced platform issues with minimal supervision, including root-cause analysis and preventive fixes.\nYou’ll mentor junior engineers and conduct comprehensive code reviews\nYou’ll troubleshoot and resolve advanced cloud platform-related issues with minimal supervision\nYou’ll collaborate across teams to architect scalable and secure solutions\nYou’ll optimize cloud platform for reliability, performance, and efficiency using observability and metrics to guide priorities.\nYou’ll drive initiatives for continuous improvement and adoption of best practices and support onboarding of newly acquired accounts, tenants and environments into governance.\nWhat You Have (Qualifications)\nYou have 5+ years of experience in cloud-focused software engineering\nYou have advanced skills in TypeScript, GraphQL, and API design\nYou have strong knowledge of cloud security posture management (CSPM), cloud security controls and compliance frameworks (eg: CIS, CCM, CSF etc)\nYou have experience with containerization and automated guardrails\nProficiency in IaC and CI/CD (Eg: terraform or similar), plus git based workflows\nYou have proven ability to lead projects and work collaboratively across teams\nWhat You'll Learn\nYou'll learn to work in a innersource community\nYou'll learn to promote self service using automation\nYou'll learn to maintain everything-as-code\nyou'll learn how governance, security and cost decisions are made across a large multi cloud environment.\nPlease note that by submitting an employment application you consent to World Fuel Services processing your information for this role and potentially for future employment opportunities, in accordance with applicable laws. To learn more about how we protect and/or process personal information, please visit the WFS Privacy Center at: https://www.wfscorp.com/en/privacy-center.\nPetroServicios de Costa Rica, S.R.L.",
+    "details_text": "locations\nSAN JOSE, COSTA RICA\ntime type\nFull time\njob requisition id\nR23191",
+    "location_text": "SAN JOSE, COSTA RICA",
+    "scope": {
+      "title": "[data-automation-id=jobPostingHeader] h2 under the posting page",
+      "description": "[data-automation-id=jobPostingDescription] Workday job description body from the company intro through the employing entity / privacy consent line, one block/list item per line (DOM text, no CSS text-transform present)",
+      "details": "[data-automation-id=jobDetailsMetadata] label/value pairs (locations, time type, job requisition id); labels are screen-reader dt elements shown with icons",
+      "location": "[data-automation-id=locations] dd under the title",
+      "excluded": "cookie consent banner, site header/navigation, Apply button, 'posted on' / 'Posted N Days Ago' volatile stamp, sidebar About Us card with Read More (collapsed company boilerplate), Follow Us footer, Workday copyright"
+    },
+    "source_location_absent": false
+  },
+  "resolved_url": "https://wfscorp.wd5.myworkdayjobs.com/en-US/wfscareers/job/SAN-JOSE-COSTA-RICA/IT-Cloud-Engineer-III_R23191",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T23:04:43.257946+00:00"
+}

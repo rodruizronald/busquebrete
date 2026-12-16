@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.7120884159812704,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.6901944170240313,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 9270,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T22:03:44.264939+00:00",
+  "company_slug": "techwarely",
+  "content_hash": "c2ed44feb46db39a2a6c5ab6c19ffa5cbe132994110bcc149b884ad20fbf1e89",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "2e91014b0effb02bb6cc6e463c7e9d1576c8046009fee3e51e4491d3b37d3f36",
+    "page.html": "931dbfad5f0df35bdd4f805ef263eeb88c9d3ff2edd1d62d674955d1c727935a"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://techwarely.com/careers/589ac8d3-82d8-4ad5-9741-3f95113f0c60",
+  "retrieved_at": "2026-12-15T22:03:44.118299+00:00",
+  "source_url": "https://techwarely.com/careers/589ac8d3-82d8-4ad5-9741-3f95113f0c60",
+  "status": "success",
+  "title": "Senior Full Stack Engineer"
+}

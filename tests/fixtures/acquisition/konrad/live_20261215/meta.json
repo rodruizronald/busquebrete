@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.23972983297426254,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.21483395900577307,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 5091,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:57:44.645370+00:00",
+  "company_slug": "konrad",
+  "content_hash": "eb9e088aeaab4925342b244730325a346670c2d61edac381b7485075d1f32be3",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "01dc1773a3987e058db16fc8245b370481248cbb888bc882016bd57f62a6635d",
+    "page.html": "314271ccc8d8e8c333b52ce7e5262cfde6467d22c9af4a85a4f7af9bb09f7928"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "jsonld",
+  "resolved_url": "https://www.konrad.com/careers/job/associate-consultant_8234847003",
+  "retrieved_at": "2026-12-15T21:57:44.503565+00:00",
+  "source_url": "https://www.konrad.com/careers/job/associate-consultant_8234847003",
+  "status": "success",
+  "title": "Associate Consultant"
+}

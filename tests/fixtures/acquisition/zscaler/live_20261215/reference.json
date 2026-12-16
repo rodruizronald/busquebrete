@@ -1,0 +1,54 @@
+{
+  "selected_url": "https://job-boards.greenhouse.io/zscaler/jobs/5291928007",
+  "browser_final_url": "https://job-boards.greenhouse.io/zscaler/jobs/5291928007",
+  "observation_started_at": "2026-12-15T21:50:23.052609+00:00",
+  "observation_finished_at": "2026-12-15T21:50:32.840770+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291928007"
+      },
+      "outcome": "open, used"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:50:29.831301+00:00",
+      "sha256": "289158fc5413f1cecdf092686277311cf00654f4c53cdb079df2b3491a374a2c"
+    },
+    {
+      "observed_at": "2026-12-15T21:50:32.840734+00:00",
+      "sha256": "289158fc5413f1cecdf092686277311cf00654f4c53cdb079df2b3491a374a2c"
+    }
+  ],
+  "stable_before_capture": true,
+  "snapshot": {
+    "title": "Principal Machine Learning Engineer",
+    "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\nRole\nWe are seeking a Principal Machine Learning Engineer to serve as a founding member and foundational architect of our AI Security team. In this high-impact Hybrid role (based in Santa Clara, CA or Bellevue, WA with a 3 days in office requirement), you will report directly to the Director of Software Development Engineering in the AI Security department. In this role, you will lead the architecture, development, and scaling of a high-reliability, low-latency AI security solution serving hundreds of millions of users, designing core infrastructure components and distributed systems while collaborating cross-functionally across the full product engineering lifecycle.\nWhat You’ll Do (Role Expectations)\nLead the end-to-end lifecycle of scalable AI/ML solutions—from ideation and model training to deployment, monitoring, and continuous optimization\nDesign and optimize production AI/ML models and data pipelines to enhance real-time cybersecurity intelligence with high-throughput, low-latency microservices\nArchitect AI platform infrastructure supporting distributed training, real-time inference, and full-stack observability using Kubernetes and MLOps frameworks\nBuild resilient, highly concurrent, and fault-tolerant distributed systems utilizing modern messaging and event-streaming protocols\nSpearhead complex, multi-functional initiatives by establishing technical roadmaps, driving interdisciplinary execution, and mentoring junior and mid-level engineers\nWho You Are (Success Profile)\nDemonstrates strong ownership and strategic leadership, effortlessly bridging macro-level architectural strategy with hands-on technical execution.\nThrives on complex technical challenges, applying rigorous analytical thinking to deliver high-impact solutions.\nEmpathizes deeply with customer and stakeholder needs, ensuring every engineering decision directly addresses core business challenges.\nMaintains continuous technical curiosity, actively evaluating emerging tools, frameworks, and methodologies to drive innovation.\nAligns technical initiatives with organizational vision, designing infrastructure capable of supporting global enterprise scale.\nWhat We’re Looking For (Minimum Qualifications)\n10+ years of professional or academic experience in machine learning, statistical modeling, and applied AI systems\nBachelor's degree in Computer Science, Mathematics, or a related quantitative field (Master's or Ph.D. preferred)\nStrong engineering proficiency in Python, SQL, C++, Go or Rust, along with core ML frameworks and Kubernetes for cloud-native deployment\nProven experience leveraging cloud AI platforms (AWS SageMaker, GCP Vertex AI, or Azure ML)\nHands-on experience with performance profiling, containerized microservices, Git workflows, and automated CI/CD pipelines\nExceptional communication skills with a track record of translating complex technical concepts for executive and cross-functional stakeholders\nWhat Will Make You Stand Out (Preferred Qualifications)\nExperience working with LLM architectures, foundation models, and LLM optimization techniques such as quantization and distillation\nDemonstrated track record of designing, building, and deploying mission-critical AI applications and enterprise MLOps architectures at scale\nDeep expertise in system-level languages such as C/C++ or Rust, with a dedicated focus on low-latency performance tuning\n#LI-YC2 #LI-Hybrid\nZscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training.\nThe base salary range listed for this full-time position excludes commission/ bonus/ equity (if applicable) + benefits.\nBase Pay Range\n$212,000 - $265,000 USD\nAt Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure.\nOur Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including:\nVarious health plans\nTime off plans for vacation and sick time\nParental leave options\nRetirement options\nEducation reimbursement\nIn-office perks, and more!\nLearn more about Zscaler's hybrid working model and benefits here.\nBy applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines.\nZscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. See more information by clicking on the Know Your Rights: Workplace Discrimination is Illegal link.\nPay Transparency\nZscaler complies with all applicable federal, state, and local pay transparency rules.\nZscaler is committed to providing reasonable support (called accommodations or adjustments) in our recruiting processes for candidates who are differently abled, have long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support.",
+    "details_text": "",
+    "scope": {
+      "title": ".job__title h1 (visible role heading)",
+      "description": ".job__description (full visible job description container)",
+      "location": ".job__location (visible location line under the title)",
+      "excluded": "Back to jobs link, Apply button, application form (.application--container), Greenhouse footer"
+    },
+    "location_text": "Bellevue, Washington, USA; Santa Clara, California, USA",
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:51:15.890172+00:00",
+      "sha256": "289158fc5413f1cecdf092686277311cf00654f4c53cdb079df2b3491a374a2c"
+    },
+    {
+      "observed_at": "2026-12-15T21:51:18.903753+00:00",
+      "sha256": "289158fc5413f1cecdf092686277311cf00654f4c53cdb079df2b3491a374a2c"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://job-boards.greenhouse.io/zscaler/jobs/5291928007",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:51:20.625260+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.34242224995978177,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.32436037494335324,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 8058,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:49:39.162887+00:00",
+  "company_slug": "cloudbeds",
+  "content_hash": "fcb8a6d476cbb7201775d76f667043fac8ff64de70793af3339adf2b898a7e48",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "48ec598602b2e0fad99eaf7a2d02f27c6e1edc0518d8e4667cfef77a7b3f8c8a",
+    "page.html": "db814671d4c11e59cf283a79606e2a82873957a8652aea27e857ca940496a9d8"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://job-boards.greenhouse.io/cloudbeds/jobs/4727712005",
+  "retrieved_at": "2026-12-15T21:49:39.017735+00:00",
+  "source_url": "https://job-boards.greenhouse.io/cloudbeds/jobs/4727712005",
+  "status": "success",
+  "title": "Account Manager"
+}

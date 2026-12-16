@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.4129294160520658,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.40186658303719014,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 3273,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:56:19.329598+00:00",
+  "company_slug": "kake",
+  "content_hash": "672f3ffab9b20c880f98a2189b91487ebc17cf96ed6fa5fd9192f42323c3e309",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "99d6ae1be1b310f604b862b3e0302ebbf0e643310ac64b00ccada9eca6c95605",
+    "page.html": "b6106a377f190613bdf9ab886affd78dc4c677ec562f7bda1f7673d12742edea"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "jsonld",
+  "resolved_url": "https://kake.co/jobs/director-of-software-engineering-b04cb0342113",
+  "retrieved_at": "2026-12-15T21:56:19.201910+00:00",
+  "source_url": "https://kake.co/jobs/director-of-software-engineering-b04cb0342113",
+  "status": "success",
+  "title": "Director of Software Engineering"
+}

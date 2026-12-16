@@ -1,0 +1,68 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.9377250421093777,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.9340513750212267,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 17.165390792069957,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.4537221669452265,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 16.694909000070766,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 5504,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T23:04:41.778025+00:00",
+  "company_slug": "intel",
+  "content_hash": "554d7ae1f54729a37e318ee5e5b1dc6420c448172408f066eeafdcc4d54816d9",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "ccba23189dd1108d00fd1c394eb71c9cae869427045a8239a9f8d52e63599120",
+    "page.html": "19361cb7e714aad34b12afa92edbbb6fd04647e99c95c0889197bcc3acd28660"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "rendered_jsonld",
+  "resolved_url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0289989",
+  "retrieved_at": "2026-12-15T23:04:24.955561+00:00",
+  "source_url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0289989",
+  "status": "success",
+  "title": "Software Application Development Engineer"
+}
