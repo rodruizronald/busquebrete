@@ -1,9 +1,10 @@
-"""Pin the ``board-investigator`` subagent, its Bash allowlist, and its MCP pin.
+"""Pin the ``board-investigator`` subagent and its Bash allowlist.
 
 The agent reads untrusted career pages, so the guarantees that matter are
-structural: no edit tools, a Bash allowlist that fails closed, a pinned
-Playwright MCP version shared with ``.mcp.json``, and a prompt whose commands
-the allowlist actually permits.
+structural: no edit tools, a Bash allowlist that fails closed, and a prompt
+whose commands the allowlist actually permits. What it shares with the other
+browsing agent (browser tools, guard, MCP pin) is pinned in
+``test_browsing_agents.py``.
 """
 
 from __future__ import annotations
@@ -19,6 +20,8 @@ from typing import Any
 
 import pytest
 import yaml
+
+from tests.unit.claude_agents import hook_command, pre_tool_hooks, tools
 
 ROOT = Path(__file__).resolve().parents[2]
 AGENT = ROOT / ".claude" / "agents" / "board-investigator.md"
@@ -64,30 +67,14 @@ def _run_hook(payload: object) -> str:
 def test_agent_has_no_edit_or_delegation_tools() -> None:
     meta, _ = _agent()
     assert meta["name"] == AGENT.stem
-    tools = {tool.strip() for tool in meta["tools"].split(",")}
-    assert tools == {"Read", "Grep", "Glob", "Bash", "mcp__playwright__*"}
-
-
-def test_playwright_is_inline_and_pinned_like_mcp_json() -> None:
-    """Inline keeps the server out of the main session; one version for both."""
-    meta, _ = _agent()
-    servers = meta["mcpServers"]
-    assert isinstance(servers, list) and len(servers) == 1
-    inline = servers[0]["playwright"]
-    shared = json.loads((ROOT / ".mcp.json").read_text())["mcpServers"]["playwright"]
-    assert inline == shared
-    package = next(arg for arg in inline["args"] if arg.startswith("@playwright/mcp"))
-    assert re.fullmatch(r"@playwright/mcp@\d+\.\d+\.\d+", package), package
+    listed = set(tools(meta))
+    assert {"Read", "Grep", "Glob", "Bash"} <= listed
+    assert not listed & {"Edit", "Write", "NotebookEdit", "Skill", "Agent"}
 
 
 def test_bash_hook_is_wired_to_the_allowlist_script() -> None:
     meta, _ = _agent()
-    (group,) = meta["hooks"]["PreToolUse"]
-    assert group["matcher"] == "Bash"
-    (entry,) = group["hooks"]
-    assert entry["command"] == (
-        'python3 -I "$CLAUDE_PROJECT_DIR/.claude/hooks/investigator_bash.py"'
-    )
+    assert pre_tool_hooks(meta)["Bash"] == hook_command("investigator_bash")
 
 
 def test_every_path_the_prompt_names_exists() -> None:
@@ -155,6 +142,8 @@ DENIED = {
     "cat": "cat .env",
     "unparseable": "curl -sL 'https://a.com",
     "empty": "",
+    "sort writes a file": "curl -sL https://a.com | sort -o page.txt",
+    "uniq writes a file": "curl -sL https://a.com | uniq - out.txt",
     "glued hash": 'curl -sL "https://a.com/jobs"#; rm -rf src',
     "unquoted glued hash": "curl -sL https://a.com/#/jobs; rm -rf src",
     "trailing comment": "curl -sL https://a.com # harmless note",

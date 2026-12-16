@@ -28,7 +28,7 @@ This file holds only what applies to every task. Area-specific contracts live in
 | `posting-acquisition.md` | `src/job_pipeline/content/`, posting capture scripts, `integrate-posting` | `job-pipeline integrate`, secret masking, acquisition harness, frames, title and header recovery |
 | `model-leaves.md` | `src/job_eligibility/`, `src/job_extractor/`, evaluation scripts | grounding, evaluation corpora and gates, prompt hashes, model defaults, technology normalization |
 | `testing.md` | `tests/**` | the two regression corpora, real-SQLite persistence tests, batch tests, the asyncio harness |
-| `ci-and-hooks.md` | `.github/`, `.pre-commit-config.yaml`, `pyproject.toml`, `uv.lock`, `.claude/settings.json`, `.claude/hooks/`, `.claude/agents/`, `.mcp.json`, the `create-pr` skill | pre-commit trigger rationale, CI jobs, the `ci-ok` ruleset, Claude Code settings and hooks, the `board-investigator` agent and its Playwright pin, how `create-pr` decides tests and doc leads |
+| `ci-and-hooks.md` | `.github/`, `.pre-commit-config.yaml`, `pyproject.toml`, `uv.lock`, `.claude/settings.json`, `.claude/hooks/`, `.claude/agents/`, `.mcp.json`, the `create-pr` skill | pre-commit trigger rationale, CI jobs, the `ci-ok` ruleset, Claude Code settings and hooks, the browsing and review subagents, their hooks, and the Playwright pin, how `create-pr` decides tests and doc leads |
 
 ## Commands
 
@@ -92,6 +92,8 @@ Invariants that cut across areas, each specified in full in the rule named:
 - Change the schema by editing the models and regenerating the single `0001` revision, never by adding an upgrade step (`persistence.md`).
 - Layering allowlists in `tests/unit/test_layering.py` may only shrink; widening one is a deliberate edit that surfaces in review (`discovery-architecture.md`).
 
+The `invariant-reviewer` subagent checks a diff against these and the other invariants no test fully enforces; `create-pr` runs it before opening a pull request.
+
 ## Architecture
 
 ### Four package roots
@@ -111,7 +113,7 @@ job_discovery   → neither leaf nor job_pipeline
 
 ## Adding a company or a posting
 
-Discovery onboarding is the `integrate-company` skill, driven by the tracked `new-companies.json` queue; posting-content validation is the separate `integrate-posting` skill. Their boundaries and definitions of done are in `discovery-boards.md` and `posting-acquisition.md`. Live-page investigation for a board goes to the `board-investigator` subagent, which keeps browser output out of the main session.
+Discovery onboarding is the `integrate-company` skill, driven by the tracked `new-companies.json` queue; posting-content validation is the separate `integrate-posting` skill. Their boundaries and definitions of done are in `discovery-boards.md` and `posting-acquisition.md`. Browser work goes to subagents, never the main session, which has no browser server: `board-investigator` for a board's live page and `posting-observer` for posting selection and the browser reference.
 
 ## Conventions
 
