@@ -1,0 +1,56 @@
+{
+  "selected_url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0289989",
+  "observed_url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0289989",
+  "observation_started_at": "2026-12-15T23:03:49.940000+00:00",
+  "observation_finished_at": "2026-12-15T23:04:13.400000+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0289989",
+        "title": "Software Application Development Engineer"
+      },
+      "outcome": "open; posting chosen from the listing earlier on 2026-12-15 during the earlier title/location check, re-opened for verification of the script-shell render fix"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:04:03.384000+00:00",
+      "sha256": "b0fe9fa11a6a8b310d4eb1e4edaff3cae7b1ed4040845eadaa8d0483f5733f8b"
+    },
+    {
+      "observed_at": "2026-12-15T23:04:13.400000+00:00",
+      "sha256": "b0fe9fa11a6a8b310d4eb1e4edaff3cae7b1ed4040845eadaa8d0483f5733f8b"
+    }
+  ],
+  "snapshot": {
+    "title": "Software Application Development Engineer",
+    "description": "Job Details:\nJob Description:\nJoin Intel as a Software Application Development Engineer and play a key role in building innovative software solutions that empower users and create seamless experiences. In this role, you will design, develop, test, and debug software applications spanning both frontend and backend development, using modern methodologies and programming languages. Your contributions will directly enhance software quality, usability, and security, driving impactful results within a collaborative and dynamic environment.\nAs part of Intel's Global IT organization, you will join a team focused on delivering high-quality technology solutions that support Intel's worldwide operations. This group plays a critical role in enabling Intel's business excellence by ensuring systems are robust, secure, and aligned with Intel's broader goals. Our mission is to foster innovation and support Intel's technological leadership by delivering scalable and reliable IT systems.\nThe primary responsibilities for this role will include, but are not limited to:\nAssist with IT system configuration and maintenance activities to ensure optimal functionality.\nSupport enterprise application operations, including monitoring, maintenance, and process improvements.\nTroubleshoot software issues, collaborating across teams to resolve challenges efficiently.\nCollaborate with cross-functional teams to analyze user stories and define system requirements.\nWrite functional code, automate builds and deployments, and conduct unit, integration, and end-to-end testing.\nEnsure adherence to secure coding practices and software legal compliance guidelines.\nEngage with end users to identify necessary modifications and system enhancements.\nDocument technical processes and contribute to creating and maintaining technical documentation.\nExplore and apply industry-standard methodologies such as Agile and DevOps in project execution.\nQualifications:\nMinimum Qualifications:\nMinimum qualifications are required to be initially considered for this position.\nBachelor's degree in Computer Science, Information Technology, Information Systems, Software Engineering, or a related field with 2-3 years of hands-on experience in production support, customer service, and software development.\nProficiency in modern programming languages such as Python, Java, JavaScript, or C#.\nFamiliarity with frontend and backend development frameworks (e.g., React).\nExperience with software development methodologies such as Agile or Scrum.\nBasic understanding of secure coding practices and software legal compliance guidelines.\nAdvanced troubleshooting and analytical problem-solving skills.\nContributing ideas that improve customer experience and operational excellence.\nIntermediate to Advanced English proficiency (both verbal and written).\nMust have unrestricted - permanent right to work in Costa Rica.\nPreferred Qualifications:\nPreferred qualifications are in addition to the minimum requirements and are considered a plus factor in identifying top candidates.\nStrong interest in learning new technologies and contributing to innovative projects.\nEffective communication and collaboration skills for cross-functional teamwork.\nAbility to adapt to evolving priorities and thrive in a fast-paced environment.\nKnowledge of RPA technologies like UiPath for implementation and support.\nKnowledge of SAP Fieldglass for support.\nUnderstanding Business-to-Business technical support.\nExperience leveraging AI tools such as Microsoft Copilot, Gemini, Agentic AI or similar technologies to research and solve technical challenges.\nWe invite you to bring your curiosity, passion, and problem-solving skills to Intel. Apply today and become part of a team where your contributions will drive impactful change and help shape the future of technology.\nShift:\nShift 1 (Costa Rica)\nPrimary Location:\nCosta Rica, San Jose\nAdditional Locations:\nPosting Statement:\nAll qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance.\nPosition of Trust\nN/A\nWork Model for this Role\nThis role will be eligible for our hybrid work model which allows employees to split their time between working on-site at their assigned Intel site and off-site. * Job posting details (such as work model, location or time type) are subject to change.\n*\nADDITIONAL INFORMATION: Intel is committed to Responsible Business Alliance (RBA) compliance and ethical hiring practices. We do not charge any fees during our hiring process. Candidates should never be required to pay recruitment fees, medical examination fees, or any other charges as a condition of employment. If you are asked to pay any fees during our hiring process, please report this immediately to your recruiter.",
+    "details_text": "locations\nCosta Rica, San Jose\ntime type\nFull time\njob requisition id\nJR0289989",
+    "location_text": "Costa Rica, San Jose",
+    "scope": {
+      "title": "Workday jobPostingHeader h2 (innerText; no CSS text-transform present)",
+      "description": "Workday jobPostingDescription body, one block/paragraph/list item per line from rendered innerText (no CSS text-transform present)",
+      "location": "location value displayed in the jobDetailsMetadata locations block under the title",
+      "details": "jobDetailsMetadata label/value lines as displayed: locations, time type, job requisition id",
+      "excluded": "cookie/legal notice banner, site header/navigation, Sign In, Apply button, 'posted on' label with its volatile 'Posted Today' stamp, jobSidebar company side card ('About Us' company marketing and recognitions blurb), Follow Us footer, privacy link, Workday logo/copyright"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:04:55.156000+00:00",
+      "sha256": "b0fe9fa11a6a8b310d4eb1e4edaff3cae7b1ed4040845eadaa8d0483f5733f8b"
+    },
+    {
+      "observed_at": "2026-12-15T23:05:00.607000+00:00",
+      "sha256": "b0fe9fa11a6a8b310d4eb1e4edaff3cae7b1ed4040845eadaa8d0483f5733f8b"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0289989",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T23:05:08.356283+00:00"
+}

@@ -1,0 +1,61 @@
+{
+  "selected_url": "https://www.edwards.com/job/52779/senior-business-analyst-customer-experience",
+  "observed_url": "https://www.edwards.com/job/52779/senior-business-analyst-customer-experience",
+  "observation_started_at": "2026-12-15T23:05:15.193000+00:00",
+  "observation_finished_at": "2026-12-15T23:06:20.073000+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://www.edwards.com/job/52779/senior-business-analyst-customer-experience",
+        "title": "Senior Business Analyst, Customer Experience"
+      },
+      "outcome": "open; first open posting in document order, chosen from the listing earlier on 2026-12-15 during the earlier title/location check, re-opened for verification of the label/value detail fix"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:06:09.746000+00:00",
+      "sha256": "4ae986823dbc59b0ee2adca5adbf030a3b69310fb8ba3ab246bf52695afa7e59"
+    },
+    {
+      "observed_at": "2026-12-15T23:06:20.073000+00:00",
+      "sha256": "4ae986823dbc59b0ee2adca5adbf030a3b69310fb8ba3ab246bf52695afa7e59"
+    }
+  ],
+  "snapshot": {
+    "title": "Senior Business Analyst, Customer Experience",
+    "description": "Innovation starts from the heart. Edwards Lifesciences is the leading global structural heart innovation company, driven by a passion to improve patient lives. With millions of patients served in over 100 countries, each team makes a meaningful contribution by improving patient outcomes and discovering lasting solutions for unmet patient needs. Our Senior Business Analyst position is a unique career opportunity that could be your next step towards an exciting future.\nHow you’ll make an impact:\nLead efforts to optimize business processes and systems by assessing business needs and developing, proposing and lead in the implementation of solutions. Act as a Subject Matter Expert (SME) in business processes in the area of responsibility\nLead the development of functional business requirements and articulate system functionality and features. Translate the needs of business into functional requirements\nPerform complex root cause analysis and troubleshoot business processes including testing and researching data integrity/accuracy\nIdentify and recommend innovations that significantly enhance efficiency and effectiveness of business processes\nDevelop strategies for Organizational Change management, training and communication: Lead efforts to understand impact of process and system changes on users; implement strategies for minimizing organizational disruption, streamlining transition and improving adoption\nFacilitate process mapping and requirements gathering sessions\nLead testing and validation of processes and systems to ensure adherence functional requirements\nServe as liaison between business process owners in Business Units, Functional Groups, Regions and IT. Enable super-users (by training and performing knowledge transfer) to drive business process automation and optimization\nTrain users on new processes, workflows, and/or systems\nWhat you’ll need (Required):\nA Bachelor's Degree and a minimum of 5 years of related experience or equivalent work experience based on Edwards criteria\nWhat else we look for (Preferred):\nCRM platform certification\nCertification in International Institute of Business Analysis (IIBA) or equivalent\nExperience working in complex, matrixed and global business environment\nProven expertise in usage of MS Office Suite\nStrong written and verbal communication skills and interpersonal relationship skills including negotiating and relationship management skills with ability to drive achievement of objectives\nSubstantial understanding and knowledge of requirement solicitation and consulting practices, process mapping, project management principles, and software development lifecycle\nAbility to adapt to new technologies\nAbility to adapt to rapidly changing environment\nStrong problem-solving, organizational, analytical and critical thinking skills\nStrict attention to detail\nAbility to manage competing priorities in a fast-paced environment\nMust be able to work in a team environment, including inter-departmental teams and key contact representing the organization on contracts or projects\nAbility to interact with senior internal and external personnel on significant matters often requiring coordination between organizations",
+    "details_text": "Job reference\nReq-52779\nType\nFull time\nCategory\nProject\nLocation\nCosta Rica-Cartago-BSC",
+    "location_text": "Costa Rica-Cartago-BSC",
+    "scope": {
+      "title": "visible job section h2 (innerText; no CSS text-transform present)",
+      "description": "visible job-description rich-text column (paragraphs, headings and list items, one per line) followed by the visible equal-opportunity / reasonable-accommodation statements block",
+      "location": "value under the visible 'Location' h5 in the desktop job-details sidebar",
+      "details": "visible desktop job-details sidebar label/value lines as displayed: Job reference, Type, Category, Location (the md:hidden mobile duplicate is not displayed at this viewport)",
+      "excluded": "site header/navigation and search, 'Job Details' template eyebrow above the title, Apply Now link, 'Posted for' label with its volatile '4 days ago' stamp, legal-entity logo, 'SHARE THIS JOB' heading and Facebook/X/LinkedIn share links, 'About Edwards Lifesciences' company section (site-wide company blurb with video), 'What we offer' navigation cards (Diversity, inclusion & belonging / Our benefits), collapsed accordion controls not expanded (Disability accommodation for employment applications / Recruiting scam alert / For United States applicants only), 'Follow Edwards on' social footer and site footer; site-wide template passages shown on every posting of this company (operator decision 2026-12-15): see excluded_template_passages",
+      "excluded_template_passages": [
+        "Edwards Lifesciences is an equal opportunity employer. We believe that diversity and inclusion are essential to creating an environment where all our employees can grow and thrive. Guided by our values of integrity and service, we are committed to maintaining a culture of inclusivity and belonging by creating a welcoming workplace for people of all backgrounds.",
+        "Edwards Lifesciences is committed to providing reasonable accommodations and adjustments to individuals with a disability or neurodivergence. If you need an accommodation or adjustment during the application, interview, or hiring process, please see the disability accommodation section below."
+      ],
+      "excluded_template_note": "Visible on the page and removed from the required reference after observation; stability_reads hash the full observed text including these passages."
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:06:39.629000+00:00",
+      "sha256": "4ae986823dbc59b0ee2adca5adbf030a3b69310fb8ba3ab246bf52695afa7e59"
+    },
+    {
+      "observed_at": "2026-12-15T23:06:44.987000+00:00",
+      "sha256": "4ae986823dbc59b0ee2adca5adbf030a3b69310fb8ba3ab246bf52695afa7e59"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://www.edwards.com/job/52779/senior-business-analyst-customer-experience",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T23:41:54.267070+00:00"
+}
