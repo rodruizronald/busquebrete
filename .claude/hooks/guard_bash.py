@@ -70,10 +70,23 @@ MESSAGE_FILE = "Pass the subject with `-m`, not a message file."
 
 
 def tokenize(command: str) -> list[str]:
-    """Split like a shell, keeping unquoted newlines as separator tokens."""
-    lexer = shlex.shlex(command, posix=True, punctuation_chars=True)
+    """Split like a shell, keeping unquoted newlines as separator tokens.
+
+    A backslash-newline is a line continuation, not a separator, so it is
+    removed first, as the shell does outside single quotes.
+
+    Two shlex defaults disagree with bash and are overridden. shlex starts a
+    comment at ``#`` anywhere, but bash only at the start of a word, so
+    ``x#; git commit --no-verify`` would hide the commit from the check:
+    comments are disabled, and a real one simply shows up as extra tokens.
+    And shlex splits words at characters bash keeps inside them, such as the
+    ``:`` of a URL, so those are added to the word characters.
+    """
+    lexer = shlex.shlex(command.replace("\\\n", ""), posix=True, punctuation_chars=True)
     lexer.whitespace = " \t\r"
     lexer.whitespace_split = False
+    lexer.commenters = ""
+    lexer.wordchars += ":@%+,#!^[]{}"
     return list(lexer)
 
 

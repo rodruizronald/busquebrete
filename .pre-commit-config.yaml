@@ -55,8 +55,10 @@ repos:
         # discovery-only boundary of integrate-company.
         # .claude/hooks/ and .claude/settings.json are in it because
         # test_claude_hooks.py pins the hooks and the settings that wire them.
+        # .claude/agents/ and .mcp.json are in it because
+        # test_board_investigator.py pins the agent, its hook, and its MCP pin.
         # scripts/ is loaded by path from its unit tests, and pyproject.toml
         # and uv.lock decide which dependency versions everything runs on.
         # The create-pr skill reads this pattern to decide whether a pull
         # request must run the suite; test_pr_context.py pins the format.
-        files: '^(src/.*|migrations/.*|scripts/.*|tests/.*|\.claude/skills/.*|\.claude/hooks/.*|\.claude/settings\.json|pyproject\.toml|uv\.lock)$'
+        files: '^(src/.*|migrations/.*|scripts/.*|tests/.*|\.claude/skills/.*|\.claude/hooks/.*|\.claude/agents/.*|\.claude/settings\.json|\.mcp\.json|pyproject\.toml|uv\.lock)$'

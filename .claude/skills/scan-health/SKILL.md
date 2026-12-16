@@ -35,7 +35,9 @@ with the same flags, because the report above uses the defaults.
    scan of the same boards.
 
 To investigate one board, reproduce it alone with the handle the report
-gives: `uv run job-discovery integrate -c "<handle>"`. When the report says no
+gives: `uv run job-discovery integrate -c "<handle>"`. For a question about
+what the board's live page renders, hand it to the `board-investigator`
+subagent, which keeps browser output out of this session. When the report says no
 handle resolves, give the user the board's slug and ask how to select it.
 Diagnose with the `integrate-company` skill's `references/debugging-playbook.md`,
 and classify a suspected blocker against its `references/blocker-classes.md`.

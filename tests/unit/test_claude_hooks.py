@@ -62,6 +62,7 @@ ALLOWED = [
     "cat .env.example",
     "ls -la",
     "git push -u origin chore/claude-harness-settings",
+    'git commit \\\n  -m "fix: keep titles across a line continuation"',
 ]
 
 DENIED = {
@@ -83,6 +84,8 @@ DENIED = {
     "too long": 'git commit -m "fix: ' + "x" * 100 + '"',
     "second line of script": 'git add x\ngit commit --no-verify -m "fix: x"',
     "after operator": 'uv run ruff check . ; git commit -n -m "fix: x"',
+    "continued no-verify": 'git commit \\\n  --no-verify -m "fix: x"',
+    "hidden after glued hash": 'echo x#; git commit --no-verify -m "fix: x"',
     "cat env": "cat .env",
     "grep env": "grep OPENAI .env",
     "source env": "source ./.env",
