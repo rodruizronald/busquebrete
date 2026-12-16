@@ -402,10 +402,27 @@ addresses are often an office or a site code rather than the role location.
 
 `scripts/capture_posting.py` writes `page.html`, `content.txt`, and `meta.json`,
 plus `frame.html` when `frame_html` is non-empty. Metadata always records a
-boolean `frame` flag. The possible-secret scan includes parent HTML, selected
-frame HTML, composed text, and serialized metadata before any fixture files are
-written; the temporary fixture directory is published atomically. This is a
-pattern-based refusal check, not automatic HTML sanitization.
+boolean `frame` flag. The temporary fixture directory is published atomically.
+
+Possible secrets are masked in markup and refused everywhere else. Both
+`job-pipeline integrate` and `capture_posting.py` publish snapshots into a
+public repository, yet career pages ship values the scanner's six rules flag in
+their hidden markup: minified flags such as `password:!0`, `cookie:` object
+keys, template URLs, CSS selectors, translated "password" labels, and the
+Google Maps or widget keys every visitor's browser receives. A live check of 31
+refused companies found every match in `<script>`, `<style>`, or attribute
+markup and none in posting text. So `mask_secrets` replaces each matched value
+in parent and frame HTML with `REDACTED` (a `cookie:` header's value runs to the
+end of its line, never past its `</script>`/`</style>` or attribute quote) and
+leaves every other byte alone. Masking must not change the posting: the capture
+selects the posting again from the masked markup with `ladder.reselect`, the
+function snapshot replay also uses, and refuses unless text, title, method,
+status, requisition id, and hash are identical. `meta.json` records the masked
+files, rule names, and counts in `masked_secrets`, never a value. A match in
+composed text, metadata, or the review file still refuses with
+`secret_refusal`, and a final scan of every file refuses anything masking
+missed. Detection is unchanged except that a value of exactly `REDACTED` is
+safe; this is pattern-based masking, not general HTML sanitization.
 `scripts/probe_posting.py` prints method/text length on success or failure
 category, then status, redacted resolved/source-key URLs, and available trace
 page characters, found/inspected/qualifying totals, selected index, and per-frame

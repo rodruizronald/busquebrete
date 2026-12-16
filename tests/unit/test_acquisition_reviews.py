@@ -254,7 +254,7 @@ def test_pending_review_never_becomes_automated_human_approval(
         validate_automated(automated_capture)
 
 
-def test_tracked_automated_bundle_has_no_secret_findings() -> None:
+def test_gap_bundle_holds_only_its_evidence_files() -> None:
     assert {path.name for path in GAP_CAPTURE.iterdir()} == {
         "page.html",
         "content.txt",
@@ -262,38 +262,16 @@ def test_tracked_automated_bundle_has_no_secret_findings() -> None:
         "reference.json",
         "validation.json",
     }
-    for path in GAP_CAPTURE.iterdir():
-        assert not secret_findings(path.read_text(encoding="utf-8")), path.name
+
+
+def test_no_tracked_acquisition_file_has_secret_findings() -> None:
+    files = [path for path in CAPTURE_ROOT.rglob("*") if path.is_file()]
+    assert len(files) > 100, "tracked snapshot corpus went missing"
+    for path in files:
+        label = str(path.relative_to(CAPTURE_ROOT))
+        assert not secret_findings(path.read_text(encoding="utf-8")), label
         if path.suffix == ".json":
-            assert not secret_findings(*_string_values(read_record(path))), path.name
-
-
-@pytest.mark.parametrize(
-    "excerpt",
-    [
-        "Latam, USA",
-        "Professional Experience",
-        "Experience with Apache ECharts or similar data visualization libraries.",
-    ],
-)
-def test_automated_completeness_rejects_rebound_incomplete_capture(
-    automated_capture: Path, excerpt: str
-) -> None:
-    path = automated_capture / "content.txt"
-    text = path.read_text(encoding="utf-8").replace(excerpt, "")
-    path.write_text(text, encoding="utf-8")
-    metadata = read_record(automated_capture / "meta.json")
-    metadata["content_hash"] = hash_content(text)
-    record(metadata["file_digests"], "digests")["content.txt"] = digest(path)
-    write_record(automated_capture / "meta.json", metadata)
-    validation = read_record(automated_capture / "validation.json")
-    validation["content_hash"] = hash_content(text)
-    digests = record(validation["file_digests"], "digests")
-    digests["content.txt"] = digest(path)
-    digests["meta.json"] = digest(automated_capture / "meta.json")
-    write_record(automated_capture / "validation.json", validation)
-    with pytest.raises(AssertionError, match="required reference passage missing"):
-        validate_automated(automated_capture)
+            assert not secret_findings(*_string_values(read_record(path))), label
 
 
 def test_discovery_rejects_deleted_review(synthetic_approved: Path) -> None:

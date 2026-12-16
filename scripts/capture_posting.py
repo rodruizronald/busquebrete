@@ -9,6 +9,7 @@ import os
 import shutil
 import tempfile
 from collections.abc import Sequence
+from dataclasses import replace
 from datetime import UTC, datetime
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
@@ -22,7 +23,11 @@ from job_pipeline.content import AcquisitionFailure
 from job_pipeline.content.fetch import FetchResult
 from job_pipeline.content.ladder import acquire
 from job_pipeline.identity import url_key
-from job_pipeline.runner.capture import secret_findings
+from job_pipeline.runner.capture import (
+    CapturePublicationError,
+    mask_capture,
+    secret_findings,
+)
 
 
 def _parser() -> argparse.ArgumentParser:
@@ -108,6 +113,10 @@ def _write_fixture(
 
     if not isinstance(result, AcquiredContent):
         raise TypeError("successful acquisition required")
+    try:
+        result, masked = mask_capture(replace(result, acquisition_html=raw.html))
+    except CapturePublicationError:
+        raise ValueError("possible secret detected; no fixture was written") from None
     captured_at = datetime.now(UTC).isoformat()
     metadata = {
         "url": _sanitized_url(source_url),
@@ -119,12 +128,15 @@ def _write_fixture(
         "captured_at": captured_at,
         "content_hash": result.content_hash,
         "frame": bool(result.frame_html),
+        "masked_secrets": masked,
     }
     metadata_text = f"{json.dumps(metadata, indent=2, sort_keys=True)}\n"
-    findings = _secret_findings(raw.html, result.frame_html, result.text, metadata_text)
+    findings = _secret_findings(
+        result.acquisition_html, result.frame_html, result.text, metadata_text
+    )
     if findings:
         raise ValueError("possible secret detected; no fixture was written")
-    (output / "page.html").write_text(raw.html, encoding="utf-8")
+    (output / "page.html").write_text(result.acquisition_html, encoding="utf-8")
     if result.frame_html:
         (output / "frame.html").write_text(result.frame_html, encoding="utf-8")
     (output / "content.txt").write_text(f"{result.text}\n", encoding="utf-8")

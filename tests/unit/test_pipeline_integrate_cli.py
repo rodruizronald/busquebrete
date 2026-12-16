@@ -19,9 +19,11 @@ from job_discovery.settings import CaptureBrowser
 from job_pipeline import settings
 from job_pipeline.cli import common, integrate, stages
 from job_pipeline.cli.main import build_parser, main
+from job_pipeline.content.ladder import reselect
 from job_pipeline.content.model import AcquisitionTrace, FrameTrace, StepTrace
 from job_pipeline.policy import PipelinePolicy
 from job_pipeline.runner import acquisition, capture, worker
+from tests.unit.acquisition_harness import synthetic_html
 from tests.unit.asyncio_harness import run_async
 from tests.unit.test_pipeline_diagnostics import pipeline_logger as pipeline_logger
 
@@ -333,13 +335,56 @@ def test_real_secret_refusal_is_atomic(
     resources: list[str],
     capsys: pytest.CaptureFixture[str],
 ) -> None:
-    _ladder(monkeypatch, [replace(_content(), frame_html="api_key=private-secret")])
+    content = _content()
+    _ladder(monkeypatch, [replace(content, text=f"{content.text} api_key=private")])
     output = tmp_path / "capture"
     with pytest.raises(SystemExit) as error:
         main(_argv(output))
     assert error.value.code == 1
-    assert "secret_refusal" in capsys.readouterr().err
+    err = capsys.readouterr().err
+    assert "secret_refusal" in err and "masked:" not in err
+    assert "private" not in err
     assert list(tmp_path.iterdir()) == []
+
+
+def test_markup_secret_is_masked_and_counted(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    resources: list[str],
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    page = synthetic_html(structured=False).replace(
+        "</head>",
+        '<script>var cfg = {"apiKey":"private-key", cookie: 1}</script></head>',
+    )
+    selected = reselect(
+        page,
+        method="main_content",
+        url=URL,
+        http_status=200,
+        retrieved_at=datetime(2026, 11, 1, tzinfo=UTC),
+    )
+    assert isinstance(selected, acquisition.AcquiredContent)
+    _ladder(monkeypatch, [selected])
+    output = tmp_path / "capture"
+    main(_argv(output))
+    captured = capsys.readouterr()
+    assert "pending_review" in captured.out
+    assert "masked: 2 possible secrets in page markup" in captured.err
+    assert "private-key" not in captured.out + captured.err
+    for path in output.iterdir():
+        assert "private-key" not in path.read_text(encoding="utf-8")
+
+
+def test_capture_without_markup_secrets_prints_no_count(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    resources: list[str],
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    _ladder(monkeypatch, [_content()])
+    main(_argv(tmp_path / "capture"))
+    assert "masked:" not in capsys.readouterr().err
 
 
 def test_preflight_precedes_validation(
