@@ -203,7 +203,7 @@ separate discovery onboarding first if the company is not in the catalog.
 
 A test protects the discovery-only boundary of `integrate-company`.
 
-[README.md](../README.md#reviewing-posting-acquisition)
+[posting-acquisition.md](../.claude/rules/posting-acquisition.md)
 records the exact flags, contexts, exit codes, no-clobber publication, and manual
 lock recovery. The command shares production acquisition orchestration under an
 equivalent context, not durable retries or browser-provisioning policy. Probe and
