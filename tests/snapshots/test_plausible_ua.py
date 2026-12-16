@@ -4,7 +4,8 @@ The byte-exact ``HeadlessChrome/`` → ``Chrome/`` transform is pinned by
 the browser-free tests in ``tests/unit/test_settings.py``. These tests
 exercise the async resolver against an actual headless launch, to
 confirm the UA the runtime presents to origins does not carry the token
-the C14 WAF greps for (see ``blockers/INTEGRATION_BLOCKERS.md``). They
+the C14 WAF greps for (see
+``.claude/skills/integrate-company/references/blocker-classes.md``). They
 live in this suite rather than beside the transform tests because they
 need an installed Chromium, the same cost class as the snapshot
 replays, and ``tests/unit/`` must run without one.

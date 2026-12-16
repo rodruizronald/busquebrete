@@ -451,5 +451,6 @@ convention — before a pull request can merge.
 
 Design documents live in `docs/`. `docs/ARCHITECTURE.md` holds the
 big-picture map and the invariants. `CLAUDE.md` and the path-scoped
-`.claude/rules/` files are the guidance for the AI assistant used on this repo. `blockers/INTEGRATION_BLOCKERS.md` catalogues the site behaviours that
-resist extraction, referenced as C1–C24 throughout the codebase.
+`.claude/rules/` files are the guidance for the AI assistant used on this repo. The site behaviours that resist extraction, referenced
+as C1–C24 throughout the codebase, are classified in
+`.claude/skills/integrate-company/references/blocker-classes.md`.
