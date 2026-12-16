@@ -67,6 +67,7 @@ uv run --group test pytest tests/unit/test_coveo.py -k pagination   # single tes
 ```bash
 uv run alembic upgrade head                  # create or migrate data/job-discovery.db
 uv run job-discovery scan --dry-run --all    # plan a scan; writes nothing
+uv run python scripts/scan_health.py         # board health after a scan; read-only
 ```
 
 Three console scripts are registered. `job-discovery` dispatches `integrate` and `scan`; `job-agent-lab` is the frozen integrate alias. `job-pipeline` implements six subcommands: `integrate`, `preview`, `eligibility`, `extraction`, `reprocess`, and `show`.

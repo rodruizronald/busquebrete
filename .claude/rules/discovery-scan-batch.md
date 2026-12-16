@@ -25,6 +25,8 @@ Four things there are decisions rather than accidents. The mandatory selection i
 
 Reach for `--dry-run` first when a scan misbehaves: it prints what would run, what is skipped as fresh, and the ceilings, without writing even the catalog projection. Note that `--timeout-seconds` doubles as the reaper's staleness bound, so lowering it to reap sooner also shortens every run's ceiling.
 
+`uv run python scripts/scan_health.py` (or the `scan-health` skill) reads that board health without writing: the newest run of every board, sorted into failed, zero URLs stored, sharp drop, stuck, and running, plus catalog boards never scanned.
+
 ## The batch
 
 `batch/` is three modules with one responsibility each. `policy.py` decides *whether and how expensively*: `concurrency_class(company)`, the frozen `BatchPolicy` (the two ceilings, the freshness window, the per-company timeout, and `force`), and `should_skip`. `worker.py` decides *what one unit of work means*: `run_company` and the frozen `CompanyOutcome` it resolves to. `scheduler.py` decides *when*: `new_batch_id`, `run_batch`, and the frozen `BatchResult` that aggregates the outcomes. The whole component is a semaphore and a gather, not a workflow framework.

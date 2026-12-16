@@ -31,6 +31,7 @@
       "Bash(uv run job-pipeline --help)",
       "Bash(uv run job-pipeline preview*)",
       "Bash(uv run job-pipeline show *)",
+      "Bash(uv run python scripts/scan_health.py*)",
       "Bash(sqlite3 -readonly data/*)",
       "Bash(make help)",
       "Bash(make -n *)"
