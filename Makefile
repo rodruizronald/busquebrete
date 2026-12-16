@@ -11,9 +11,10 @@
 #   make clean-ruff       # remove .ruff_cache
 #   make clean-build      # remove dist/ and *.egg-info build artefacts
 #   make clean-output     # remove ./output/ extraction JSON results
-#   make clean-all        # everything above (caches + build + output)
+#   make clean-playwright-mcp  # remove .playwright-mcp/ MCP session artefacts
+#   make clean-all        # everything above (caches + build + output + MCP)
 
-.PHONY: help clean clean-pycache clean-mypy clean-pytest clean-ruff clean-build clean-output clean-all
+.PHONY: help clean clean-pycache clean-mypy clean-pytest clean-ruff clean-build clean-output clean-playwright-mcp clean-all
 
 help:
 	@echo "Available targets:"
@@ -24,6 +25,7 @@ help:
 	@echo "  clean-ruff     Remove .ruff_cache"
 	@echo "  clean-build    Remove dist/ and *.egg-info"
 	@echo "  clean-output   Remove ./output/ extraction JSON results"
+	@echo "  clean-playwright-mcp  Remove .playwright-mcp/ MCP session artefacts"
 	@echo "  clean-all      Everything above"
 
 clean: clean-pycache clean-mypy clean-pytest clean-ruff
@@ -48,4 +50,7 @@ clean-build:
 clean-output:
 	@rm -rf output
 
-clean-all: clean clean-build clean-output
+clean-playwright-mcp:
+	@rm -rf .playwright-mcp
+
+clean-all: clean clean-build clean-output clean-playwright-mcp
