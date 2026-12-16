@@ -146,7 +146,8 @@ uv run pre-commit install                  # optional git hooks
 ```
 
 Changes reach `main` only through squash-merged pull requests. CI runs the
-same gates as the hooks and needs no API keys.
+same gates as the hooks and needs no API keys. The `create-pr` skill opens a
+PR: it recaps the change, updates the docs it affects, and runs the gates.
 
 ## Documentation
 

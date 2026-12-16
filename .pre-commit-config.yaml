@@ -57,4 +57,6 @@ repos:
         # test_claude_hooks.py pins the hooks and the settings that wire them.
         # scripts/ is loaded by path from its unit tests, and pyproject.toml
         # and uv.lock decide which dependency versions everything runs on.
+        # The create-pr skill reads this pattern to decide whether a pull
+        # request must run the suite; test_pr_context.py pins the format.
         files: '^(src/.*|migrations/.*|scripts/.*|tests/.*|\.claude/skills/.*|\.claude/hooks/.*|\.claude/settings\.json|pyproject\.toml|uv\.lock)$'
