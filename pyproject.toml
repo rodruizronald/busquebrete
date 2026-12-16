@@ -123,9 +123,10 @@ known-first-party = [
 [tool.mypy]
 # A bare ``mypy`` checks this set, and it is what the pre-commit hook and CI
 # run, so the local command, the hook, and the merge gate cannot disagree
-# about which files are type-checked. The skills' ground-truth script
-# stays outside it, as it always has.
-files = ["src", "scripts", "tests", "migrations"]
+# about which files are type-checked. The Claude Code hooks are in it
+# because Claude Code runs them on every matching tool call; the skills'
+# ground-truth script stays outside it, as it always has.
+files = ["src", "scripts", "tests", "migrations", ".claude/hooks"]
 python_version = "3.12"
 warn_return_any = true
 warn_unused_configs = true

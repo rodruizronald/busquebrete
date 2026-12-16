@@ -28,7 +28,7 @@ This file holds only what applies to every task. Area-specific contracts live in
 | `posting-acquisition.md` | `src/job_pipeline/content/`, posting capture scripts, `integrate-posting` | `job-pipeline integrate`, secret masking, acquisition harness, frames, title and header recovery |
 | `model-leaves.md` | `src/job_eligibility/`, `src/job_extractor/`, evaluation scripts | grounding, evaluation corpora and gates, prompt hashes, model defaults, technology normalization |
 | `testing.md` | `tests/**` | the two regression corpora, real-SQLite persistence tests, batch tests, the asyncio harness |
-| `ci-and-hooks.md` | `.github/`, `.pre-commit-config.yaml`, `pyproject.toml`, `uv.lock` | pre-commit trigger rationale, CI jobs, the `ci-ok` ruleset |
+| `ci-and-hooks.md` | `.github/`, `.pre-commit-config.yaml`, `pyproject.toml`, `uv.lock`, `.claude/settings.json`, `.claude/hooks/` | pre-commit trigger rationale, CI jobs, the `ci-ok` ruleset, Claude Code settings and hooks |
 
 ## Commands
 
@@ -80,6 +80,8 @@ Changes reach `main` only through a pull request: commit on a branch, push it, a
 Commit messages are a **single short sentence, 100 characters max** — subject line only, no body. Reasoning belongs in the code, the design docs, or `blockers/`, not in the commit message. The squash merge makes the PR title the commit subject on `main`, with no body, so the PR title follows the same rule — `pr-title` enforces a conventional-commit type and a length that still fits in 100 after GitHub appends ` (#N)`.
 
 Pre-commit runs ruff, ruff format, mypy, and the full test suite; `ci-and-hooks.md` says exactly which changes trigger the tests. CI holds no secrets and must stay that way: the suite passes without `OPENAI_API_KEY`, and a live agent or model run is never a merge gate.
+
+`.claude/settings.json` enforces part of this before a command runs: a PreToolUse hook denies commits that break the subject rule or bypass the hooks, and commands that read `.env`; a PostToolUse hook applies the ruff fixes after each Python edit. A denial's reason says what to fix: fix it and retry, never work around the hook.
 
 Invariants that cut across areas, each specified in full in the rule named:
 
