@@ -53,6 +53,8 @@ repos:
         # migration that drifts from models.py is caught only here too.
         # The skills are in the trigger because test_skills.py guards the
         # discovery-only boundary of integrate-company.
+        # .claude/hooks/ and .claude/settings.json are in it because
+        # test_claude_hooks.py pins the hooks and the settings that wire them.
         # scripts/ is loaded by path from its unit tests, and pyproject.toml
         # and uv.lock decide which dependency versions everything runs on.
-        files: '^(src/.*|migrations/.*|scripts/.*|tests/.*|\.claude/skills/.*|pyproject\.toml|uv\.lock)$'
+        files: '^(src/.*|migrations/.*|scripts/.*|tests/.*|\.claude/skills/.*|\.claude/hooks/.*|\.claude/settings\.json|pyproject\.toml|uv\.lock)$'

@@ -34,6 +34,9 @@ output/
 .idea/
 .DS_Store
 
+# Claude Code personal overrides (the shared .claude/settings.json is tracked)
+.claude/settings.local.json
+
 # Type/lint caches
 .mypy_cache/
 .ruff_cache/
