@@ -14,7 +14,7 @@ from playwright.async_api import Browser
 from job_discovery.domain.company import Company
 from job_discovery.settings import CaptureBrowser
 from job_pipeline.content.fetch import FetchResult
-from job_pipeline.content.ladder import _extract, _extract_rendered, acquire
+from job_pipeline.content.ladder import _extract, _extract_rendered, acquire, reselect
 from job_pipeline.content.model import (
     AcquiredContent,
     AcquisitionFailure,
@@ -697,3 +697,77 @@ def test_frame_posting_uses_the_parent_header(
     assert result.method == "rendered_frame_main"
     assert result.title == "Platform Engineer"
     assert result.text == f"Platform Engineer\nMexicali\nMore Jobs\n{LONG}"
+
+
+def _same_posting(
+    original: AcquiredContent | AcquisitionFailure | None,
+    again: AcquiredContent | AcquisitionFailure | None,
+) -> None:
+    assert isinstance(original, AcquiredContent)
+    assert isinstance(again, AcquiredContent)
+    fields = ("text", "title", "method", "http_status", "requisition_id")
+    for name in (*fields, "content_hash"):
+        assert getattr(again, name) == getattr(original, name), name
+
+
+_POSTING_LD = json.dumps(
+    {
+        "@type": "JobPosting",
+        "title": "Senior Engineer",
+        "identifier": {"value": "REQ-7"},
+        "description": LONG,
+    }
+)
+
+
+@pytest.mark.parametrize(
+    "html", [_html(body=LONG, jsonld=_POSTING_LD), _html(body=LONG)]
+)
+def test_reselect_reproduces_an_http_selection(html: str) -> None:
+    original = _http(html)
+    assert isinstance(original, AcquiredContent)
+    again = reselect(
+        original.acquisition_html,
+        method=original.method,
+        url=URL,
+        http_status=200,
+        retrieved_at=NOW,
+    )
+    _same_posting(original, again)
+
+
+@pytest.mark.parametrize("framed", [False, True])
+def test_reselect_reproduces_a_rendered_selection(framed: bool) -> None:
+    if framed:
+        page = _html(body="Mexicali")
+        frame = replace(_frame(0, LONG), origin="same_origin", url=URL)
+        original = _selected(page, frame)
+    else:
+        original = _selected(_html(body=LONG, jsonld=_POSTING_LD))
+    assert isinstance(original, AcquiredContent)
+    assert original.method.startswith("rendered_frame" if framed else "rendered_")
+    again = reselect(
+        original.acquisition_html,
+        original.frame_html,
+        method=original.method,
+        url=URL,
+        http_status=original.http_status,
+        retrieved_at=NOW,
+    )
+    _same_posting(original, again)
+
+
+def test_reselect_rejects_a_frame_for_an_http_method() -> None:
+    with pytest.raises(ValueError, match="selected frame"):
+        reselect(
+            _html(body=LONG),
+            _html(body=LONG),
+            method="jsonld",
+            url=URL,
+            http_status=200,
+            retrieved_at=NOW,
+        )
+    with pytest.raises(ValueError, match="unsupported"):
+        reselect(
+            _html(body=LONG), method="pdf", url=URL, http_status=200, retrieved_at=NOW
+        )

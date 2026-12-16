@@ -1,0 +1,48 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.41235120804049075,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.39590283297002316,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 8553,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:40:39.684483+00:00",
+  "company_slug": "cirtec_medical",
+  "content_hash": "d7a8ad55354a647e6996c9a1618e492995393f506846a706a1d32b9c18703a65",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "1a03b1c666ff909159cd27b0c7df6e8c2ca1f6ff554c2f8d0e8b75c691690262",
+    "page.html": "888f600079e4476dc98a8e2875bf3834d767d94c5603999ea8c6f9b3ad741eaa"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 2,
+      "file": "page.html",
+      "rule": "credential_assignment"
+    }
+  ],
+  "method": "main_content",
+  "resolved_url": "https://cirteccareers.ttcportals.com/jobs/18574700-sr-recruiter",
+  "retrieved_at": "2026-12-16T01:40:39.516184+00:00",
+  "source_url": "https://cirteccareers.ttcportals.com/jobs/18574700-sr-recruiter",
+  "status": "success",
+  "title": "Sr. Recruiter"
+}

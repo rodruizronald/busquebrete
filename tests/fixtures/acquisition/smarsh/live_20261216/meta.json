@@ -1,0 +1,48 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.37022150005213916,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.35366374999284744,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 5224,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:43:55.470427+00:00",
+  "company_slug": "smarsh",
+  "content_hash": "ef56bc99d9579c346373db633f6c25af2fb00bda781f92ceafe9217cf87bf00b",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "e24c0ff4e23f92a8cb047d7ecc8b222fc62a0b274172966d98b477b25010d107",
+    "page.html": "715212e42d1a3b2bbf825b2d646bf94a579c71b899612c92d47f03121e42dbe9"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 1,
+      "file": "page.html",
+      "rule": "cookie_header"
+    }
+  ],
+  "method": "jsonld",
+  "resolved_url": "https://jobs.lever.co/smarsh/74a62d43-1662-4133-ba48-62a063c58f16",
+  "retrieved_at": "2026-12-16T01:43:55.253594+00:00",
+  "source_url": "https://jobs.lever.co/smarsh/74a62d43-1662-4133-ba48-62a063c58f16",
+  "status": "success",
+  "title": "Global Services Operations Analyst"
+}

@@ -1,0 +1,52 @@
+Engineering - Remote
+- This position is open to candidates located in Colombia or Costa Rica only -
+Gorilla Logic is looking for a highly experienced Senior Full Stack Engineer with strong expertise in C#, .NET, TypeScript, React, and Azure to join an Agile team responsible for designing, building, and maintaining scalable, high-quality applications for our client.
+The ideal candidate is a backend-focused full stack engineer who combines deep technical expertise with strong leadership capabilities. We are looking for someone who can independently lead technical initiatives, drive architectural decisions, mentor fellow engineers, and take ownership of complex projects from design through production with minimal supervision. Success in this role requires critical thinking, technical excellence, proactivity, accountability, and the ability to collaborate effectively with cross-functional teams and client stakeholders.
+Responsibilities
+- • Design, develop, maintain, and optimize scalable full stack applications using C#, .NET, TypeScript, and React.
+- • Provide technical and architectural leadership to the engineering team and our client.
+- • Independently lead complex technical initiatives from planning and design through implementation and production deployment.
+- • Mentor and guide fellow engineers, promoting engineering best practices and continuous improvement.
+- • Design and implement secure, scalable, and reliable cloud-native solutions using Microsoft Azure.
+- • Drive technical decision-making and proactively identify opportunities to improve application architecture, performance, and maintainability.
+- • Conduct code reviews and promote high standards for code quality, testing, and documentation.
+- • Collaborate with DevOps and QA engineers to implement quality-focused CI/CD pipelines.
+- • Work closely with product owners, stakeholders, and cross-functional Agile teams to translate business requirements into technical solutions.
+- • Proactively identify technical risks, resolve complex problems, and drive initiatives forward with minimal supervision.
+Technical Requirements
+- • Bachelor's degree in Computer Science, Engineering, or equivalent professional experience.
+- • 6+ years of professional software development experience with C#, .NET, and .NET Core.
+- • Strong understanding of .NET architectural patterns, design principles, and engineering best practices.
+- • 3+ years of frontend development experience with React and TypeScript.
+- • 5+ years of cloud development experience with Microsoft Azure.
+- • Strong experience designing and developing RESTful APIs and backend services.
+- • Demonstrable experience with cloud security, scalability, reliability, and performance optimization in production environments.
+- • Experience with modern architectural patterns, including microservices, serverless, event-driven architecture, and publish/subscribe messaging.
+- • Experience working with SQL and/or NoSQL databases, including writing and optimizing complex queries.
+- • Experience with automated testing, CI/CD pipelines, and modern software development practices.
+- • Proven experience leading technical projects and mentoring other software engineers.
+- • Demonstrated ability to independently own complex technical deliverables and make sound architectural decisions.
+Soft Skills & Leadership
+- • Strong technical leadership and mentoring capabilities.
+- • High level of autonomy, accountability, and ownership.
+- • Excellent analytical thinking and problem-solving skills.
+- • Ability to navigate ambiguity and drive technical initiatives with minimal guidance.
+- • Proactive communication and effective collaboration with technical and non-technical stakeholders.
+- • Strong English communication skills, both written and verbal.
+- • Continuous learning and growth mindset.
+Bonus Skills
+- • Experience with payment processing systems.
+- • Experience with Docker and Kubernetes.
+- • Experience with Infrastructure as Code (IaC), such as Terraform or Bicep.
+- • Cloud development experience with AWS and/or Google Cloud Platform.
+- • Experience with distributed systems and data streaming.
+- • Experience leveraging AI-powered development tools to improve engineering productivity and software quality.
+Senior Full Stack Engineer - .NET / React / Azure - AA, Remote: Colombia - Costa Rica, Fulltime.
+Location
+Remote
+Department
+Engineering
+Employment Type
+Full time
+Minimum Experience
+Experienced

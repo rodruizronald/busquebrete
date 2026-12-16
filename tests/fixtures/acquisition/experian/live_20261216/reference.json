@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://jobs.experian.com/job/senior-ai-web-software-engineer-in-heredia-costa-rica-jid-6606",
+  "observed_url": "https://jobs.experian.com/job/senior-ai-web-software-engineer-in-heredia-costa-rica-jid-6606",
+  "observation_started_at": "2026-12-16T01:33:28.856734+00:00",
+  "observation_finished_at": "2026-12-16T01:33:39.450432+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "https://jobs.experian.com/jobs?options=1008&size=100",
+      "observed_at": "2026-12-16T01:33:27.854538+00:00",
+      "visible_link": {
+        "url": "https://jobs.experian.com/job/senior-ai-web-software-engineer-in-heredia-costa-rica-jid-6606",
+        "title": "Senior AI web software Engineer"
+      },
+      "outcome": "previously selected posting URL reopened and still shows the open posting; used"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:33:37.940599+00:00",
+      "sha256": "b6894ec13b54509f1689aaab687ad0c125023ba36c54a5d7821f8614ce0e0ded"
+    },
+    {
+      "observed_at": "2026-12-16T01:33:39.450425+00:00",
+      "sha256": "b6894ec13b54509f1689aaab687ad0c125023ba36c54a5d7821f8614ce0e0ded"
+    }
+  ],
+  "snapshot": {
+    "title": "Senior AI web software Engineer",
+    "description": "Role Overview\nExperian Partner Solutions is looking for Senior Web Engineers to build the products our partners white label as their own – embedded components that run inside partner applications, and hosted sites that carry a partner's brand. When a partner puts our software in front of their customers, our code runs under their brand, in their environment, with their reputation attached. There is no margin for \"it works on my machine.\"\nPredominantly ReactJS and Typescript across the browser and the server – on the front end, Node in our services and tooling.\nWe are building this team around AI-assisted development. That is not a perk in the job description – it is the operating model. You will spend a significant share of your time directing AI coding agents, reviewing what those agents produce, and being personally accountable for code you did not type character by character. You will report to the director of web development.\nManage web software end-to-end – develop, and support it in production. Ownership does not stop at the merge.\nDirect AI coding agents as your primary implementation method rather than hand-writing every line.\nDecompose features into work an agent can build reliably, and write the prompts and specs that make that possible.\nMake the architecture calls AI cannot make for you: interface and Api design, state and service boundaries, versioning, and backward compatibility for consumers who depend on your releases.\nDesign for environments you do not control, whether that is a hostile host page, an unfamiliar partner configuration, or an unexpected client of your Api.\nUse AI to create test suites and regression coverage, then look for what the generator missed: adversarial inputs, integration conflicts, and configuration edge cases.\nAgentic Responsibilities\nBreak complex features into AI-manageable tasks.\nReview AI-generated code for bugs, security, and architecture issues.\nWrite prompts that produce quality code.\nUse AI for testing while recognizing its limitations.\nDemonstrate architecture and system-design judgment.\nUnderstand where AI performs well and where it fall short.\nExperience and Skills\n5+ years experience building and shipping production web software, with ownership of what you built after it went live.\nBachelor's degree in a relevant field or equivalent experience.\nYou will have experience in ReactJS and Typescript, applied across the browser and the server. We work in React and Node; expertise in a comparable ecosystem plus evidence you pick up new stacks quickly is equally welcome.\nComponent libraries, design systems, or SDKs consumed by teams outside your own — where breaking changes carry cost.\nServer-side or full-stack web work — Node services, APIs, and the integrations that connect a customer-facing product to the systems behind it.\nPractical web security awareness: injection and XSS vectors, authentication and session handling, dependency risk, and safe handling of sensitive data.\nExperience with DevOps and CI/CD, automated test and build tooling.\nAbout Experian\nExperian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the power of data. We have an amazing team of 25,200 people in 32 countries.\nOur uniqueness is that we celebrate yours. Experian's people first, driven culture is multi award-winning; World's Best Workplaces™ 2025 (Fortune Global Top 25), Great Place To Work™ in 26 countries to name a few. Check out Experian Life on social or explore our Careers Site to understand why.\nExperian is proud to be an Equal Opportunity Employer for all groups protected under applicable federal, state and local law, including protected veterans and individuals with disabilities. If you have a disability or special need that requires accommodation, please let us know at the earliest opportunity.\nExperian will never ask candidates to make any payment as part of an application, interview, assessment, onboarding, or recruitment process. To apply for roles or verify opportunities, please visit experian.com/careers.\nBenefits/Perks:\nOur benefits include: Medical, life and dental insurance, Asociacion Solidarista, International Share Save Plan, Flex Work/Work from home, Paid time off, Annual Performance Bonus, Education Reimbursement, Family Bonding, Bereavement Leave, Referral Program, and more.\nThis is a fully remote job opportunity. #LI-Remote",
+    "details_text": "Heredia\nPermanent\nHybrid\nFull Time\nTechnology",
+    "location_text": "Heredia",
+    "scope": {
+      "title": "visible h1 in the job title widget",
+      "description": "job description widget (Role Overview through About Experian)",
+      "location": "Location-wrapper list item in the job details row",
+      "excluded": "site navigation, Apply/Shortlist buttons, culture banner, recommended jobs, footer links"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:33:50.807350+00:00",
+      "sha256": "b6894ec13b54509f1689aaab687ad0c125023ba36c54a5d7821f8614ce0e0ded"
+    },
+    {
+      "observed_at": "2026-12-16T01:33:52.320083+00:00",
+      "sha256": "b6894ec13b54509f1689aaab687ad0c125023ba36c54a5d7821f8614ce0e0ded"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://jobs.experian.com/job/senior-ai-web-software-engineer-in-heredia-costa-rica-jid-6606",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-16T01:33:53.934773+00:00"
+}

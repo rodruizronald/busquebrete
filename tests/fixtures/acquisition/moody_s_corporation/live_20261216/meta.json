@@ -1,0 +1,48 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.18567116698250175,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.15415937500074506,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 6959,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:44:56.619925+00:00",
+  "company_slug": "moody_s_corporation",
+  "content_hash": "c805a3aa3916c1000b4f09dd847539cf5610e6702ef0a25d3665f6049789fbee",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "61f5d978eb996b905dbb14c6efe55ab7b4fad365b6291f1ac50adbb90c07629a",
+    "page.html": "79daf83fba98dfadc23419400772bc5dca4a3896e8f59b14b4081517b126d73b"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 1,
+      "file": "page.html",
+      "rule": "credential_assignment"
+    }
+  ],
+  "method": "jsonld",
+  "resolved_url": "https://careers.moodys.com/en/job/new-york/senior-director-insurance-solutions-market-development/49841/104653740832",
+  "retrieved_at": "2026-12-16T01:44:56.432983+00:00",
+  "source_url": "https://careers.moodys.com/en/job/new-york/senior-director-insurance-solutions-market-development/49841/104653740832",
+  "status": "success",
+  "title": "Senior Director - Insurance Solutions Market Development"
+}

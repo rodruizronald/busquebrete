@@ -35,6 +35,7 @@ from job_pipeline.content.model import (
     hash_content,
 )
 from job_pipeline.content.render import (
+    FrameCapture,
     RenderedPage,
     UnsafeBrowserTargetError,
     render_page,
@@ -347,6 +348,40 @@ def _extract_rendered(
     retrieved_at: datetime,
 ) -> AcquiredContent | AcquisitionFailure | None:
     return _select_rendered(page, fetched=fetched, retrieved_at=retrieved_at)[0]
+
+
+def reselect(
+    html: str,
+    frame_html: str = "",
+    *,
+    method: str,
+    url: str,
+    http_status: int,
+    retrieved_at: datetime,
+) -> AcquiredContent | AcquisitionFailure | None:
+    """Select the posting again from saved HTML, as acquisition selected it.
+
+    Capture publication uses this to prove that masking page markup left the
+    posting unchanged, and snapshot replay uses it to reproduce a capture. A
+    rendered capture's selected frame is offered as its one candidate frame.
+    """
+    fetched = FetchResult(html, http_status, url, httpx.Headers())
+    if method.startswith("rendered_"):
+        frames = (
+            (FrameCapture(0, url, "same_origin", "candidate", html=frame_html),)
+            if frame_html
+            else ()
+        )
+        return _extract_rendered(
+            RenderedPage(html, url, len(frames), frames),
+            fetched=fetched,
+            retrieved_at=retrieved_at,
+        )
+    if frame_html:
+        raise ValueError("an HTTP selection cannot have a selected frame")
+    if method not in {"jsonld", "main_content"}:
+        raise ValueError(f"unsupported selection method: {method}")
+    return _extract(html, fetched=fetched, method_prefix="", retrieved_at=retrieved_at)
 
 
 def _step(

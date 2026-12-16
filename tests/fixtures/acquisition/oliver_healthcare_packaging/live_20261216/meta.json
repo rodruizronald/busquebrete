@@ -1,0 +1,75 @@
+{
+  "attempts": [
+    {
+      "category": "empty_content",
+      "elapsed_s": 0.722027292009443,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": null,
+      "selected_frame": null,
+      "status": "failure",
+      "steps": [
+        {
+          "elapsed_s": 0.7165863330010325,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 15.426768707926385,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_main",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.5481052501127124,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 14.829619374941103,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 6077,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:37:43.948000+00:00",
+  "company_slug": "oliver_healthcare_packaging",
+  "content_hash": "28f0b9fc88c78bcafd85674bdd3e53c0895ae2fa090168e873748135908d595e",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "a00a704feeadf3b5f4f656c105c1b19b3517c5055cd30d808c0ac1f5c7990f29",
+    "page.html": "816dd363bffa273b8a5df13c97e1612d4c260caec1f340434bb2a565b6364e9d"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 1,
+      "file": "page.html",
+      "rule": "credential_url_parameter"
+    }
+  ],
+  "method": "rendered_main",
+  "resolved_url": "https://oliver1.csod.com/ux/ats/careersite/1/home/requisition/342",
+  "retrieved_at": "2026-12-16T01:37:28.869655+00:00",
+  "source_url": "https://oliver1.csod.com/ux/ats/careersite/1/home/requisition/342",
+  "status": "success",
+  "title": "Sr. Packaging Engineer- Costa Rica"
+}

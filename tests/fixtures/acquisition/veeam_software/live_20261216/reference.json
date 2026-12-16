@@ -1,0 +1,65 @@
+{
+  "selected_url": "https://careers.veeam.com/job/bogota/veeam-cloud-and-service-provider-vcsp-inside-territory-manager/22681/103792261008",
+  "observed_url": "https://careers.veeam.com/job/bogota/veeam-cloud-and-service-provider-vcsp-inside-territory-manager/22681/103792261008",
+  "observation_started_at": "2026-12-16T01:47:32.610153+00:00",
+  "observation_finished_at": "2026-12-16T01:47:44.164364+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "https://careers.veeam.com/search-jobs",
+      "observed_at": "2026-12-16T01:33:15+00:00",
+      "visible_link": {
+        "url": "https://careers.veeam.com/job/united-states/executive-assistant-remote-central-or-west-coast/22681/101910101168",
+        "title": "previously selected posting"
+      },
+      "outcome": "previously selected posting URL returned HTTP 404 Job Not Found; not used"
+    },
+    {
+      "attempt": 2,
+      "board_url": "https://careers.veeam.com/search-jobs",
+      "observed_at": "2026-12-16T01:33:50+00:00",
+      "visible_link": {
+        "url": "https://careers.veeam.com/job/bogota/veeam-cloud-and-service-provider-vcsp-inside-territory-manager/22681/103792261008",
+        "title": "Veeam Cloud and Service Provider (VCSP) Inside Territory Manager"
+      },
+      "outcome": "first visible posting link in board document order; opened and shows the open posting; used"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:47:42.656798+00:00",
+      "sha256": "fe258aa9fe8243ebbbad32d829d989dd954150562100a1c89862ecf2c925acbd"
+    },
+    {
+      "observed_at": "2026-12-16T01:47:44.164359+00:00",
+      "sha256": "fe258aa9fe8243ebbbad32d829d989dd954150562100a1c89862ecf2c925acbd"
+    }
+  ],
+  "snapshot": {
+    "title": "Veeam Cloud and Service Provider (VCSP) Inside Territory Manager",
+    "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for the convergence of identity, data, security, and AI risk. Headquartered in Seattle with offices in more than 30 countries, Veeam protects over 550,000 customers worldwide, who trust Veeam to keep their businesses running. Join us as we go fearlessly forward together, growing, learning, and making a real impact for some of the world’s biggest brands.\nAbout the role\nThe Veeam Cloud and Service Provider (VCSP) Inside Territory Manager is responsible for driving revenue growth by developing, managing, and expanding relationships with new and existing Cloud and Service Provider partners across an assigned territory.\nThis role focuses on new business development, partner recruitment, account expansion, and increasing the adoption and consumption of Veeam solutions. Working closely with partners and internal sales teams, the VCSP Inside Territory Manager will execute strategic business plans, identify new opportunities, and help partners develop competitive cloud-based offerings for their SMB and mid-market customers.\nWhat You'll Do\nDrive revenue growth and achieve assigned sales quotas through new business development, upselling, and expansion opportunities within the VCSP partner ecosystem.\nIdentify, recruit, and onboard new Cloud, Hosting, and Service Provider partners into the Veeam VCSP Program.\nDevelop and manage strategic partner relationships, including engagement with key decision-makers and senior executives.\nBuild and execute joint business plans with partners, covering sales, marketing, go-to-market strategies, solution development, and revenue objectives.\nWork closely with VCSP partners to develop and position Veeam-based cloud solutions that address customer needs and drive consumption.\nProactively prospect, generate pipeline, and identify opportunities to expand partner revenue and market penetration.\nCollaborate with regional sales teams, Systems Engineers, and other internal stakeholders to qualify opportunities, deliver product demonstrations, and drive deals to closure.\nSupport partners in developing new service offerings and bringing them to market through effective go-to-market initiatives.\nAct as a trusted advisor to partners, sharing industry insights, technology trends, and best practices to support their business growth.\nRepresent Veeam at partner meetings, industry events, and regional activities when required.\nMaintain accurate account information, sales activities, forecasts, and pipeline updates in Veeam's CRM system.\nDevelop a strong understanding of Veeam's solutions, competitive positioning, and the value they deliver to Cloud, Hosting, and Service Providers.\nWhat You'll Bring\n5–10 years of sales experience working with Cloud, Hosting, Managed Service Providers, or within the technology industry, ideally in an inside sales or channel sales environment.\nProven track record of achieving or exceeding revenue targets, developing new business, and managing strategic partner accounts.\nStrong understanding of the Cloud and Service Provider ecosystem, including partner business models, recurring revenue, and consumption-based services.\nExperience developing relationships with key Cloud or Hosting providers and successfully opening new accounts.\nKnowledge of virtualization, cloud infrastructure, and related technologies; experience with VMware and/or Microsoft solutions is highly desirable.\nStrong consultative selling, negotiation, prospecting, and account management skills.\nAbility to develop and execute business plans, manage complex sales cycles, and identify opportunities for growth.\nExcellent verbal and written communication skills, with the ability to engage effectively with technical teams, business stakeholders, and senior executives.\nStrong understanding of technology trends and their impact on customers and service providers.\nHighly motivated, proactive, and results-oriented, with the ability to work independently in a fast-paced, evolving environment.\nWillingness to travel within the assigned territory approximately 10–20% of the time.\nWhat You'll Get\nOnboarding kit\nFixed internet allowance\nHealth insurance for employee and immediate family group\nLife insurance\nGym reimbursement\nFully virtual work model\n#LI-CC1\nVeeam Software is an equal opportunity employer and does not tolerate discrimination in any form on the basis of race, color, religion, gender, age, national origin, citizenship, disability, veteran status or any other classification protected by federal, state or local law. All your information will be kept confidential.\nPersonal data collected during the recruitment process will be processed in accordance with our Recruiting Privacy Notice, which explains how your information is collected, used, and handled in connection with hiring activities. By applying for this position, you consent to this processing.\nBy submitting your application, you confirm that the information provided, including any supporting documents, is complete and accurate to the best of your knowledge. Any misrepresentation, omission, or falsification may result in disqualification from consideration or, if discovered after employment begins, termination of employment.",
+    "details_text": "Function Sales\nTeam Inside Sales\nRole Type Contractor\nWork Location Remote\nDate Posted 11/25/2026",
+    "location_text": "Bogotá, Bogota D.C.",
+    "scope": {
+      "title": "visible h1 job title banner",
+      "description": "ATS job description (company introduction through What You'll Get and closing text)",
+      "location": "location line in the job info panel",
+      "excluded": "cookie banner, site navigation, APPLY NOW/APPLY buttons, Explore this location map link, share links, Jobs for you, Related content, job alerts, footer"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:47:55.027684+00:00",
+      "sha256": "fe258aa9fe8243ebbbad32d829d989dd954150562100a1c89862ecf2c925acbd"
+    },
+    {
+      "observed_at": "2026-12-16T01:47:56.541432+00:00",
+      "sha256": "fe258aa9fe8243ebbbad32d829d989dd954150562100a1c89862ecf2c925acbd"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://careers.veeam.com/job/bogota/veeam-cloud-and-service-provider-vcsp-inside-territory-manager/22681/103792261008",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-16T01:48:50.427813+00:00"
+}

@@ -1,0 +1,75 @@
+{
+  "attempts": [
+    {
+      "category": "empty_content",
+      "elapsed_s": 0.5408268750179559,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": null,
+      "selected_frame": null,
+      "status": "failure",
+      "steps": [
+        {
+          "elapsed_s": 0.5371817919658497,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 14.227543791988865,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.33667162503115833,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 13.865955749992281,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 5563,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:40:39.872105+00:00",
+  "company_slug": "cornelis_networks",
+  "content_hash": "3b03418f013781562647121c899385a5e93335dbc140f9e0e439fb42fd127faa",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "9f343c9d04cb0c92649a24da71f9cf2a7ff834d17bd781309eebb9445154f1a8",
+    "page.html": "0eb659814f840d98054bf9375d57bc72df4688e56c8ebe96d6144600fc4dc41b"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 1,
+      "file": "page.html",
+      "rule": "credential_assignment"
+    }
+  ],
+  "method": "rendered_jsonld",
+  "resolved_url": "https://cornelisnetworks.bamboohr.com/careers/260",
+  "retrieved_at": "2026-12-16T01:40:25.794788+00:00",
+  "source_url": "https://cornelisnetworks.bamboohr.com/careers/260",
+  "status": "success",
+  "title": "Electronic Hardware Design Engineer"
+}
