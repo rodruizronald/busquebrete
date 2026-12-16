@@ -1,0 +1,75 @@
+{
+  "attempts": [
+    {
+      "category": "empty_content",
+      "elapsed_s": 0.6429486669367179,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": null,
+      "selected_frame": null,
+      "status": "failure",
+      "steps": [
+        {
+          "elapsed_s": 0.6392490830039605,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 14.001642083050683,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.4068813750054687,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 13.579100125003606,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 3365,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:37:40.884875+00:00",
+  "company_slug": "chainstack",
+  "content_hash": "ead591f49eea8b06c020be8d0a09d9afe480b3a28a53dd2ebe13ebf0a39bdab9",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "7297a2f868987f88dd934705ea5ac22c1af46fc3ec6844d74464ef53bffe45ac",
+    "page.html": "0f423abc0db9a3cf163b0bb8ed5d5535680a07440d8f6650e12879b7eba72c27"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 1,
+      "file": "page.html",
+      "rule": "credential_assignment"
+    }
+  ],
+  "method": "rendered_jsonld",
+  "resolved_url": "https://chainstack.bamboohr.com/careers/128",
+  "retrieved_at": "2026-12-16T01:37:27.124153+00:00",
+  "source_url": "https://chainstack.bamboohr.com/careers/128",
+  "status": "success",
+  "title": "Expression of Interest - Account Executive"
+}

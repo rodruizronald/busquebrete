@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://jobs.dayforcehcm.com/es-MX/medplast/COSTARICA/jobs/31942",
+  "observed_url": "https://jobs.dayforcehcm.com/es-MX/medplast/COSTARICA/jobs/31942",
+  "observation_started_at": "2026-12-16T01:34:57.259716+00:00",
+  "observation_finished_at": "2026-12-16T01:35:25.566859+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "https://jobs.dayforcehcm.com/es-MX/medplast/COSTARICA",
+      "observed_at": "2026-12-16T01:34:56.569081+00:00",
+      "visible_link": {
+        "url": "https://jobs.dayforcehcm.com/es-MX/medplast/COSTARICA/jobs/31942",
+        "title": "Operario de producción 4x3 Mierc a Sab y Juev a Sab de 6:00 am a 6:00 pm"
+      },
+      "outcome": "previously selected posting URL reopened and still shows the open posting; used"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:35:24.058016+00:00",
+      "sha256": "baa504d1c9c71be4bd76274809e2260ea8e908eb6f685d86d2ee91e0c1c44654"
+    },
+    {
+      "observed_at": "2026-12-16T01:35:25.566846+00:00",
+      "sha256": "baa504d1c9c71be4bd76274809e2260ea8e908eb6f685d86d2ee91e0c1c44654"
+    }
+  ],
+  "snapshot": {
+    "title": "Operario de producción 4x3 Mierc a Sab y Juev a Sab de 6:00 am a 6:00 pm",
+    "description": "Operario de Producción I\nBeneficios:\nTransporte\nAsociación solidarista\nMédico de empresa\nSubsidio en alimentación\nOportunidades de crecimiento\n¡Tener experiencia NO es indispensable, nosotros te capacitamos!\nDepartamento: Manufactura\nPropósito principal del puesto:\nEl operario de producción es responsable por el trabajo de manufactura que se le asigna de acuerdo a las especificaciones, políticas establecidas, procedimientos, prácticas y estándares.\nPrincipales tareas / Responsabilidades\nAplicar los procedimientos de manufactura, Buenas Prácticas de Manufactura y las instrucciones operativas departamentales.\nAplicar las prácticas de limpieza y mantenimiento, así como las prácticas de seguridad y procedimientos relacionados.\nCumplir con las expectativas de la empresa y su área de trabajo.\nRealizar otras funciones que se le asignen.\nConocimiento / Educación\nEducación Primaria completa\nBuen conocimiento del idioma Español: lee, habla escribe\nPreferiblemente con conocimiento en ambientes de manufactura regulados por el FDA, ISO 13485 y CFR 820 CGMPs. Experiencia en ambientes de cuarto Limpio preferiblemente\nExperiencia laboral\nDe 0 a 2 años de experiencia laboral. Con 1 año o más de experiencia en el área de industria médica es un plus\nDestrezas / Competencias\nHabilidad para leer, entender y seguir hojas con especificaciones.\nHabilidad para usar instrumentos de medición y herramientas manuales.\nRequerimientos físicos\nCapacidad moderada de doblarse, alzar, torcerse, ponerse de pie, sentarse y el uso significativo de las manos.\nCapacidad de levantar 25 lb\nClick Aquí: Conoce Nuestra Sede en Costa Rica\nViant es un proveedor global de servicios de diseño y fabricación de dispositivos médicos que se asocia e innova con los clientes para proporcionar la más alta calidad, dispositivos médicos que mejoran la vida de las personas. Hacemos esto a través de nuestra profundidad y amplitud de capacidades, integración de extremo a extremo, experiencia técnica y enfoque implacable en nuestros clientes y en la excelencia operativa. Con casi 6.000 asociados en 24 ubicaciones en todo el mundo, ofrecemos una combinación única de servicio y atención a pequeñas empresas con recursos de grandes empresas. Para más información, visite viantmedical.com o síganos en LinkedIn.\nViant proporciona igualdad de oportunidades de empleo (EEO) a todos los empleados y solicitantes de empleo sin tener en cuenta la raza, color, religión, género, orientación sexual, nacionalidad, edad, discapacidad, estado civil, amnistía, o estatus como veterano cubierto de acuerdo con las leyes federales, estatales y locales aplicables. Viant cumple con las leyes estatales y locales aplicables que rigen la no discriminación en el empleo en todos los lugares en los que la empresa tiene instalaciones.",
+    "details_text": "Familia de trabajo\nCosta Rica\nFunción de trabajo\nOperator\nTipo de pago\nPor hora",
+    "location_text": "Heredia, Costa Rica",
+    "scope": {
+      "title": "card header h1",
+      "description": "the two sanitized-html description blocks",
+      "location": "location line under the title (Heredia, Costa Rica)",
+      "excluded": "apply/share buttons, posted date line, QR code block, map image, cookie preferences, navigation"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:36:07.992070+00:00",
+      "sha256": "baa504d1c9c71be4bd76274809e2260ea8e908eb6f685d86d2ee91e0c1c44654"
+    },
+    {
+      "observed_at": "2026-12-16T01:36:09.498569+00:00",
+      "sha256": "baa504d1c9c71be4bd76274809e2260ea8e908eb6f685d86d2ee91e0c1c44654"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://jobs.dayforcehcm.com/es-MX/medplast/COSTARICA/jobs/31942",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-16T01:36:11.207811+00:00"
+}

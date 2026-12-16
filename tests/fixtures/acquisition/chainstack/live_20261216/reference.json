@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://chainstack.bamboohr.com/careers/128",
+  "observed_url": "https://chainstack.bamboohr.com/careers/128",
+  "observation_started_at": "2026-12-16T01:37:13.582177+00:00",
+  "observation_finished_at": "2026-12-16T01:37:23.829930+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "https://chainstack.bamboohr.com/careers",
+      "observed_at": "2026-12-16T01:35:50+00:00",
+      "visible_link": {
+        "url": "https://chainstack.bamboohr.com/careers/128",
+        "title": "Expression of Interest - Account Executive"
+      },
+      "outcome": "previously selected posting URL reopened and still shows the open posting, first in board document order; used"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:37:22.323595+00:00",
+      "sha256": "1f1ef45f09af770ab2072b1adc9fc2dca32bc9f3aff5aadf993533ecfe0ca6e9"
+    },
+    {
+      "observed_at": "2026-12-16T01:37:23.829922+00:00",
+      "sha256": "1f1ef45f09af770ab2072b1adc9fc2dca32bc9f3aff5aadf993533ecfe0ca6e9"
+    }
+  ],
+  "snapshot": {
+    "title": "Expression of Interest - Account Executive",
+    "description": "This is an expression of interest for future Account Executive opportunities, not a live vacancy. We review submissions as relevant openings become available.\nAbout us\nChainstack powers global blockchain applications across fintech, DeFi, wallets, custodians, analytics, and everything in between. Teams cut time-to-market, cost, and risk with one platform for nodes in the cloud, offered through preferred service providers, or self-hosted. Standardized node management puts reliability on autopilot and keeps performance predictable, giving operators control and transparency while developers get a consistent way to build and scale.\nAbout the role\nAccount Executive is responsible for generating new revenue in target accounts from sales across Chainstack's product suite.\nResponsibilities\nGain a deep understanding of our technology, value proposition, and target markets, embracing our proven sales methodology for winning.\nUse active listening and consultative sales skills to understand our prospects and position how Chainstack can uniquely solve their problems.\nEffectively convey how Chainstack can solve each prospect’s specific problems.\nPositively contribute to the Chainstack culture, working alongside colleagues to forge a strong team-based sales approach.\nRequirements\nYou are hyper-competitive, high-energy, and driven to do what it takes to succeed. In all areas of your life, you like to contend and win, and don't back down from a challenge. You are used to succeeding in difficult environments and enjoy the thrill of the hunt.\nYou thrive in a fast-paced, high-stakes environment and seek more than just a routine 9-5 job.\nYou are an excellent writer and highly articulate. You love to present in front of others however you understand that listening is key to connecting with your audience.\nYou are passionate about technology and soak up new systems and concepts like a sponge. Learning quickly, you are not afraid to try things for yourself nor fail.\nYour strong analytical skills will see you diagnose problems and engineer solutions.\nYour ability to combine your unique talents with a desire to understand prospect needs and present a compelling vision of a future solution will make you successful in this role.\nProven track record of exceeding quota, preferably in a technical product/solution-sales environment\nWhat we offer\nCompetitive salary in USD - Fair, transparent compensation based on experience and impact.\nStock options - Share in Chainstack's growth and long-term success.\nAI-first environment - Use AI to reduce repetitive work and focus on judgment and shipping.\nCutting-edge tech stack - Work with modern infrastructure and stay close to Web3 innovation.\nFlat structure, no bureaucracy - Take ownership, move fast, and make decisions with real impact.\nFlexible schedule - Work when you are most productive and maintain balance.\nGlobal, fast-growing market - Build in a rapidly evolving industry with real customer demand.\nDiverse, multinational team - Collaborate with people across countries, backgrounds, and functions.\nReady to take your career to the next level? Submit your expression of interest.",
+    "details_text": "Sales Team - Remote\nLocation\nRemote\nDepartment\nSales Team\nEmployment Type\nFull-Time Remote\nMinimum Experience\nMid-level",
+    "location_text": "Remote",
+    "scope": {
+      "title": "visible h1 posting title",
+      "description": "BambooRichText posting description body",
+      "location": "value of the Location entry in the posting details sidebar",
+      "excluded": "Privacy Policy and Job Openings navigation links, Apply for This Job button, Link to This Job field, BambooHR footer"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:37:49.217135+00:00",
+      "sha256": "1f1ef45f09af770ab2072b1adc9fc2dca32bc9f3aff5aadf993533ecfe0ca6e9"
+    },
+    {
+      "observed_at": "2026-12-16T01:37:50.727002+00:00",
+      "sha256": "1f1ef45f09af770ab2072b1adc9fc2dca32bc9f3aff5aadf993533ecfe0ca6e9"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://chainstack.bamboohr.com/careers/128",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-16T01:38:36.650479+00:00"
+}

@@ -60,7 +60,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Gorilla Logic",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=("gorilla", "gorillalogic"),
         job_board_url="https://gorillalogic.bamboohr.com/careers",
         sample_job_url="https://gorillalogic.bamboohr.com/careers/182",
@@ -109,7 +109,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="SMASH",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://smashcr.applytojob.com/apply/",
         sample_job_url="https://smashcr.applytojob.com/apply/t3gt2HeUV0",
@@ -146,14 +146,14 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Chainstack",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://chainstack.bamboohr.com/careers",
         sample_job_url="https://chainstack.bamboohr.com/careers/138",
     ),
     Company(
         name="ImagineX",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://imaginexdigital.applytojob.com/apply/",
         sample_job_url="https://imaginexdigital.applytojob.com/apply/gnzjS6G2b2/Android-Architect",
@@ -204,7 +204,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Experian",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://jobs.experian.com/jobs?options=1008&size=100",
         sample_job_url="https://jobs.experian.com/job/hr-operations-manager-in-heredia-costa-rica-jid-5417",
@@ -361,7 +361,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Databricks",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://www.databricks.com/company/careers/open-positions?location=Costa%20Rica",
         sample_job_url="https://www.databricks.com/company/careers/it/executive-assistant-8229672002",
@@ -519,7 +519,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Smarsh",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=(),
         job_board_url="https://jobs.lever.co/smarsh?location=Costa%20Rica%20-%20Heredia",
         sample_job_url="https://jobs.lever.co/smarsh/520c2bd4-47d0-414b-b3bf-cf30c59d7712",
@@ -651,7 +651,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="GreenSlate",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=("greenslate",),
         job_board_url="https://gslate.applytojob.com/apply",
         sample_job_url="https://gslate.applytojob.com/apply/uRedT4R3qU/Accounting-Success-Specialist",
@@ -686,7 +686,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Veeam Software",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=("veeam",),
         job_board_url="https://careers.veeam.com/search-jobs",
         sample_job_url="https://careers.veeam.com/job/-/-/22681/97474976224",
@@ -696,7 +696,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Cornelis Networks",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=("cornelis",),
         job_board_url="https://cornelisnetworks.bamboohr.com/careers",
         sample_job_url="https://cornelisnetworks.bamboohr.com/careers/236",
@@ -753,7 +753,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Oliver Healthcare Packaging",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=("oliver",),
         job_board_url="https://oliver1.csod.com/ux/ats/careersite/1/home?c=oliver1&lq=Costa%20Rica&pl=ChIJJcmsIWLlko8RK5qBNSX3VGI",
         sample_job_url="https://oliver1.csod.com/ux/ats/careersite/1/home/requisition/342?c=oliver1",
@@ -773,7 +773,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Cirtec Medical",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=("cirtec",),
         job_board_url="https://cirteccareers.ttcportals.com/search/jobs/in/country/costa-rica",
         sample_job_url="https://cirteccareers.ttcportals.com/jobs/18100382-sr-accountant",
@@ -821,7 +821,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Viant Medical",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=("viant", "medplast"),
         job_board_url="https://jobs.dayforcehcm.com/es-MX/medplast/COSTARICA",
         sample_job_url="https://jobs.dayforcehcm.com/es-MX/medplast/COSTARICA/jobs/30656",
@@ -858,7 +858,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Moody's Corporation",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=("moodys",),
         job_board_url="https://careers.moodys.com/en/search-jobs",
         sample_job_url="https://careers.moodys.com/en/job/heredia/fin-rptg-and-acct-policy-accountant/49841/99229266848",
@@ -1093,7 +1093,7 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Midland Credit Management",
-        job_posting_check="failed",
+        job_posting_check="passed",
         aliases=("midland", "encorecapital"),
         job_board_url="https://careers.encorecapital.com/en/search-jobs",
         sample_job_url="https://careers.encorecapital.com/en/job/san-jose/risk-and-compliance-analyst/29781/100036864432",

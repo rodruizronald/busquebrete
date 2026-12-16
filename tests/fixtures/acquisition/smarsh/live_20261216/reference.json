@@ -1,0 +1,56 @@
+{
+  "selected_url": "https://jobs.lever.co/smarsh/74a62d43-1662-4133-ba48-62a063c58f16",
+  "observed_url": "https://jobs.lever.co/smarsh/74a62d43-1662-4133-ba48-62a063c58f16",
+  "observation_started_at": "2026-12-16T01:43:26.756719+00:00",
+  "observation_finished_at": "2026-12-16T01:43:52.651375+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "https://jobs.lever.co/smarsh?location=Costa%20Rica%20-%20Heredia",
+      "observed_at": "2026-12-16T01:30:00+00:00",
+      "visible_link": {
+        "url": "https://jobs.lever.co/smarsh/74a62d43-1662-4133-ba48-62a063c58f16",
+        "title": "Global Services Operations Analyst"
+      },
+      "outcome": "previously selected posting URL still open with full posting body; reused"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:43:51.141821+00:00",
+      "sha256": "7b7aaf46892fa6dbb69b0cebc96e7217e0ba0f214d25adbb92acd8c0cf484c86"
+    },
+    {
+      "observed_at": "2026-12-16T01:43:52.651361+00:00",
+      "sha256": "7b7aaf46892fa6dbb69b0cebc96e7217e0ba0f214d25adbb92acd8c0cf484c86"
+    }
+  ],
+  "snapshot": {
+    "title": "Global Services Operations Analyst",
+    "description": "Who are we?\nSmarsh empowers its customers to manage risk and unleash intelligence in their digital communications. Our growing community of over 6500 organizations in regulated industries counts on Smarsh every day to help them spot compliance, legal or reputational risks in 80+ communication channels before those risks become regulatory fines or headlines. Relentless innovation has fueled our journey to consistent leadership recognition from analysts like Gartner and Forrester, and our sustained, aggressive growth has landed Smarsh in the annual Inc. 5000 list of fastest-growing American companies since 2008.\nSummary\nSmarsh is seeking a highly experienced and strategic Global Services Operations Analyst to support the evolution and scaling of our Global Services organization. Reporting directly to the Global Operations Director, this role will serve as a key operational and analytical partner to leadership, with significant ownership across systems, process, and data.\nWhile the primary focus in 2026 will be the implementation and global rollout of a new Professional Services Automation (PSA) platform, this role will also support additional strategic initiatives across Global Services Operations, requiring the ability to flex between deep execution and higher-level operational problem solving.\nThis is a senior individual contributor role suited for someone who can operate with autonomy, influence cross-functional stakeholders, and help shape how Global Services operates at scale.\nJoin our Heredia office and work side by side with a team solving hard problems for our customers every day. Being on-site five days a week (Monday through Friday) means faster feedback, easier mentorship, and the kind of relationships that are hard to build remotely. We believe in-person collaboration helps us move faster and better serve our customers, and we want you to be part of it. If you're excited to do your best work in person with a team that's invested in doing its best work together, we'd love to hear from you.\nHow will you contribute?\nPSA Implementation & Services Systems Strategy\nAct as a core partner to the Global Operations Director in the implementation, rollout, and optimization of a new PSA platform\nSupport end-to-end implementation activities including requirements definition, workflow design, testing, deployment, and post-launch optimization\nEnsure PSA workflows support scalable service delivery, accurate financials, and leadership visibility\nHelp define longer-term services systems strategy beyond initial PSA rollout\nWorkflow Design & Process Excellence\nLead analysis of current-state Global Services workflows and identify opportunities for simplification, standardization, and automation\nDesign, document, and implement scalable end-to-end operational processes aligned with business objectives\nCreate and maintain SOPs, process documentation, and enablement materials for global teams\nDrive continuous improvement initiatives across services operations\nReporting, Analytics & Insights\nOwn the development of operational reporting and analytics to support decision-making at the leadership level\nTranslate complex operational data into clear insights, trends, and recommendations\nEstablish and refine KPIs related to utilization, delivery performance, backlog, forecasting, and operational health\nSupport executive-level reporting and ad hoc analysis\nStrategic Operations Initiatives\nPartner with the Global Operations Director on broader strategic initiatives beyond PSA, including process transformation, tooling enhancements, and operational governance\nSupport cross-functional initiatives spanning Services, Finance, Sales Operations, RevOps, and IT\nProvide analytical and operational support for long-term planning and scaling efforts\nAct as a trusted thought partner, bringing structure and data to ambiguous or evolving problems\nStakeholder & Change Management\nCollaborate with global stakeholders across regions and functions to drive alignment and adoption\nSupport change management efforts related to system and process changes\nInfluence without authority by providing clear data, documentation, and recommendations\nWhat will you bring?\nBachelor’s degree in Business, Operations, Analytics, Engineering, or a related field\n6–9 years of experience in services operations, business operations, or systems/process roles, preferably within SaaS or technology organizations\nDemonstrated experience supporting Professional Services Automation (PSA) tools or services delivery systems\nStrong experience working with Salesforce in an operational or systems capacity\nExperience using Jira for operational tracking, cross-functional initiatives, or systems work\nAdvanced experience in Power BI, including building dashboards and performing complex analysis\nProven ability to design and implement scalable operational processes\nStrong analytical, problem-solving, and communication skills\nAbility to operate independently and manage multiple concurrent initiatives\nExperience supporting global or multi-region professional services organizations is preferred.\nExposure to services financials including utilization, margin, revenue, and forecasting is preferred.\nExperience working on large-scale system implementations or operational transformations is preferred.\nFamiliarity with ERP platforms such as NetSuite is preferred.\nWhy This Role Matters\nThis role will be a critical partner to Global Services leadership, directly enabling Smarsh’s ability to scale, gain operational visibility, and execute on strategic priorities. The Global Services Operations Analyst will have meaningful ownership, exposure, and impact across the organization.\nAbout our culture\nSmarsh hires lifelong learners with a passion for innovating with purpose, humility and humor. Collaboration is at the heart of everything we do. We work closely with the most popular communications platforms and the world’s leading cloud infrastructure platforms. We use the latest in AI/ML technology to help our customers break new ground at scale. We are a global organization that values diversity, and we believe that providing opportunities for everyone to be their authentic self is key to our success. Smarsh leadership, culture, and commitment to developing our people have all garnered Comparably.com Best Places to Work Awards. Come join us and find out what the best work of your career looks like.",
+    "details_text": "Costa Rica - Heredia\nDivisions – Product Management /\nFull-Time /\nOn-site",
+    "location_text": "Costa Rica - Heredia",
+    "scope": {
+      "title": ".posting-headline h2",
+      "description": "Lever posting content sections (job-description, list sections, closing-description)",
+      "location": ".posting-categories .location",
+      "excluded": "privacy banner, AI disclaimer widget, apply buttons, footer",
+      "details": "posting category values taken from element textContent, because Lever CSS text-transform: capitalize renders the source value On-site as On-Site in innerText; values otherwise identical"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:44:00.690161+00:00",
+      "sha256": "7b7aaf46892fa6dbb69b0cebc96e7217e0ba0f214d25adbb92acd8c0cf484c86"
+    },
+    {
+      "observed_at": "2026-12-16T01:44:02.198479+00:00",
+      "sha256": "7b7aaf46892fa6dbb69b0cebc96e7217e0ba0f214d25adbb92acd8c0cf484c86"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://jobs.lever.co/smarsh/74a62d43-1662-4133-ba48-62a063c58f16",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-16T01:44:03.961865+00:00"
+}

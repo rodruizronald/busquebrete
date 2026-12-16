@@ -1,0 +1,127 @@
+Role Overview
+Experian Partner Solutions is looking for Senior Web Engineers to build the products our partners white label as their own – embedded components that run inside partner applications, and hosted sites that carry a partner's brand. When a partner puts our software in front of their customers, our code runs under their brand, in their environment, with their reputation attached. There is no margin for "it works on my machine."
+Predominantly ReactJS and Typescript across the browser and the server – on the front end, Node in our services and tooling.
+We are building this team around AI-assisted development. That is not a perk in the job description – it is the operating model. You will spend a significant share of your time directing AI coding agents, reviewing what those agents produce, and being personally accountable for code you did not type character by character. You will report to the director of web development.
+- • Manage web software end-to-end – develop, and support it in production. Ownership does not stop at the merge.
+- • Direct AI coding agents as your primary implementation method rather than hand-writing every line.
+- • Decompose features into work an agent can build reliably, and write the prompts and specs that make that possible.
+- • Make the architecture calls AI cannot make for you: interface and Api design, state and service boundaries, versioning, and backward compatibility for consumers who depend on your releases.
+- • Design for environments you do not control, whether that is a hostile host page, an unfamiliar partner configuration, or an unexpected client of your Api.
+- • Use AI to create test suites and regression coverage, then look for what the generator missed: adversarial inputs, integration conflicts, and configuration edge cases.
+Agentic Responsibilities
+- • Break complex features into AI-manageable tasks.
+- • Review AI-generated code for bugs, security, and architecture issues.
+- • Write prompts that produce quality code.
+- • Use AI for testing while recognizing its limitations.
+- • Demonstrate architecture and system-design judgment.
+- • Understand where AI performs well and where it fall short.
+Experience and Skills
+- • 5+ years experience building and shipping production web software, with ownership of what you built after it went live.
+- • Bachelor's degree in a relevant field or equivalent experience.
+- • You will have experience in ReactJS and Typescript, applied across the browser and the server. We work in React and Node; expertise in a comparable ecosystem plus evidence you pick up new stacks quickly is equally welcome.
+- • Component libraries, design systems, or SDKs consumed by teams outside your own — where breaking changes carry cost.
+- • Server-side or full-stack web work — Node services, APIs, and the integrations that connect a customer-facing product to the systems behind it.
+- • Practical web security awareness: injection and XSS vectors, authentication and session handling, dependency risk, and safe handling of sensitive data.
+- • Experience with DevOps and CI/CD, automated test and build tooling.
+About Experian
+Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the power of data. We have an amazing team of 25,200 people in 32 countries.
+Our uniqueness is that we celebrate yours. Experian's people first, driven culture is multi award-winning; World's Best WorkplacesTM 2025 (Fortune Global Top 25), Great Place To WorkTM in 26 countries to name a few. Check out Experian Life on social or explore our Careers Site to understand why.
+Experian is proud to be an Equal Opportunity Employer for all groups protected under applicable federal, state and local law, including protected veterans and individuals with disabilities. If you have a disability or special need that requires accommodation, please let us know at the earliest opportunity.
+Experian will never ask candidates to make any payment as part of an application, interview, assessment, onboarding, or recruitment process. To apply for roles or verify opportunities, please visit experian.com/careers.
+- • Benefits/Perks:
+Our benefits include: Medical, life and dental insurance, Asociacion Solidarista, International Share Save Plan, Flex Work/Work from home, Paid time off, Annual Performance Bonus, Education Reimbursement, Family Bonding, Bereavement Leave, Referral Program, and more.
+- • This is a fully remote job opportunity. #LI-Remote
+Senior AI web software Engineer
+- • Heredia
+- • Permanent
+- • Hybrid
+- • Full Time
+- • Technology
+__jobinformationwidget.freetext.LocationText__
+Heredia, Costa Rica
+Explore Experian's award winning 'people first' culture.
+Being part of Experian is exciting. Every day brings new challenges, new opportunities, new ways for us to do what we do best: using our innovative technologies and data to work in new and surprising ways. All brought together in a single thought: Discover the Unexpected.
+Learn more
+Recommended Jobs
+Salary
+Location
+Costa Mesa, United States
+Experience Level
+Mid-Senior Level
+Employment
+Permanent
+Costa Mesa
+Role Type
+Hybrid
+Salary Range
+$52,522 - $91,038
+Schedule
+Full Time
+Department
+Customer Service
+Brand
+Experian
+Remote working available
+No
+Description
+As a Client Onboarding Consultant, you will manage client onboarding projects, ensuring a smooth and successful implementation from start to finish. You will work closely with clients and internal tea
+Reference
+88c0c59d-fec3-4464-845c-54b86f6159fc
+Expiry Date
+01/01/0001
+Not Applicable
+Heredia
+Data Management
+The Data Analyst will contribute within the Data Consumer Assurance function under the Data Management organization.The analyst will design data monitoring routines, investigate quality issues, and
+35f96a1c-fa77-4d08-bbf6-fbf66cd1fa41
+Legal & Compliance
+Manage enterprise-wide third-party oversight and risk assessments to ensure compliance with contractual obligations, applicable laws, and Experian policies. In this role the Third-party Risk Analyst w
+c7c94904-004c-4ff7-98b8-f211a8efb4fe
+$103,669 - $179,693
+Finance
+As the Sales Finance Manager, you will be the finance partner to the Employer Services sales team within the Employer Services and Verification Solutions business, which helps employers streamline HR
+51c76a7c-0b73-4ced-8bff-1ec1034b3b14
+London, England
+London
+Information Security
+We're looking for someone with a genuine interest in Information Security who is keen to develop their career in a global organisation. This role offers exposure across security governance, risk manag
+6bfd4a43-77d7-4ce0-ac0f-4d2f9d55ffb2
+Experian Software Solutions are looking for a Head of AI Governance to own the strategy, policy, and oversight structure for enterprise AI Governance at Experian. You will lead the governance committe
+64bd8775-25ea-40af-ab83-ed30dd52776f
+São Paulo, Brazil
+Sao Paulo
+Serasa Experian
+Sobre a oportunidadeEstamos em busca de um(a) Executivo(a) de Vendas I com perfil Hunter, para atuar na prospecção ativa de novos clientes PME em "mar aberto". Isso significa conquistar empresas que a
+477336f0-7293-411b-b06b-ec9f0f5ce491
+Marketing and Communications
+We're bringing our paid media in-house, and we're looking for a Performance Media Executive-Programmatic reporting into the Performance lead.You will manage two things: our programmatic activity on DV
+414a9ba2-7b04-4a54-afe7-2a59ddd6303f
+Director
+Technology
+This role leads the transformation of selling through automation, AI, and technology deployment. It focuses on building a modern B2B selling engine by integrating systems, streamlining processes, and
+43e0b6b4-fa53-4518-933d-34a26f08234d
+Reporting to the Paid Media Lead, you will drive Experian's app marketing strategy across Google, Apple and paid social. You will run app campaigns, guide how app performance is measured and reported,
+d83d27c7-f11b-4f25-8914-03feb33c3f7c
+Sofia, Bulgaria
+Sofia
+We are looking for an inspirational Strategy Manager who can support our goals and continue to evolve the team to drive additional growth across our products and markets.You will report to the Senior
+ecefca4d-24b8-4c4d-abca-f51b0852c5b8
+Cyberjaya, Malaysia
+Cyberjaya
+We are looking for an experienced engineer to help improve the reliability, performance, and continuous improvement of Experian's global collaboration technology estate. Support more than 400 video co
+4f5ad62f-aad7-489a-9acd-d1dc8f53b263
+United States
+See Pay Range
+Sales & Business Development
+Pay Range
+$80,000 - $130,000
+The Partner Relationship Manager (PRM) manages and deepens strategic partnerships with key platform partners, resellers, and referring partners. You will focus on partner engagement, operational align
+3f954f7a-be45-44a9-9c66-3cc5a9799c64
+Missão: liderar a estratégia de aquisição e crescimento de clientes do canal digital de PMEs. Isso inclui gerar audiência qualificada, expandir a base, otimizar o funil de conversão e crescer a receit
+b2f83bcc-0f0b-404c-bf67-ff751ec1fd83
+Estamos em busca de uma pessoa organizada, analítica e com forte atenção aos detalhes para atuar como Assistente Comercial (PCD), apoiando as áreas Comercial, Inteligência de Vendas e Planejamento.O
+e94c4821-fcd8-4c39-8fc5-985c7ac81d31
+Blumenau, Brazil
+Blumenau
+Construir e evoluir agentes de AI que atendem milhões de usuários. Não é POC é produção, com volume e SLA. Você vai desenhar arquitetura de agentes, tool calling, orquestração, memória, montar e otimi
+6c81bcc9-030a-4aa1-a641-7b029decca7c
