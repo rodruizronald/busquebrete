@@ -93,6 +93,8 @@ or requires the user to update the queue evidence.
 Before touching anything, read:
 
 - `CLAUDE.md` — project overview and conventions.
+- `.claude/rules/discovery-boards.md` and `.claude/rules/discovery-architecture.md`
+  — escape hatches, onboarding rules, the strategy port, and the package layout.
 - `src/job_discovery/catalog/companies.py` — the `COMPANIES` list; the
   `Company` / `LinkRule` pydantic models live in `src/job_discovery/domain/company.py`.
 - `src/job_discovery/extraction/dom/agent/prompt.py` — the shared `GOAL_PROMPT` the
