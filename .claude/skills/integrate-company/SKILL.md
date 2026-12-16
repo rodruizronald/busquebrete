@@ -87,6 +87,18 @@ or requires the user to update the queue evidence.
       --job-board-url <url> --sample-job-url <url> [--wait 10] [--scroll 3]
   ```
   Replace `<skill-root>` with the directory containing this `SKILL.md`.
+- `scripts/check_live_report.py` — the step 5 machine check of a saved live
+  report against the queue's `expected_jobs`. Run it from the repo root; it
+  reads the expected count from `new-companies.json` itself.
+
+Read a reference when the step that needs it comes up, not up front:
+
+| Reference | Read it when |
+|---|---|
+| `references/playwright-recipes.md` | A question about the live page needs a real browser: the tool table and five investigation recipes |
+| `references/debugging-playbook.md` | A count is wrong (step 4): symptom → cause → fix, tools in order of reach, capture-time flags, slow-hydrating boards |
+| `references/blocker-classes.md` | Reading the probe report (step 0) or deciding a board is blocked: classes C1–C24 and which are still open |
+| `references/worked-examples.md` | Choosing `sample_job_url` and `job_board_url`: three shipped entries showing path vs query shape and an ATS host |
 
 ## Required reading (do this first)
 
@@ -151,7 +163,8 @@ agent run.** Isolate which (see Debugging).
   broad) and over-match.
 - **Same-origin only.** If the real jobs live on a different host (an embedded
   Greenhouse/Lever/recruitcrm board), `job_board_url` must point at **that
-  host**, not the company's marketing page. (See the Golabs example.)
+  host**, not the company's marketing page. (See the Golabs row in
+  `references/worked-examples.md`.)
 - **Only `<a>` tags are collected.** Sites that render listings as `<button>` /
   `<div onclick=...>` won't be matched — that's a structural limitation, not a
   config error (flag it; don't hack).
@@ -181,97 +194,58 @@ filter or pagination control changes the count, whether the board is served
 from an iframe on a different origin, or whether there is an anti-bot wall or
 login gate.
 
-The tools that pay back the most per call are summarised below. Full names
-begin with `mcp__playwright__` (e.g. `mcp__playwright__browser_navigate`);
-recipes use the shorthand form.
+The tool table and five recipes (count jobs the way a human would, find a
+hidden jobs API, detect cross-origin or iframe-hosted boards, confirm listings
+are `<a>`, test a filter or load-more) are in `references/playwright-recipes.md`.
 
-| Tool | Use it to |
-|---|---|
-| `browser_navigate` | Load the `job_board_url` (or a candidate replacement) in a real browser. |
-| `browser_snapshot` | Get the accessibility tree to see actual element types (`<a>` vs `<button>`), iframes, and structure. |
-| `browser_evaluate` | Run JS in the page to count or inspect anchors, dedupe hrefs, scroll programmatically. |
-| `browser_network_requests` | List XHR/fetch calls — often the fastest way to find an internal jobs API returning JSON. |
-| `browser_network_request` | Fetch the full body of a specific request found via `browser_network_requests`. |
-| `browser_console_messages` | Surface JS errors that may explain why listings never render. |
-| `browser_click` / `browser_wait_for` | Apply a filter, click "Load more", change category, then re-count. |
-| `browser_take_screenshot` | Capture a login wall, captcha, or empty state for the blocker report. |
+## Gotchas
 
-### Recipes
+Failure points from shipped integrations. Each one has looked like a config
+problem, or like success, when it was not.
 
-Each recipe answers one debugging question. Run the tools in order; insert
-`browser_wait_for` between actions that trigger network calls.
-
-***Example: count jobs the way a human would.*** This counts every same-origin
-anchor whose path matches your candidate prefix, giving a fast sanity check
-before running the extractor diagnostic. Call `browser_evaluate` with this
-function after `browser_navigate`:
-
-```js
-() => {
-  const PREFIX = "/jobs";              // your candidate prefix
-  const ORIGIN = location.origin;
-  const links = [...document.querySelectorAll('a[href]')]
-    .map(a => new URL(a.href, ORIGIN))
-    .filter(u => u.origin === ORIGIN)
-    .filter(u => u.pathname.startsWith(PREFIX + "/") ||
-                 (u.pathname === PREFIX && u.search.length > 0));
-  const unique = [...new Set(links.map(u => u.href))];
-  return { count: unique.length, sample: unique.slice(0, 5) };
-}
-```
-
-***Example: find a hidden jobs API.*** Many career sites render listings from
-an internal JSON endpoint; finding it gives the true count without DOM
-heuristics. The sequence is `browser_navigate`, then a short wait, then list
-and inspect matching XHRs:
-
-```text
-1. browser_navigate         -> <job_board_url>
-2. browser_wait_for         (time: 4)
-3. browser_network_requests (filter: "jobs|careers|positions|openings|requisitions")
-4. browser_network_request  (index: N, part: "response-body")
-```
-
-If the response is JSON with a job array, its length is the authoritative
-human-equivalent count, and `job_board_url` should point at the host serving
-that XHR.
-
-***Example: detect cross-origin or iframe-hosted boards.*** This tells whether
-the real board lives on a different host (Greenhouse, Lever, recruitcrm.io)
-embedded into the company's marketing page:
-
-```js
-() => ({
-  iframes: [...document.querySelectorAll('iframe')].map(f => f.src),
-  hosts: Object.entries(
-    [...document.querySelectorAll('a[href]')].reduce((m, a) => {
-      const h = new URL(a.href, location.origin).host;
-      m[h] = (m[h] || 0) + 1;
-      return m;
-    }, {})
-  ).sort((a, b) => b[1] - a[1]).slice(0, 10)
-})
-```
-
-If a non-company host dominates the histogram, point `job_board_url` at that
-host (or at the iframe `src`).
-
-***Example: confirm listings are `<a>` and not buttons/divs.*** A single
-snapshot is enough. If listing rows render as `button` or `generic` nodes with
-`cursor=pointer` and no link, the extractor cannot match them — that is a
-structural limitation to report, not a config bug. Run `browser_navigate`
-followed by `browser_snapshot` and inspect the listing region.
-
-***Example: test a filter or load-more before automating.*** This isolates
-whether a filter the browser-use agent is applying shrinks the count below
-`expected_jobs`. Use `browser_snapshot` to find the filter control's ref, then:
-
-```text
-1. browser_evaluate  (count recipe above)  -> baseline
-2. browser_click     (target: <filter ref>)
-3. browser_wait_for  (time: 2)
-4. browser_evaluate  (count recipe again)  -> compare
-```
+- **A confident zero can be timing, not config (C24).** A board that hydrates
+  slower than the settle returns 0 at every `--wait` below its real hydration
+  time. Edwards Lifesciences showed its first anchor at 46–50 s. Poll once per
+  second for anchors instead of bisecting `--wait`.
+- **A plausible count of 1 means the agent is on a posting page.** On Deloitte
+  the agent wandered into a detail page one run in three. The tool now refuses
+  there (`rules.is_posting_url`), so a refusal in the log is agent wander, not
+  config; `pre_filter_urls` removes the agent and the risk together.
+- **`filter_already_applied` is unreliable.** Measured over three runs each, it
+  held on six boards and silently failed on six, including Progress, the
+  board that motivated it, and board platform did not predict which. When the
+  URL carries the filter and the page also renders filter chrome, reach for
+  `pre_filter_urls` first; keep the hook only where three runs prove it holds.
+- **Not every accordion is C4.** If opening one section closes another, the
+  accordion is exclusive (C20): no DOM state holds the full listing, and
+  click-all expansion oscillates instead of converging. That is an open
+  blocker, not a selector problem. Deel was first diagnosed as C4 and is now
+  blocked as C20; the shipped C4 exemplar is Jobsity.
+- **Naive expand selectors over-match.** On Deel, `button[aria-expanded="false"]`
+  also caught nine cookie, filter, and language buttons. Histogram a candidate
+  selector with `browser_evaluate` before any capture.
+- **A query-form `sample_job_url` derives a too-broad prefix.** Akurey's
+  `/careers/requirements/?pId=271` derives `/careers` and over-matches; the path
+  form `/careers/requirements/271/` derives `/careers/requirements`.
+- **The company's own site is often not the board.** The matcher is
+  same-origin only, and Golabs Tech's postings live on `recruitcrm.io`. Fix
+  `job_board_url` in `catalog/companies.py`, never in the queue.
+- **A capture refusal on a board that extracts fine is C23, not a blocker.**
+  Edwards Lifesciences detects the automation surface and McKinsey rejects the
+  bundled Chromium with `ERR_HTTP2_PROTOCOL_ERROR`; the capture tools prefer a
+  real Chrome channel for exactly this. Without Chrome, only McKinsey is
+  uncapturable.
+- **A hash-routed board is C22 and open.** When the job id lives only in the
+  fragment (`#/jobs/5050`), the matcher strips it by design and every posting
+  collapses to the board root. Report it; do not add a fragment rule.
+- **Never add `San José` to `COSTA_RICA_LATAM`.** It is also Zscaler's
+  California headquarters, worth 58 phantom postings in that fixture, and
+  `tests/unit/test_region.py` pins the exclusion. When a facet-less ATS board
+  comes up short by postings labelled only `San José`, that is the documented
+  exclusion: report it so the user can update the queue evidence.
+- **Check `blocked-companies.json` before investigating.** Luflox and
+  Instacredit (C1), Deel (C20), and HNM Systems (C22) are already blocked on
+  open classes; re-investigate one only when the user asks.
 
 ## Workflow
 
@@ -284,8 +258,8 @@ whether a filter the browser-use agent is applying shrinks the count below
        -s "<sample_job_url>"
    ```
 
-   Read the seven-section report against the blocker classes documented
-   in `blockers/INTEGRATION_BLOCKERS.md`. Section 1 (anchor census per
+   Read the seven-section report against the blocker classes in
+   `references/blocker-classes.md`. Section 1 (anchor census per
    candidate prefix) shows whether the derived prefix reaches the
    expected count and whether a wider ancestor's depth histogram points
    at a `min_depth` fix (C9). Section 2 (frame map) shows same-origin
@@ -309,8 +283,8 @@ whether a filter the browser-use agent is applying shrinks the count below
 1. **Verify the prefix** with the `derive_path_prefix` one-liner above. If it
    doesn't look like the common stem of the site's job URLs — or the site
    hasn't been seen yet — open it in Playwright MCP first (`browser_navigate`
-   plus the *count jobs the way a human would* recipe with the candidate
-   prefix). That is faster than guessing. Gather evidence in step 3 before
+   plus the *count jobs the way a human would* recipe in
+   `references/playwright-recipes.md` with the candidate prefix). That is faster than guessing. Gather evidence in step 3 before
    settling it.
 
 2. **Add the company** to the `COMPANIES` list in `catalog/companies.py`
@@ -335,7 +309,8 @@ whether a filter the browser-use agent is applying shrinks the count below
    listing that will be frozen.
    Reach for Playwright MCP first on any failure — it is faster than writing
    throwaway scripts and answers most "what does the page actually do"
-   questions in one or two tool calls.
+   questions in one or two tool calls. Work from
+   `references/debugging-playbook.md`.
 
 5. **Confirm end-to-end** with one live integration:
    ```bash
@@ -343,40 +318,20 @@ whether a filter the browser-use agent is applying shrinks the count below
    ```
    Capture the exact path printed on the `Output:` line; do not select an
    `output/*.json` file by glob or modification time. Machine-check that report
-   against the queue evidence, replacing both placeholders. `QUEUE_NAME` must
-   be the exact canonical `name` from the uniquely resolved queue entry. Never
-   accept or derive the expected count from an `EXPECTED_JOBS` environment
-   variable or any manually supplied value:
+   against the queue evidence with the bundled checker, from the repo root.
+   `--queue-name` must be the exact canonical `name` from the uniquely resolved
+   queue entry. The checker reads the expected count from `new-companies.json`
+   itself and has no flag for supplying one: never accept or derive it from an
+   `EXPECTED_JOBS` environment variable or any manually supplied value:
    ```bash
-   REPORT_PATH='<exact Output path>' QUEUE_NAME='<exact queue company name>' \
-   uv run python - <<'PY'
-   import json
-   import os
-   from pathlib import Path
-
-   queue = json.loads(Path("new-companies.json").read_text())
-   matches = [entry for entry in queue if entry.get("name") == os.environ["QUEUE_NAME"]]
-   assert len(matches) == 1, "QUEUE_NAME must select exactly one queue entry"
-   expected = matches[0].get("expected_jobs")
-   assert type(expected) is int and expected >= 0, (
-       "expected_jobs must be a nonnegative JSON integer"
-   )
-
-   report = json.loads(Path(os.environ["REPORT_PATH"]).read_text())
-   metadata = report["metadata"]
-   jobs = report["jobs"]
-   assert metadata["error"] is None
-   assert metadata["total_jobs_found"] == len(jobs) == expected
-   completed = metadata["agent_completed"]
-   if metadata["strategy"] == "dom" and "states_visited" not in metadata:
-       assert completed is True
-   else:
-       assert completed is None
-   PY
+   uv run python <skill-root>/scripts/check_live_report.py \
+       --report '<exact Output path>' --queue-name '<exact queue company name>'
    ```
-   This strict `type(...) is int` check rejects booleans, nulls, strings,
-   floats, and negative integers before the same raw queue value is used in the
-   report comparison. API and agent-less runs legitimately use
+   It exits 0 only when the queue entry is unique, `expected_jobs` is a
+   nonnegative JSON integer (booleans, nulls, strings, floats, and negative
+   integers are rejected before the same raw queue value is used in the report
+   comparison), `metadata.error` is null, and `metadata.total_jobs_found ==
+   len(jobs) ==` queue `expected_jobs`. API and agent-less runs legitimately use
    `agent_completed: null`; an actual DOM-agent run must report `true`. If
    deterministic ground truth is accurate
    but the live report is short or zero, re-run up to three times. Persistent
@@ -430,94 +385,13 @@ whether a filter the browser-use agent is applying shrinks the count below
    branch and opens the pull request, titled with the same `feat:` subject,
    which becomes the squash-merge commit on `main`.
 
-## Debugging playbook (symptom → likely cause → fix)
+## Debugging
 
-| Symptom | Likely cause | First MCP probe | Fix |
-|---|---|---|---|
-| **0 jobs**, anchors exist on page | Wrong path prefix, or job links are on a **different origin** than `job_board_url` | `browser_evaluate` the host-histogram recipe; if a non-company host dominates, the board is cross-origin | Fix `sample_job_url` (to correct the prefix) and/or `job_board_url` (to the real board host). |
-| **0 jobs**, page shows listings | Links are **query-string style** but prefix derived too deep, OR jobs aren't `<a>` tags | `browser_snapshot` — if listing rows are `button`/`generic` with no link, they aren't `<a>`; otherwise `browser_evaluate` to inspect pathnames and search strings | If query-style, pick a `sample_job_url` whose path equals the listing prefix. If they're buttons/divs, report as a structural limitation. |
-| **0 jobs**, MCP shows few/no anchors | Jobs are **JS-rendered or lazy-loaded** and hadn't loaded | `browser_wait_for` then `browser_evaluate` to scroll; check `browser_network_requests` for the XHR fetching the listings | If an XHR returns the job JSON, point `job_board_url` at the host serving that XHR. Otherwise re-run the script with higher `--wait` and `--scroll`. |
-| **Fewer than expected** | Pagination, lazy-load needing more scroll, or a location filter narrowed results | `browser_snapshot` for a "next page" / "load more" control; `browser_click` it and re-run the count recipe | Re-run the script with more `--scroll`. If a location filter is being applied by the browser-use agent and shrinking the set, note it (`GOAL_PROMPT` filtering is optional). |
-| **More than expected** | Prefix too broad (catches category/nav/"apply" links), or **tracking-param duplicates** of the same job counted twice | `browser_evaluate` to compare distinct pathnames against distinct full hrefs — duplicates show up as different `?utm_*` but identical path | Narrow the prefix. If duplicates differ only by tracking params, that is a real dedup gap — report it. |
-| Count correct from script but **wrong in full run** | Non-deterministic browser-use agent (didn't extract, didn't scroll, hit step limit) | Watch with `uv run job-agent-lab -c <handle> --headed`; MCP does not help here (the issue is in the in-process agent, not the page) | Re-run a few times. Report if it stays flaky. |
-
-**Tools at your disposal, in rough order of reach.** **Playwright MCP** is the
-primary live-investigation surface — see the recipes above. The bundled
-**`scripts/extractor_ground_truth.py`** is the deterministic ground truth: it
-runs the real extractor over the real rendered DOM with no LLM cost.
-**`curl -sL <url>`** returns raw HTML only and will not surface JS-rendered
-listings, but it is useful for static boards and for comparing what MCP
-renders against the raw server response. **`uv run job-agent-lab -c <handle>
---headed`** shows the full agent run in a visible browser when end-to-end is
-flaky despite a correct script result. Temporary `logger`/`print` statements
-in the extraction (`extraction/dom/`) or navigation (`extraction/dom/agent/`) modules
-are fine while debugging — remove them before finishing.
-
-**Capture-time flags for stateful boards.** Two `scripts/capture_snapshot.py`
-flags exist for boards whose full anchor set is not present in a single
-post-render, post-scroll DOM state; each has a runtime counterpart in the
-matcher / `GOAL_PROMPT` that must be in sync with it.
-
-Reach for `--paginate` (SYS-5) when the board renders one page of listings
-at a time behind a `Next` control (anchor, ARIA-labelled button, text-labelled
-button, or numeric cursor). The flag walks the pager on the capture side and
-freezes each state as `pages/page-N.html` under the snapshot directory, and
-the harness unions per-state matcher runs. It is only meaningful when the
-`Company` entry has `Company.paginate=True`, which routes the runtime
-matcher through the same walker in `extraction/dom/collector.py`. The two
-must match: `paginate=True` catalog entry pairs with `--paginate` at capture,
-`paginate=False` (the default) pairs with the unflagged capture. Techwarely
-and BCG are the two shipped precedents.
-
-Reach for `--expand-selector CSS` (SYS-6) when the filtered listings are
-grouped into collapsed accordions whose per-anchor DOM is only mounted once
-the section header is clicked (Deel's role-count headers are the canonical
-shape). The flag clicks every visible match in ≤5 bounded rounds after the
-render+scroll settle and before the SYS-2 bake, so the frozen `page.html`
-contains the mounted anchors. The runtime counterpart is the `GOAL_PROMPT`
-C4 clause (STEP 2 preamble: "click each such header first to reveal its
-listings" for headers labelled `N open roles`/`N positions`/`N jobs`/`Expand`/
-`Show` under Cases A and B, excluding FAQ/cookie/footer accordions) — the
-agent expands the same headers itself at runtime; the flag only exists so
-the frozen fixture reflects the post-expansion DOM. `--paginate` and
-`--expand-selector` are mutually exclusive at the argparse layer (no
-corpus board today needs both, and the interaction is untested).
-Verify a candidate selector with a `browser_evaluate` count-histogram
-before running the capture — on Deel the naive `button[aria-expanded="false"]`
-also catches nine cookie/filter/language buttons, whereas the refined
-`button[aria-expanded="false"][class*="hover:bg-neutral-50"]` isolates the
-fifteen role-count accordions cleanly (selector re-validated 2026-07-17;
-see the Deel entry in `blockers/INTEGRATION_BLOCKERS.md`).
-
-**Slow-hydrating boards need a settle, not more retries.** `--wait` /
-`--scroll` are for *dialling in* a value; a board that permanently needs
-more than the 8s global records it in the catalog as
-`hooks.render_wait_sec` / `hooks.render_scroll_count`, so the runtime and
-every future capture use it automatically and the two cannot drift. The
-schema restricts those fields to entries with non-empty `pre_filter_urls`
-— the agent-less runner is the only path that applies a settle, so an
-override on an agent-driven board would move the frozen fixture without
-moving the runtime. Measure before guessing: poll the page once per second
-for anchors rather than bisecting `--wait`, because the failure looks
-identical (a confident zero) at every value below the real hydration time.
-Edwards Lifesciences is the motivating board — zero anchors at 8s, 12s,
-20s and 30s, first anchor at 46-50s across three trials, so it ships
-`render_wait_sec=60`. A capture at a raised settle records it in
-`metadata.render_wait_sec` for provenance, because such a fixture cannot
-be re-derived by re-running at the default.
-
-SYS-6 also shipped a C3 prompt clause that lets the agent discover bare
-native `<select>` filter elements (by `name`/`id`/associated-label matching
-tokens like `country`/`location`/`region`/`office`/`city`/`pais`/`país`),
-recognise Costa Rica by two-letter or three-letter ISO code (`CR`, `CRI`)
-in Case B, and click a `Search`/`Apply`/`Submit` button when the filter sits
-inside a `<form>`. This retires the URL-pre-filter workaround pattern
-(previously used for Sequoia Connect's `?countryDD=CR` and still used for
-Confiz's `?country=CR` where a Select2-overlay apply-semantics gap keeps the
-workaround in place) as a default for freshly-integrated `<select>`-filter
-boards. See the SYS-6 resolution notes in `blockers/INTEGRATION_BLOCKERS.md`
-under Sequoia Connect and Deel for the full context, the trace evidence,
-and the pattern classes that are now closed vs still open.
+When a count is wrong, open `references/debugging-playbook.md`: the symptom →
+likely cause → first MCP probe → fix table, the tools in rough order of reach,
+the capture-time flags for stateful boards (`--paginate`, `--expand-selector`),
+slow-hydrating boards, and the C3 native-`<select>` clause. Classify a
+suspected blocker against `references/blocker-classes.md` before reporting it.
 
 ## Constraints & guardrails
 
@@ -623,15 +497,3 @@ Awaiting further instructions.
    recommendation: <smallest generic change, or info needed>
 Awaiting further instructions.
 ```
-
-## Worked examples (the three companies already in `catalog/companies.py`)
-
-| Company | `sample_job_url` | derived prefix | link shape | note |
-|---|---|---|---|---|
-| Growth Acceleration Partners | `.../jobs/7540236-senior-python-aws-software-engineer` | `/jobs` | id in **path** | board on company's own host |
-| Akurey | `.../careers/requirements/271/` | `/careers/requirements` | id in **query** (`?pId=180`) | path-form sample chosen so prefix is right; real links are query-style |
-| Golabs Tech | `https://recruitcrm.io/apply/17760976583210110395Pmz` | `/apply` | id in **path** | `job_board_url` is the **ATS host** (`recruitcrm.io`), not golabs.com |
-
-These illustrate the three things that most often need adjusting: path vs.
-query shape, picking the sample so the prefix is correct, and pointing
-`job_board_url` at the host that actually serves the jobs.
