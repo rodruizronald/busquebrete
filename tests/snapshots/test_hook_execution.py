@@ -12,7 +12,7 @@ file matches that split.
 The two helpers under test are :func:`apply_pre_extract_css` and
 :func:`expand_all` in
 :mod:`job_discovery.extraction.dom.collector`. Both run under an
-:class:`ActorPageDriver` at runtime; here they are driven against a
+:class:`PlaywrightPageDriver` at runtime; here they are driven against a
 :class:`_HookTestDriver` wrapping a sync-Playwright ``Page`` on tiny
 ``file://`` pages so the assertions are against real Chromium
 behaviour — the ``CSSStyleSheet`` parser for the CSS helper, the

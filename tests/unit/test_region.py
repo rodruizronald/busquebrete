@@ -14,7 +14,7 @@ instance:
 
 - The three ``format_*`` render helpers — quoted / unquoted / preference
   pair — used by :func:`job_discovery.extraction.dom.agent.prompt.build_goal_prompt`
-  and :func:`job_discovery.extraction.dom.agent.controller.build_no_match_description`.
+  and :func:`job_discovery.extraction.dom.agent.tools.build_no_match_description`.
   Goldens on the composed strings live in ``test_prompt_render.py``;
   these tests pin the render primitives directly.
 """

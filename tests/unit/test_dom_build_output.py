@@ -1,0 +1,89 @@
+"""The DOM strategy's report comes from the tools' capture, never the model.
+
+:func:`job_discovery.extraction.dom.strategy._build_output` maps the
+:class:`~job_discovery.extraction.dom.agent.tools.ExtractionCapture` and
+browser-use 1.0's run result onto the uniform report. These tests pin
+that mapping with a stand-in for browser-use's ``AgentHistoryList``.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Any
+
+from job_discovery.extraction.dom.agent.tools import ExtractionCapture
+from job_discovery.extraction.dom.strategy import _build_output
+
+
+@dataclass
+class _History:
+    status: str
+    steps: int = 7
+    error: str | None = None
+
+    def is_done(self) -> bool:
+        return self.status == "completed"
+
+    def has_errors(self) -> bool:
+        return self.error is not None
+
+    def number_of_steps(self) -> int:
+        return self.steps
+
+
+def _report(
+    capture: ExtractionCapture | None, history: Any, error: str | None = None
+) -> dict[str, Any]:
+    return _build_output(
+        company_name="Acme",
+        company_url="https://example.com/careers",
+        model="gpt-4.1-mini",
+        capture=capture,
+        history=history,
+        elapsed=1.0,
+        error=error,
+    )
+
+
+def test_jobs_come_from_the_capture() -> None:
+    capture = ExtractionCapture(
+        jobs=["https://example.com/careers/1"], source="extract_job_links"
+    )
+    report = _report(capture, _History("completed"))
+    assert report["jobs"] == ["https://example.com/careers/1"]
+    meta = report["metadata"]
+    assert meta["agent_steps"] == 7
+    assert meta["agent_completed"] is True
+    assert meta["agent_had_errors"] is False
+
+
+def test_no_tool_call_reports_no_jobs() -> None:
+    report = _report(ExtractionCapture(), _History("completed"))
+    assert report["jobs"] == []
+
+
+def test_unfinished_run_counts_as_errors_but_keeps_captured_jobs() -> None:
+    capture = ExtractionCapture(
+        jobs=["https://example.com/careers/2"], source="extract_job_links"
+    )
+    report = _report(capture, _History("max_steps"))
+    assert report["jobs"] == ["https://example.com/careers/2"]
+    assert report["metadata"]["agent_completed"] is False
+    assert report["metadata"]["agent_had_errors"] is True
+
+
+def test_run_ending_error_is_reported() -> None:
+    report = _report(ExtractionCapture(), _History("error", error="boom"), error="boom")
+    assert report["metadata"]["agent_had_errors"] is True
+    assert report["metadata"]["error"] == "boom"
+
+
+def test_no_history_uses_failure_defaults() -> None:
+    report = _report(None, None, error="launch failed")
+    meta = report["metadata"]
+    assert report["jobs"] == []
+    assert (meta["agent_steps"], meta["agent_completed"], meta["agent_had_errors"]) == (
+        0,
+        False,
+        True,
+    )

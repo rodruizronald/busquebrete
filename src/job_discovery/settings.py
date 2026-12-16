@@ -16,19 +16,34 @@ this module remains a plain constant.
 
 from __future__ import annotations
 
+import asyncio
 import logging
 import os
-from collections.abc import Mapping
+import shutil
+import tempfile
+import time
+from collections.abc import AsyncIterator, Mapping
+from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import TYPE_CHECKING, NamedTuple
 
 if TYPE_CHECKING:  # pragma: no cover - typing-only import
-    from playwright.async_api import Browser, Playwright
+    from playwright.async_api import Browser, BrowserContext, Page, Playwright
 
 logger = logging.getLogger(__name__)
 
+# The agent's OpenAI model, called by browser-use 1.0 through the
+# Responses API. gpt-4.1-mini is not a reasoning model, so browser-use
+# sends it no reasoning setting.
 DEFAULT_MODEL: str = "gpt-4.1-mini"
 DEFAULT_MAX_STEPS: int = 20
+
+# Seconds browser-use's agent loop may run (``Agent.run(timeout=)``). Kept
+# below the batch's 10-minute per-company timeout
+# (``batch.policy.DEFAULT_TIMEOUT``) so a slow run ends inside browser-use,
+# with its forced delivery turn and a clean stop, instead of being
+# cancelled from outside. The browser launch and stop are not counted.
+AGENT_RUN_TIMEOUT_SEC: int = 480
 
 # Default to an "output/" directory relative to the current working
 # directory. The CLI's -o flag overrides this per invocation.
@@ -119,8 +134,8 @@ RENDER_SCROLL_COUNT: int = 3
 # failure. Resolved as ``max(this, settle + margin)`` at the call
 # sites rather than a flat constant, so a board that raises its settle
 # raises its navigation ceiling with it and the two cannot drift.
-# The runtime is unaffected: browser-use's ``navigate_to`` does not
-# impose this ceiling (Edwards runs green at ~78s end to end).
+# The runtime's agent-less paths (``pre_filter_urls`` boards, the
+# Coveo token mint) also call ``page.goto`` and use the same ceiling.
 NAVIGATION_TIMEOUT_SEC: int = 30
 NAVIGATION_TIMEOUT_MARGIN_SEC: int = 30
 
@@ -153,19 +168,12 @@ def navigation_timeout_ms(wait_s: int) -> int:
 # C14 at every launch site (runtime agent, probe, capture, ground-truth
 # diagnostic).
 #
-# The two helpers below are the single source of truth for the derived
-# UA: ``derive_plausible_ua`` is the pure string transform (unit-tested
-# in isolation) and ``plausible_headless_ua`` is the memoized async
-# resolver that all five launch sites consume before invoking their
-# browser-launch surface.
-
-
-# Module-level cache. Populated on the first ``plausible_headless_ua()``
-# call; every subsequent call inside the same process returns the same
-# ``str`` instance. Kept as a bare ``str | None`` (not wrapped in a
-# ``functools.cache``-style decorator) so the resolver stays plainly
-# async — ``functools.cache`` does not support coroutines.
-_PLAUSIBLE_UA: str | None = None
+# ``derive_plausible_ua`` below is the single source of truth for the
+# derived UA (a pure string transform, unit-tested in isolation). Every
+# launch site reads the default UA from the binary it actually launched
+# and passes it through this transform: :func:`launch_capture_browser`
+# for the Playwright-only paths, :func:`launch_runtime_browser` for the
+# agent path.
 
 
 def derive_plausible_ua(default_ua: str) -> str:
@@ -202,58 +210,6 @@ def derive_plausible_ua(default_ua: str) -> str:
     return default_ua.replace("HeadlessChrome/", "Chrome/")
 
 
-async def plausible_headless_ua() -> str:
-    """Resolve the plausible UA once per process; return the cached value thereafter.
-
-    Launches the shared Playwright Chromium binary **headless** (with
-    the standing keychain-suppression args every runtime launch site
-    uses), reads ``navigator.userAgent`` from a throwaway page, closes
-    the browser, and returns
-    :func:`derive_plausible_ua` applied to that string.
-
-    The result is cached at module level: the second and every
-    subsequent call inside the same process returns the identical
-    ``str`` instance without launching Chromium again (memoization is
-    observable via ``is``). One probe launch per process (~0.5 s)
-    amortises across every extraction the process runs.
-
-    ``BrowserProfile.user_agent`` in the installed browser-use maps to
-    Chromium's ``--user-agent=`` launch flag, so this helper must run
-    *before* the launch that consumes its result — every call site
-    ``await``s the helper and passes the returned string to its
-    launch-surface UA argument.
-
-    Returns:
-        The plausible UA string — a Chromium UA with the
-        ``HeadlessChrome/<v>`` token replaced by ``Chrome/<v>``.
-    """
-    global _PLAUSIBLE_UA
-    if _PLAUSIBLE_UA is not None:
-        return _PLAUSIBLE_UA
-
-    # Local import: ``playwright`` is a heavy dependency, and importing
-    # it at module top would make ``job_discovery.settings`` (a leaf
-    # module imported by the schema, the catalog, the CLI, and the
-    # reporting layer) unnecessarily expensive to load. The resolver is
-    # only ever called from the launch sites, which have already paid
-    # the Playwright import cost.
-    from playwright.async_api import async_playwright
-
-    async with async_playwright() as p:
-        browser = await p.chromium.launch(
-            headless=True,
-            args=["--password-store=basic", "--use-mock-keychain"],
-        )
-        try:
-            page = await browser.new_page()
-            default_ua: str = await page.evaluate("() => navigator.userAgent")
-        finally:
-            await browser.close()
-
-    _PLAUSIBLE_UA = derive_plausible_ua(default_ua)
-    return _PLAUSIBLE_UA
-
-
 # ---------------------------------------------------------------------------
 # browser-environment layer — capture-side launch configuration
 # ---------------------------------------------------------------------------
@@ -279,14 +235,14 @@ async def plausible_headless_ua() -> str:
 # channel fixes McKinsey, and only both together reach all three of
 # Edwards, McKinsey, and the unaffected control boards.
 #
-# These apply to the **capture-side** launch sites (``capture_snapshot``
-# and ``probe_board``), which drive Playwright directly. The runtime and
-# the ground-truth diagnostic go through browser-use's
-# ``BrowserSession``, which owns its own flag set and already reaches
-# both hosts — so "all launch sites agree" holds for the UA and the
-# keychain suppression, but the capture-side tools additionally opt
-# into a real-Chrome channel. Keeping that asymmetry explicit here is
-# the point of this block.
+# These apply to every launch site. Playwright launches every browser
+# this project drives, capture-side and runtime alike:
+# :func:`launch_capture_browser` for the tools and the runtime's
+# agent-less paths, and :func:`launch_runtime_browser` for the agent
+# path, which browser-use 1.0 then attaches to over CDP. One channel,
+# one flag set and one UA rule therefore hold everywhere, so a board
+# validated with the capture tools runs under the same browser at
+# runtime.
 BROWSER_LAUNCH_ARGS: tuple[str, ...] = (
     "--password-store=basic",
     "--use-mock-keychain",
@@ -305,14 +261,13 @@ CAPTURE_BROWSER_CHANNEL: str = "chrome"
 class CaptureBrowser(NamedTuple):
     """A launched capture browser paired with the UA it should present.
 
-    The two travel together on purpose. :func:`plausible_headless_ua`
-    derives its value from Playwright's *bundled* Chromium, which is a
-    different binary from the one :data:`CAPTURE_BROWSER_CHANNEL`
-    launches — pairing a bundled-derived UA with a real-Chrome engine
-    advertises one major version while running another, which is
-    exactly the kind of inconsistency bot management looks for. Making
-    the launch hand back its own UA removes the opportunity to mismatch
-    them rather than relying on every call site to remember.
+    The two travel together on purpose. The channel fallback means the
+    binary that starts is not known in advance, and pairing a UA from
+    one build with another build's engine advertises one major version
+    while running another, which is exactly the kind of inconsistency
+    bot management looks for. Making the launch hand back its own UA
+    removes the opportunity to mismatch them rather than relying on
+    every call site to remember.
     """
 
     browser: Browser
@@ -335,9 +290,8 @@ async def launch_capture_browser(
     The returned UA is read from the launched instance and passed
     through :func:`derive_plausible_ua`, so it tracks whichever binary
     actually started — including across the fallback, where the answer
-    differs. That keeps the C14 ``HeadlessChrome`` strip in force while
-    closing the version-mismatch the module-level
-    :func:`plausible_headless_ua` cache would otherwise introduce here.
+    differs. That keeps the C14 ``HeadlessChrome`` strip in force
+    without a version mismatch.
 
     Args:
         playwright: An entered ``async_playwright()`` context.
@@ -346,11 +300,10 @@ async def launch_capture_browser(
     Returns:
         A :class:`CaptureBrowser`. The caller owns closing ``browser``.
     """
-    # Local import for the same reason ``plausible_headless_ua`` uses
-    # one: ``job_discovery.settings`` is a leaf module imported by the schema,
-    # the catalog, the CLI and the reporting layer, and must not drag
-    # Playwright in at import time. Only the launch sites — which have
-    # already paid that cost — reach this function.
+    # Local import: ``job_discovery.settings`` is a leaf module imported
+    # by the schema, the catalog, the CLI and the reporting layer, and
+    # must not drag Playwright in at import time. Only the launch sites —
+    # which have already paid that cost — reach this function.
     from playwright.async_api import Error as PlaywrightError
 
     args = list(BROWSER_LAUNCH_ARGS)
@@ -380,3 +333,145 @@ async def launch_capture_browser(
     finally:
         await page.close()
     return CaptureBrowser(browser=browser, user_agent=derive_plausible_ua(default_ua))
+
+
+# ---------------------------------------------------------------------------
+# browser-environment layer — runtime (agent) launch
+# ---------------------------------------------------------------------------
+#
+# browser-use 1.0 no longer launches a browser we can configure: its
+# ``Browser`` rejects launch args and a user agent. So Playwright
+# launches the agent's browser too, with the same channel, flags and UA
+# rule as the capture tools, and browser-use attaches to it over CDP
+# (``Browser(cdp_url=...)``). Playwright keeps its own connection, which
+# is how the deterministic matcher reaches the agent's page.
+#
+# ``launch_persistent_context`` is used, not ``launch``, because only a
+# known profile dir lets us read ``DevToolsActivePort``, the file in
+# which Chrome writes the port that ``--remote-debugging-port=0``
+# picked. Port 0 lets the OS choose, so concurrent companies never
+# collide on a port.
+
+# How long to wait for Chrome to write ``DevToolsActivePort`` after the
+# launch returns. It is normally there at once; this only bounds a slow
+# machine.
+DEVTOOLS_PORT_WAIT_SEC: float = 10.0
+
+# The plausible UA of the runtime binary, probed once per process.
+# Unlike the capture tools, the runtime must pass the UA as a launch
+# flag (``--user-agent=``) so it also covers tabs browser-use opens over
+# its own CDP connection, and a flag has to be known before the launch.
+_RUNTIME_UA: str | None = None
+
+
+class RuntimeBrowser(NamedTuple):
+    """The agent's browser: Playwright's handle plus browser-use's CDP URL.
+
+    ``page`` is the tab the run starts in. Callers navigate it to the job
+    board before attaching browser-use, so that browser-use's
+    ``Browser(cdp_url=...)``, which attaches the agent to the only open
+    page, starts the agent there.
+    """
+
+    context: BrowserContext
+    page: Page
+    cdp_url: str
+
+
+async def _runtime_user_agent(playwright: Playwright) -> str:
+    """Return the plausible UA of the binary the runtime launches (memoized).
+
+    Probes with :func:`launch_capture_browser`, which applies the same
+    channel preference and fallback as :func:`launch_runtime_browser`,
+    so the UA's version matches the engine that runs under it.
+    """
+    global _RUNTIME_UA
+    if _RUNTIME_UA is None:
+        probe = await launch_capture_browser(playwright)
+        try:
+            _RUNTIME_UA = probe.user_agent
+        finally:
+            await probe.browser.close()
+    return _RUNTIME_UA
+
+
+async def _read_devtools_port(user_data_dir: Path) -> int:
+    """Wait for Chrome's ``DevToolsActivePort`` file and return the port."""
+    path = user_data_dir / "DevToolsActivePort"
+    deadline = time.monotonic() + DEVTOOLS_PORT_WAIT_SEC
+    while True:
+        try:
+            first_line = path.read_text().splitlines()[0]
+            return int(first_line)
+        except (OSError, IndexError, ValueError):
+            if time.monotonic() >= deadline:
+                raise RuntimeError(
+                    f"Chrome did not report a DevTools port within "
+                    f"{DEVTOOLS_PORT_WAIT_SEC:g}s ({path} missing or empty)."
+                ) from None
+            await asyncio.sleep(0.1)
+
+
+@asynccontextmanager
+async def launch_runtime_browser(
+    playwright: Playwright, *, headless: bool = True
+) -> AsyncIterator[RuntimeBrowser]:
+    """Launch the agent's browser with a CDP port and clean it up on exit.
+
+    Prefers :data:`CAPTURE_BROWSER_CHANNEL` and falls back to the
+    bundled Chromium exactly as :func:`launch_capture_browser` does, with
+    :data:`BROWSER_LAUNCH_ARGS`, the plausible UA and
+    ``--remote-debugging-port=0``. The profile is a fresh temp dir,
+    deleted on exit along with the browser.
+
+    Args:
+        playwright: An entered ``async_playwright()`` context.
+        headless: Forwarded to ``launch_persistent_context``.
+
+    Yields:
+        A :class:`RuntimeBrowser` whose ``cdp_url`` is an
+        ``http://127.0.0.1:<port>`` endpoint for ``Browser(cdp_url=...)``.
+    """
+    from playwright.async_api import Error as PlaywrightError
+
+    user_agent = await _runtime_user_agent(playwright)
+    args = [
+        *BROWSER_LAUNCH_ARGS,
+        "--remote-debugging-port=0",
+        f"--user-agent={user_agent}",
+    ]
+    user_data_dir = Path(tempfile.mkdtemp(prefix="job-discovery-browser-"))
+    try:
+        try:
+            context = await playwright.chromium.launch_persistent_context(
+                str(user_data_dir),
+                channel=CAPTURE_BROWSER_CHANNEL,
+                headless=headless,
+                args=args,
+                user_agent=user_agent,
+            )
+        except PlaywrightError as exc:
+            # Same narrow catch and warning as launch_capture_browser.
+            logger.warning(
+                "Chromium channel %r unavailable (%s); falling back to the "
+                "bundled build. Boards that reject it — currently McKinsey & "
+                "Company — will fail to load.",
+                CAPTURE_BROWSER_CHANNEL,
+                exc,
+            )
+            context = await playwright.chromium.launch_persistent_context(
+                str(user_data_dir),
+                headless=headless,
+                args=args,
+                user_agent=user_agent,
+            )
+        try:
+            port = await _read_devtools_port(user_data_dir)
+            page = context.pages[0] if context.pages else await context.new_page()
+            yield RuntimeBrowser(
+                context=context, page=page, cdp_url=f"http://127.0.0.1:{port}"
+            )
+        finally:
+            await context.close()
+    finally:
+        shutil.rmtree(user_data_dir, ignore_errors=True)

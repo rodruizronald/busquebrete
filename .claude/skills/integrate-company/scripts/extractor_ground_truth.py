@@ -2,7 +2,7 @@
 """Run the deterministic extractor against a freshly-rendered page.
 
 This is "Appendix B" of the integrate-company workflow: it runs the actual
-``job_discovery.extraction.dom.agent.controller.build_controller`` extractor (the same
+``job_discovery.extraction.dom.agent.tools.build_tools`` extractor (the same
 code job-discovery uses end-to-end) over a real rendered DOM, with no LLM in the loop.
 Use it as the fast, free iteration loop while finding a working
 ``(job_board_url, sample_job_url)`` combination.
@@ -46,15 +46,13 @@ from __future__ import annotations
 
 import argparse
 import asyncio
-import json
 import sys
 
-from browser_use.browser.profile import BrowserProfile
-from browser_use.browser.session import BrowserSession
+from playwright.async_api import Page, async_playwright
 
 from job_discovery.domain.company import RuntimeHooks
-from job_discovery.extraction.dom.agent.controller import build_controller
-from job_discovery.settings import plausible_headless_ua
+from job_discovery.extraction.dom.agent.tools import build_tools
+from job_discovery.settings import launch_capture_browser, navigation_timeout_ms
 
 
 async def _run(
@@ -68,47 +66,45 @@ async def _run(
     paginate: bool,
     hooks: RuntimeHooks | None,
 ) -> int:
-    controller = build_controller(
-        job_board_url,
-        sample_job_url,
-        path_prefix=path_prefix,
-        min_depth=min_depth,
-        suppress_selector=suppress_selector,
-        paginate=paginate,
-        hooks=hooks,
-    )
-    action = controller.registry.registry.actions["extract_job_links"]
     # SYS-10: all launch sites must agree — a board is validated and run
-    # under one browser environment. The plausible UA
-    # (``HeadlessChrome/<v>`` → ``Chrome/<v>``) closes the C14 WAF-403
-    # class (see the skill's ``references/blocker-classes.md``).
-    profile = BrowserProfile(
-        headless=True,
-        user_agent=await plausible_headless_ua(),
-        args=["--password-store=basic", "--use-mock-keychain"],
-    )
-    session = BrowserSession(browser_profile=profile)
-    await session.start()
-    try:
-        await session.navigate_to(job_board_url)
-        await asyncio.sleep(wait)
-        if scroll:
-            page = await session.get_current_page()
-            if page is None:
-                raise RuntimeError(
-                    "No active page in browser session after navigation."
-                )
+    # under one browser environment. ``launch_capture_browser`` is the
+    # launcher the runtime's agent-less paths and the capture tools use;
+    # its plausible UA (``HeadlessChrome/<v>`` → ``Chrome/<v>``) closes the
+    # C14 WAF-403 class (see the skill's ``references/blocker-classes.md``).
+    async with async_playwright() as playwright:
+        capture = await launch_capture_browser(playwright)
+        try:
+            page: Page = await capture.browser.new_page(user_agent=capture.user_agent)
+
+            async def resolve_page() -> Page:
+                return page
+
+            job_link_tools = build_tools(
+                job_board_url,
+                sample_job_url,
+                resolve_page=resolve_page,
+                path_prefix=path_prefix,
+                min_depth=min_depth,
+                suppress_selector=suppress_selector,
+                paginate=paginate,
+                hooks=hooks,
+            )
+            await page.goto(job_board_url, timeout=navigation_timeout_ms(wait))
+            await asyncio.sleep(wait)
             for _ in range(scroll):
                 await page.evaluate("() => { window.scrollBy(0, window.innerHeight); }")
                 await asyncio.sleep(1)
-        result = await action.function(browser_session=session)
-        jobs = json.loads(result.extracted_content)["jobs"]
-        print(f"EXTRACTOR RETURNED: {len(jobs)}")
-        for url in jobs:
-            print(f"  {url}")
-        return len(jobs)
-    finally:
-        await session.stop()
+            result = await job_link_tools.extract_job_links()
+            if result.error:
+                print(f"EXTRACTOR REFUSED: {result.error}")
+                return 0
+            jobs = job_link_tools.capture.jobs or []
+            print(f"EXTRACTOR RETURNED: {len(jobs)}")
+            for url in jobs:
+                print(f"  {url}")
+            return len(jobs)
+        finally:
+            await capture.browser.close()
 
 
 def main() -> None:
@@ -237,7 +233,7 @@ def main() -> None:
     # a walker-discovery override only makes sense when the walker is
     # engaged. Failing at argparse time keeps the error message co-
     # located with the CLI surface rather than surfacing as a pydantic
-    # ValidationError deep inside build_controller.
+    # ValidationError deep inside build_tools.
     if args.next_control_selector is not None and not args.paginate:
         parser.error("--next-control-selector requires --paginate")
     # Construct a RuntimeHooks only when at least one hook flag is set,

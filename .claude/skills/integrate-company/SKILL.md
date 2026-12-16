@@ -114,7 +114,7 @@ Before touching anything, read:
 - `src/job_discovery/extraction/dom/rules.py` — `derive_path_prefix()`, and
   `src/job_discovery/extraction/dom/assets/collect_links.js` — the matcher JS
   body (registered as the `extract_job_links` tool in
-  `src/job_discovery/extraction/dom/agent/controller.py`). **Understand these two
+  `src/job_discovery/extraction/dom/agent/tools.py`). **Understand these two
   before debugging.**
 
 ## How the system works (mechanics to understand)
@@ -176,7 +176,7 @@ agent run.** Isolate which (see Debugging).
   config problem — `pre_filter_urls` removes the agent and the risk together.
 - Already handled (do not re-add): Chromium launches with
   `--password-store=basic --use-mock-keychain` (no macOS keychain prompt), and
-  the built-in LLM judge is disabled (`use_judge=False`). Ignore any
+  the built-in LLM judge is disabled (`judge=False`). Ignore any
   `Page readiness timeout` / `bubus` / watchdog warnings — they're noise.
 
 ## Playwright MCP: live investigation

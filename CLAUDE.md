@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-`job-discovery` answers one question a few times a week: **what job postings are open right now.** It extracts job-posting URLs from a corpus of real career sites, built around one decision — a `browser-use` agent (OpenAI model via LiteLLM) handles the non-deterministic UI work on a career page (filtering by region, revealing dynamic content) while the actual link extraction is **deterministic**: a JS matcher runs in the page and collects same-origin `<a>` tags whose path matches a prefix derived from each company's `sample_job_url`. Never replace the deterministic matcher with LLM-guessed link lists.
+`job-discovery` answers one question a few times a week: **what job postings are open right now.** It extracts job-posting URLs from a corpus of real career sites, built around one decision — a `browser-use` 1.0 agent (OpenAI model) handles the non-deterministic UI work on a career page (filtering by region, revealing dynamic content) while the actual link extraction is **deterministic**: a JS matcher runs in the page and collects same-origin `<a>` tags whose path matches a prefix derived from each company's `sample_job_url`. Never replace the deterministic matcher with LLM-guessed link lists.
 
 Only one of the seven registered strategies drives an agent at all. The other six are plain HTTP against the ATS or search platform backing the board, so "agent" names a mechanism inside `extraction/dom/`, not the system.
 

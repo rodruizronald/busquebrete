@@ -214,9 +214,7 @@ class TestLaunchCaptureBrowser:
     tried first, what happens when it is missing, which exceptions are
     treated as "Chrome absent", and — the bug this class was written
     for — that the returned UA comes from the instance that actually
-    launched rather than from the module-level
-    :func:`plausible_headless_ua` cache, which is derived from a
-    *different* binary and would advertise the wrong major version.
+    launched, so it never advertises another binary's major version.
     """
 
     _CHROME_UA = (

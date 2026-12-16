@@ -1,5 +1,18 @@
 # CVE Mitigation Log
 
+## 2026-12-15 — browser-use 1.0.8
+
+browser-use moved from 0.13.9 to 1.0.8, pinned exactly in `pyproject.toml` because 1.0 is a rewrite and the runtime depends on one private function (`browser_use.browser.browser._daemon_request`, see `extraction/dom/agent/tab.py`). The lock regeneration also moved LiteLLM to 1.113.5.
+
+Effect on the findings below:
+
+- **Resolved by removal:** pypdf is no longer in the graph.
+- **No longer pinned:** aiohttp, anyio and mcp are not pinned by browser-use 1.0.8 any more (mcp is pinned at 2.3.0, the new line). The lock still holds aiohttp 3.14.3; a targeted `uv lock --upgrade-package aiohttp` can now take the patched release.
+- **Still pinned:** browser-use 1.0.8 requires `pillow==12.3.0`, so the Pillow findings stay open until a browser-use release accepts a patched Pillow.
+- **filelock:** LiteLLM 1.113.5 accepts `filelock>=3.16.1,<5`, which removes the conflict that blocked PR #6. Re-run that upgrade against this lock before merging it.
+
+browser-use 1.0 runs model-written Python in a REPL subprocess. Its worker environment is allowlisted (no `*_KEY` / `*_TOKEN` variables), but the process runs as the invoking user and can read files that user can read. Telemetry (`ANONYMIZED_TELEMETRY`) and the PyPI update check (`BROWSER_USE_NO_UPDATE_CHECK`) are defaulted off in `extraction/dom/agent/__init__.py`.
+
 ## 2026-11-01 — pyasn1 mitigation and blocked filelock upgrade
 
 PR #8 merged the pyasn1 update from 0.6.4 to 0.6.5 into `main`. This addresses CVE-2026-119194, CVE-2026-119195, CVE-2026-119196, and CVE-2026-119197, covering excessive CPU use in ASN.1 decoding. Existing checkouts and environments must update their lockfile and synchronize dependencies before they receive the mitigation; merging the PR does not update an installed environment automatically.

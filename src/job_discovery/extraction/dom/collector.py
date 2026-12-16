@@ -2,25 +2,24 @@
 
 ``collect_job_links`` is the thin ``page.evaluate`` wrapper that runs
 ``EXTRACT_JOB_LINKS_JS`` (loaded from the packaged asset via
-``extraction.dom.__init__``) against a browser-use ``BrowserSession``'s
-current page. The matcher itself is data (the ``.js`` file); this module
-owns the Python-side call convention: pass ``[base_path, origin]`` as the
-JS arg, tolerate the double-encoded-string return shape by re-parsing it,
-and normalise ``None`` / missing results to an empty list.
+``extraction.dom.__init__``) against a Playwright ``Page``. The matcher
+itself is data (the ``.js`` file); this module owns the Python-side call
+convention: pass ``[base_path, origin]`` as the JS arg and normalise
+``None`` / missing results to an empty list. On the agent path the page
+is the agent's tab, reached through Playwright's own CDP connection to
+the browser browser-use drives (see ``extraction.dom.agent.tab``).
 
 Under matcher v2 the frame / shadow-DOM walk runs **inside** the
 JS asset, in the top frame's execution context, so this module deliberately
 performs no driver-side frame iteration and does not touch ``page.frames``.
 Cross-origin frames are structurally unreachable from an in-page walk and
 therefore contribute zero links here; reaching them would require a
-driver-side collector and a different browser-use page abstraction than
-the runtime currently exposes.
+driver-side collector over ``page.frames``.
 
-Separated from ``extraction.dom.agent.controller`` so the controller's registered
-``extract_job_links`` tool has no Playwright/JSON handling in it — the
-tool just calls ``collect_job_links`` and packages the result as an
-``ActionResult``. That keeps the browser-use integration and the DOM
-work independently testable.
+Separated from ``extraction.dom.agent.tools`` so the registered
+``extract_job_links`` tool has no Playwright handling in it — the tool
+just calls ``collect_job_links`` and records the result. That keeps the
+browser-use integration and the DOM work independently testable.
 
  adds the pagination walker. When ``collect_job_links`` is invoked
 with ``paginate=True`` (threaded from the ``Company.paginate`` flag), it
@@ -31,15 +30,15 @@ per-state matcher run whose href sets are unioned across states. The
 default ``paginate=False`` path is byte-identical to the single-page
 single-shot behaviour and remains unchanged. The three surfaces that
 consume the walker (runtime, capture script, tests) each supply their
-own :class:`PageDriver` adapter: the runtime uses :class:`ActorPageDriver`
-over the browser-use page handle; the capture script provides a
-Playwright adapter; tests use whichever fits their fixtures. This keeps
+own :class:`PageDriver` adapter: the runtime uses
+:class:`PlaywrightPageDriver`; the capture script subclasses it to try a
+native click first; tests use whichever fits their fixtures. This keeps
 the walker loop itself directly unit-testable and never reimplemented.
 
  adds the deterministic hook phase between agent handoff and
 matcher invocation. When ``collect_job_links`` is invoked with a
 non-inert :class:`~job_discovery.domain.company.RuntimeHooks` (or with
-``paginate=True``), an :class:`ActorPageDriver` is built once and the
+``paginate=True``), a :class:`PlaywrightPageDriver` is built once and the
 per-board hooks fire in a fixed order, pinned by ``TestIntegrationOrder``
 in ``tests/snapshots/test_runtime_hooks.py``: :func:`apply_pre_extract_css`
 injects a ``<style data-jal-css>`` element in the top document
@@ -71,15 +70,16 @@ import json
 import time
 from collections.abc import Awaitable, Callable
 from contextlib import suppress
-from typing import Any, Protocol
-
-from browser_use.browser.session import BrowserSession
+from typing import TYPE_CHECKING, Any, Protocol
 
 from job_discovery.domain.company import RuntimeHooks
 from job_discovery.extraction.dom import (
     EXTRACT_JOB_LINKS_JS,
     FIND_NEXT_CONTROL_JS,
 )
+
+if TYPE_CHECKING:  # pragma: no cover - typing-only import
+    from playwright.async_api import Page
 
 # ---------------------------------------------------------------------------
 # Walker tuning constants
@@ -252,14 +252,13 @@ _CLEAR_EXPAND_MARKERS_JS: str = """
 # PageDriver abstraction
 #
 # The walker is defined against a 3-method structural protocol rather
-# than the concrete browser-use ``Page``. Three consumers implement it:
+# than a concrete page class. Three consumers implement it:
 #
-#   1. :class:`ActorPageDriver` (below) — the runtime adapter used
+#   1. :class:`PlaywrightPageDriver` (below) — the runtime adapter used
 #      inside ``collect_job_links``.
-# 2. The capture script — a small Playwright adapter
-#      the ``scripts/capture_snapshot.py`` module defines locally.
-# 3. Walker tests — a test-local adapter over an
-#      explicit JS-enabled Playwright context.
+#   2. The capture script — a subclass in ``scripts/capture_snapshot.py``
+#      that tries Playwright's native click before the JS click.
+#   3. Walker tests — test-local adapters over sync Playwright pages.
 #
 # The protocol is deliberately narrow: everything the loop needs and
 # nothing more, so each adapter is a handful of lines.
@@ -274,21 +273,21 @@ class PageDriver(Protocol):
 
         Return the JS function's return value with **primitives, dicts,
         and lists already parsed** — adapters over drivers that JSON-
-        stringify complex return values (browser-use does) must undo
-        that serialisation inside this method.
+        stringify complex return values must undo that serialisation
+        inside this method.
         """
         ...
 
     async def click(self, selector: str) -> None:
         """Click the first element matching ``selector``, driver-side.
 
-        Adapters fire the click through the JS ``HTMLElement.click()``
-        method (typically via ``page.evaluate``) rather than through a
-        CDP mouse-event dispatch: on the browser-use driver the CDP
-        path empirically does not propagate to anchor-navigation
-        pagination controls, whereas ``element.click()`` reliably
-        triggers the browser's built-in click behaviour (including
-        anchor navigation and same-page SPA handlers).
+        The runtime adapter fires the click through the JS
+        ``HTMLElement.click()`` method via ``page.evaluate`` rather than
+        a mouse-event dispatch. ``element.click()`` has no actionability
+        gate and reliably triggers the browser's built-in click
+        behaviour (including anchor navigation and same-page SPA
+        handlers); it is also what the runtime used under browser-use
+        0.x, whose CDP click did not reach anchor-navigation controls.
 
         The JS-side click fires with ``event.isTrusted === false``.
         Pagination controls that specifically gate on ``isTrusted``
@@ -305,42 +304,26 @@ class PageDriver(Protocol):
         ...
 
 
-class ActorPageDriver:
-    """Adapter that satisfies :class:`PageDriver` over a browser-use page handle.
+class PlaywrightPageDriver:
+    """Adapter that satisfies :class:`PageDriver` over a Playwright ``Page``.
 
-    The browser-use ``Page.evaluate`` returns the JS value as a *string*
-    (primitive values are stringified; dicts and lists are JSON-
-    encoded). This adapter parses the JSON back into Python primitives
-    so the walker's protocol contract (dicts stay dicts, lists stay
-    lists) is honoured.
+    Playwright's async ``page.evaluate`` returns the JS value already
+    parsed, so ``evaluate`` passes it through. ``click`` uses the JS
+    ``HTMLElement.click()`` (see :meth:`PageDriver.click`).
     """
 
-    def __init__(self, page: Any) -> None:
+    def __init__(self, page: Page) -> None:
         self._page = page
 
     async def evaluate(self, js: str, arg: Any) -> Any:
-        raw = await self._page.evaluate(js, arg)
-        # browser-use returns a str; playwright-async returns the parsed
-        # value. Handle both defensively — a JSON-parseable str is
-        # decoded, a non-JSON str is returned as-is (used for scalar
-        # returns), and anything already-parsed is passed through.
-        if isinstance(raw, str):
-            try:
-                return json.loads(raw)
-            except (ValueError, TypeError):
-                return raw
-        return raw
+        return await self._page.evaluate(js, arg)
 
     async def click(self, selector: str) -> None:
-        # JS ``HTMLElement.click()`` fires the browser's built-in click
-        # behaviour on the actor page. See :meth:`PageDriver.click` for
-        # why this is preferred over browser-use's CDP-driven
-        # ``Element.click`` on the runtime path.
         await self._page.evaluate(
             "(sel) => {"
             " const el = document.querySelector(sel);"
             " if (!el) { throw new Error("
-            "'ActorPageDriver.click: no element matched selector ' + sel"
+            "'PlaywrightPageDriver.click: no element matched selector ' + sel"
             "); }"
             " el.click();"
             "}",
@@ -348,7 +331,7 @@ class ActorPageDriver:
         )
 
     async def url(self) -> str:
-        result: str = await self._page.get_url()
+        result: str = self._page.url
         return result
 
 
@@ -375,9 +358,8 @@ async def _run_matcher(
     result = await driver.evaluate(
         EXTRACT_JOB_LINKS_JS, [base_path, origin, min_depth, suppress_selector]
     )
-    # ``ActorPageDriver.evaluate`` already parses JSON, but a defensive
-    # fallback keeps the walker robust against drivers that leave
-    # already-parsed strings intact.
+    # Playwright already parses the value, but a defensive fallback keeps
+    # the walker robust against drivers that return JSON strings.
     if isinstance(result, str):
         result = json.loads(result)
     return list(result or [])
@@ -673,8 +655,8 @@ async def expand_all(
         raw_count = await driver.evaluate(
             _STAMP_EXPAND_TARGETS_JS, [selector, _EXPAND_MARKER]
         )
-        # Adapters may return int, float, or (via browser-use) a JSON-
-        # decoded str. Normalise defensively.
+        # Adapters may return int, float, or a JSON-decoded str.
+        # Normalise defensively.
         if isinstance(raw_count, str):
             try:
                 count = int(raw_count)
@@ -713,7 +695,7 @@ async def expand_all(
 
 
 async def collect_job_links(
-    browser_session: BrowserSession,
+    page: Page,
     base_path: str,
     origin: str,
     *,
@@ -722,13 +704,13 @@ async def collect_job_links(
     hooks: RuntimeHooks | None = None,
     suppress_selector: str | None = None,
 ) -> list[str]:
-    """Run the DOM matcher against the session's current page.
+    """Run the DOM matcher against ``page``.
 
-    Returns the list of same-origin job-link hrefs the matcher found, or
-    an empty list when the page has no active tab.
+    Returns the list of same-origin job-link hrefs the matcher found.
 
     Args:
-        browser_session: Live browser-use session.
+        page: The Playwright page to read. On the agent path this is the
+            agent's tab (``extraction.dom.agent.tab.resolve_agent_page``).
         base_path: Same-origin path prefix that valid job links must
             start with (or equal, for the id-in-query shape).
         origin: ``"{scheme}://{netloc}"`` of the job board — job links
@@ -751,7 +733,7 @@ async def collect_job_links(
             inert :class:`RuntimeHooks` are equivalent — both keep the
             single-shot ``paginate=False`` path byte-identical to the
             pre-hooks shape. When non-inert (or under ``paginate=True``
-            regardless of hooks) an :class:`ActorPageDriver` is built
+            regardless of hooks) a :class:`PlaywrightPageDriver` is built
             once and the hooks fire in the order documented at module
             scope: pre-extract CSS injection, then bounded expand
             rounds, then the matcher (or the walker) runs against the
@@ -768,10 +750,6 @@ async def collect_job_links(
             uniformly on the inert fast path, the single-shot driver
             path, and every state of the walker.
     """
-    page = await browser_session.get_current_page()
-    if page is None:
-        return []
-
     # Inert path: no hooks, no pagination → the pre-hooks single-shot
     # shape. Construct no driver, no adapter overhead — the runtime
     # cost of the 51 pre-hooks corpus companies must not regress.
@@ -782,13 +760,9 @@ async def collect_job_links(
         urls = await page.evaluate(
             EXTRACT_JOB_LINKS_JS, [base_path, origin, min_depth, suppress_selector]
         )
-        # page.evaluate can return the JS return value already parsed, or as
-        # a JSON string when the driver serialises it — handle both.
-        if isinstance(urls, str):
-            urls = json.loads(urls)
-        return urls or []
+        return list(urls or [])
 
-    driver = ActorPageDriver(page)
+    driver = PlaywrightPageDriver(page)
 
     # hook phase — fires in the pinned order (CSS then expand)
     # before either the single-shot matcher or the walker sees the DOM.

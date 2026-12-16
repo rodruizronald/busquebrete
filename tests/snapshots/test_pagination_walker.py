@@ -126,14 +126,13 @@ class _TestDriver:
         # Playwright's sync ``page.click`` auto-waits for any
         # navigation triggered by the click to settle. This satisfies
         # the walker's :class:`PageDriver` contract; the runtime's
-        # :class:`ActorPageDriver` reaches the same observable
+        # :class:`PlaywrightPageDriver` reaches the same observable
         # behaviour via a JS ``HTMLElement.click()`` (see the
-        # PageDriver docstring for why the CDP-mouse path is
-        # unreliable on the browser-use runtime).
+        # PageDriver docstring for why it uses the JS click).
         self._page.click(selector)
 
     async def url(self) -> str:
-        # Assign-then-return, matching ActorPageDriver.url — playwright's
+        # Assign-then-return, matching PlaywrightPageDriver.url — playwright's
         # ``page.url`` is typed ``Any``, and mypy-strict rejects an
         # implicit narrow at the return site.
         result: str = self._page.url

@@ -45,7 +45,7 @@ from playwright.sync_api import Browser, BrowserContext, Page
 
 from job_discovery.extraction.dom import collector as collector_mod
 from job_discovery.extraction.dom.collector import (
-    ActorPageDriver,
+    PlaywrightPageDriver,
     _run_matcher,
     apply_pre_extract_css,
     expand_all,
@@ -390,7 +390,7 @@ class TestIntegrationOrder:
     This test drives the helpers directly rather than through
     :func:`collect_job_links` so the ordering is visible in the test
     body itself; :func:`collect_job_links`'s inert-hooks bypass and
-    ``ActorPageDriver`` construction are exercised by the strategy
+    ``PlaywrightPageDriver`` construction are exercised by the strategy
     port's own registry and completeness tests.
     """
 
@@ -572,11 +572,11 @@ class TestCombinedHooksAcrossStates:
 
 
 # ---------------------------------------------------------------------------
-# ActorPageDriver import guard
+# PlaywrightPageDriver import guard
 # ---------------------------------------------------------------------------
 #
-# ``ActorPageDriver`` is imported at module top so a future refactor that
+# ``PlaywrightPageDriver`` is imported at module top so a future refactor that
 # renames or removes it fails this file's import phase rather than at the
 # runtime callsite. It is not exercised by any test here (the shim above
 # stands in for its runtime role); the import guard is deliberate.
-_ = ActorPageDriver
+_ = PlaywrightPageDriver
