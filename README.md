@@ -450,6 +450,6 @@ and it must pass — along with a check that the PR title follows the commit
 convention — before a pull request can merge.
 
 Design documents live in `docs/`. `docs/ARCHITECTURE.md` holds the
-big-picture map and the invariants. `CLAUDE.md` is the guidance
-file for the AI assistant used on this repo. `blockers/INTEGRATION_BLOCKERS.md` catalogues the site behaviours that
+big-picture map and the invariants. `CLAUDE.md` and the path-scoped
+`.claude/rules/` files are the guidance for the AI assistant used on this repo. `blockers/INTEGRATION_BLOCKERS.md` catalogues the site behaviours that
 resist extraction, referenced as C1–C24 throughout the codebase.

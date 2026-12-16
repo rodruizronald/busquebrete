@@ -7,6 +7,8 @@ description: Automatically validate individual job-posting acquisition for an ex
 
 Accept a catalog company name, select a current posting through Playwright, and validate production-acquired text against independently observed browser content. Complete the comparison automatically and report success or failure; do not stop at a successful fetch or ask the user to review routine captures.
 
+Read `.claude/rules/posting-acquisition.md` first: it holds the `job-pipeline integrate` contract, secret masking, and the acquisition-harness evidence formats this workflow depends on.
+
 ## Resolve the company
 
 Resolve the supplied name or alias against the catalog. Ask for clarification only if the company cannot be resolved unambiguously. If it is not registered, report failure and request separate discovery onboarding through `integrate-company`; do not modify the catalog here.
