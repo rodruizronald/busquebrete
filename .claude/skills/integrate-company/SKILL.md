@@ -181,13 +181,15 @@ agent run.** Isolate which (see Debugging).
 
 ## Playwright MCP: live investigation
 
-The Playwright MCP tools drive a real browser interactively from this session.
-Use them as the primary surface for understanding what a target site actually
-does — before and during running the extractor ground-truth diagnostic. MCP
-does **not** replace the diagnostic, which exercises the real extractor code
-path and remains the ground truth for whether the config is correct.
+Delegate live-page questions to the `board-investigator` subagent (the Agent
+tool with `subagent_type: board-investigator`). Give it the `job_board_url`,
+the `sample_job_url`, the symptom with any counts so far, and the question. It
+runs the probe, the Playwright browser, and the ground-truth script in its own
+context and returns a short verdict with evidence, so page snapshots never
+fill this session. Its verdict is evidence, not the gate: the bundled
+ground-truth script and a live run still decide whether the config is correct.
 
-Reach for MCP whenever a question about the live page cannot be answered from
+Reach for it whenever a question about the live page cannot be answered from
 static HTML: what host the job links sit on, whether listings are `<a>` or
 buttons/divs, whether a hidden XHR returns the job list as JSON, whether a
 filter or pagination control changes the count, whether the board is served
@@ -197,6 +199,7 @@ login gate.
 The tool table and five recipes (count jobs the way a human would, find a
 hidden jobs API, detect cross-origin or iframe-hosted boards, confirm listings
 are `<a>`, test a filter or load-more) are in `references/playwright-recipes.md`.
+The subagent works from them; they still apply to a single quick check here.
 
 ## Gotchas
 
@@ -282,9 +285,9 @@ problem, or like success, when it was not.
 
 1. **Verify the prefix** with the `derive_path_prefix` one-liner above. If it
    doesn't look like the common stem of the site's job URLs — or the site
-   hasn't been seen yet — open it in Playwright MCP first (`browser_navigate`
-   plus the *count jobs the way a human would* recipe in
-   `references/playwright-recipes.md` with the candidate prefix). That is faster than guessing. Gather evidence in step 3 before
+   hasn't been seen yet — ask the `board-investigator` subagent first to count
+   the job links under the candidate prefix (the *count jobs the way a human
+   would* recipe in `references/playwright-recipes.md`). That is faster than guessing. Gather evidence in step 3 before
    settling it.
 
 2. **Add the company** to the `COMPANIES` list in `catalog/companies.py`
@@ -307,9 +310,9 @@ problem, or like success, when it was not.
 
 4. **Debug** until the deterministic result accurately measures the unfiltered
    listing that will be frozen.
-   Reach for Playwright MCP first on any failure — it is faster than writing
-   throwaway scripts and answers most "what does the page actually do"
-   questions in one or two tool calls. Work from
+   Hand any failure to the `board-investigator` subagent first — it is faster
+   than writing throwaway scripts and answers most "what does the page
+   actually do" questions without filling this session. Work from
    `references/debugging-playbook.md`.
 
 5. **Confirm end-to-end** with one live integration:

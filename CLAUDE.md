@@ -111,7 +111,7 @@ job_discovery   → neither leaf nor job_pipeline
 
 ## Adding a company or a posting
 
-Discovery onboarding is the `integrate-company` skill, driven by the tracked `new-companies.json` queue; posting-content validation is the separate `integrate-posting` skill. Their boundaries and definitions of done are in `discovery-boards.md` and `posting-acquisition.md`.
+Discovery onboarding is the `integrate-company` skill, driven by the tracked `new-companies.json` queue; posting-content validation is the separate `integrate-posting` skill. Their boundaries and definitions of done are in `discovery-boards.md` and `posting-acquisition.md`. Live-page investigation for a board goes to the `board-investigator` subagent, which keeps browser output out of the main session.
 
 ## Conventions
 
