@@ -142,8 +142,10 @@ def navigation_timeout_ms(wait_s: int) -> int:
 #
 # Dev.Pro's WAF returns HTTP 403 to any browser whose User-Agent string
 # contains the substring ``HeadlessChrome`` (C14 in
-# ``blockers/INTEGRATION_BLOCKERS.md``). The three-way isolation
-# experiment recorded there pins the mechanism precisely: the WAF greps
+# ``.claude/skills/integrate-company/references/blocker-classes.md``). The
+# three-way isolation experiment, recorded in the catalogue removed in #33
+# (``git show ee2f466^:blockers/INTEGRATION_BLOCKERS.md``), pins the
+# mechanism precisely: the WAF greps
 # for the literal ``HeadlessChrome`` token in the UA header — no other
 # bot-detection surface (``navigator.webdriver``, canvas fingerprint,
 # TLS fingerprint, request rate) is checked. Stripping the token from

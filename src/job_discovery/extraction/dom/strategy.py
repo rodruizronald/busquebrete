@@ -92,8 +92,8 @@ class DomStrategy:
         :func:`~job_discovery.extraction.dom.agent.runner.build_agent`. The
         dispatch happens *before* any call into :func:`extract_jobs`,
         so ``OPENAI_API_KEY`` is not consulted on the prefiltered path
-        (structural, not conditional — closes C18 in
-        ``blockers/INTEGRATION_BLOCKERS.md``). Corpus companies
+        (structural, not conditional — closes C18 in the integrate-company
+        skill's ``references/blocker-classes.md``). Corpus companies
         default to the empty tuple, so the single-state branch is
         byte-identical for every non-declaring entry.
         """

@@ -5,9 +5,11 @@ right now. It extracts job-posting URLs from company career sites. This
 document is the big-picture map: the layers, the seams between them, and the
 rules that keep the design from decaying as new sites arrive.
 
-Per-feature semantics live in `CLAUDE.md` and `.claude/rules/`. Per-board
-evidence — the catalogue of site behaviours that resist extraction, with the
-ground truth behind each — lives under `blockers/`.
+Per-feature semantics live in `CLAUDE.md` and `.claude/rules/`. The
+classes of site behaviour that resist extraction (C1–C24) are in
+`.claude/skills/integrate-company/references/blocker-classes.md`; the
+per-board evidence behind them was removed in #33 and remains in git
+history (`git show ee2f466^:blockers/INTEGRATION_BLOCKERS.md`).
 
 ## The central split
 
