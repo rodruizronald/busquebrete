@@ -28,7 +28,7 @@ This file holds only what applies to every task. Area-specific contracts live in
 | `posting-acquisition.md` | `src/job_pipeline/content/`, posting capture scripts, `integrate-posting` | `job-pipeline integrate`, secret masking, acquisition harness, frames, title and header recovery |
 | `model-leaves.md` | `src/job_eligibility/`, `src/job_extractor/`, evaluation scripts | grounding, evaluation corpora and gates, prompt hashes, model defaults, technology normalization |
 | `testing.md` | `tests/**` | the two regression corpora, real-SQLite persistence tests, batch tests, the asyncio harness |
-| `ci-and-hooks.md` | `.github/`, `.pre-commit-config.yaml`, `pyproject.toml`, `uv.lock`, `.claude/settings.json`, `.claude/hooks/` | pre-commit trigger rationale, CI jobs, the `ci-ok` ruleset, Claude Code settings and hooks |
+| `ci-and-hooks.md` | `.github/`, `.pre-commit-config.yaml`, `pyproject.toml`, `uv.lock`, `.claude/settings.json`, `.claude/hooks/`, the `create-pr` skill | pre-commit trigger rationale, CI jobs, the `ci-ok` ruleset, Claude Code settings and hooks, how `create-pr` decides tests and doc leads |
 
 ## Commands
 
@@ -76,7 +76,7 @@ Three console scripts are registered. `job-discovery` dispatches `integrate` and
 
 ## Always-on rules
 
-Changes reach `main` only through a pull request: commit on a branch, push it, and open one. The ruleset on `main` blocks direct pushes and force-pushes and allows only a squash merge, once `ci-ok` and `pr-title` pass and the branch is up to date with `main`. Never bypass the pre-commit hooks with `--no-verify`; if an auto-fixer modifies a file, re-stage and commit again.
+Changes reach `main` only through a pull request: commit on a branch, push it, and open one. The `create-pr` skill does this end to end: it recaps the change, brings the docs up to date with it, runs the gates when code changed, and opens the PR. The ruleset on `main` blocks direct pushes and force-pushes and allows only a squash merge, once `ci-ok` and `pr-title` pass and the branch is up to date with `main`. Never bypass the pre-commit hooks with `--no-verify`; if an auto-fixer modifies a file, re-stage and commit again.
 
 Commit messages are a **single short sentence, 100 characters max** — subject line only, no body. Reasoning belongs in the code or the design docs, not in the commit message. The squash merge makes the PR title the commit subject on `main`, with no body, so the PR title follows the same rule — `pr-title` enforces a conventional-commit type and a length that still fits in 100 after GitHub appends ` (#N)`.
 
