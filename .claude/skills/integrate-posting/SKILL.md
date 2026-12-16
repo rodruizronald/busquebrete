@@ -9,6 +9,16 @@ Accept a catalog company name, select a current posting through Playwright, and 
 
 Read `.claude/rules/posting-acquisition.md` first: it holds the `job-pipeline integrate` contract, secret masking, and the acquisition-harness evidence formats this workflow depends on.
 
+## Gotchas
+
+Failure points in posting acquisition that a successful exit code hides.
+
+- **Script-shell boards succeed on structured data alone.** Workday, Ashby, and Recruiterflow serve HTTP pages whose posting comes from JSON-LD only (`structured_only`); the location and job details shown on the page exist only after rendering. That is why the default context is `browser-fallback`. Without a render, the capture carries at most a `Location:` line built from JSON-LD `jobLocation`, worded as the structured data, not the page.
+- **Known text-extractor omissions are real failures.** trafilatura drops a sentence and the headings from the Recruiting Coordinator posting, and a 436-character introduction and the headings from Account Manager. The extractor is unchanged on purpose: record such an omission as a failure; do not patch acquisition inside this workflow.
+- **A third-party iframe can sink the whole render.** The host policy guards every navigation, child frames included, so an unrelated third-party iframe navigation can end the render as terminal `off_site_redirect` (suspected; follow-up O4, including iCIMS `in_iframe` wrappers). Report it as that; never weaken URL safety to get past it.
+- **The winning frame is not always the posting.** A long unrelated same-origin frame can win structural ranking. Check the provenance (`rendered_frame_main` or `rendered_frame_jsonld`) and that the captured text is this role's description before comparing.
+- **Cross-midnight captures cannot become snapshots.** Frozen selection replay needs timezone-aware `retrieved_at` and `captured_at` inside one UTC day. When a capture straddles UTC midnight, recapture instead of inventing an evaluation date.
+
 ## Resolve the company
 
 Resolve the supplied name or alias against the catalog. Ask for clarification only if the company cannot be resolved unambiguously. If it is not registered, report failure and request separate discovery onboarding through `integrate-company`; do not modify the catalog here.
