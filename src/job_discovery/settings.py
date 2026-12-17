@@ -36,6 +36,10 @@ logger = logging.getLogger(__name__)
 # Responses API. gpt-4.1-mini is not a reasoning model, so browser-use
 # sends it no reasoning setting.
 DEFAULT_MODEL: str = "gpt-4.1-mini"
+# Reasoning effort for reasoning models (gpt-5.x). browser-use sends
+# "medium" when unset; "low" keeps thinking tokens, billed as output, down.
+# Non-reasoning models (gpt-4.1-mini) ignore it, with a browser-use warning.
+DEFAULT_REASONING_EFFORT: str = "low"
 DEFAULT_MAX_STEPS: int = 20
 
 # Seconds browser-use's agent loop may run (``Agent.run(timeout=)``). Kept

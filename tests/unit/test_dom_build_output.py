@@ -57,9 +57,19 @@ def test_jobs_come_from_the_capture() -> None:
     assert meta["agent_had_errors"] is False
 
 
-def test_no_tool_call_reports_no_jobs() -> None:
+def test_no_tool_call_is_a_failed_run_not_an_empty_board() -> None:
     report = _report(ExtractionCapture(), _History("completed"))
     assert report["jobs"] == []
+    assert report["metadata"]["agent_had_errors"] is True
+    assert "without calling" in report["metadata"]["error"]
+
+
+def test_no_matching_filter_is_a_result_not_an_error() -> None:
+    capture = ExtractionCapture(jobs=[], source="report_no_matching_location_filter")
+    report = _report(capture, _History("completed"))
+    assert report["jobs"] == []
+    assert report["metadata"]["agent_had_errors"] is False
+    assert report["metadata"]["error"] is None
 
 
 def test_unfinished_run_counts_as_errors_but_keeps_captured_jobs() -> None:

@@ -13,6 +13,11 @@ browser-use 1.0 options used here, and why:
   from the captured job list and the run status instead.
 - ``use_vision=False``: no screenshots reach the model. The task is
   read from the DOM, and screenshots cost tokens.
+- ``mode="ultrafast"``: adds browser-use's ``bu`` helpers to the REPL:
+  ``bu.state()`` lists the page's controls by id, and ``bu.click(id)`` /
+  ``bu.type(id, text)`` act on them with real input events. In the
+  default mode gpt-4.1-mini had to find filters with its own JS and
+  clicked with ``el.click()``, which custom dropdowns ignore.
 - ``workspace``: the agent's working directory. The caller passes a
   temp dir it deletes after the run, so nothing the agent writes
   outlives it.
@@ -26,6 +31,7 @@ from browser_use import Agent, Browser, ChatOpenAI, Tools
 
 from job_discovery.domain.region import COSTA_RICA_LATAM
 from job_discovery.extraction.dom.agent.prompt import GOAL_PROMPT, build_goal_prompt
+from job_discovery.settings import DEFAULT_REASONING_EFFORT
 
 
 def build_task(job_board_url: str, *, filter_already_applied: bool = False) -> str:
@@ -76,5 +82,7 @@ def build_agent(
         workspace=workspace,
         judge=False,
         use_vision=False,
+        mode="ultrafast",
+        reasoning=DEFAULT_REASONING_EFFORT,
     )
     return agent, browser

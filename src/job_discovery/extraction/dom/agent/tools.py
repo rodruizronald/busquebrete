@@ -232,6 +232,9 @@ def build_tools(
         )
         capture.jobs = urls
         capture.source = "extract_job_links"
+        logger.info(
+            "extract_job_links recorded %d links from %s", len(urls), current_url
+        )
         return ActionResult(
             extracted_content=(
                 f"Recorded {len(urls)} job links from {current_url}. Call finish now."
@@ -242,6 +245,7 @@ def build_tools(
     async def report_no_matching_location_filter() -> ActionResult:
         capture.jobs = []
         capture.source = "report_no_matching_location_filter"
+        logger.info("report_no_matching_location_filter recorded an empty list")
         return ActionResult(
             extracted_content="Recorded an empty job list. Call finish now.",
         )

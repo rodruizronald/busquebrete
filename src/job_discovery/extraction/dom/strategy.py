@@ -395,6 +395,13 @@ async def extract_jobs(
                 )
             finally:
                 await browser.stop()
+            logger.info(
+                "Agent run: %s, %d steps, usage %s, cost %s USD",
+                history.status,
+                history.number_of_steps(),
+                history.usage,
+                history.cost_usd,
+            )
         return _build_output(
             company_name=company_name,
             company_url=job_board_url,
@@ -419,6 +426,12 @@ async def extract_jobs(
         shutil.rmtree(workspace, ignore_errors=True)
 
 
+_NO_TOOL_CALLED = (
+    "agent finished without calling extract_job_links or "
+    "report_no_matching_location_filter"
+)
+
+
 def _build_output(
     *,
     company_name: str,
@@ -439,8 +452,11 @@ def _build_output(
     - ``agent_completed``: the run ended by ``finish``, including the
       forced delivery turn at ``max_steps`` or the timeout
       (``status == "completed"``).
-    - ``agent_had_errors``: the run did not complete, or an error ended
-      it. browser-use 1.0 keeps only the error that ended a run; cell
+    - ``agent_had_errors``: the run did not complete, an error ended
+      it, or it finished without either tool recording a result (an
+      empty list from ``report_no_matching_location_filter`` is a
+      result; no call at all is a failed run, reported in ``error``).
+      browser-use 1.0 keeps only the error that ended a run; cell
       errors the agent recovered from are not counted, unlike 0.x.
 
     With no ``history`` (the run failed before browser-use returned)
@@ -448,6 +464,9 @@ def _build_output(
     ``None`` for the same fields.
     """
     jobs = capture.jobs if capture is not None and capture.jobs is not None else []
+    no_tool_called = history is not None and (capture is None or capture.jobs is None)
+    if no_tool_called and error is None:
+        error = _NO_TOOL_CALLED
     return build_report(
         strategy=DomStrategy.name,
         company_name=company_name,
@@ -458,7 +477,9 @@ def _build_output(
         agent_steps=history.number_of_steps() if history else 0,
         agent_completed=history.is_done() if history else False,
         agent_had_errors=(
-            (not history.is_done() or history.has_errors()) if history else True
+            (not history.is_done() or history.has_errors() or no_tool_called)
+            if history
+            else True
         ),
         error=error,
     )
