@@ -37,6 +37,7 @@ from __future__ import annotations
 import asyncio
 import threading
 from collections.abc import Coroutine
+from dataclasses import dataclass
 from typing import Any
 
 import pytest
@@ -86,6 +87,13 @@ def _run[T](coro: Coroutine[Any, Any, T]) -> T:
 # ---------------------------------------------------------------------------
 
 
+@dataclass(frozen=True)
+class _StubResponse:
+    """The one field of a Playwright ``Response`` the path reads."""
+
+    status: int
+
+
 class _StubPage:
     """Stub Playwright page recording ``goto`` and ``evaluate`` calls.
 
@@ -98,11 +106,16 @@ class _StubPage:
         self.goto_calls: list[str] = []
         self.evaluate_calls: list[str] = []
         self.raise_on_goto: Exception | None = None
+        # HTTP status per URL; an unlisted URL answers with no response,
+        # as a same-document navigation does.
+        self.status_by_url: dict[str, int] = {}
 
-    async def goto(self, url: str, **_kwargs: Any) -> None:
+    async def goto(self, url: str, **_kwargs: Any) -> _StubResponse | None:
         self.goto_calls.append(url)
         if self.raise_on_goto is not None:
             raise self.raise_on_goto
+        status = self.status_by_url.get(url)
+        return _StubResponse(status) if status is not None else None
 
     async def evaluate(self, js: str, *args: Any) -> Any:
         self.evaluate_calls.append(js)
@@ -146,6 +159,7 @@ def _install_browser_stubs(
 
     async def fake_launch(_playwright: Any, *, headless: bool = True) -> Any:
         browser = _StubBrowser(headless)
+        browser.page.status_by_url = state.get("statuses", {})
         state["browser"] = browser
         state["launch_count"] += 1
         return CaptureBrowser(browser=browser, user_agent="TestAgent/1.0 (Chrome/999)")  # type: ignore[arg-type]
@@ -473,6 +487,27 @@ class TestErrorPath:
         # states_visited reflects the declared count, not the completed count.
         assert report["metadata"]["states_visited"] == 2
         assert state["browser"].close_count == 1
+
+    def test_http_error_state_fails_the_run(
+        self, ctx: RunContext, patched: dict[str, Any]
+    ) -> None:
+        # A 504 page has no job anchors, so without the status check the
+        # run reported zero jobs with no error, and a scan replaced the
+        # board's stored URL set with nothing.
+        patched["states"] = [["https://example.com/jobs/1"]]
+        patched["statuses"] = {
+            "https://example.com/careers?dept=eng": 200,
+            "https://example.com/careers?dept=ops": 504,
+        }
+
+        report = _run(DomStrategy()._extract_prefiltered(_make_company(), ctx))
+
+        assert report["jobs"] == []
+        assert report["metadata"]["error"] == (
+            "HTTP 504 from https://example.com/careers?dept=ops"
+        )
+        assert report["metadata"]["states_visited"] == 2
+        assert patched["browser"].close_count == 1
 
 
 class TestReportShapeByteStability:

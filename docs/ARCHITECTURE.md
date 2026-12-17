@@ -194,7 +194,10 @@ Re-measure when the corpus grows or the machine changes.
 batch. Every board-level exception is recorded in the run history, while
 Ctrl-C still propagates. Zero jobs is a successful run, not a failure;
 treating it as one would retry honestly empty boards forever and hide real
-breakage among them.
+breakage among them. The other side of that rule is that a strategy reports an
+error whenever it could not read the board, because a failed run keeps the
+board's last URL set and a zero replaces it: the API adapters raise on an HTTP
+error, and the agent-less DOM path fails a state whose page answers 4xx or 5xx.
 
 **The exit code reports whether the scan ran, not whether every board
 succeeded.** Board failures are data in `company_runs`. A non-zero exit means

@@ -159,7 +159,8 @@ class DomStrategy:
         reject the combination.
 
         On any per-state exception (launch / navigate / scroll /
-        matcher-call), the ``union`` set is cleared, the
+        matcher-call), or a state whose navigation answers an HTTP error
+        status (4xx or 5xx), the ``union`` set is cleared, the
         exception's ``str(e)`` is captured into
         ``metadata.error``, and the run returns a report with
         ``jobs=[]``. ``states_visited`` still reflects the *declared*
@@ -219,7 +220,15 @@ class DomStrategy:
                 try:
                     page = await capture.browser.new_page(user_agent=capture.user_agent)
                     for url in company.pre_filter_urls:
-                        await page.goto(url, timeout=navigation_timeout_ms(wait_s))
+                        response = await page.goto(
+                            url, timeout=navigation_timeout_ms(wait_s)
+                        )
+                        # An error page is a failed run, not an empty board:
+                        # the batch stores a zero over the board's last good
+                        # URL set, while an error keeps it (Auxis's iCIMS
+                        # portal answering 504).
+                        if response is not None and response.status >= 400:
+                            raise RuntimeError(f"HTTP {response.status} from {url}")
                         await asyncio.sleep(wait_s)
                         for _ in range(scroll_n):
                             await page.evaluate(
