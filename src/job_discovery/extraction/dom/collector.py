@@ -66,7 +66,6 @@ pagination. Expansion likewise runs against state 1 only.
 from __future__ import annotations
 
 import asyncio
-import json
 import time
 from collections.abc import Awaitable, Callable
 from contextlib import suppress
@@ -272,9 +271,7 @@ class PageDriver(Protocol):
         """Execute ``js`` (a ``(...) => {...}`` arrow function body) with ``arg``.
 
         Return the JS function's return value with **primitives, dicts,
-        and lists already parsed** — adapters over drivers that JSON-
-        stringify complex return values must undo that serialisation
-        inside this method.
+        and lists already parsed**, as Playwright's ``page.evaluate`` does.
         """
         ...
 
@@ -358,10 +355,6 @@ async def _run_matcher(
     result = await driver.evaluate(
         EXTRACT_JOB_LINKS_JS, [base_path, origin, min_depth, suppress_selector]
     )
-    # Playwright already parses the value, but a defensive fallback keeps
-    # the walker robust against drivers that return JSON strings.
-    if isinstance(result, str):
-        result = json.loads(result)
     return list(result or [])
 
 
@@ -379,8 +372,6 @@ async def _find_next(
     (the default) runs the normal cascade.
     """
     result = await driver.evaluate(FIND_NEXT_CONTROL_JS, [dry_run, override])
-    if isinstance(result, str):
-        result = json.loads(result)
     if not isinstance(result, dict):
         return {"found": False, "signal": None, "text": None}
     return result
@@ -589,11 +580,6 @@ async def apply_pre_extract_css(driver: PageDriver, css: str) -> int:
     # ``scripts/capture_snapshot.py`` stay in lockstep, the same parity
     # rule the walker's settle constants follow.
     await asyncio.sleep(CSS_SETTLE_SEC)
-    if isinstance(result, str):
-        try:
-            return int(result)
-        except (ValueError, TypeError):
-            return 0
     if isinstance(result, int | float):
         return int(result)
     return 0
@@ -655,17 +641,7 @@ async def expand_all(
         raw_count = await driver.evaluate(
             _STAMP_EXPAND_TARGETS_JS, [selector, _EXPAND_MARKER]
         )
-        # Adapters may return int, float, or a JSON-decoded str.
-        # Normalise defensively.
-        if isinstance(raw_count, str):
-            try:
-                count = int(raw_count)
-            except (ValueError, TypeError):
-                count = 0
-        elif isinstance(raw_count, int | float):
-            count = int(raw_count)
-        else:
-            count = 0
+        count = int(raw_count) if isinstance(raw_count, int | float) else 0
 
         if count <= 0:
             break

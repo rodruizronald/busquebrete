@@ -120,19 +120,9 @@ def extract_token(raw: str) -> str:
 
 
 async def _read_key(page: Any, key: str) -> str | None:
-    """Read one ``sessionStorage`` key; empty or missing reads as ``None``.
-
-    The strings ``"null"`` and ``"undefined"`` are also treated as
-    absent, in case a page stored a stringified missing value.
-    """
+    """Read one ``sessionStorage`` key; empty or missing reads as ``None``."""
     raw = await page.evaluate(_READ_KEY_JS % json.dumps(key))
-    if raw is None:
-        return None
-    if not isinstance(raw, str):
-        return str(raw)
-    if raw in ("", "null", "undefined"):
-        return None
-    return raw
+    return str(raw) if raw else None
 
 
 async def read_session_storage_token(url: str, key: str, *, headless: bool) -> str:

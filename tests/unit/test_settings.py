@@ -7,7 +7,7 @@ depends on: given a Chromium UA string, strip the
 does not 403 the request.
 These tests lock in the byte-exact transform. The resolver's checks
 against a real Chromium launch live in
-``tests/snapshots/test_plausible_ua.py``, because this suite runs
+``tests/snapshots/test_runtime_browser.py``, because this suite runs
 without a browser installed.
 
 The async tests follow the same pattern as

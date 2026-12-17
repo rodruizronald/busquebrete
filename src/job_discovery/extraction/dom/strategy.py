@@ -409,7 +409,7 @@ async def extract_jobs(
             capture=capture,
             history=history,
             elapsed=time.time() - start_time,
-            error=history.error if history is not None else None,
+            error=_run_error_line(history.error) if history is not None else None,
         )
     except Exception as e:
         logger.exception("Agent extraction failed for %s", company_name)
@@ -430,6 +430,20 @@ _NO_TOOL_CALLED = (
     "agent finished without calling extract_job_links or "
     "report_no_matching_location_filter"
 )
+
+
+def _run_error_line(error: str | None) -> str | None:
+    """Return browser-use's run error without any provider response body.
+
+    browser-use reports a failed run as ``"<Type>: <exception text>"``,
+    and pydantic-ai's model exceptions append the provider's response
+    body after ``", body:"``, which can quote model output. The report's
+    ``error`` is logged and stored by the batch, so only the first line
+    before the body is kept.
+    """
+    if not error:
+        return error
+    return error.split(", body:", 1)[0].splitlines()[0]
 
 
 def _build_output(

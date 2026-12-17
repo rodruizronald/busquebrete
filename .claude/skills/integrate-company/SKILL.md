@@ -129,7 +129,7 @@ number that matters is `metadata.total_jobs_found` (shown as `Jobs:` in the
 summary).
 
 **The extraction is deterministic, the navigation is not.** A `browser-use`
-agent (gpt-4o-mini) drives the browser — it navigates, optionally applies a
+agent (`DEFAULT_MODEL` in `settings.py`) drives the browser — it navigates, optionally applies a
 location filter, and scrolls. That part is **non-deterministic** and can wander
 or hit step limits. The actual link collection is a **deterministic** JS tool
 (`extract_job_links`) that runs in the page. Keep this distinction front of

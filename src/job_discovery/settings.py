@@ -33,11 +33,12 @@ if TYPE_CHECKING:  # pragma: no cover - typing-only import
 logger = logging.getLogger(__name__)
 
 # The agent's OpenAI model, called by browser-use 1.0 through the
-# Responses API. gpt-4.1-mini is not a reasoning model, so browser-use
-# sends it no reasoning setting.
-DEFAULT_MODEL: str = "gpt-4.1-mini"
+# Responses API. A reasoning model, priced below gpt-4.1-mini; in ultrafast
+# mode it matched or beat gpt-4.1-mini on the corpus at about $0.002 a board.
+DEFAULT_MODEL: str = "gpt-5.6-luna"
 # Reasoning effort for reasoning models (gpt-5.x). browser-use sends
-# "medium" when unset; "low" keeps thinking tokens, billed as output, down.
+# "medium" when unset; "low" gave the same results as "medium" on the
+# corpus, with fewer thinking tokens, which are billed as output.
 # Non-reasoning models (gpt-4.1-mini) ignore it, with a browser-use warning.
 DEFAULT_REASONING_EFFORT: str = "low"
 DEFAULT_MAX_STEPS: int = 20

@@ -12,7 +12,7 @@ from dataclasses import dataclass
 from typing import Any
 
 from job_discovery.extraction.dom.agent.tools import ExtractionCapture
-from job_discovery.extraction.dom.strategy import _build_output
+from job_discovery.extraction.dom.strategy import _build_output, _run_error_line
 
 
 @dataclass
@@ -97,3 +97,16 @@ def test_no_history_uses_failure_defaults() -> None:
         False,
         True,
     )
+
+
+def test_run_error_drops_the_provider_response_body() -> None:
+    # pydantic-ai's UnexpectedModelBehavior and ModelHTTPError put the
+    # response body in their text; it must not reach logs or the database.
+    multi_line = 'UnexpectedModelBehavior: bad output, body:\n{\n  "text": "x"\n}'
+    one_line = "ModelHTTPError: status_code: 400, model_name: m, body: {'a': 1}"
+    assert _run_error_line(multi_line) == "UnexpectedModelBehavior: bad output"
+    assert (
+        _run_error_line(one_line) == "ModelHTTPError: status_code: 400, model_name: m"
+    )
+    assert _run_error_line("TimeoutError: slow") == "TimeoutError: slow"
+    assert _run_error_line(None) is None
