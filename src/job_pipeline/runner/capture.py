@@ -8,32 +8,97 @@ import shutil
 import tempfile
 from collections.abc import Iterator
 from contextlib import contextmanager
+from dataclasses import dataclass, replace
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Literal, TypedDict
 
+from job_pipeline.content.ladder import reselect
 from job_pipeline.content.model import AcquiredContent, AcquisitionFailure
 from job_pipeline.runner.diagnostics import redact_url
 
 CaptureContext = Literal["http-only", "browser-fallback", "forced-render"]
 
-_SECRET_PATTERNS = (
-    re.compile(
-        r"(?i)(?:access[_-]?token|api[_-]?key|client[_-]?secret|password)\s*[=:]\s*[^\s\"'&<>]+"
+# Every possible-secret rule has a detection pattern, used by
+# ``secret_findings`` on raw text and on a copy with ``\"`` unescaped, and a
+# masking pattern whose ``value`` group is the span ``mask_secrets`` replaces.
+# Masking patterns tolerate a backslash before quotes, so JSON inside a script
+# string is masked in the raw bytes. A value that is exactly ``SECRET_MASK``
+# is the only thing detection treats as safe.
+SECRET_MASK = "REDACTED"
+_KEYS = r"access[_-]?token|api[_-]?key|client[_-]?secret|password"
+_URL_KEYS = r"token|access_token|api_key|key|secret"
+_QUOTED_KEYS = rf"{_KEYS}|authorization|cookie|set-cookie"
+
+
+@dataclass(frozen=True, slots=True)
+class _SecretRule:
+    name: str
+    detect: re.Pattern[str]
+    mask: re.Pattern[str]
+
+
+_SECRET_RULES = (
+    _SecretRule(
+        "credential_assignment",
+        re.compile(
+            rf"(?i)(?:{_KEYS})\s*[=:]\s*(?!REDACTED(?:[\s\"'&<>\\]|$))"
+            r"[^\s\"'&<>]+"
+        ),
+        re.compile(
+            rf"(?i)(?:{_KEYS})\s*[=:]\s*(?!REDACTED(?:[\s\"'&<>\\]|$))"
+            r"(?P<value>(?:[^\s\"'&<>\\]|\\(?![\"']))+)"
+        ),
     ),
-    re.compile(
-        r"(?i)(?:[?&](?:token|access_token|api_key|key|secret)=)(?!REDACTED(?:[&#]|$))[^&#\s\"'<>]+"
+    _SecretRule(
+        "credential_url_parameter",
+        re.compile(
+            rf"(?i)(?:[?&](?:{_URL_KEYS})=)(?!REDACTED(?:[&#\s\"'<>\\]|$))"
+            r"[^&#\s\"'<>]+"
+        ),
+        re.compile(
+            rf"(?i)[?&](?:{_URL_KEYS})=(?!REDACTED(?:[&#\s\"'<>\\]|$))"
+            r"(?P<value>(?:[^&#\s\"'<>\\]|\\(?![\"']))+)"
+        ),
     ),
-    re.compile(
-        r"(?i)(?:authorization\s*[=:]\s*(?:bearer|basic)\s+)[A-Za-z0-9._~+/-]+=*"
+    _SecretRule(
+        "authorization_header",
+        re.compile(
+            r"(?i)(?:authorization\s*[=:]\s*(?:bearer|basic)\s+)"
+            r"(?!REDACTED(?![A-Za-z0-9._~+/=-]))[A-Za-z0-9._~+/-]+=*"
+        ),
+        re.compile(
+            r"(?i)authorization\s*[=:]\s*(?:bearer|basic)\s+"
+            r"(?!REDACTED(?![A-Za-z0-9._~+/=-]))(?P<value>[A-Za-z0-9._~+/-]+=*)"
+        ),
     ),
-    re.compile(r"(?i)(?:set-cookie|cookie)\s*:"),
-    re.compile(
-        r"(?i)[\"'](?:access[_-]?token|api[_-]?key|client[_-]?secret|password|"
-        r"authorization|cookie|set-cookie)[\"']\s*:\s*[\"'][^\"']+"
+    _SecretRule(
+        "cookie_header",
+        re.compile(r"(?i)(?:set-cookie|cookie)\s*:(?![ \t]*REDACTED(?:[\s\"'<>\\]|$))"),
+        # The header has no value group: its value runs to the end of the line.
+        re.compile(r"(?i)(?:set-cookie|cookie)\s*:(?![ \t]*REDACTED(?:[\s\"'<>\\]|$))"),
     ),
-    re.compile(r"\bsk-[A-Za-z0-9_-]{16,}"),
+    _SecretRule(
+        "quoted_credential_key",
+        re.compile(
+            rf"(?i)[\"'](?:{_QUOTED_KEYS})[\"']\s*:\s*[\"']"
+            r"(?!REDACTED[\"'])[^\"']+"
+        ),
+        re.compile(
+            rf"(?i)\\?[\"'](?:{_QUOTED_KEYS})\\?[\"']\s*:\s*\\?[\"']"
+            r"(?!REDACTED\\?[\"'])(?P<value>(?:[^\"'\\]|\\(?![\"']))+)"
+        ),
+    ),
+    _SecretRule(
+        "secret_key_prefix",
+        re.compile(r"\bsk-[A-Za-z0-9_-]{16,}"),
+        re.compile(r"(?P<value>\bsk-[A-Za-z0-9_-]{16,})"),
+    ),
 )
+SECRET_RULE_NAMES = tuple(rule.name for rule in _SECRET_RULES)
+_COOKIE_STOP = re.compile(r"[\n<>\"']")
+_ELEMENT_CLOSE = re.compile(r"</(?:script|style)\b", re.IGNORECASE)
+_ELEMENT_OPEN = re.compile(r"<(script|style)\b|</(script|style)\b", re.IGNORECASE)
 
 _MESSAGES = {
     "secret_refusal": "possible secret detected; capture was not published",
@@ -49,6 +114,12 @@ class CapturePublicationError(Exception):
     def __init__(self, category: str) -> None:
         self.category = category if category in _MESSAGES else "publication_io"
         super().__init__(_MESSAGES[self.category])
+
+
+class MaskRecord(TypedDict):
+    file: str
+    rule: str
+    count: int
 
 
 class CaptureMetadata(TypedDict):
@@ -67,6 +138,7 @@ class CaptureMetadata(TypedDict):
     frame: bool
     failure_category: str | None
     attempts: list[dict[str, object]]
+    masked_secrets: list[MaskRecord]
 
 
 class CaptureReview(TypedDict):
@@ -84,11 +156,110 @@ class CaptureReview(TypedDict):
 
 def secret_findings(*values: str) -> list[str]:
     return [
-        pattern.pattern
+        rule.detect.pattern
         for value in values
-        for pattern in _SECRET_PATTERNS
-        if pattern.search(value) or pattern.search(value.replace(r"\"", '"'))
+        for rule in _SECRET_RULES
+        if rule.detect.search(value) or rule.detect.search(value.replace(r"\"", '"'))
     ]
+
+
+def _cookie_value_end(text: str, start: int, tags: list[tuple[int, bool]]) -> int:
+    """End of a cookie header's value: its line, kept inside its element."""
+    line_end = text.find("\n", start)
+    line_end = len(text) if line_end == -1 else line_end
+    opened = [is_open for position, is_open in tags if position < start]
+    if opened and opened[-1]:
+        close = _ELEMENT_CLOSE.search(text, start, line_end)
+        return close.start() if close else line_end
+    stop = _COOKIE_STOP.search(text, start)
+    return stop.start() if stop else len(text)
+
+
+def mask_secrets(text: str) -> tuple[str, dict[str, int]]:
+    """Replace every possible-secret value in ``text`` with ``SECRET_MASK``.
+
+    Returns the masked text and the number of values masked per rule name.
+    Everything outside the masked spans is kept byte for byte. Callers still
+    scan the result: a match this cannot mask must refuse publication.
+    """
+    spans: list[tuple[int, int]] = []
+    counts: dict[str, int] = {}
+    tags: list[tuple[int, bool]] | None = None
+    for rule in _SECRET_RULES:
+        for match in rule.mask.finditer(text):
+            if rule.name == "cookie_header":
+                if tags is None:
+                    tags = [
+                        (tag.start(), tag.group(1) is not None)
+                        for tag in _ELEMENT_OPEN.finditer(text)
+                    ]
+                start = match.end()
+                while start < len(text) and text[start] in " \t":
+                    start += 1
+                spans.append((start, _cookie_value_end(text, start, tags)))
+            else:
+                spans.append(match.span("value"))
+            counts[rule.name] = counts.get(rule.name, 0) + 1
+    if not spans:
+        return text, {}
+    merged: list[list[int]] = []
+    for start, end in sorted(spans):
+        if merged and (start < merged[-1][1] or start == merged[-1][0]):
+            merged[-1][1] = max(merged[-1][1], end)
+        else:
+            merged.append([start, end])
+    pieces: list[str] = []
+    cursor = 0
+    for start, end in merged:
+        pieces += [text[cursor:start], SECRET_MASK]
+        cursor = end
+    pieces.append(text[cursor:])
+    return "".join(pieces), counts
+
+
+def mask_capture(
+    result: AcquiredContent,
+) -> tuple[AcquiredContent, list[MaskRecord]]:
+    """Mask possible secrets in captured markup, proving the posting unchanged.
+
+    Page and frame HTML are masked; the posting is then selected again from the
+    masked markup and must match the acquired text, title, method, status,
+    requisition id, and hash exactly. Otherwise the capture is refused, because
+    the masked value was part of the posting itself.
+    """
+    page, page_counts = mask_secrets(result.acquisition_html)
+    frame, frame_counts = mask_secrets(result.frame_html)
+    records = [
+        MaskRecord(file=name, rule=rule, count=count)
+        for name, counts in (("page.html", page_counts), ("frame.html", frame_counts))
+        for rule, count in sorted(counts.items())
+    ]
+    if not records:
+        return result, []
+    try:
+        again = reselect(
+            page,
+            frame,
+            method=result.method,
+            url=result.resolved_url,
+            http_status=result.http_status,
+            retrieved_at=result.retrieved_at,
+        )
+    except ValueError:
+        raise CapturePublicationError("secret_refusal") from None
+    if not isinstance(again, AcquiredContent) or any(
+        getattr(again, name) != getattr(result, name)
+        for name in (
+            "text",
+            "title",
+            "method",
+            "http_status",
+            "requisition_id",
+            "content_hash",
+        )
+    ):
+        raise CapturePublicationError("secret_refusal")
+    return replace(result, acquisition_html=page, frame_html=frame), records
 
 
 def _string_values(value: object) -> Iterator[str]:
@@ -160,7 +331,7 @@ def _payloads(
     source_url: str,
     context: str,
     attempts: list[dict[str, object]],
-) -> dict[str, bytes]:
+) -> tuple[dict[str, bytes], list[MaskRecord]]:
     if context not in {"http-only", "browser-fallback", "forced-render"}:
         raise CapturePublicationError("invalid_metadata")
     typed_context: CaptureContext
@@ -178,6 +349,9 @@ def _payloads(
         safe_attempts.append(safe)
     payloads: dict[str, bytes] = {}
     success = isinstance(result, AcquiredContent)
+    masked: list[MaskRecord] = []
+    if isinstance(result, AcquiredContent):
+        result, masked = mask_capture(result)
     if isinstance(result, AcquiredContent):
         payloads["page.html"] = result.acquisition_html.encode("utf-8")
         if result.frame_html:
@@ -214,6 +388,7 @@ def _payloads(
         if isinstance(result, AcquisitionFailure)
         else None,
         "attempts": safe_attempts,
+        "masked_secrets": masked,
     }
     payloads["meta.json"] = _json(metadata)
     if isinstance(result, AcquiredContent):
@@ -221,7 +396,7 @@ def _payloads(
         payloads["review.json"] = _json(_review(result, digests))
     if secret_findings(*(data.decode("utf-8") for data in payloads.values())):
         raise CapturePublicationError("secret_refusal")
-    return payloads
+    return payloads, masked
 
 
 def _check_destination(output: Path) -> None:
@@ -265,9 +440,12 @@ def publish_capture(
     source_url: str,
     context: str,
     attempts: list[dict[str, object]],
-) -> None:
+) -> int:
+    """Publish a capture atomically; return how many markup values were masked."""
     try:
-        payloads = _payloads(result, company_slug, source_url, context, attempts)
+        payloads, masked = _payloads(
+            result, company_slug, source_url, context, attempts
+        )
     except (TypeError, ValueError, UnicodeError, RecursionError):
         raise CapturePublicationError("invalid_metadata") from None
     temporary: Path | None = None
@@ -287,3 +465,4 @@ def publish_capture(
                     shutil.rmtree(temporary)
     except OSError:
         raise CapturePublicationError("publication_io") from None
+    return sum(record["count"] for record in masked)

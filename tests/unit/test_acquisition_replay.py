@@ -124,6 +124,26 @@ def test_synthetic_parent_and_selected_frame_selection_replay(
     assert result.retrieved_at.isoformat() == SYNTHETIC_DATE
 
 
+@pytest.mark.parametrize("method", ["jsonld", "main_content", "rendered_frame_main"])
+def test_snapshot_with_masked_markup_replays(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, method: str
+) -> None:
+    path = synthetic_capture(
+        tmp_path,
+        monkeypatch,
+        method=method,
+        head_markup='<script>var c = {"apiKey":"private-key", cookie: {a: 1}}</script>',
+    )
+    metadata = read_record(path / "meta.json")
+    assert metadata["masked_secrets"]
+    for item in path.iterdir():
+        assert "private-key" not in item.read_text(encoding="utf-8")
+    synthetic_review(path)
+    result = replay_selection(validate_review(path), monkeypatch)
+    assert result.method == method
+    assert REQUIRED in result.text
+
+
 @pytest.mark.parametrize("framed", [False, True])
 @pytest.mark.parametrize(
     ("instant", "closed"),

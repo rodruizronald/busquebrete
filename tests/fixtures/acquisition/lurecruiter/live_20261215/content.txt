@@ -1,0 +1,42 @@
+Job Openings
+
+Senior Integration Developer (Mulesoft/Informatica)
+
+About the job Senior Integration Developer (Mulesoft/Informatica)
+About the Role
+We are looking for a Senior Integration Developer to design, build, and maintain enterprise-grade integration solutions for a global organization in the healthcare and life sciences industry.
+This role focuses on connecting complex business systems, cloud platforms, and enterprise applications using MuleSoft, Informatica, AWS, and Azure integration technologies.
+You will work on API-led architectures, event-driven integrations, data pipelines, and AI-augmented workflows, ensuring scalability, security, and reliability across enterprise systems.
+What You'll Do
+- • Design and develop enterprise integration solutions using MuleSoft Anypoint Platform, Informatica IDMC, AWS, and Azure Integration Services.
+- • Build reusable APIs, connectors, data transformations, and orchestration workflows.
+- • Implement REST APIs, event-driven architectures, and real-time or batch integrations.
+- • Develop ETL/ELT pipelines connecting cloud, on-premises, and SaaS applications.
+- • Integrate enterprise platforms such as SAP, Salesforce, and other business-critical systems.
+- • Incorporate AI/ML services, including LLMs, intelligent routing, and anomaly detection, into integration workflows.
+- • Implement API security, contract testing, monitoring, and CI/CD best practices.
+- • Troubleshoot production integrations, optimize performance, and ensure system reliability.
+- • Collaborate with enterprise architects, product teams, and business stakeholders on technical solutions.
+What We're Looking For
+- • 5+ years of experience developing enterprise integration solutions.
+- • Strong hands-on experience with MuleSoft Anypoint Platform, including Mule 4, DataWeave, API Manager, and Runtime Fabric.
+- • Experience with Informatica IDMC, PowerCenter, or Cloud Data Integration.
+- • Solid experience with AWS integration services, such as Lambda, API Gateway, EventBridge, Step Functions, SQS/SNS, and AWS Glue.
+- • Experience with Azure Integration Services, including Logic Apps, Service Bus, API Management, or Data Factory.
+- • Strong understanding of REST APIs, API-led connectivity, microservices, and event-driven architectures.
+- • Experience with streaming or messaging technologies such as Kafka, AWS Kinesis, or Azure Event Hubs.
+- • Proficiency in at least two programming languages, such as Python, Java, JavaScript/Node.js, or Groovy.
+- • Familiarity with AI/ML service integration, including LLM APIs, intelligent data processing, or RAG workflows.
+- • Knowledge of API security protocols, including OAuth 2.0 and related authentication mechanisms.
+- • Advanced English communication skills.
+Nice to Have
+- • Experience in healthcare, pharmaceutical, biotech, or life sciences environments.
+- • MuleSoft, Informatica, AWS, or Azure certifications.
+- • Experience with Boomi, Workato, or Talend.
+- • Exposure to generative AI, AWS Bedrock, or AI-assisted development tools.
+Why Apply?
+- • Work on complex, enterprise-scale integration solutions for a global organization.
+- • Competitive compensation in USD.
+- • Work remotely from anywhere in LATAM.
+- • 10 days of Paid Time Off (PTO).
+- • Local public holidays off.

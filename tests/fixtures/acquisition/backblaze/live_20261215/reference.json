@@ -1,0 +1,54 @@
+{
+  "selected_url": "https://job-boards.greenhouse.io/backblaze/jobs/5440026008",
+  "browser_final_url": "https://job-boards.greenhouse.io/backblaze/jobs/5440026008",
+  "observation_started_at": "2026-12-15T21:48:53.898493+00:00",
+  "observation_finished_at": "2026-12-15T21:49:03.414210+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://job-boards.greenhouse.io/backblaze/jobs/5440026008"
+      },
+      "outcome": "open posting, first in document order on the Greenhouse board listing"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:49:00.408114+00:00",
+      "sha256": "04c52c9056ab3e95b1c6e894649fbe51214a3e74b116cccae7cd559fb1831de2"
+    },
+    {
+      "observed_at": "2026-12-15T21:49:03.414173+00:00",
+      "sha256": "04c52c9056ab3e95b1c6e894649fbe51214a3e74b116cccae7cd559fb1831de2"
+    }
+  ],
+  "stable_before_capture": true,
+  "snapshot": {
+    "title": "Site Reliability Engineer I",
+    "description": "About Backblaze\nBackblaze is the object storage leader in the open cloud movement, fueling customer success with cloud storage built purposefully to unlock budgets, unburden administrators, and unleash innovators. Together with our partners, we're helping customers break free from the restrictive, overpriced legacy solutions that hold them back, and blaze forward with the full power of the open cloud in their hands.\nFounded in 2007, we scaled the business with less than $3 million in outside funding until 2021, when we did a traditional IPO on the Nasdaq stock exchange. Today, Backblaze generates over $100m in revenue and is the leading specialized storage cloud—managing over three billion gigabytes of data storage for 500K+ customers in 175+ countries, including businesses, developers, IT professionals, and individuals.\nWhat You’ll Do\nFirst Line of Defense: Act as the primary point of contact for customer-affecting technical issues and lead real-time incident resolution.\nIncident Management: Adhere to incident management protocols and drive post-mortems to capture process improvements and root-cause analyses.\nMonitoring & Alerting: Monitor and respond to Zabbix, Grafana and Opensearch alerts—taking direct remediation steps or managing seamless escalations.\nInfrastructure & Pod Health: Ensure the health and reliability of storage pods across all sites (defining and refining monitoring alert definitions and completing daily tasks relating to hardware replacement diagnosis, system troubleshooting and executing needed configuration changes via Ansible and a Git repository framework).\nData Center Tech Support: Serve as an escalation point for Data Center Technicians regarding advanced pod troubleshooting, deployment queries, migration issues, and Ansible playbooks.\nMigrations & Provisioning: Manage pre-deployment configuration and testing for Vault systems, initiate Vault migrations, and perform health checks on migration pods.\nCode Deployments: Use Jenkins to deploy code updates across all our environments.\nNetwork & Operations: Identify and escalate network anomalies, document network IP assignments for upcoming deployments, and track server farm releases/updates.\nAutomation & Process: Identify opportunities to automate daily operational tasks and document workflow procedures.\nOn-Call & Flexibility: Participate in an on-call rotation shift, with flexibility to work outside standard business hours (including weekends, evenings, or holidays) as operational needs arise.\nThe Right Fit\nExperience: 2–4 years of hands-on experience in Systems Administration, Linux Operations, or SRE environments.\nTechnical Fundamentals: Strong foundational understanding of Linux systems, command-line interfaces, network cabling/topologies, and IP network classifications.\nProblem Solving & Automation: Analytical mindset with a drive to learn, troubleshoot complex hardware/software interactions, and automate repetitive tasks.\nCommunication: Excellent cross-functional communication and collaboration skills with both technical and non-technical stakeholders.\nDiversity, Equity, & Inclusion\nEven if you don’t meet 100% of the qualifications listed above, we still encourage you to apply! Learning, developing, and growing are key parts of our culture.\nAt Backblaze, diversity, equity, and inclusion are core to our values. We are committed to fostering a workplace where all employees feel a sense of belonging regardless of race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, or veteran status.\nBackblaze is an Equal Opportunity Employer (EOE) and participates in E-Verify.",
+    "details_text": "",
+    "scope": {
+      "title": ".job__title h1 (visible role heading)",
+      "description": ".job__description (full visible job description container)",
+      "location": ".job__location (visible location line under the title)",
+      "excluded": "Back to jobs link, Apply button, application form (.application--container), Greenhouse footer"
+    },
+    "location_text": "Remote - Colombia ; Remote - Costa Rica ; Remote - Mexico",
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:49:19.038367+00:00",
+      "sha256": "04c52c9056ab3e95b1c6e894649fbe51214a3e74b116cccae7cd559fb1831de2"
+    },
+    {
+      "observed_at": "2026-12-15T21:49:22.048296+00:00",
+      "sha256": "04c52c9056ab3e95b1c6e894649fbe51214a3e74b116cccae7cd559fb1831de2"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://job-boards.greenhouse.io/backblaze/jobs/5440026008",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:49:32.287970+00:00"
+}

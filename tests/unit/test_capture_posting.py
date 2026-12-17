@@ -12,6 +12,7 @@ import httpx
 import pytest
 
 from job_pipeline.content.fetch import FetchResult
+from job_pipeline.content.ladder import reselect
 from job_pipeline.content.model import (
     AcquiredContent,
     AcquisitionFailure,
@@ -20,6 +21,8 @@ from job_pipeline.content.model import (
     StepTrace,
     hash_content,
 )
+from job_pipeline.runner.capture import SECRET_MASK
+from tests.unit.acquisition_harness import synthetic_html
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -68,25 +71,59 @@ def test_atomic_fixture_writes_exact_acquisition_html(tmp_path: Path) -> None:
 
 
 @pytest.mark.parametrize(
-    "html",
+    "secret",
     [
-        '<a href="https://jobs.example.com/1?token=secret">job</a>',
+        "token=secret https://jobs.example.com/1?token=secret",
         "Authorization: Bearer abc.def.ghi",
         "Set-Cookie: session=secret",
         "api_key=secret",
     ],
 )
-def test_atomic_fixture_fails_closed_on_possible_secret(
-    tmp_path: Path, html: str
+def test_atomic_fixture_fails_closed_on_possible_secret_in_text(
+    tmp_path: Path, secret: str
 ) -> None:
     module = _load()
-    content = _content(html)
+    html = "<html><body>exact acquisition</body></html>"
+    content = replace(_content(html), text=f"Senior Engineer\n{secret}")
     raw = FetchResult(html, 200, content.resolved_url, httpx.Headers())
     output = tmp_path / "posting"
     with pytest.raises(ValueError, match="possible secret"):
         module._atomic_fixture(output, raw, content, content.resolved_url)
     assert not output.exists()
     assert not list(tmp_path.iterdir())
+
+
+@pytest.mark.parametrize("frame", [False, True])
+def test_markup_secret_is_masked_in_the_written_fixture(
+    tmp_path: Path, frame: bool
+) -> None:
+    module = _load()
+    posting = synthetic_html(structured=False).replace(
+        "</head>", "<script>api_key=private-key</script></head>"
+    )
+    shell = "<html><head><title>Shell</title></head><body>Shell</body></html>"
+    page, frame_html = (shell, posting) if frame else (posting, "")
+    content = reselect(
+        page,
+        frame_html,
+        method="rendered_frame_main" if frame else "main_content",
+        url="https://jobs.example.com/1",
+        http_status=200,
+        retrieved_at=datetime.now(UTC),
+    )
+    assert isinstance(content, AcquiredContent)
+    raw = FetchResult(page, 200, content.resolved_url, httpx.Headers())
+    output = tmp_path / "posting"
+    module._atomic_fixture(output, raw, content, content.resolved_url)
+    for path in output.iterdir():
+        assert "private-key" not in path.read_text(encoding="utf-8")
+    markup = "frame.html" if frame else "page.html"
+    assert SECRET_MASK in (output / markup).read_text(encoding="utf-8")
+    assert (output / "content.txt").read_text(encoding="utf-8") == content.text + "\n"
+    metadata = json.loads((output / "meta.json").read_text(encoding="utf-8"))
+    assert metadata["masked_secrets"] == [
+        {"file": markup, "rule": "credential_assignment", "count": 1}
+    ]
 
 
 def test_atomic_fixture_writes_selected_frame(tmp_path: Path) -> None:
@@ -120,7 +157,7 @@ def test_atomic_fixture_writes_selected_frame(tmp_path: Path) -> None:
         "api_key=secret",
     ],
 )
-def test_frame_secret_refused_before_any_file_write(
+def test_unverifiable_frame_masking_refused_before_any_file_write(
     tmp_path: Path, secret: str
 ) -> None:
     module = _load()

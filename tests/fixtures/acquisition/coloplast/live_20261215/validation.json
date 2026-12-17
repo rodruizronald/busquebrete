@@ -1,0 +1,56 @@
+{
+  "status": "success",
+  "validation_type": "automated_browser_comparison",
+  "human_approval": false,
+  "company": "coloplast",
+  "selected_url": "https://careers.coloplast.com/job/Cartago-Supervisor%28a%29-de-Producci%C3%B3n-Cost/1408105133/",
+  "acquisition_context": "browser-fallback",
+  "validated_at": "2026-12-15T21:54:28.722973+00:00",
+  "completeness_criterion": "full_reference_passages_unicode_nfkc_whitespace_any_order",
+  "checks": {
+    "title": true,
+    "description": true,
+    "location": true,
+    "capture_integrity": true
+  },
+  "source_location_absent": false,
+  "omissions": [],
+  "required_excerpts": [
+    "Supervisor(a) de Producción",
+    "Liderá con propósito y generá impacto.",
+    "Buscamos un(a) Supervisor(a) de Producción que apoye y asegure el éxito de las líneas de fabricación y sus colaboradores. Esta posición es responsable de cumplir y/o superar los objetivos de producción semanales, mejorar los procesos y desarrollar a los colaboradores a través de la capacitación y otras oportunidades.",
+    "En esta posición podrás:",
+    "•    Liderar y desarrollar al equipo de producción, asegurando el desempeño, capacitación y cumplimiento de los objetivos del área.",
+    "•    Garantizar el cumplimiento del plan de producción mediante la gestión eficiente de recursos, personal e inventarios",
+    "•    Impulsar la mejora continua de los procesos productivos mediante el análisis de datos, la reducción de defectos y la optimización operativa.",
+    "•    Asegurar el cumplimiento de los estándares de calidad, seguridad y políticas corporativas en todas las operaciones de la planta",
+    "Esta oportunidad puede ser para vos si contás con los siguientes requisitos:",
+    "•  Bachillerato Universitario en Ingeniería Industrial, Ingeniería Química ó Campo Afines",
+    "•  Mínimo tres años experiencia en supervisión.",
+    "•  Experiencia laboral en la FDA o industria regulada.",
+    "•  Nivel de inglés B2",
+    "Además, te caracterizás por tu liderazgo estratégico y pensamiento analítico.",
+    "Impulsá resultados mientras contribuís al crecimiento de una compañía global con un propósito claro.",
+    "#ColoplastCareers #OurNatureIsCare #ManufacturingExcellence #TalentoColoplast #SupervisorDeProducción",
+    "Con unos ambiciosos planes de crecimiento, Coloplast desarrolla y comercializa productos y servicios que hacen la vida más fácil a aquellas personas con necesidades de cuidados sanitarios especiales. Tenemos más de 16 000 empleados y nuestros productos están disponibles en más de 143 países. Somos una de las empresas líderes de dispositivos médicos a nivel mundial. Constantemente buscamos nuevas formas de hacer crecer el negocio : exploramos, aprendemos y buscamos nuevas formas de hacer las cosas.",
+    "Coloplast se compromete a ser una organización inclusiva, donde las diferencias son bienvenidas, las personas desarrollan su potencial y tienen un fuerte sentido de pertenencia debido a  _ no a pesar de_ sus diferencias. Por ello animamos a todos los candidatos idóneos y cualificados a presentar su candidatura independientemente de su sexo, edad, raza, nacionalidad, etnia, orientación sexual, creencia religiosa o capacidad física.",
+    "Visítanos en Coloplast.com.",
+    "Ver el vídeo. Síguenos en LinkedIn.",
+    "61557",
+    "#LI-CO",
+    "Ubicación:",
+    "Cartago, Costa Rica, CR",
+    "Familia de puestos:  Fabricación",
+    "País:  Costa Rica"
+  ],
+  "content_hash": "5f212181d760495ec09d29d12573d3eff30a86c05038d81d5daa5bfa0d8347d9",
+  "file_digests": {
+    "page.html": "3aa102c772d158c5a23c4d19c7b46451227bddfbfbacf290f16ccad224702f8b",
+    "content.txt": "f19207c7632ccc7490d19fb4789c3f65629a7299f9356e237d7073e2196ccabe",
+    "meta.json": "54f961569c7baed4459587c787396a70e2de16e1ce23eafa60bafb53b7c3b70e",
+    "reference.json": "5cb7d8fed1dc243ba879800406ecab0fd069d06a0d37eca470a67640a453c7f1"
+  },
+  "observations": {
+    "blocking": false
+  }
+}

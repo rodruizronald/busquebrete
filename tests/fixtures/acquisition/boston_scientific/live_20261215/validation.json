@@ -1,0 +1,54 @@
+{
+  "status": "success",
+  "validation_type": "automated_browser_comparison",
+  "human_approval": false,
+  "company": "boston_scientific",
+  "selected_url": "https://jobs.bostonscientific.com/job/Plaza-Roble%2C-Escaz%C3%BA-Marketing-Intern-Costa-Rica/1439653300/",
+  "acquisition_context": "browser-fallback",
+  "validated_at": "2026-12-15T21:59:22.762395+00:00",
+  "completeness_criterion": "full_reference_passages_unicode_nfkc_whitespace_any_order",
+  "checks": {
+    "title": true,
+    "description": true,
+    "location": true,
+    "capture_integrity": true
+  },
+  "source_location_absent": false,
+  "omissions": [],
+  "required_excerpts": [
+    "Marketing Intern | Costa Rica",
+    "Diversidad - Innovación - Preocupación - Colaboración global - Espíritu ganador - Preocupación - Alto rendimiento",
+    "En Boston Scientific, le brindaremos la oportunidad de aprovechar todo lo que hay dentro de usted trabajando en equipos de empleados diversos y de alto rendimiento, abordando algunos de los desafíos más importantes de la industria de la salud. Con acceso a las últimas herramientas, información y capacitación, lo ayudaremos a mejorar sus habilidades y su carrera. Aquí, recibirá apoyo para progresar, sean cuales sean sus ambiciones.",
+    "About the role:",
+    "Design visual materials and graphics for internal and external campaigns, ensuring alignment with Boston Scientific’s global branding standards.",
+    "Support in the editing and production of videos, presentations, and audiovisual content.",
+    "Generate graphic content for internal platforms including newsletters, internal social media, and our website.",
+    "Provide creative input for marketing campaigns and assist in communicating key events, product launches, and other marketing events.",
+    "Collaborate with the marketing team and stakeholders to execute communication strategies for endomarketing and employer branding.",
+    "Manage and support logistical tasks such as vendor follow-ups, quotes and material delivery for corporate events and campaigns.",
+    "Collaborate with all departments and business units to align internal messages with our purpose and culture",
+    "Propose ideas for improving employee experience through digital and visual engagement.",
+    "Requirements:",
+    "Advanced student in Graphic Design, Communications, Marketing, Advertising, or related fields",
+    "Intermediate to advanced proficiency in Canva and Adobe Creative Suite (Photoshop, Illustrator, Premiere, After Effects).",
+    "Proficient in of Microsoft Office (PowerPoint, Excel, Outlook).",
+    "English: Basic to Intermediate (B1–B2 minimum).",
+    "Soft Skills:",
+    "Strong creative thinking and visual storytelling skills.",
+    "Excellent time management, adaptability, and problem-solving skills. Ability to manage time and prioritize tasks",
+    "Proactivity and ability to take initiative",
+    "Como líder en ciencia médica durante más de 40 años, estamos comprometidos a resolver los desafíos que más importan, unidos por un profundo cuidado por la vida humana. Nuestra misión de promover la ciencia de por vida consiste en transformar vidas a través de soluciones médicas innovadoras que mejoran la vida de los pacientes, crean valor para nuestros clientes y apoyan a nuestros empleados y las comunidades en las que operamos. Ahora más que nunca, tenemos la responsabilidad de aplicar esos valores a todo lo que hacemos, como empresa global y como ciudadano corporativo global.",
+    "Númerode la requisición: 635591",
+    "Plaza Roble, Escazú, CR"
+  ],
+  "content_hash": "78ad053e218716936f1d7369f3af745dcf29b8ba24d183728f29164ce5084f21",
+  "file_digests": {
+    "page.html": "c0bf025090b9aaf1101918b3413084a24807b9a1ae7eb98b8f96455df3b86417",
+    "content.txt": "30b6732084515125cdcae454d9b60908085a7746fc70d0a6d4a4a6f1c5fa31f0",
+    "meta.json": "0b8f182ba71727b9ad89fe9c03aedc5fd5555255344c9273d55f24c031b2b1e0",
+    "reference.json": "4e15a98b3225019b2a6b8ded4550c07b88dbbc7d0b6f33793c0bde646d7b7967"
+  },
+  "observations": {
+    "blocking": false
+  }
+}

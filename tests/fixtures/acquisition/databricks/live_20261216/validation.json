@@ -1,0 +1,55 @@
+{
+  "status": "success",
+  "validation_type": "automated_browser_comparison",
+  "human_approval": false,
+  "company": "databricks",
+  "selected_url": "https://www.databricks.com/company/careers/customer-success-operations-/scale-solution-engineer-8779018002",
+  "acquisition_context": "browser-fallback",
+  "validated_at": "2026-12-16T01:51:26.984228+00:00",
+  "completeness_criterion": "full_reference_passages_unicode_nfkc_whitespace_any_order",
+  "checks": {
+    "title": true,
+    "description": true,
+    "location": true,
+    "capture_integrity": true
+  },
+  "source_location_absent": false,
+  "omissions": [],
+  "required_excerpts": [
+    "Scale Solution Engineer",
+    "CSQ427R351",
+    "At Databricks, we aim to empower our customers to solve the world's most challenging problems using the Data + AI Platform while putting trusted data and AI in the hands of every business user. As a Scale Solution Engineer, you play a critical role in advising customers across many stages of their lifecycle: from pre-sales evaluation through onboarding and into production, by building and working with AI-augmented workflows that enable one engineer to deliver quality guidance at scale.",
+    "The impact you will have:",
+    "You will ensure customers have an excellent experience by providing technical assistance across their lifecycle.",
+    "You will become an expert on the Databricks Data + AI Platform and guide customers in making the best technical decisions through AI-augmented workflows.",
+    "You will work directly with multiple customers concurrently to provide technical solutions.",
+    "What we look for:",
+    "Excellent communication and interpersonal skills, with the ability to assess customer needs, foster relationships, address objections, and effectively showcase the value of the Databricks Data + AI Platform.",
+    "Undergraduate degree or higher in Computer Science, Information Systems, or similar relevant experience.",
+    "1+ years of experience in a technical role, preferably in the Data, AI, or Cloud field.",
+    "Knowledge of at least one of the following cloud platforms, AWS, Azure, or GCP, is required.",
+    "Knowledge of AI-driven development with programming languages like Python or SQL.",
+    "Understanding of the end-to-end data analytics and data engineering workflow.",
+    "Excellent time management and prioritization skills.",
+    "Bonus: Experience in consulting or pre-sales roles, or with agentic solutions.",
+    "About Databricks",
+    "Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn, X, YouTube, and Instagram.",
+    "Benefits",
+    "At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here.",
+    "Our Commitment to Diversity and Inclusion",
+    "At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.",
+    "Compliance",
+    "If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.",
+    "Heredia, Costa Rica"
+  ],
+  "content_hash": "4975c21103e04ef3a5162bc0de34897aceabed6352b2dcd8b7b3644ad8f5dc27",
+  "file_digests": {
+    "page.html": "69a1ae7fcfdb9e38de0f418e62c4e867092e3102223957d596a1a1affaea13c0",
+    "content.txt": "89b111afb38fa9b73944d197af5f3f10d325620bde33abed94a1b1f2e3ccfa69",
+    "meta.json": "c7e8309257d7bfca467b5bb24acbee16abcf46faa0501bef04967a591f6709f7",
+    "reference.json": "e7dd2c8666b679fe0827eef25101efec1cf86e2815862fd366fdaa0709ed8e44"
+  },
+  "observations": {
+    "blocking": false
+  }
+}

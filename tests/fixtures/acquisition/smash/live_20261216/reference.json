@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://smashcr.applytojob.com/apply/XxuZhs9e4A/Bilingual-Sales-Customer-Support-Agent-C574",
+  "observed_url": "https://smashcr.applytojob.com/apply/XxuZhs9e4A/Bilingual-Sales-Customer-Support-Agent-C574",
+  "observation_started_at": "2026-12-16T01:38:28.356592+00:00",
+  "observation_finished_at": "2026-12-16T01:38:54.688996+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "https://smashcr.applytojob.com/apply/",
+      "observed_at": "2026-12-16T01:30:00+00:00",
+      "visible_link": {
+        "url": "https://smashcr.applytojob.com/apply/XxuZhs9e4A/Bilingual-Sales-Customer-Support-Agent-C574",
+        "title": "Bilingual Sales & Customer Support Agent (C-574)"
+      },
+      "outcome": "previously selected posting URL still open with full posting body; reused"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:38:53.180444+00:00",
+      "sha256": "531d4be956ae8ebec3e4f9fd6ca8da820b9727b1b7b189b84ae929af23f884b2"
+    },
+    {
+      "observed_at": "2026-12-16T01:38:54.688985+00:00",
+      "sha256": "531d4be956ae8ebec3e4f9fd6ca8da820b9727b1b7b189b84ae929af23f884b2"
+    }
+  ],
+  "snapshot": {
+    "title": "Bilingual Sales & Customer Support Agent (C-574)",
+    "description": "SMASH, Who we are?\nWe are agents for tech professionals across Latin America who help them build careers with companies in the United States.\nWe believe in long-lasting relationships with our talent. We invest time getting to know them and understanding what they seek as their professional next step.\nWe aim to find the perfect match. As agents, we pair our talent with our US clients, not only by their technical skills but also by cultural fit. Our core competency is finding the right talent fast.\nWe purposefully move away from the traditional outsourcing relationship. Our clients are looking for professionals who become an integral part of their teams, and so are we.\nOur Benefits\nWellness Coverage\nRemote Work\nBirthday day off\nRecognition and rewards system\nReferrals Program\nBusiness skill coaching\nEnglish classes for Smashers and relatives\nLearning opportunities\nThis position is Remote to work with a US Company; you will require to have Citizenship or a work permit from Costa Rica to apply for this role.\nRole summary\nThis role combines customer service, sales, account assistance, and basic technical troubleshooting, with a particular focus on digital access solutions such as smart locks, digital gates, and mobile application connectivity.\nThe ideal candidate is customer-oriented, comfortable communicating on camera, and capable of troubleshooting digital issues while maintaining a professional and consistent customer experience.\nCandidates must have a reliable internet connection, a professional video-ready workspace, and the appropriate equipment to support high-quality video and voice interactions.\nResponsibilities\nProvide live customer support through two-way video calls and phone interactions.\nDeliver professional, friendly, and efficient assistance across sales, service, and account-related inquiries.\nAssist customers with basic technical troubleshooting involving digital access systems.\nTroubleshoot issues related to digital gate access, smart locks, and mobile application connectivity.\nGuide customers through troubleshooting steps to identify and resolve common technical problems.\nAssist with account questions, service requests, and general product inquiries.\nSupport sales-related conversations and help customers understand available products and services.\nMaintain a professional, branded, and camera-ready appearance during video interactions.\nEnsure a clean, appropriate, and professional workspace for customer-facing video calls.\nUse customer communication and support platforms such as Twilio and InContact/MAX.\nComplete cross-training in Sales, Service, Rover, Digital, and relevant support workflows.\nFollow established escalation procedures when customer issues require specialized assistance.\nDocument customer interactions, troubleshooting activities, and resolutions accurately.\nCollaborate with internal teams to ensure timely issue resolution and a positive customer experience.\nMaintain consistent service quality across video, phone, and digital support channels.\nRequirements – Must-haves\nExperience in customer service, technical support, sales support, or a related customer-facing role.\nAbility and willingness to provide live, two-way video customer support.\nStrong verbal communication, active listening, and interpersonal skills.\nComfortable maintaining a professional, branded, and video-ready appearance.\nAbility to assist customers with sales, service, and account-related inquiries.\nBasic technical troubleshooting skills, particularly involving mobile applications, connectivity, or digital devices.\nAbility to learn and troubleshoot digital gate access systems, smart locks, and related digital technologies.\nAbility to follow structured troubleshooting procedures and escalation processes.\nWillingness to complete cross-training across Sales, Service, Rover, Digital, Twilio, and InContact/MAX.\nAbility to multitask while navigating customer support systems during live interactions.\nStrong problem-solving skills and attention to detail.\nAbility to remain professional, patient, and customer-focused during challenging interactions.\nReliable internet connectivity capable of consistently supporting two-way video calls.\nAccess to a quiet, professional workspace suitable for customer-facing video interactions.\nUSB headset required. Bluetooth headsets cannot be used with Twilio.\nAbility to work independently while following established service standards and procedures.\nNice-to-haves (optional)\nPrevious experience in a contact center, call center, or customer support environment.\nExperience providing customer support through video-based communication platforms.\nFamiliarity with Twilio, InContact/MAX, or similar contact center technologies.\nExperience supporting smart locks, access control systems, digital gates, or connected devices.\nExperience troubleshooting mobile applications and connectivity issues.\nExperience with Rover or similar operational support platforms.\nBackground in combined sales and customer service roles.\nExperience working with ticketing systems, CRM platforms, and escalation workflows.\nExperience providing remote technical assistance to customers.\nLanguages\nEnglish C1\nSpanish C1",
+    "details_text": "Costa Rica\nFull Time\nExperienced",
+    "location_text": "Costa Rica",
+    "scope": {
+      "title": ".job-header h2",
+      "description": "#job-description",
+      "location": "job header attribute with map-marker icon",
+      "excluded": "navigation links, share button, application form, cookie banner, recaptcha"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:39:22.025793+00:00",
+      "sha256": "531d4be956ae8ebec3e4f9fd6ca8da820b9727b1b7b189b84ae929af23f884b2"
+    },
+    {
+      "observed_at": "2026-12-16T01:39:23.542818+00:00",
+      "sha256": "531d4be956ae8ebec3e4f9fd6ca8da820b9727b1b7b189b84ae929af23f884b2"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://smashcr.applytojob.com/apply/XxuZhs9e4A/Bilingual-Sales-Customer-Support-Agent-C574",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-16T01:39:30.714162+00:00"
+}

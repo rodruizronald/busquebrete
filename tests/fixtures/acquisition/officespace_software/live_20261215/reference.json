@@ -1,0 +1,54 @@
+{
+  "selected_url": "https://job-boards.greenhouse.io/officespacesoftware/jobs/5494921008",
+  "browser_final_url": "https://job-boards.greenhouse.io/officespacesoftware/jobs/5494921008",
+  "observation_started_at": "2026-12-15T21:50:13.037438+00:00",
+  "observation_finished_at": "2026-12-15T21:50:22.572100+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://job-boards.greenhouse.io/officespacesoftware/jobs/5494921008"
+      },
+      "outcome": "first listed posting Director, Professional Services (Remote): open, used"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:50:19.564179+00:00",
+      "sha256": "1894bac4a66250ccd4d6e9591c8d88e1bd98b86a71a1c2e9a4e5bcbb54427989"
+    },
+    {
+      "observed_at": "2026-12-15T21:50:22.572063+00:00",
+      "sha256": "1894bac4a66250ccd4d6e9591c8d88e1bd98b86a71a1c2e9a4e5bcbb54427989"
+    }
+  ],
+  "stable_before_capture": true,
+  "snapshot": {
+    "title": "Director, Professional Services (Remote)",
+    "description": "About OfficeSpace:\nOfficeSpace Software provides the leading AI operating system for the built world, that helps teams plan, connect, and perform in the workplace. As a performance-based, PE-backed company, we hire based on merit and a willingness to do what it takes to succeed long-term. You’re a great fit for the role if you’re entrepreneurial, passionate, motivated by building at light speed, and an Agentic AI early adopter. Our world-class teams operate in the US, Canada, and Costa Rica in a culture of trust, respect, growth, and impact.\nAbout OfficeSpace\nOfficeSpace Software powers how the world's best companies work, helping global leaders like OpenAI, AstraZeneca, Delta Air Lines, and KPMG connect people, spaces, and assets through an AI-infused, data-driven platform. With $40M in ARR, a $20B addressable market, and backing from Vista Equity Partners, we're entering a pivotal phase of enterprise growth.\nAbout the Role\nOfficeSpace is resetting how it sells and delivers services, and we're looking for a Director, Professional Services to lead that reset. The role calls for both commercial and technical leadership: you'll work with client executives and Sales to position services, and with Engineering on integration and technical decisions. Today Professional Services contribute 6% of OfficeSpace revenue.\nYou'll rebuild our enterprise services portfolio and lead the organization that delivers it across:\nProfessional Services: Implementation and consulting engagements, including onboarding, configuration, data migration, workflow design, and global enterprise rollouts.\nFloor Plan Services: Space planning and floor plan services, an ongoing client service that differentiates the OfficeSpace platform.\nTechnical Services: Forward deployed technical teams, technical centre of Excellece including integrations, APIs, and solution architecture for strategic clients.\nWhat You'll Do\nLead the services reset: Rebuild what we sell, how it's packaged and priced, and how it's delivered. Separate standard packaged offerings from bespoke, SOW-led work, and own the services number: bookings, attach rate, margin, and deal risk.\nLead leaders: Coach your three direct reports, set clear charters and metrics for each team, and run one operating rhythm with shared standards and playbooks so quality scales.\nProvide technical leadership: Act as the senior technical voice in Client Services, evaluating architecture, integration designs, and security, and partnering with Product and Engineering on what becomes product versus service. Build a TAM and forward-deployed capability for strategic accounts.\nPartner with Sales: Position services in the deal cycle, lead scoping and SOWs on complex enterprise deals, and equip Sales to quote services without escalation.\nOwn key client relationships: Serve as executive sponsor on the highest-risk deployments and build top-to-top relationships that surface expansion with Client Success and Sales.\nRun the business: Own forecasting, capacity planning, utilization, and dashboards for time to value, attach, margin, and client satisfaction. Use AI and automation to improve delivery speed and quality.\nFirst 12 Months\nA new enterprise services portfolio designed, priced, launched, and adopted by Sales, and rolled out across our existing client base.\nClear charters, metrics, and leadership in place across all three teams, including a TAM engagement model for strategic accounts.\nA clear plan to help the team move from AI enabled to partnering with AI Native systems, tools and processes\nServices attach and margin trending to target, with measurable gains in time to value.\nWhat You'll Bring\n7+ years leading Professional Services, Implementation, Solutions Architecture, or technical consulting in high-growth B2B SaaS serving enterprise clients, including managing managers across distributed teams.\nTechnical depth in solution architecture, integrations, APIs, or data, with the credibility to work as a peer to Engineering. ServiceNow integration experience is a plus.\nCommercial fluency: launching service offerings with measurable revenue or margin impact, pricing and scoping SOWs, and owning a services P&L.\nA credible executive presence with enterprise clients, and a record of turning complex or troubled deployments around.\nAn active, hands-on user of generative AI who can evaluate AI workflows and bring AI into client operations responsibly.\nPrivate equity-backed experience preferred.\nWhy OfficeSpace?\nHigh-Performance Culture: At OfficeSpace, we believe in the power of accountability, focus, and drive. Our A-Player team members work together to deliver measurable, meaningful results. We recognize and reward those who push boundaries and achieve excellence.\nOwnership and Accountability: We trust our employees to take full ownership of their roles, providing the autonomy to innovate and the support to succeed. We seek individuals who are self-motivated and thrive in an environment where they can drive impactful outcomes.\nTechnology-Forward: As a company invested in cutting-edge technology, we integrate AI and other advanced solutions across our platform to enhance productivity, customer experience, and process efficiency. Our team members are excited by the potential of AI and proactively explore ways it can drive our success.\nGrowth Mindset: Continuous learning and improvement are integral to our culture. We encourage our team to embrace challenges, seek knowledge, and develop both personally and professionally.\nInnovation and Agility: We foster a dynamic, fast-paced environment where fresh ideas and bold solutions are celebrated. We embrace change and thrive on turning challenges into opportunities, with a team that is agile, proactive, and resilient.\nCollaborative, Results-Driven Environment: We value purposeful collaboration that leads to shared success and stronger results. While our team members are independent, they recognize the value of working together to drive our mission forward.\nCompetitive Benefits and Rewards: OfficeSpace offers comprehensive and competitive benefits packages globally, designed to support our team’s health, well-being, and financial security. We invest in our people so they can excel.\nOfficeSpace is committed to building and promoting a diverse workforce and celebrates the unique qualities that individuals of various backgrounds and experiences offer. We are committed to basing all employment-related decisions upon valid job-related factors without regard to race, color, sex (including pregnancy, sexual orientation, and gender identity), age, religion, national origin, genetic information, military status, veteran status, physical or mental disability, or any other status protected by law.",
+    "details_text": "",
+    "scope": {
+      "title": ".job__title h1 (visible role heading)",
+      "description": ".job__description (full visible job description container)",
+      "location": ".job__location (visible location line under the title)",
+      "excluded": "Back to jobs link, Apply button, application form (.application--container), Greenhouse footer"
+    },
+    "location_text": "United States",
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:51:00.538203+00:00",
+      "sha256": "1894bac4a66250ccd4d6e9591c8d88e1bd98b86a71a1c2e9a4e5bcbb54427989"
+    },
+    {
+      "observed_at": "2026-12-15T21:51:03.547491+00:00",
+      "sha256": "1894bac4a66250ccd4d6e9591c8d88e1bd98b86a71a1c2e9a4e5bcbb54427989"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://job-boards.greenhouse.io/officespacesoftware/jobs/5494921008",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:51:05.156930+00:00"
+}

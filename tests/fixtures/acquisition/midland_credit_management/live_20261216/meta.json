@@ -1,0 +1,48 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.20462808292359114,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.17116108303889632,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 10648,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:46:51.918264+00:00",
+  "company_slug": "midland_credit_management",
+  "content_hash": "f337d3aa2c78e6826bf3ab18f81b549eeab43865cc083d14593054ea72fe0127",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "50ba1bcf0deefd603cefcb441cc6cbb58f7bd69411e788da01444c615e26336a",
+    "page.html": "a15211005455b2cfcab5385dd678e14e71ee362dc970d5e7a872dde562e1a7e1"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 1,
+      "file": "page.html",
+      "rule": "credential_assignment"
+    }
+  ],
+  "method": "jsonld",
+  "resolved_url": "https://careers.encorecapital.com/en/job/houston/staff-counsel-ii/29781/101665747616",
+  "retrieved_at": "2026-12-16T01:46:51.710692+00:00",
+  "source_url": "https://careers.encorecapital.com/en/job/houston/staff-counsel-ii/29781/101665747616",
+  "status": "success",
+  "title": "Staff Counsel II"
+}

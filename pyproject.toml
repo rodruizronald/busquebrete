@@ -10,11 +10,11 @@ requires-python = ">=3.12"
 dependencies = [
     "aiosqlite>=0.20.0",
     "alembic>=1.13.0",
-    "browser-use>=0.12.0",
+    "browser-use==1.0.8",
     "httpx>=0.27.0",
     "litellm>=1.106.2",
-    # Imported by settings.py for every DOM launch. browser-use no longer
-    # depends on it, so without this only the test group provided it.
+    # Launches every browser: the capture tools, the agent-less runtime
+    # paths, and the agent's browser that browser-use attaches to over CDP.
     "playwright>=1.61.0",
     "pydantic>=2.0.0",
     "python-dotenv>=1.1.0",
@@ -123,9 +123,10 @@ known-first-party = [
 [tool.mypy]
 # A bare ``mypy`` checks this set, and it is what the pre-commit hook and CI
 # run, so the local command, the hook, and the merge gate cannot disagree
-# about which files are type-checked. The skills' ground-truth script
-# stays outside it, as it always has.
-files = ["src", "scripts", "tests", "migrations"]
+# about which files are type-checked. The Claude Code hooks are in it
+# because Claude Code runs them on every matching tool call; the skills'
+# ground-truth script stays outside it, as it always has.
+files = ["src", "scripts", "tests", "migrations", ".claude/hooks"]
 python_version = "3.12"
 warn_return_any = true
 warn_unused_configs = true

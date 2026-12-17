@@ -1,0 +1,65 @@
+{
+  "selected_url": "https://imaginexdigital.applytojob.com/apply/BOQL1d71t1/Java-Solutions-Architect-Hybrid",
+  "observed_url": "https://imaginexdigital.applytojob.com/apply/BOQL1d71t1/Java-Solutions-Architect-Hybrid",
+  "observation_started_at": "2026-12-16T01:38:28.356527+00:00",
+  "observation_finished_at": "2026-12-16T01:38:36.621789+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "https://imaginexdigital.applytojob.com/apply/qRjYF92OYJ/DevOps-Delivery-Lead",
+      "observed_at": "2026-12-16T01:30:00+00:00",
+      "visible_link": {
+        "url": "https://imaginexdigital.applytojob.com/apply/qRjYF92OYJ/DevOps-Delivery-Lead",
+        "title": "DevOps Delivery Lead"
+      },
+      "outcome": "old posting URL rendered no posting content (closed)"
+    },
+    {
+      "attempt": 2,
+      "board_url": "https://imaginexdigital.applytojob.com/apply/",
+      "observed_at": "2026-12-16T01:36:44+00:00",
+      "visible_link": {
+        "url": "https://imaginexdigital.applytojob.com/apply/BOQL1d71t1/Java-Solutions-Architect-Hybrid",
+        "title": "Java Solutions Architect (Hybrid)"
+      },
+      "outcome": "selected first visible open posting in document order"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:38:35.113388+00:00",
+      "sha256": "bb02b2d81f65e3e0f7897e23eb996410afa70f39bb1374052b5afe54ea6a44d9"
+    },
+    {
+      "observed_at": "2026-12-16T01:38:36.621782+00:00",
+      "sha256": "bb02b2d81f65e3e0f7897e23eb996410afa70f39bb1374052b5afe54ea6a44d9"
+    }
+  ],
+  "snapshot": {
+    "title": "Java Solutions Architect (Hybrid)",
+    "description": "ImagineX is a tech company that deploys AI-assisted teams to build and secure mission-critical enterprise solutions with our clients – spanning software, data, and AI. Structured like a software company, not a traditional consultancy, we blend deep technical expertise with authentic values, achieving world-class satisfaction (NPS 91). Our dedicated teams specialize in software, data, and AI across the U.S. and LATAM, bridging the gap between boutique agility and enterprise scale.\nWe're hiring a Java Solutions Architect with recent payments experience to design scalable, cloud-ready systems that solve real business problems. You'll bring deep knowledge of modern Java and a strategic way of thinking. You'll guide teams through hard technical decisions and keep solutions clean, maintainable and in line with enterprise standards.\nThis is a full-time, hybrid role. You'll work on-site at our client's office in Midtown Atlanta three days a week, and remotely the other two. ImagineX offers competitive pay, a supportive culture, ongoing learning, and a sharp, collaborative team that people genuinely enjoy working with (see our Glassdoor reviews).\nWhat You'll Do\nOwn the architecture of complex Java systems end to end, covering front-end, backend and integration layers, with a focus on scale, security and performance.\nHelp technical and business stakeholders understand trade-offs, work through tough production issues, and tie technology choices to business goals.\nWork with product owners, engineering teams and leadership to review proposals, build solution roadmaps and drive delivery across multiple workstreams.\nJuggle competing priorities and changing requirements without losing architectural integrity.\nSet and uphold standards, design patterns and best practices for performance, maintainability and long-term scale.\nImprove how teams deliver, including agile practices, CI/CD pipelines and release strategy.\nBuild shared components, frameworks and reference architectures that speed up future work.\nRaise quality through code reviews, architecture assessments and validation of deliverables.\nKeep an eye on timelines, budgets, risk and scope so architecture decisions support project success.\nGuide deployment strategy so solutions are production-ready, resilient and easy to operate.\nWhat You Bring\n10+ years in software engineering, including 3–5+ years in an architecture or technical leadership role.\nRecent, hands-on experience architecting or building payments systems. Examples include payment processing, gateways, card or ACH transactions, settlement and reconciliation, and PCI DSS compliance.\nDeep expertise in Java and Spring Boot, and a strong understanding of how they behave and scale in distributed systems.\nExperience designing or integrating AI-driven components into enterprise Java architectures, such as ML pipelines, intelligent automation or generative AI services.\nHands-on experience architecting on AWS, Azure or GCP, including cloud-native services and managed AI/ML offerings.\nA strong grasp of cloud-native patterns: serverless, event-driven and container orchestration.\nSound judgment on emerging tech like LLMs, vector databases and AI-assisted developer tools, including when to use them and when not to.\nSolid experience with CI/CD, DevOps practices and delivery automation.\nWillingness to work on-site in Midtown Atlanta three days a week.\nSponsorship is not available. Open only to US citizens and green card holders.",
+    "details_text": "Atlanta, GA\nFull Time\nSoftware Engineering\nExperienced",
+    "location_text": "Atlanta, GA",
+    "scope": {
+      "title": ".job-header h2",
+      "description": "#job-description",
+      "location": "job header attribute with map-marker icon",
+      "excluded": "navigation links, share button, application form, cookie banner, recaptcha"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:38:44.861378+00:00",
+      "sha256": "bb02b2d81f65e3e0f7897e23eb996410afa70f39bb1374052b5afe54ea6a44d9"
+    },
+    {
+      "observed_at": "2026-12-16T01:38:46.375219+00:00",
+      "sha256": "bb02b2d81f65e3e0f7897e23eb996410afa70f39bb1374052b5afe54ea6a44d9"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://imaginexdigital.applytojob.com/apply/BOQL1d71t1/Java-Solutions-Architect-Hybrid",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-16T01:39:28.933377+00:00"
+}

@@ -1,0 +1,68 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.9140536669874564,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.9108030420029536,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 14.738946291967295,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.49111245898529887,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 14.233801249996759,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 4069,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T23:04:21.169711+00:00",
+  "company_slug": "world_kinect",
+  "content_hash": "acd3782793b7a06e5239dbe9f845e83bf19365d02398b8aeb3b50f473db8d5ae",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "6133063a78823ec771207638955e7351a95c75529ad341ba26d48c3b45b39e2e",
+    "page.html": "eef1a535ca1ddaa651bfb60354db072880770e67596264e59ddfb475c97d28b7"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "rendered_jsonld",
+  "resolved_url": "https://wfscorp.wd5.myworkdayjobs.com/en-US/wfscareers/job/SAN-JOSE-COSTA-RICA/IT-Cloud-Engineer-III_R23191",
+  "retrieved_at": "2026-12-15T23:04:06.811829+00:00",
+  "source_url": "https://wfscorp.wd5.myworkdayjobs.com/en-US/wfscareers/job/SAN-JOSE-COSTA-RICA/IT-Cloud-Engineer-III_R23191",
+  "status": "success",
+  "title": "IT Cloud Engineer III"
+}

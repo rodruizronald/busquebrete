@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.6448451249161735,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.6235675410134718,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 4756,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:59:31.403142+00:00",
+  "company_slug": "terumo_blood_and_cell_technologies",
+  "content_hash": "8a570d8ce0a4a8ed6c43e008e59147634f16e650b7672596fbfa1b7ad7b26780",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "46ffc7ccfd1ee683d0c0cc295e91c6b361655b29c60c0890b1facf3d055e47cd",
+    "page.html": "89b98bc89ea80911635b6d63e1a6016fa70a29f6fd4578480886f04c324ef378"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://careers.terumobct.com/job/Cartago-Production-Engineer-II-C/1450654600/",
+  "retrieved_at": "2026-12-15T21:59:31.260708+00:00",
+  "source_url": "https://careers.terumobct.com/job/Cartago-Production-Engineer-II-C/1450654600/",
+  "status": "success",
+  "title": "Production Engineer II"
+}

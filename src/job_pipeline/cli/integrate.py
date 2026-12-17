@@ -147,7 +147,7 @@ async def _integrate(args: argparse.Namespace, company: Company) -> int:
         return 1
 
     try:
-        capture.publish_capture(
+        masked = capture.publish_capture(
             args.output,
             result=result,
             company_slug=company.slug,
@@ -169,6 +169,8 @@ async def _integrate(args: argparse.Namespace, company: Company) -> int:
     if isinstance(result, acquisition.AcquisitionFailure):
         print("acquisition_failed: diagnostic capture published", file=sys.stderr)
         return 1
+    if masked:
+        print(f"masked: {masked} possible secrets in page markup", file=sys.stderr)
     print("pending_review: capture published; manual review required")
     return 0
 

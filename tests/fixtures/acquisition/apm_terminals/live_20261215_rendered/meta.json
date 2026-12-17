@@ -1,0 +1,68 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 1.3366598329739645,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 1.3328793330583721,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 18.31717787508387,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.6012341669993475,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 17.701183333992958,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 4000,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T23:03:24.693538+00:00",
+  "company_slug": "apm_terminals",
+  "content_hash": "7ebd1bfed1bfe59f30c03195549056d77068c0d4ad673e5329adf1a907916d4a",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "1d03016447703e1b6a19dd9bb60d7269f02cde136e16c3b4649f6cf44cc34437",
+    "page.html": "a0e592a9e786aafbb78843ddaa71fb944af29b47f049b4079140857b527e921d"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "rendered_jsonld",
+  "resolved_url": "https://maersk.wd3.myworkdayjobs.com/en-US/APMT_Careers/job/India-Chennai-600116/Talent-Acquisition-Manager_R196387-1",
+  "retrieved_at": "2026-12-15T23:02:51.270707+00:00",
+  "source_url": "https://maersk.wd3.myworkdayjobs.com/en-US/APMT_Careers/job/India-Chennai-600116/Talent-Acquisition-Manager_R196387-1",
+  "status": "success",
+  "title": "Talent Acquisition Manager"
+}

@@ -1,0 +1,56 @@
+{
+  "selected_url": "https://careers.coloplast.com/job/Cartago-Supervisor%28a%29-de-Producci%C3%B3n-Cost/1408105133/",
+  "final_browser_url": "https://careers.coloplast.com/job/Cartago-Supervisor%28a%29-de-Producci%C3%B3n-Cost/1408105133/",
+  "observation_started_at": "2026-12-15T21:51:37.091271+00:00",
+  "observation_finished_at": "2026-12-15T21:51:51.917599+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "url": "https://careers.coloplast.com/job/Cartago-Supervisor%28a%29-de-Producci%C3%B3n-Cost/1408105133/",
+      "outcome": "posting selected from the Coloplast listing earlier today (title+location check passed); open; used"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:51:45.891532+00:00",
+      "sha256": "38b0e3747a37cafaab4e1f6bfb3c0112a0072f63afeae9c73ec7554229e9b073"
+    },
+    {
+      "observed_at": "2026-12-15T21:51:47.902226+00:00",
+      "sha256": "38b0e3747a37cafaab4e1f6bfb3c0112a0072f63afeae9c73ec7554229e9b073"
+    },
+    {
+      "observed_at": "2026-12-15T21:51:49.913655+00:00",
+      "sha256": "38b0e3747a37cafaab4e1f6bfb3c0112a0072f63afeae9c73ec7554229e9b073"
+    }
+  ],
+  "stable": true,
+  "snapshot": {
+    "title": "Supervisor(a) de Producción",
+    "description": "Liderá con propósito y generá impacto.\nBuscamos un(a) Supervisor(a) de Producción que apoye y asegure el éxito de las líneas de fabricación y sus colaboradores. Esta posición es responsable de cumplir y/o superar los objetivos de producción semanales, mejorar los procesos y desarrollar a los colaboradores a través de la capacitación y otras oportunidades.\nEn esta posición podrás:\n•    Liderar y desarrollar al equipo de producción, asegurando el desempeño, capacitación y cumplimiento de los objetivos del área.\n•    Garantizar el cumplimiento del plan de producción mediante la gestión eficiente de recursos, personal e inventarios\n•    Impulsar la mejora continua de los procesos productivos mediante el análisis de datos, la reducción de defectos y la optimización operativa.\n•    Asegurar el cumplimiento de los estándares de calidad, seguridad y políticas corporativas en todas las operaciones de la planta\nEsta oportunidad puede ser para vos si contás con los siguientes requisitos:\n•  Bachillerato Universitario en Ingeniería Industrial, Ingeniería Química ó Campo Afines\n•  Mínimo tres años experiencia en supervisión.\n•  Experiencia laboral en la FDA o industria regulada.\n•  Nivel de inglés B2\nAdemás, te caracterizás por tu liderazgo estratégico y pensamiento analítico.\nImpulsá resultados mientras contribuís al crecimiento de una compañía global con un propósito claro.\n#ColoplastCareers #OurNatureIsCare #ManufacturingExcellence #TalentoColoplast #SupervisorDeProducción\nCon unos ambiciosos planes de crecimiento, Coloplast desarrolla y comercializa productos y servicios que hacen la vida más fácil a aquellas personas con necesidades de cuidados sanitarios especiales. Tenemos más de 16 000 empleados y nuestros productos están disponibles en más de 143 países. Somos una de las empresas líderes de dispositivos médicos a nivel mundial. Constantemente buscamos nuevas formas de hacer crecer el negocio : exploramos, aprendemos y buscamos nuevas formas de hacer las cosas.\nColoplast se compromete a ser una organización inclusiva, donde las diferencias son bienvenidas, las personas desarrollan su potencial y tienen un fuerte sentido de pertenencia debido a  _ no a pesar de_ sus diferencias. Por ello animamos a todos los candidatos idóneos y cualificados a presentar su candidatura independientemente de su sexo, edad, raza, nacionalidad, etnia, orientación sexual, creencia religiosa o capacidad física.\nVisítanos en Coloplast.com.\nVer el vídeo. Síguenos en LinkedIn.\n61557\n#LI-CO",
+    "details_text": "Ubicación:\nCartago, Costa Rica, CR\nFamilia de puestos:  Fabricación\nPaís:  Costa Rica",
+    "location_text": "Cartago, Costa Rica, CR",
+    "scope": {
+      "title": "div.jobDisplay div.job first joblayouttoken (role title)",
+      "description": "div.jobDisplay div.job fifth joblayouttoken (full description body)",
+      "details": "div.jobDisplay div.job joblayouttokens 2-4 (Ubicación, Familia de puestos, País)",
+      "location": "Ubicación joblayouttoken value",
+      "excluded": "cookie banner, header menu, job search/alert form, Enviar candidatura apply links, footer"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:52:13.322090+00:00",
+      "sha256": "38b0e3747a37cafaab4e1f6bfb3c0112a0072f63afeae9c73ec7554229e9b073"
+    },
+    {
+      "observed_at": "2026-12-15T21:52:15.327552+00:00",
+      "sha256": "38b0e3747a37cafaab4e1f6bfb3c0112a0072f63afeae9c73ec7554229e9b073"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://careers.coloplast.com/job/Cartago-Supervisor%28a%29-de-Producci%C3%B3n-Cost/1408105133/",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:54:28.705668+00:00"
+}

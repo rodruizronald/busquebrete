@@ -1,0 +1,64 @@
+{
+  "selected_url": "https://jobs.gft.com/Costarica/job/Heredia-Senior-Software-Engineer-40101/1465252933/",
+  "observed_url": "https://jobs.gft.com/Costarica/job/Heredia-Senior-Software-Engineer-40101/1465252933/",
+  "observation_started_at": "2026-12-15T21:58:30.465005+00:00",
+  "observation_finished_at": "2026-12-15T21:58:45.077759+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url (gft_technologies)",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://jobs.gft.com/Costarica/job/Heredia-Senior-Software-Engineer-40101/1465252933/",
+        "title": "Senior Software Engineer"
+      },
+      "outcome": "open; selected earlier today from the visible listing during the earlier title/location check"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:58:39.085782+00:00",
+      "sha256": "dd7adb0cedda81c0a1ba8aee07710ced4fed9417e25edfe656c70f686aa4aef6"
+    },
+    {
+      "observed_at": "2026-12-15T21:58:45.077696+00:00",
+      "sha256": "dd7adb0cedda81c0a1ba8aee07710ced4fed9417e25edfe656c70f686aa4aef6"
+    }
+  ],
+  "snapshot": {
+    "title": "Senior Software Engineer",
+    "description": "Job description_\nAbout the Role_\nThe Security Automation Engineer designs and delivers automation and applied-AI solutions that improve vulnerability remediation, security operations and compliance processes. You will build and support these services in AWS, work with LLM platforms such as Amazon Bedrock, and partner with security engineers, developers and data teams. You will also own the quality and governance of the data and AI outputs behind the automation, so that results are accurate and auditable.\nA day in this role_\nDesign and deliver end-to-end automation that speeds up vulnerability remediation and reduces manual effort and mean time to remediate.\nBuild, deploy and support cloud-native services on AWS using Lambda, Step Functions, EventBridge and related services, including production troubleshooting and scaling.\nDevelop applied-AI solutions with Amazon Bedrock or similar LLM platforms, applying guardrails to manage hallucination risk in a security context.\nAutomate security operations and compliance processes such as audit evidence collection, asset management and documentation.\nBuild data pipelines and own the data quality, governance and evaluation practices that keep automation and AI outputs accurate and auditable.\nPartner with security engineers, developers and data teams to turn ambiguous business or security problems into practical solutions.\nWork with the engineering teams that own the systems to drive adoption of the automation and measure its impact.\nMonitor results, gather feedback and continuously improve the automation and AI services.\nThe expertise requested_\n5+ years of experience in software engineering, security engineering, cloud infrastructure, automation, data engineering or data science, with real depth in at least one.\nProficiency in Python and/or SQL, TypeScript/JavaScript, Go or R for building automation, data pipelines or applied AI/ML.\nStrong AWS experience deploying and supporting production services.\nHands-on experience with LLMs and AI-assisted development (e.g. Amazon Bedrock).\nExperience with data quality, governance or evaluation practices that make automation and AI outputs trustworthy.\nTrack record of owning an automation project end to end with measurable results.\nStrong communication skills and a customer-first mindset.\nDesired or nice to have expertise_\nExperience with AWS Lambda, Step Functions and EventBridge at production scale.\nPractical security engineering background, including vulnerability management and remediation.\nExperience automating audit evidence, asset management or compliance documentation.\nExperience implementing guardrails for LLM outputs in security or other regulated contexts.\nAWS or security certifications (e.g. AWS Security Specialty, AWS Machine Learning).\nOur Core values are focus to inclusion and diversity, all qualified applicants will be considered for employment and will go thru a fair recruitment process regardless of their race, religion, gender identity, sexual orientation, national origin or disability status.\nYour journey with us begins here!!",
+    "details_text": "Lugar de trabajo: Híbrido",
+    "location_text": "Heredia, CR, 40101",
+    "scope": {
+      "title": "role heading above Fecha/Ubicación",
+      "description": "job body from Job description_ through the five reasons list",
+      "location": "Ubicación: line under the title",
+      "excluded": "cookie consent dialog, navigation, alert form, Enviar candidatura ahora buttons, posted-date stamp (Fecha: ...), talent community promo and job-alert button, footer links; site-wide template passages shown on every posting of this company (operator decision 2026-12-15): see excluded_template_passages",
+      "excluded_template_passages": [
+        "Cinco motivos para ser parte del #TeamGFT",
+        "Flexibilidad: ¡Aquí el equilibrio lo es todo! Ofrecemos un entorno que respalda el balance de la vida personal y laboral y trabajo remoto.",
+        "Colaboración: La colaboración es fundamental. Trabajamos en equipos multidisciplinarios, donde cada persona aporta sus habilidades únicas.",
+        "Multiculturalidad: Contamos con un equipo global diverso que fomenta una atmósfera de aprendizaje y crecimiento personal.",
+        "Desarrollo: Ofrecemos un plan de carrera personalizado, así como programas de formación para desbloquear tu potencial.",
+        "Relevancia: Colaboramos con clientes líderes en la industria en proyectos de alto impacto que definen el futuro tecnológico."
+      ],
+      "excluded_template_note": "Visible on the page and removed from the required reference after observation; stability_reads hash the full observed text including these passages."
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T22:00:51.198441+00:00",
+      "sha256": "dd7adb0cedda81c0a1ba8aee07710ced4fed9417e25edfe656c70f686aa4aef6"
+    },
+    {
+      "observed_at": "2026-12-15T22:00:57.193629+00:00",
+      "sha256": "dd7adb0cedda81c0a1ba8aee07710ced4fed9417e25edfe656c70f686aa4aef6"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://jobs.gft.com/Costarica/job/Heredia-Senior-Software-Engineer-40101/1465252933/",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T23:41:48.013453+00:00"
+}

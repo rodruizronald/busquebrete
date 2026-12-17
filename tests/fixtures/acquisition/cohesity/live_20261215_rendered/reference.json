@@ -1,0 +1,56 @@
+{
+  "selected_url": "https://cohesity.wd5.myworkdayjobs.com/en-US/Cohesity_Careers/job/Heredia---Costa-Rica-Office/New-College-Graduate---Technical-Support-Engineer_R05253-1",
+  "observed_url": "https://cohesity.wd5.myworkdayjobs.com/en-US/Cohesity_Careers/job/Heredia---Costa-Rica-Office/New-College-Graduate---Technical-Support-Engineer_R05253-1",
+  "observation_started_at": "2026-12-15T23:02:12.965000+00:00",
+  "observation_finished_at": "2026-12-15T23:02:19.977000+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://cohesity.wd5.myworkdayjobs.com/en-US/Cohesity_Careers/job/Heredia---Costa-Rica-Office/New-College-Graduate---Technical-Support-Engineer_R05253-1",
+        "title": "New College Graduate - Technical Support Engineer"
+      },
+      "outcome": "open; posting chosen from the visible listing earlier on 2026-12-15 during the earlier title/location check, re-opened for the acquisition-fix verification"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:02:17.469000+00:00",
+      "sha256": "009d97e24ff16c8f8d42f8179fc40abccb3b7b4ce93d797978f3fbac86a2b8ba"
+    },
+    {
+      "observed_at": "2026-12-15T23:02:19.977000+00:00",
+      "sha256": "009d97e24ff16c8f8d42f8179fc40abccb3b7b4ce93d797978f3fbac86a2b8ba"
+    }
+  ],
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T23:03:00.326000+00:00",
+      "sha256": "009d97e24ff16c8f8d42f8179fc40abccb3b7b4ce93d797978f3fbac86a2b8ba"
+    },
+    {
+      "observed_at": "2026-12-15T23:03:02.833000+00:00",
+      "sha256": "009d97e24ff16c8f8d42f8179fc40abccb3b7b4ce93d797978f3fbac86a2b8ba"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "snapshot": {
+    "title": "New College Graduate - Technical Support Engineer",
+    "description": "Cohesity is the leader in AI-powered data security. Over 13,600 enterprise customers, including over 85 of the Fortune 100 and nearly 70% of the Global 500, rely on Cohesity to strengthen their resilience while providing Gen AI insights into their vast amounts of data. Formed from the combination of Cohesity with Veritas’ enterprise data protection business, the company’s solutions secure and protect data on-premises, in the cloud, and at the edge. Backed by NVIDIA, IBM, HPE, Cisco, AWS, Google Cloud, and others, Cohesity is headquartered in Santa Clara, CA, with offices around the globe.\nWe’ve been named a Leader by multiple analyst firms and have been globally recognized for Innovation, Product Strength, and Simplicity in Design , and our culture.\nWant to join the leader in AI-powered data security?\nCohesity radically simplifies data management. We make it easy to back up, manage, and derive value from data -- across the data center, edge and cloud. Cohesity also helps ensure data is in compliance and protected against ransomware attacks. We offer a full suite of data management services consolidated on one multi-cloud data platform, reducing complexity and eliminating mass data fragmentation. Cohesity can be delivered as a service, self-managed, or provided by a Cohesity-powered partner.\nWe’ve been named a Leader by multiple analyst firms, and are prominently featured in the Forbes Cloud 100 and CRN’s Coolest Cloud companies. Our growth is off the charts, and we’re just getting started!\nThe Graduate Site Reliability Engineer (or Technical Support Engineer) is a technical support role within the Cohesity Support organization. The position is based in our local support center, where you will have the opportunity to work with other talented engineers in a highly collaborative team environment, learning from a top performing group of talented support engineers. We are looking for passionate people who possess a willingness to learn as well as excellent communication and customer service skills to join our team!\nHOW YOU'LL SPEND YOUR TIME HERE\n● Support Cohesity customers with case opening processes, initial problem assessment and documentation, and routing to appropriate technical resource\n● Record customer interactions, including investigation, troubleshooting, and the resolution of issues\n● Work closely with the global Cohesity Support Team, Cohesity Engineering, and Account Management Teams\n● Provide the best experience possible for Cohesity Support customers, both internal and external\n● Use available tools to investigate and troubleshoot technical issues\n● Demonstrate considerable judgment in selecting methods and techniques for obtaining solutions\n● Manage workload to ensure that all customer issues are resolved in a timely manner\n● Propose process improvements with solutions\nWE'D LOVE TO TALK TO YOU IF YOU HAVE MANY OF THE FOLLOWING\n● You are passionate about customers; their success is your success. Great communication skills and full command of the English language.\n● Your bachelor degree specializing in technologies like storage, networking, virtualization or equivalent is completed between June 2025 and June 2027\n● You have hands-on knowledge and understanding of Linux Command Line utilities.\n● You have basic knowledge of networking, or database administration, or cloud environments (from classroom/education, or self-taught course work)\n● You have great verbal and written communication skills; you are clear in your delivery and thorough with your details\n● Your collaboration and organizational skills make it easy for you to prioritize and multitask without missing deadlines\n● You have a natural curiosity for technology; you seek to understand how things work or why they don’t\n● You have strong problem solving and troubleshooting abilities\n● Demonstrated ability to leverage AI tools to enhance productivity, streamline workflows, and support decision making\nData Privacy Notice for Job Candidates:\nFor information on personal data processing, please see our Privacy Policy.\nEqual Employment Opportunity Employer (EEOE)\nCohesity is an Equal Employment Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, creed, religion, sex, sexual orientation, national origin or nationality, ancestry, age, disability, gender identity or expression, marital status, veteran status or any other category protected by law.\nIf you are an individual with a disability and require a reasonable accommodation to complete any part of the application process, or are limited in the ability or unable to access or use this online application process and need an alternative method for applying, you may contact us at 1-855-9COHESITY or recruiting@cohesity.com for assistance.\nIn-Office Expectations\nCohesity employees who are within a reasonable commute (e.g. within a forty-five (45) minute average travel time) work out of our core offices 2-3 days a week of their choosing.\nWe strongly prefer candidates who are currently located in or near the designated job location. Candidates outside the area should apply only if they are committed to relocating prior to their start date and have the legal right to work in the job location.",
+    "details_text": "locations\nHeredia - Costa Rica (Office)\ntime type\nFull time\njob requisition id\nR05253",
+    "location_text": "Heredia - Costa Rica (Office)",
+    "scope": {
+      "title": "[data-automation-id=jobPostingHeader] h2 under the posting page",
+      "description": "[data-automation-id=jobPostingDescription] Workday job description body, one block/list item per line (DOM text, no CSS text-transform present)",
+      "details": "[data-automation-id=jobDetailsMetadata] label/value pairs (locations, time type, job requisition id); labels are screen-reader dt elements shown with icons",
+      "location": "[data-automation-id=locations] dd under the title",
+      "excluded": "cookie/legal notice banner, site header/navigation, Apply button, 'posted on' / 'Posted 26 Days Ago' volatile stamp, sidebar About Us card with Read More (collapsed company boilerplate), Introduce Yourself talent-community section, Follow Us footer, privacy link, Workday copyright"
+    },
+    "source_location_absent": false
+  },
+  "resolved_url": "https://cohesity.wd5.myworkdayjobs.com/en-US/Cohesity_Careers/job/Heredia---Costa-Rica-Office/New-College-Graduate---Technical-Support-Engineer_R05253-1",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T23:03:25.474086+00:00"
+}

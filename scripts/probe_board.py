@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Board profiler — a diagnostic that classifies a career site before configuring.
 
-Every entry in ``blockers/INTEGRATION_BLOCKERS.md`` was produced by hand-driving
+Every entry in the blocker catalogue (removed in #33; see
+``git show ee2f466^:blockers/INTEGRATION_BLOCKERS.md``) was produced by hand-driving
 the same diagnostic checklist through Playwright MCP: count anchors per
 candidate prefix, check frames and their origins, check shadow roots, probe
 visibility, look for pagination affordances, inventory filter controls,
@@ -1112,18 +1113,14 @@ async def _probe(
     async with async_playwright() as p:
         browser, user_agent = await launch_capture_browser(p)
         try:
-            # The capture-side launch config lives in
-            # ``settings.launch_capture_browser`` so this script and
-            # ``probe_board`` cannot drift apart: same channel, same
-            # flags, same UA. The helper returns the UA read from the
-            # instance it launched — not the module-level
-            # ``plausible_headless_ua`` cache, which is derived from the
-            # *bundled* Chromium and would advertise that build's major
-            # version while a real-Chrome engine runs underneath. The
-            # ``HeadlessChrome/<v>`` → ``Chrome/<v>`` strip still applies,
-            # closing the C14 WAF-403 class documented in
-            # ``blockers/INTEGRATION_BLOCKERS.md``; the channel and the
-            # AutomationControlled flag close the two capture-only
+            # The launch config lives in ``settings.launch_capture_browser``
+            # so this script, ``probe_board`` and the runtime cannot drift
+            # apart: same channel, same flags, same UA. The helper returns
+            # the UA read from the instance it launched, so its version
+            # matches the engine. The ``HeadlessChrome/<v>`` →
+            # ``Chrome/<v>`` strip closes the C14 WAF-403 class (see the
+            # integrate-company skill's ``references/blocker-classes.md``);
+            # the channel and the AutomationControlled flag close the two
             # rejections described in ``settings``.
             page = await browser.new_page(user_agent=user_agent)
             page.on("response", _on_response)
@@ -1573,7 +1570,7 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
             "Board profiler: render a career site once and emit a structured "
-            "diagnostic report screening for every INTEGRATION_BLOCKERS class."
+            "diagnostic report screening for every blocker class (C1-C24)."
         ),
     )
     parser.add_argument(

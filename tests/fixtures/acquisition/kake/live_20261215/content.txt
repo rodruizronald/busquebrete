@@ -1,0 +1,33 @@
+Director of Software Engineering
+We're looking for an experienced Director of Software Engineering to lead the technology organization of a company transforming the moving, storage, and last-mile delivery industry. This role combines technical leadership, strategic thinking, and people management, overseeing a team of 7–10 engineers across platform, mobile, and web. The ideal candidate brings extensive hands-on engineering experience, a strong track record of leading engineering teams, and the ability to drive product innovation, technical excellence, and business results.
+Key Responsibilities
+• Define and lead architecture decisions and the technology roadmap across the company's product suite, balancing long-term initiatives with short-term improvements.
+• Hire, manage, mentor, and retain top engineering talent, building a high-performing and collaborative team.
+• Lead and support engineers through technical challenges, making effective prioritization decisions and removing blockers.
+• Establish and continuously raise standards for software quality, architecture, and engineering practices.
+• Collaborate closely with Product, Design, Data, and other internal teams to maximize product value and deliver business outcomes.
+• Maintain strong communication with internal stakeholders and external integration partners.
+• Oversee complex projects throughout the entire development lifecycle, from ideation to delivery and measurable business impact.
+Core Requirements
+• 8+ years of hands-on software engineering experience, with technical depth and expertise comparable to a Principal Architect.
+• 5+ years of engineering people management experience, including leadership at the Head or Director of Engineering level.
+• Experience leading engineering teams responsible for core consumer-facing products.
+• Strong understanding of software engineering principles, including system design, architecture, code quality, data structures, and technical problem-solving.
+• Proficiency in at least part of the following technology stack: React, React Native, Next.js, and Python.
+• Proven ability to manage and deliver complex projects from ideation through execution, achieving measurable business results.
+• Strong strategic and tactical thinking, with the ability to balance long-term vision and day-to-day execution.
+• Experience developing engineering talent, mentoring senior engineers, and building future technology leaders.
+•Experience managing geographically distributed engineering teams.
+• Excellent written and verbal communication skills in English.
+• Ability to work independently in a remote, fast-paced environment.
+Nice-to-Have
+• Experience building products on both sides of a marketplace platform.
+• Experience integrating with CRM, CDP, and customer service platforms.
+• Experience building and managing enterprise-level integrations.
+• Previous experience leading engineering organizations at a company level or directing engineering for core consumer-facing products at a large company.
+Additional
+• Location: Remote within the United States.
+• US Timezone Overlap: EST working hours required.
+• Travel: Occasional, need-based travel to company offices.
+• Reporting: Reports directly to the Chief Product and Technology Officer.
+Apply for the Director of Software Engineering

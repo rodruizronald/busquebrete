@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from dataclasses import dataclass
 from datetime import UTC, date, datetime
+from html import unescape
 from html.parser import HTMLParser
 from typing import Any
 
@@ -97,6 +98,17 @@ def _text(value: Any) -> str | None:
     return None
 
 
+def _display_text(value: Any) -> str | None:
+    """Return text shown to readers, decoding HTML entities boards double-encode.
+
+    Some boards (Workday) put ``&amp;`` into JSON-LD strings, so the stored
+    title read ``AI &amp; Copilot`` while the page shows ``AI & Copilot``.
+    Only reader-facing fields are decoded; identifiers keep their raw value so
+    requisition matching is unchanged.
+    """
+    return _text(unescape(value)) if isinstance(value, str) else None
+
+
 def _identifier(value: Any) -> str | None:
     """Return the requisition value, never the ``PropertyValue`` name.
 
@@ -115,12 +127,12 @@ def _locations(value: Any) -> tuple[str, ...]:
     locations: list[str] = []
     for item in items:
         if isinstance(item, str):
-            location = normalize(item)
+            location = _display_text(item) or ""
         elif isinstance(item, dict):
             address = item.get("address", item)
             if isinstance(address, dict):
                 parts = [
-                    _text(address.get(name))
+                    _display_text(address.get(name))
                     for name in (
                         "streetAddress",
                         "addressLocality",
@@ -131,7 +143,7 @@ def _locations(value: Any) -> tuple[str, ...]:
                 ]
                 location = ", ".join(part for part in parts if part)
             else:
-                location = _text(address) or ""
+                location = _display_text(address) or ""
         else:
             location = ""
         if location and location not in locations:
@@ -174,7 +186,7 @@ def extract_job_postings(html: str) -> tuple[JobPostingLd, ...]:
             )
             postings.append(
                 JobPostingLd(
-                    title=_text(raw.get("title")),
+                    title=_display_text(raw.get("title")),
                     description_text=description_text,
                     identifier=_identifier(raw.get("identifier")),
                     date_posted=_text(raw.get("datePosted")),

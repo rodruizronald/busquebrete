@@ -4,60 +4,63 @@
 wrapped in the :class:`~job_discovery.extraction.base.ExtractionStrategy`
 protocol so the CLI can dispatch through
 :func:`~job_discovery.extraction.base.get_strategy` uniformly with the
-API strategies (:class:`~job_discovery.extraction.ats.greenhouse.GreenhouseStrategy`
-and future siblings).
+API strategies.
 
-The heavy lifting is unchanged from legacy:
+The pieces:
 
-- :func:`~job_discovery.extraction.dom.agent.controller.build_controller` — the two
-  custom tools the agent uses (``extract_job_links``,
-  ``report_no_matching_location_filter``).
+- :func:`~job_discovery.settings.launch_runtime_browser` — Playwright
+  launches the browser, with a CDP port browser-use attaches to.
+- :func:`~job_discovery.extraction.dom.agent.tools.build_tools` — the
+  two tools the agent calls (``extract_job_links``,
+  ``report_no_matching_location_filter``) and the capture they record
+  into.
 - :func:`~job_discovery.extraction.dom.agent.runner.build_agent` — the
-  ``Agent`` + ``BrowserSession`` wiring (LLM, browser profile, task
-  prompt).
-- :class:`~job_discovery.domain.results.ExtractionResult` — pydantic
-  parse of the agent's final JSON payload.
+  browser-use ``Agent`` and ``Browser``.
 
-The two private helpers (``_parse_result``, ``_build_output``) stay
-private to this module: the parse-and-shape glue between ``browser-use``
-(which returns a free-form string in ``history.final_result()``) and the
-uniform report shape authored by
-:func:`~job_discovery.extraction.base.build_report`. ``_build_output``
-now delegates to ``build_report`` rather than authoring the dict inline,
-so the ``metadata.strategy`` additive key stays consistent across
-strategies.
+The job list comes only from the capture, never from the model's final
+answer, so every URL in a report is one the deterministic matcher
+returned. :func:`_build_output` maps the capture and browser-use's run
+result onto :func:`~job_discovery.extraction.base.build_report`.
 
-``extract_jobs`` is kept as a free-function facade for backwards
-compatibility with scripts and internal callers that predate the
-strategy port — :class:`DomStrategy` is a thin wrapper that maps
+``extract_jobs`` is kept as a free-function facade for scripts and
+internal callers — :class:`DomStrategy` is a thin wrapper that maps
 ``Company`` + ``RunContext`` onto ``extract_jobs``'s keyword arguments.
 """
 
 from __future__ import annotations
 
 import asyncio
-import json
 import logging
+import shutil
+import tempfile
 import time
-from typing import Any, ClassVar
+from pathlib import Path
+from typing import TYPE_CHECKING, Any, ClassVar
 from urllib.parse import urlparse
 
-from browser_use.agent.views import AgentHistoryList
-from browser_use.browser.profile import BrowserProfile
-from browser_use.browser.session import BrowserSession
+from playwright.async_api import TimeoutError as PlaywrightTimeoutError
+from playwright.async_api import async_playwright
 
 from job_discovery.domain.company import Company, RuntimeHooks
-from job_discovery.domain.results import ExtractionResult
 from job_discovery.extraction.base import RunContext, build_report
 from job_discovery.extraction.dom.collector import collect_job_links
 from job_discovery.extraction.dom.rules import derive_path_prefix
 from job_discovery.settings import (
+    AGENT_RUN_TIMEOUT_SEC,
     DEFAULT_MAX_STEPS,
     DEFAULT_MODEL,
     RENDER_SCROLL_COUNT,
     RENDER_WAIT_SEC,
-    plausible_headless_ua,
+    launch_capture_browser,
+    launch_runtime_browser,
+    navigation_timeout_ms,
 )
+
+if TYPE_CHECKING:  # pragma: no cover - typing-only import
+    from browser_use.agent.views import AgentHistoryList
+    from playwright.async_api import Page
+
+    from job_discovery.extraction.dom.agent.tools import ExtractionCapture
 
 logger = logging.getLogger(__name__)
 
@@ -92,8 +95,8 @@ class DomStrategy:
         :func:`~job_discovery.extraction.dom.agent.runner.build_agent`. The
         dispatch happens *before* any call into :func:`extract_jobs`,
         so ``OPENAI_API_KEY`` is not consulted on the prefiltered path
-        (structural, not conditional — closes C18 in
-        ``blockers/INTEGRATION_BLOCKERS.md``). Corpus companies
+        (structural, not conditional — closes C18 in the integrate-company
+        skill's ``references/blocker-classes.md``). Corpus companies
         default to the empty tuple, so the single-state branch is
         byte-identical for every non-declaring entry.
         """
@@ -118,13 +121,13 @@ class DomStrategy:
     ) -> dict[str, Any]:
         """Agent-less multi-state union path.
 
-        Navigates a fresh :class:`BrowserSession` across every URL in
+        Navigates a fresh Playwright page across every URL in
         ``company.pre_filter_urls`` in declaration order, running the
         deterministic matcher (or, when ``company.paginate=True``, the
         pagination walker) at each state via
         :func:`~job_discovery.extraction.dom.collector.collect_job_links`
-        and unioning the URL sets across states. No
-        :class:`~browser_use.agent.service.Agent` is constructed, no
+        and unioning the URL sets across states. No browser-use
+        ``Agent`` is constructed, no
         ``GOAL_PROMPT`` is rendered, and
         :func:`~job_discovery.extraction.dom.agent.runner.build_agent` is never
         imported on this code path — ``OPENAI_API_KEY`` is not
@@ -155,26 +158,25 @@ class DomStrategy:
         :class:`~job_discovery.domain.company.Company` does not
         reject the combination.
 
-        On any per-state exception (navigate / get_current_page /
-        scroll / matcher-call), the ``union`` set is cleared, the
+        On any per-state exception (launch / navigate / scroll /
+        matcher-call), the ``union`` set is cleared, the
         exception's ``str(e)`` is captured into
         ``metadata.error``, and the run returns a report with
         ``jobs=[]``. ``states_visited`` still reflects the *declared*
         URL count (``len(company.pre_filter_urls)``), not the
         successfully-completed count, so the metadata line answers
         "how many states did the plan visit?" not "how many states
-        succeeded?". The ``finally`` block always stops the session,
-        even on early-navigation failure. A zero-anchor state is
+        succeeded?". The browser is always closed, even on
+        early-navigation failure. A zero-anchor state is
         **not** an error — it unions the empty set and the run
         proceeds to the next state.
         """
-        # Origin + base_path derivation mirrors build_controller (the
-        # sole other site that derives these from a Company). Kept
-        # inline rather than reaching through build_controller because
-        # build_controller also registers browser-use Controller
-        # actions the agent-less path never uses — importing it here
-        # would drag the browser-use tool-registration surface into
-        # this LLM-free path for no functional gain.
+        # Origin + base_path derivation mirrors build_tools (the sole
+        # other site that derives these from a Company). Kept inline
+        # rather than reaching through build_tools because build_tools
+        # also registers browser-use tools the agent-less path never
+        # uses — importing it here would drag browser-use into this
+        # LLM-free path for no functional gain.
         parsed = urlparse(company.job_board_url)
         origin = f"{parsed.scheme}://{parsed.netloc}"
         base_path = (
@@ -182,20 +184,6 @@ class DomStrategy:
             if company.link_rule.path_prefix is not None
             else derive_path_prefix(company.sample_job_url)
         )
-
-        # launch invariant: every launch site (probe, capture,
-        # ground truth, agent, and now the agent-less prefiltered
-        # path) agrees on the plausible UA + keychain-suppression
-        # flags. Constructed *outside* the try block so the
-        # ``finally: await browser_session.stop()`` is unconditional
-        # even if session.start() itself raises.
-        user_agent = await plausible_headless_ua()
-        browser_profile = BrowserProfile(
-            headless=ctx.headless,
-            user_agent=user_agent,
-            args=["--password-store=basic", "--use-mock-keychain"],
-        )
-        browser_session = BrowserSession(browser_profile=browser_profile)
 
         start_time = time.time()
         union: set[str] = set()
@@ -221,40 +209,41 @@ class DomStrategy:
         )
 
         try:
-            await browser_session.start()
-            for url in company.pre_filter_urls:
-                await browser_session.navigate_to(url)
-                await asyncio.sleep(wait_s)
-                page = await browser_session.get_current_page()
-                if page is None:
-                    # Same defensive shape as collect_job_links' own
-                    # get_current_page guard (collector.py) — raise so
-                    # the except path clears the union and reports the
-                    # failure honestly rather than silently skipping.
-                    raise RuntimeError(
-                        f"BrowserSession returned no page after navigating to {url}"
-                    )
-                for _ in range(scroll_n):
-                    await page.evaluate(
-                        "() => { window.scrollBy(0, window.innerHeight); }"
-                    )
-                    await asyncio.sleep(1)
-                state_urls = await collect_job_links(
-                    browser_session,
-                    base_path,
-                    origin,
-                    min_depth=company.link_rule.min_depth,
-                    paginate=company.paginate,
-                    hooks=company.hooks,
-                    suppress_selector=company.link_rule.suppress_ancestor_selector,
+            # Launch invariant: the same launcher as capture_snapshot,
+            # so this path renders each state with the browser, flags
+            # and UA its snapshot was captured with.
+            async with async_playwright() as playwright:
+                capture = await launch_capture_browser(
+                    playwright, headless=ctx.headless
                 )
-                union.update(state_urls)
+                try:
+                    page = await capture.browser.new_page(user_agent=capture.user_agent)
+                    for url in company.pre_filter_urls:
+                        await page.goto(url, timeout=navigation_timeout_ms(wait_s))
+                        await asyncio.sleep(wait_s)
+                        for _ in range(scroll_n):
+                            await page.evaluate(
+                                "() => { window.scrollBy(0, window.innerHeight); }"
+                            )
+                            await asyncio.sleep(1)
+                        state_urls = await collect_job_links(
+                            page,
+                            base_path,
+                            origin,
+                            min_depth=company.link_rule.min_depth,
+                            paginate=company.paginate,
+                            hooks=company.hooks,
+                            suppress_selector=(
+                                company.link_rule.suppress_ancestor_selector
+                            ),
+                        )
+                        union.update(state_urls)
+                finally:
+                    await capture.browser.close()
         except Exception as e:
             logger.exception("Prefiltered extraction failed for %s", company.name)
             error_str = str(e)
             union.clear()
-        finally:
-            await browser_session.stop()
 
         elapsed = time.time() - start_time
         return build_report(
@@ -301,15 +290,15 @@ async def extract_jobs(
         path_prefix: Optional explicit override for the same-origin path
             prefix that job links must start with. Bypasses derivation
             from ``sample_job_url``. See
-            ``extraction.dom.agent.controller.build_controller`` for details.
+            ``extraction.dom.agent.tools.build_tools`` for details.
         min_depth: Minimum path-tail depth in the id-in-path branch of
             the matcher (mirrors ``LinkRule.min_depth``). Default of
             ``1`` is byte-identical to the legacy matcher. See
-            ``extraction.dom.agent.controller.build_controller`` for details.
+            ``extraction.dom.agent.tools.build_tools`` for details.
         suppress_selector: container-suppression selector
             (mirrors ``LinkRule.suppress_ancestor_selector``). ``None``
             is byte-identical to the legacy matcher. See
-            ``extraction.dom.agent.controller.build_controller`` for details.
+            ``extraction.dom.agent.tools.build_tools`` for details.
         paginate: opt-in (mirrors ``Company.paginate``). When
             ``True`` the collector delegates to
             :func:`~job_discovery.extraction.dom.collector.walk_and_collect`,
@@ -318,14 +307,14 @@ async def extract_jobs(
             the single-shot behaviour.
         hooks: :class:`~job_discovery.domain.company.RuntimeHooks`
             executed between agent handoff and matcher invocation.
-            Forwarded verbatim to :func:`build_controller` (the single
+            Forwarded verbatim to ``build_tools`` (the single
             normalisation site), where ``None`` is converted to an
             inert instance. ``filter_already_applied`` is read here
             via ``(hooks or RuntimeHooks()).filter_already_applied``
             and threaded to :func:`build_agent` — a read-only peek at
             the flag, NOT a second normalisation site (no local
             variable holds a normalised hooks object outside the
-            argument to :func:`build_controller`). Default ``None``
+            argument to ``build_tools``). Default ``None``
             preserves the pre-hooks legacy signature.
         model: OpenAI model identifier.
         headless: Run browser in headless mode.
@@ -336,100 +325,125 @@ async def extract_jobs(
         authored by
         :func:`~job_discovery.extraction.base.build_report`).
     """
-    # Deferred imports: ``extraction.dom.agent.controller`` transitively loads
+    # Deferred imports: ``extraction.dom.agent.tools`` transitively loads
     # ``extraction/__init__.py`` (via ``from ...extraction.dom.collector
     # import collect_job_links``), which loads this strategy module.
     # Importing these at module top would create an order-sensitive
     # cycle that is dormant along the CLI's import path but active for
-    # any caller that imports ``extraction.dom.agent.controller`` first (e.g. the
-    # ``extractor_ground_truth.py`` diagnostic used by the
+    # any caller that imports ``extraction.dom.agent.tools`` first (e.g.
+    # the ``extractor_ground_truth.py`` diagnostic used by the
     # integrate-company workflow). Function-local imports resolve after
-    # both modules have fully initialised.
-    from job_discovery.extraction.dom.agent.controller import build_controller
+    # both modules have fully initialised. They also keep browser-use
+    # off the agent-less paths.
     from job_discovery.extraction.dom.agent.runner import build_agent
+    from job_discovery.extraction.dom.agent.tab import resolve_agent_page
+    from job_discovery.extraction.dom.agent.tools import build_tools
 
-    controller = build_controller(
-        job_board_url,
-        sample_job_url,
-        path_prefix=path_prefix,
-        min_depth=min_depth,
-        suppress_selector=suppress_selector,
-        paginate=paginate,
-        hooks=hooks,
-    )
     # Read-only peek at filter_already_applied — NOT a second
-    # normalisation site. build_controller (above) owns the sole
-    # None -> RuntimeHooks() conversion for the internal plumbing;
-    # this expression short-lives an inert instance only to safely
-    # access the flag without introducing a local hooks variable.
+    # normalisation site. build_tools owns the sole None -> RuntimeHooks()
+    # conversion for the internal plumbing.
     filter_already_applied = (hooks or RuntimeHooks()).filter_already_applied
-    agent, browser_session = await build_agent(
-        job_board_url=job_board_url,
-        controller=controller,
-        model=model,
-        headless=headless,
-        filter_already_applied=filter_already_applied,
-    )
 
     start_time = time.time()
     history: AgentHistoryList | None = None
+    capture: ExtractionCapture | None = None
+    workspace = Path(tempfile.mkdtemp(prefix="job-discovery-agent-"))
 
     try:
-        history = await agent.run(max_steps=max_steps)
-        elapsed = time.time() - start_time
+        async with (
+            async_playwright() as playwright,
+            launch_runtime_browser(playwright, headless=headless) as runtime,
+        ):
+            # Open the board in the browser's only tab before browser-use
+            # attaches: Browser(cdp_url=...) then starts the agent there.
+            # A slow load is not fatal: the tab still shows the board, and
+            # the agent is told to go there and waits for it itself.
+            try:
+                await runtime.page.goto(
+                    job_board_url,
+                    wait_until="domcontentloaded",
+                    timeout=navigation_timeout_ms(RENDER_WAIT_SEC),
+                )
+            except PlaywrightTimeoutError:
+                logger.warning("Slow initial load of %s; continuing", job_board_url)
 
-        result = _parse_result(history)
+            async def resolve_page() -> Page:
+                return await resolve_agent_page(runtime.context, browser.name)
+
+            job_link_tools = build_tools(
+                job_board_url,
+                sample_job_url,
+                resolve_page=resolve_page,
+                path_prefix=path_prefix,
+                min_depth=min_depth,
+                suppress_selector=suppress_selector,
+                paginate=paginate,
+                hooks=hooks,
+            )
+            capture = job_link_tools.capture
+            agent, browser = build_agent(
+                job_board_url=job_board_url,
+                tools=job_link_tools.tools,
+                model=model,
+                cdp_url=runtime.cdp_url,
+                workspace=workspace,
+                filter_already_applied=filter_already_applied,
+            )
+            try:
+                history = await agent.run(
+                    max_steps=max_steps, timeout=AGENT_RUN_TIMEOUT_SEC
+                )
+            finally:
+                await browser.stop()
+            logger.info(
+                "Agent run: %s, %d steps, usage %s, cost %s USD",
+                history.status,
+                history.number_of_steps(),
+                history.usage,
+                history.cost_usd,
+            )
         return _build_output(
             company_name=company_name,
             company_url=job_board_url,
             model=model,
-            result=result,
+            capture=capture,
             history=history,
-            elapsed=elapsed,
-            error=None,
+            elapsed=time.time() - start_time,
+            error=_run_error_line(history.error) if history is not None else None,
         )
     except Exception as e:
-        elapsed = time.time() - start_time
         logger.exception("Agent extraction failed for %s", company_name)
         return _build_output(
             company_name=company_name,
             company_url=job_board_url,
             model=model,
-            result=None,
+            capture=None,
             history=history,
-            elapsed=elapsed,
+            elapsed=time.time() - start_time,
             error=str(e),
         )
     finally:
-        await browser_session.stop()
+        shutil.rmtree(workspace, ignore_errors=True)
 
 
-def _parse_result(history: AgentHistoryList) -> ExtractionResult | None:
-    """Parse structured extraction result from agent history."""
-    raw = history.final_result()
-    if not raw:
-        return None
+_NO_TOOL_CALLED = (
+    "agent finished without calling extract_job_links or "
+    "report_no_matching_location_filter"
+)
 
-    # Try direct parse
-    try:
-        return ExtractionResult.model_validate_json(raw)
-    except Exception:
-        pass
 
-    # Try parsing as JSON, handling double-encoded values
-    try:
-        text = raw.strip()
-        if text.startswith("```"):
-            text = text.split("\n", 1)[1]
-            text = text.rsplit("```", 1)[0]
-        data = json.loads(text)
-        # Handle double-encoded jobs field
-        if isinstance(data.get("jobs"), str):
-            data["jobs"] = json.loads(data["jobs"])
-        return ExtractionResult.model_validate(data)
-    except Exception:
-        logger.warning("Could not parse agent output: %s", raw[:200])
-        return None
+def _run_error_line(error: str | None) -> str | None:
+    """Return browser-use's run error without any provider response body.
+
+    browser-use reports a failed run as ``"<Type>: <exception text>"``,
+    and pydantic-ai's model exceptions append the provider's response
+    body after ``", body:"``, which can quote model output. The report's
+    ``error`` is logged and stored by the batch, so only the first line
+    before the body is kept.
+    """
+    if not error:
+        return error
+    return error.split(", body:", 1)[0].splitlines()[0]
 
 
 def _build_output(
@@ -437,30 +451,49 @@ def _build_output(
     company_name: str,
     company_url: str,
     model: str,
-    result: ExtractionResult | None,
+    capture: ExtractionCapture | None,
     history: AgentHistoryList | None,
     elapsed: float,
     error: str | None,
 ) -> dict[str, Any]:
-    """Build the final output dict from agent history + parsed result.
+    """Build the report from the tools' capture and browser-use's run result.
 
     Delegates to :func:`~job_discovery.extraction.base.build_report` for
-    the actual report shape. The DOM strategy always emits concrete
-    integer / boolean agent fields — ``0`` / ``False`` / ``True`` when
-    ``history`` is ``None`` (agent failed before completing a step) —
-    to stay byte-compatible with the legacy report; API strategies
-    emit ``None`` for the same fields.
+    the report shape. ``jobs`` is the capture's list, or empty when no
+    tool recorded one. The agent fields map browser-use 1.0's result:
+
+    - ``agent_steps``: model requests (``number_of_steps()``).
+    - ``agent_completed``: the run ended by ``finish``, including the
+      forced delivery turn at ``max_steps`` or the timeout
+      (``status == "completed"``).
+    - ``agent_had_errors``: the run did not complete, an error ended
+      it, or it finished without either tool recording a result (an
+      empty list from ``report_no_matching_location_filter`` is a
+      result; no call at all is a failed run, reported in ``error``).
+      browser-use 1.0 keeps only the error that ended a run; cell
+      errors the agent recovered from are not counted, unlike 0.x.
+
+    With no ``history`` (the run failed before browser-use returned)
+    the fields are ``0`` / ``False`` / ``True``. API strategies emit
+    ``None`` for the same fields.
     """
-    jobs_data: list[str] = result.model_dump()["jobs"] if result else []
+    jobs = capture.jobs if capture is not None and capture.jobs is not None else []
+    no_tool_called = history is not None and (capture is None or capture.jobs is None)
+    if no_tool_called and error is None:
+        error = _NO_TOOL_CALLED
     return build_report(
         strategy=DomStrategy.name,
         company_name=company_name,
         company_url=company_url,
-        jobs=jobs_data,
+        jobs=jobs,
         elapsed=elapsed,
         model=model,
         agent_steps=history.number_of_steps() if history else 0,
         agent_completed=history.is_done() if history else False,
-        agent_had_errors=history.has_errors() if history else True,
+        agent_had_errors=(
+            (not history.is_done() or history.has_errors() or no_tool_called)
+            if history
+            else True
+        ),
         error=error,
     )

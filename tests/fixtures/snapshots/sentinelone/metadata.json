@@ -3,11 +3,21 @@
   "company_name": "SentinelOne",
   "job_board_url": "https://www.sentinelone.com/jobs/?l=Costa+Rica",
   "sample_job_url": "https://www.sentinelone.com/jobs/?gh_jid=7766270003",
-  "expected_unfiltered_count": 7,
-  "captured_at": "2026-08-07T02:16:03.251459+00:00",
+  "expected_unfiltered_count": 14,
+  "captured_at": "2026-12-17T21:48:16.086243+00:00",
   "captured_with_filters": false,
-  "notes": "C17 responsive dual-render: every real posting anchor lives inside a mobile-only md:hidden block, while the desktop rendition of the same posting is non-anchor divs with the click handler bound through React. At the runtime viewport the visibility gate correctly drops the whole anchored rendition, so the matcher sees 0 without hooks.pre_extract_css and 217 (all locations) with it. job_board_url is the ?l=Costa+Rica pre-filter: the Locations filter IS URL-addressable, but its control is a readonly sr-only checkbox behind a styled span, which the native-select filter census does not see; hooks.filter_already_applied=True guards the pre-filter against agent re-toggle. suppress_ancestor_selector='a[href^=\"#\"]' drops fragment-only in-page anchors (#, #main-content, #grnhse_app): once the page URL carries a query string they collapse to the board URL itself after fragment stripping and land in the id-in-query bucket alongside the real postings. The snapshot's expected_unfiltered_count=7 and the onboarding queue evidence both measured 7 because the URL baseline is the filtered view.",
+  "notes": "C17 responsive dual-render: every real posting anchor lives inside a mobile-only md:hidden block, while the desktop rendition of the same posting is non-anchor divs with the click handler bound through React. At the runtime viewport the visibility gate correctly drops the whole anchored rendition, so the matcher sees 0 without hooks.pre_extract_css and 217 (all locations) with it. The Locations filter is URL-addressable (?l=Costa+Rica), but its control is a readonly sr-only checkbox behind a styled span, so the board runs agent-less through pre_filter_urls. The listing shows 10 postings per page, so paginate=True. suppress_ancestor_selector drops fragment-only in-page anchors (a[href^=\"#\"]: once the page URL carries a query string they collapse to the board URL after fragment stripping) and the Previous/Next anchors in nav[aria-label=\"Pagination\"] (/jobs/?l=Costa+Rica&page=N), which share the id-in-query shape of the real postings (/jobs/?gh_jid=N). expected_unfiltered_count=14 is the union over both pages of the filtered view.",
   "path_prefix": "/jobs",
-  "suppress_ancestor_selector": "a[href^=\"#\"]",
-  "pre_extract_css": ".md\\:hidden{display:block!important}"
+  "suppress_ancestor_selector": "a[href^=\"#\"], nav[aria-label=\"Pagination\"]",
+  "pages": [
+    {
+      "file": "pages/page-2.html",
+      "url": "https://www.sentinelone.com/jobs/?l=Costa+Rica&page=2&utm_medium=direct"
+    }
+  ],
+  "pre_extract_css": ".md\\:hidden{display:block!important}",
+  "pre_filter_urls": [
+    "https://www.sentinelone.com/jobs/?l=Costa+Rica"
+  ],
+  "top_url": "https://www.sentinelone.com/jobs/?l=Costa+Rica"
 }

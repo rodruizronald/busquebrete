@@ -37,7 +37,7 @@ for boards whose location filter can only be applied via URL and whose
 target region maps to several such URLs (C18 — Plan A Technologies'
 PeopleForce board exposes one ``?location_id=<n>`` URL per city, and the
 Costa Rica target spans two cities). When non-empty, the DOM strategy
-skips the browser-use agent entirely: one ``BrowserSession`` visits each
+skips the browser-use agent entirely: one Playwright page visits each
 declared URL, runs the deterministic matcher (honoring
 ``paginate`` and ``hooks`` per state), and unions the resulting URL sets.
 No ``OPENAI_API_KEY`` is consumed on this path. Two cross-field
@@ -576,14 +576,15 @@ class Company(BaseModel):
             leaves every single-state code path byte-identical (the
             ``DomStrategy.extract`` dispatch branch is a no-op when this
             field is empty). When non-empty, ``DomStrategy`` skips the
-            browser-use agent entirely: one ``BrowserSession`` visits
+            browser-use agent entirely: one Playwright page visits
             each URL in order, runs ``collect_job_links`` per state
             (honoring ``paginate`` and ``hooks`` per state — hooks
             re-apply on each hard navigation), and unions the resulting
             URL sets before reporting through ``build_report`` with
             ``None`` agent-fields plus ``metadata.states_visited``.
-            Motivating board: Plan A Technologies (C18 in
-            ``blockers/INTEGRATION_BLOCKERS.md``) — PeopleForce
+            Motivating board: Plan A Technologies (C18 in the
+            integrate-company skill's ``references/blocker-classes.md``) —
+            PeopleForce
             exposes one ``?location_id=<n>`` URL per city and the Costa
             Rica target spans Cartago (63939) and Heredia (51094);
             declaring both URLs here lets the runner union the two
@@ -611,8 +612,8 @@ class Company(BaseModel):
             is the *entire* schema-time gate for this strategy because
             Phenom is tenant-co-hosted and offers no platform hostname
             to allow-list (contrast the Greenhouse host validator).
-            Motivating board: BCG (C12 in
-            ``blockers/INTEGRATION_BLOCKERS.md``), whose country
+            Motivating board: BCG (C12 in the integrate-company
+            skill's ``references/blocker-classes.md``), whose country
             facet is sessionStorage state rather than a URL parameter
             and whose 863-posting unfiltered board dwarfs the walker's
             ``MAX_PAGES`` — so any DOM snapshot count would be a
@@ -632,7 +633,8 @@ class Company(BaseModel):
             self-hosted enterprise ATS: every tenant serves the widget
             on its own domain (Citi's is ``jobs.citi.com``), so there
             is no platform hostname to allow-list. Motivating board:
-            Citi (C12 in ``blockers/INTEGRATION_BLOCKERS.md`` — a
+            Citi (C12 in the integrate-company skill's
+            ``references/blocker-classes.md`` — a
             3,529-posting unfiltered board where the walker cap would
             hit long before the region facet, and the facet is not
             URL-addressable at the page level). Routing it through the
@@ -651,8 +653,9 @@ class Company(BaseModel):
             check is the *entire* schema-time gate: the search host is
             derived from ``organization_id`` and the token-mint path is
             tenant-owned, so there is no platform hostname to
-            allow-list. Motivating board: UST (the C1 half in
-            ``blockers/INTEGRATION_BLOCKERS.md``), a React/Coveo SPA
+            allow-list. Motivating board: UST (the C1 half in the
+            integrate-company skill's ``references/blocker-classes.md``), a
+            React/Coveo SPA
             that renders **zero** job anchors at any viewport — the
             postings exist only in the search XHR's ``clickUri``
             fields, so no matcher extension can reach them. Unlike the

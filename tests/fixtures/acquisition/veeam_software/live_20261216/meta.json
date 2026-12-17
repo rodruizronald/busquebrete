@@ -1,0 +1,48 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.574202666990459,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.4909590409370139,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 17076,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:47:47.437441+00:00",
+  "company_slug": "veeam_software",
+  "content_hash": "5db5d7dfec95eab84c6b4792939170141dd8be7fcad26930b60ab69391fc2751",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "53d4ac48bf0c7abce8ae7c5a5cf41d975dcad9bb86b48a5deff06188c50d16aa",
+    "page.html": "3515c3e1c7a20751c185056f6fe8982f22f55063b1d53acc6fb6261c8298993b"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 1,
+      "file": "page.html",
+      "rule": "credential_assignment"
+    }
+  ],
+  "method": "jsonld",
+  "resolved_url": "https://careers.veeam.com/job/bogota/veeam-cloud-and-service-provider-vcsp-inside-territory-manager/22681/103792261008",
+  "retrieved_at": "2026-12-16T01:47:47.118402+00:00",
+  "source_url": "https://careers.veeam.com/job/bogota/veeam-cloud-and-service-provider-vcsp-inside-territory-manager/22681/103792261008",
+  "status": "success",
+  "title": "Veeam Cloud and Service Provider (VCSP) Inside Territory Manager"
+}

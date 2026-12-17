@@ -13,11 +13,9 @@ import httpx
 import pytest
 
 from job_pipeline.content import jsonld
-from job_pipeline.content.fetch import FetchResult
-from job_pipeline.content.ladder import _extract, _extract_rendered
+from job_pipeline.content.ladder import reselect
 from job_pipeline.content.model import AcquiredContent, AcquisitionFailure, hash_content
-from job_pipeline.content.render import FrameCapture, RenderedPage
-from job_pipeline.runner.capture import publish_capture
+from job_pipeline.runner.capture import SECRET_MASK, SECRET_RULE_NAMES, publish_capture
 
 CAPTURE_ROOT = Path(__file__).parents[1] / "fixtures" / "acquisition"
 SYNTHETIC_URL = "https://synthetic.invalid/posting/selection-test"
@@ -194,6 +192,22 @@ def validate_integrity(
     nonempty(metadata.get("title"), "metadata title")
     nonempty(metadata.get("method"), "metadata method")
     assert type(metadata.get("http_status")) is int, "http_status"
+    validate_masking(path, metadata)
+
+
+def validate_masking(path: Path, metadata: dict[str, object]) -> None:
+    """A capture that masked markup says where and how many, never what."""
+    records = metadata.get("masked_secrets", [])
+    assert isinstance(records, list), "masked_secrets"
+    for item in records:
+        masked = record(item, "masked_secrets entry")
+        assert set(masked) == {"file", "rule", "count"}, "masked_secrets entry"
+        assert masked["file"] in {"page.html", "frame.html"}, "masked file"
+        assert masked["rule"] in SECRET_RULE_NAMES, "masked rule"
+        count = masked["count"]
+        assert type(count) is int and count >= 1, "masked count"
+        text = (path / str(masked["file"])).read_text(encoding="utf-8")
+        assert SECRET_MASK in text, "masked file has no marker"
 
 
 @dataclass(frozen=True)
@@ -350,21 +364,17 @@ def select_capture(
     status: int,
     retrieved_at: datetime,
 ) -> AcquiredContent | AcquisitionFailure | None:
-    fetched = FetchResult(html, status, url, httpx.Headers())
-    if method.startswith("rendered_"):
-        frames = (
-            (FrameCapture(0, url, "same_origin", "candidate", html=frame_html),)
-            if frame_html
-            else ()
-        )
-        return _extract_rendered(
-            RenderedPage(html, url, len(frames), frames),
-            fetched=fetched,
-            retrieved_at=retrieved_at,
-        )
-    assert not frame_html, "HTTP selection cannot contain a selected frame"
-    assert method in {"jsonld", "main_content"}, "unsupported selection method"
-    return _extract(html, fetched=fetched, method_prefix="", retrieved_at=retrieved_at)
+    if not method.startswith("rendered_"):
+        assert not frame_html, "HTTP selection cannot contain a selected frame"
+        assert method in {"jsonld", "main_content"}, "unsupported selection method"
+    return reselect(
+        html,
+        frame_html,
+        method=method,
+        url=url,
+        http_status=status,
+        retrieved_at=retrieved_at,
+    )
 
 
 def replay_selection(
@@ -415,6 +425,7 @@ def synthetic_html(
     structured: bool = True,
     valid_through: str | None = None,
     location_present: bool = True,
+    head_markup: str = "",
 ) -> str:
     description = (
         DESCRIPTION
@@ -434,7 +445,7 @@ def synthetic_html(
         else ""
     )
     return (
-        f"<html><head><title>Synthetic page title</title>{script}</head>"
+        f"<html><head><title>Synthetic page title</title>{script}{head_markup}</head>"
         f"<body><main><p>{'' if structured else description}</p></main></body></html>"
     )
 
@@ -446,11 +457,13 @@ def synthetic_capture(
     method: str = "jsonld",
     valid_through: str | None = None,
     location_present: bool = True,
+    head_markup: str = "",
 ) -> Path:
     html = synthetic_html(
         structured=method.endswith("jsonld"),
         valid_through=valid_through,
         location_present=location_present,
+        head_markup=head_markup,
     )
     frame_html = ""
     if method.startswith("rendered_frame_"):

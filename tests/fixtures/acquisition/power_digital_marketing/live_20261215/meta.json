@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.38702333392575383,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.3642644169740379,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 8023,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:56:54.845568+00:00",
+  "company_slug": "power_digital_marketing",
+  "content_hash": "bdb6ad89655ce90bfddbd493fb6ee595521b193df1580f5f4a53615d78ed6025",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "e0c474ba977ad3b9717267057a83ab0c4e4aebf72e3e359796004f3621eee6c7",
+    "page.html": "22d0149367b829b71c0b3b3d63f24e51c9d1646996847d95b95b7abe4a5c4c19"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5228894007",
+  "retrieved_at": "2026-12-15T21:56:54.691604+00:00",
+  "source_url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5228894007",
+  "status": "success",
+  "title": "Ecommerce Associate Account Director"
+}

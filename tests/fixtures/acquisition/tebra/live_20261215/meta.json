@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.43975216697435826,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.4142646669643,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 6508,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:59:40.746557+00:00",
+  "company_slug": "tebra",
+  "content_hash": "2d0ec72204e4dc5ebceae936cda58275aec253e74e1909eaa38e85ae4b1a8e55",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "c2ce4114a0e6860af06e2211738a708acafa7ae03ec5cff74c674354f50f9df3",
+    "page.html": "8f8cab089d075e7bed5162e042a48943db503c3cfdcb5f7a9a865df08723f2cb"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://job-boards.greenhouse.io/tebra/jobs/4761420005",
+  "retrieved_at": "2026-12-15T21:59:40.604081+00:00",
+  "source_url": "https://job-boards.greenhouse.io/tebra/jobs/4761420005",
+  "status": "success",
+  "title": "Account Executive, Customer Growth"
+}

@@ -1,0 +1,48 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.2613326250575483,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.2465897910296917,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 3584,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:38:39.288837+00:00",
+  "company_slug": "imaginex",
+  "content_hash": "0a2fad0642e3d307de71ee0cd3298fb7d149187be73f7701fdae148ef8be343f",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "9fccddbbb2038a118bd61d3f54e56d42d0eb7a78f1f30e2a7004d468eed83990",
+    "page.html": "57d611ae6488392e200be236640a99eec86c5a472c6ee271eb540a5251a4dbd1"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 2,
+      "file": "page.html",
+      "rule": "credential_assignment"
+    }
+  ],
+  "method": "jsonld",
+  "resolved_url": "https://imaginexdigital.applytojob.com/apply/BOQL1d71t1/Java-Solutions-Architect-Hybrid",
+  "retrieved_at": "2026-12-16T01:38:39.126842+00:00",
+  "source_url": "https://imaginexdigital.applytojob.com/apply/BOQL1d71t1/Java-Solutions-Architect-Hybrid",
+  "status": "success",
+  "title": "Java Solutions Architect (Hybrid)"
+}

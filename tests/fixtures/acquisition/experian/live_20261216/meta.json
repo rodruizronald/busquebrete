@@ -1,0 +1,48 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.8958949580555782,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.8132834170246497,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 13277,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:33:43.098124+00:00",
+  "company_slug": "experian",
+  "content_hash": "ac102bf46c244c5693706d5fc379254ccd7ba6b58f694fd4bfd63e74741f6fd9",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "03082d3fcff59bcf40f048444281da8b514ead27b233033d2f4555a0ef23498c",
+    "page.html": "f2f7e8042535a4ce619a8efec99851db97e6dd55ba2039e00f4b220d71af7360"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 1,
+      "file": "page.html",
+      "rule": "credential_url_parameter"
+    }
+  ],
+  "method": "jsonld",
+  "resolved_url": "https://jobs.experian.com/job/senior-ai-web-software-engineer-in-heredia-costa-rica-jid-6606",
+  "retrieved_at": "2026-12-16T01:33:42.797287+00:00",
+  "source_url": "https://jobs.experian.com/job/senior-ai-web-software-engineer-in-heredia-costa-rica-jid-6606",
+  "status": "success",
+  "title": "Senior AI web software Engineer"
+}

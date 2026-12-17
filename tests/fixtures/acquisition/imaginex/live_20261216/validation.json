@@ -1,0 +1,60 @@
+{
+  "status": "success",
+  "validation_type": "automated_browser_comparison",
+  "human_approval": false,
+  "company": "imaginex",
+  "selected_url": "https://imaginexdigital.applytojob.com/apply/BOQL1d71t1/Java-Solutions-Architect-Hybrid",
+  "acquisition_context": "browser-fallback",
+  "validated_at": "2026-12-16T01:39:28.951148+00:00",
+  "completeness_criterion": "full_reference_passages_unicode_nfkc_whitespace_any_order",
+  "checks": {
+    "title": true,
+    "description": true,
+    "location": true,
+    "capture_integrity": true
+  },
+  "source_location_absent": false,
+  "omissions": [],
+  "required_excerpts": [
+    "Java Solutions Architect (Hybrid)",
+    "ImagineX is a tech company that deploys AI-assisted teams to build and secure mission-critical enterprise solutions with our clients – spanning software, data, and AI. Structured like a software company, not a traditional consultancy, we blend deep technical expertise with authentic values, achieving world-class satisfaction (NPS 91). Our dedicated teams specialize in software, data, and AI across the U.S. and LATAM, bridging the gap between boutique agility and enterprise scale.",
+    "We're hiring a Java Solutions Architect with recent payments experience to design scalable, cloud-ready systems that solve real business problems. You'll bring deep knowledge of modern Java and a strategic way of thinking. You'll guide teams through hard technical decisions and keep solutions clean, maintainable and in line with enterprise standards.",
+    "This is a full-time, hybrid role. You'll work on-site at our client's office in Midtown Atlanta three days a week, and remotely the other two. ImagineX offers competitive pay, a supportive culture, ongoing learning, and a sharp, collaborative team that people genuinely enjoy working with (see our Glassdoor reviews).",
+    "What You'll Do",
+    "Own the architecture of complex Java systems end to end, covering front-end, backend and integration layers, with a focus on scale, security and performance.",
+    "Help technical and business stakeholders understand trade-offs, work through tough production issues, and tie technology choices to business goals.",
+    "Work with product owners, engineering teams and leadership to review proposals, build solution roadmaps and drive delivery across multiple workstreams.",
+    "Juggle competing priorities and changing requirements without losing architectural integrity.",
+    "Set and uphold standards, design patterns and best practices for performance, maintainability and long-term scale.",
+    "Improve how teams deliver, including agile practices, CI/CD pipelines and release strategy.",
+    "Build shared components, frameworks and reference architectures that speed up future work.",
+    "Raise quality through code reviews, architecture assessments and validation of deliverables.",
+    "Keep an eye on timelines, budgets, risk and scope so architecture decisions support project success.",
+    "Guide deployment strategy so solutions are production-ready, resilient and easy to operate.",
+    "What You Bring",
+    "10+ years in software engineering, including 3–5+ years in an architecture or technical leadership role.",
+    "Recent, hands-on experience architecting or building payments systems. Examples include payment processing, gateways, card or ACH transactions, settlement and reconciliation, and PCI DSS compliance.",
+    "Deep expertise in Java and Spring Boot, and a strong understanding of how they behave and scale in distributed systems.",
+    "Experience designing or integrating AI-driven components into enterprise Java architectures, such as ML pipelines, intelligent automation or generative AI services.",
+    "Hands-on experience architecting on AWS, Azure or GCP, including cloud-native services and managed AI/ML offerings.",
+    "A strong grasp of cloud-native patterns: serverless, event-driven and container orchestration.",
+    "Sound judgment on emerging tech like LLMs, vector databases and AI-assisted developer tools, including when to use them and when not to.",
+    "Solid experience with CI/CD, DevOps practices and delivery automation.",
+    "Willingness to work on-site in Midtown Atlanta three days a week.",
+    "Sponsorship is not available. Open only to US citizens and green card holders.",
+    "Atlanta, GA",
+    "Full Time",
+    "Software Engineering",
+    "Experienced"
+  ],
+  "content_hash": "0a2fad0642e3d307de71ee0cd3298fb7d149187be73f7701fdae148ef8be343f",
+  "file_digests": {
+    "page.html": "57d611ae6488392e200be236640a99eec86c5a472c6ee271eb540a5251a4dbd1",
+    "content.txt": "9fccddbbb2038a118bd61d3f54e56d42d0eb7a78f1f30e2a7004d468eed83990",
+    "meta.json": "534bfa275872c546afeca9fc68f70fe6e4c7d752ac93420013e569fe0dca4669",
+    "reference.json": "af6074fb383f68f21e357b32c406488bdc180c44c95298a7d193743112f8e295"
+  },
+  "observations": {
+    "blocking": false
+  }
+}

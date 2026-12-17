@@ -1,0 +1,48 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.7625637920573354,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.7253733749967068,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 3403,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:50:40.897667+00:00",
+  "company_slug": "databricks",
+  "content_hash": "4975c21103e04ef3a5162bc0de34897aceabed6352b2dcd8b7b3644ad8f5dc27",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "89b111afb38fa9b73944d197af5f3f10d325620bde33abed94a1b1f2e3ccfa69",
+    "page.html": "69a1ae7fcfdb9e38de0f418e62c4e867092e3102223957d596a1a1affaea13c0"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 2,
+      "file": "page.html",
+      "rule": "credential_assignment"
+    }
+  ],
+  "method": "main_content",
+  "resolved_url": "https://www.databricks.com/company/careers/customer-success-operations-/scale-solution-engineer-8779018002",
+  "retrieved_at": "2026-12-16T01:50:40.653935+00:00",
+  "source_url": "https://www.databricks.com/company/careers/customer-success-operations-/scale-solution-engineer-8779018002",
+  "status": "success",
+  "title": "Scale Solution Engineer"
+}

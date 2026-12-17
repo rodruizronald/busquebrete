@@ -1,0 +1,53 @@
+{
+  "status": "success",
+  "validation_type": "automated_browser_comparison",
+  "human_approval": false,
+  "company": "admios",
+  "selected_url": "https://job-boards.greenhouse.io/admios/jobs/5322920002",
+  "acquisition_context": "browser-fallback",
+  "validated_at": "2026-12-15T21:49:10.826616+00:00",
+  "completeness_criterion": "full_reference_passages_unicode_nfkc_whitespace_any_order",
+  "checks": {
+    "title": true,
+    "description": true,
+    "location": true,
+    "capture_integrity": true
+  },
+  "source_location_absent": false,
+  "omissions": [],
+  "required_excerpts": [
+    "Fullstack JavaScript Engineer",
+    "Who Are We?",
+    "Admios has been the leading Latin American nearshore software development firm since 2005 serving top technology companies in Silicon Valley. Our team of 50 engineers is located across Central and South America in 12 different countries. Our goal is to source the highest skilled developers in this region because we like to tackle tough engineering problems at the forefront of the industry. We may not be the biggest firm out there but we're definitely the most talented.",
+    "Here are some things to look forward to that sets Admios apart from other roles you might be evaluating:",
+    "Continuous Learning: We'll help you develop a holistic skillset of technical, soft, and management skills that will build a strong career foundation.",
+    "Top Benefits: We have the best benefits package compared to any other services firm in Latin America, which includes: substantial personal time off, family leave, health benefits, and lots of personal & work reimbursements",
+    "Work Directly with Clients: You’ll get to work directly with clients and build your own relationships that often last a lifetime. After 2 years on an account, we allow our Clients to hire our engineers directly if both parties are interested.",
+    "What You'll Be Responsible For",
+    "Write clean and testable code with JavaScript and/or TypeScript",
+    "Create Front End components using any of the popular frontend frameworks (VueJS, React, Svelte), ideally React.",
+    "Create Unit, Integration and Full end-to-end automated tests using any of the popular testing tools (Jest, Cypress)",
+    "Collaborate with business stakeholders and product owners to produce and ship top-notch software",
+    "Support your teammates to crush technical challenges, learn new skills, and innovate!",
+    "Being transparent, honest and committed to shipping code that makes you proud!",
+    "Skills & Requirements",
+    "Built and released at least half-dozen production-ready features",
+    "Able to have a deep conversation about JavaScript frameworks and application architecture with senior developers demonstrating knowledge of core principles, pros/cons, and implementation strategies",
+    "You can implement the most common NodeJS patterns with your eyes closed",
+    "You gotta have experience with source control (e.g. git)",
+    "Worked on a team and have preferably used SCRUM/Agile methodologies",
+    "Fluency in english. All email, slack, and video meetings with Client's will be in english.",
+    "This is a full-time, remote position that can work from anywhere in Latin America.",
+    "Latin America"
+  ],
+  "content_hash": "543a8f42b75fe9ae16bd4b036dfa145eb159ac2864c4e72bb3198119aebfc9d9",
+  "file_digests": {
+    "page.html": "3fe9c119d96fad91a19eea5d6c10730766298942650c1f0b3c8ffa678c631fec",
+    "content.txt": "9964fdb4f98f9c8e5764db814f1f73ac5a9d3f60b31a2166db2dd282a33be9ea",
+    "meta.json": "76d63c9038fc14080e7eca2f1df0ad2ef681e86ea78eedd62467f2cdb4d4957b",
+    "reference.json": "900d0bba5b6de5c28411e5bcf0354fe5ca4b16fe0598d130de0410b19b885d9c"
+  },
+  "observations": {
+    "blocking": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.28527783299796283,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.2531169999856502,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 5993,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:57:04.193158+00:00",
+  "company_slug": "tyk",
+  "content_hash": "d1d58f0df89839f7279a025b365bf9a116c64c5ac65fe8caeac7caf4efa2d903",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "689252fa089937120e3ce935cb8ecc6c41d73bb14d9588275db2887f18564abd",
+    "page.html": "6d822720c1e287b8f9e3dc8e35cb1ecd017e8ba21a303482021d1699e9fc49f3"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://tyk.io/jobs/sre/",
+  "retrieved_at": "2026-12-15T21:57:04.040414+00:00",
+  "source_url": "https://tyk.io/jobs/sre/",
+  "status": "success",
+  "title": "Site Reliability Engineer"
+}

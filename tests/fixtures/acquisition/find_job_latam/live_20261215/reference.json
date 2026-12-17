@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://find-job-latam.careers-page.com/jobs/b3bf3bfe-4b9b-41db-ba62-ea6e81e8b36e",
+  "observed_url": "https://find-job-latam.careers-page.com/jobs/b3bf3bfe-4b9b-41db-ba62-ea6e81e8b36e",
+  "observation_started_at": "2026-12-15T21:57:22.308156+00:00",
+  "observation_finished_at": "2026-12-15T21:57:32.703365+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://find-job-latam.careers-page.com/jobs/b3bf3bfe-4b9b-41db-ba62-ea6e81e8b36e",
+        "title": "Sr Account Executive OC-61"
+      },
+      "outcome": "open; selected earlier today from the visible listing during the earlier title/location check"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:57:31.199103+00:00",
+      "sha256": "2534d8a4c7b0dc16b0ffea9f0359cd15979ef09b9df9fc65d68e34b54963a853"
+    },
+    {
+      "observed_at": "2026-12-15T21:57:32.703365+00:00",
+      "sha256": "2534d8a4c7b0dc16b0ffea9f0359cd15979ef09b9df9fc65d68e34b54963a853"
+    }
+  ],
+  "snapshot": {
+    "title": "Sr Account Executive OC-61",
+    "description": "Job Description:\nJob Summary\nSell from Costa Rica into the biggest services market in the world. As a Senior Account Executive focused on new logos, you will run your own business development across the U.S., work the leads our marketing and BDR engine assigns you, and close statement-of-work deals with CIOs, CISOs, CDOs and business owners. You sell the whole stack, with the whole team behind you: presales, solution architects, delivery and Microsoft co-sell.\nYou never sell hours; you sell the outcome. When staffing is the fastest way in, you take it and grow from there. Core first, AI on top. What you can bring to a client:\nCore: Data and Microsoft Fabric, cybersecurity, Azure cloud and migration, application development, and managed services including managed detection and response.\nFrontier: AI and agents, Microsoft 365 Copilot, and trusted AI and AI security.\nIndustries: Manufacturing across IT and OT, healthcare, and power and utilities.\nFoundation: Microsoft as the primary go-to-market partner, with Solutions Partner designations and advanced specializations.\nDoor-openers: Fixed-scope engagements that get a working data or AI MVP live in 6 to 8 weeks, Microsoft programs and funding that can offset what the client pays, and larger programs with global delivery for clients ready to go big.\nJob Responsibilities\nFind: Run your own business development across the U.S. and work the leads assigned by the marketing and BDR team.\nOpen: Meet the CIO, CISO or CDO, in person when it counts, with Microsoft in the room when it helps.\nShape: Design the answer with the architects and engineers who deliver it.\nClose: Negotiate and sign the statement of work.\nGrow: Expand new accounts as clients add services, solutions and staffing, then hand off and hunt again.\nWork with presales, delivery, licensing specialists, RevOps and sales support so you can stay focused on the deal.\nKeep your Microsoft sales certifications current and build strong relationships with Microsoft field sellers.\nTravel to the U.S. for client meetings, sales offsites and team working sessions.\nFirst six months: Learn the stack from the people who build it, meet the U.S. team and your Microsoft field counterparts, build your target account list and a qualified pipeline, and sign your first new logos with a clear plan for the year.\nJob Requirements\nProven track record winning new logos for a services business, not just renewals or resale.\nExperience closing statement-of-work deals with CIOs, CISOs, CDOs and business owners.\nAbility to run your own business development: prospect, open doors, build your own pipeline, and turn an assigned lead or BDR meeting into a signed deal.\nCurrent Microsoft sales certifications and strong working relationships with Microsoft field sellers.\nFluent English, written and spoken, and availability to sell on U.S. business hours.\nValid U.S. business (B1/B2) visa and availability to travel to the U.S.\nNice to Have\nCuriosity about AI and interest in selling it alongside the engineers who build it.\nExperience selling into manufacturing (IT/OT), healthcare, or power and utilities.\nExperience with Microsoft co-sell programs and Microsoft funding for clients.\nPosition Type and Expected Hours of Work\nThis is a full-time consulting position with up to 40 hours per week, working U.S. business hours. The role is fully remote from Costa Rica, with travel to the U.S. required.",
+    "details_text": "Full-Time\nRemote",
+    "location_text": "San José Province, San José, Costa Rica",
+    "scope": {
+      "title": "visible role title heading",
+      "description": "visible job description block, one block/list item per line",
+      "location": "visible location string in the job header",
+      "excluded": "company website link, Apply now/Refer buttons, Job Openings link, repeated title in side listing, Follow us/Powered by footer"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T22:01:03.516647+00:00",
+      "sha256": "2534d8a4c7b0dc16b0ffea9f0359cd15979ef09b9df9fc65d68e34b54963a853"
+    },
+    {
+      "observed_at": "2026-12-15T22:01:05.020944+00:00",
+      "sha256": "2534d8a4c7b0dc16b0ffea9f0359cd15979ef09b9df9fc65d68e34b54963a853"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://find-job-latam.careers-page.com/jobs/b3bf3bfe-4b9b-41db-ba62-ea6e81e8b36e",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T22:02:44.659390+00:00"
+}
