@@ -199,7 +199,8 @@ login gate.
 The tool table and five recipes (count jobs the way a human would, find a
 hidden jobs API, detect cross-origin or iframe-hosted boards, confirm listings
 are `<a>`, test a filter or load-more) are in `references/playwright-recipes.md`.
-The subagent works from them; they still apply to a single quick check here.
+The subagent works from them. This session has no browser of its own: browser
+work always goes through the subagent.
 
 ## Gotchas
 

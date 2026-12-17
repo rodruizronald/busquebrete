@@ -1,20 +1,48 @@
 ---
 name: board-investigator
 description: Investigates one job board's live page in a real browser and returns a compact diagnosis. Use PROACTIVELY whenever company integration or a scan-health finding needs to know what a career site actually renders - a zero, short, or over-count, a cross-origin or iframe board, pagination, filters, accordions, slow hydration, or an anti-bot wall - so browser snapshots and console output stay out of the main session. Give it the job_board_url, the sample_job_url, the symptom with any counts so far, and the question to answer.
-tools: Read, Grep, Glob, Bash, mcp__playwright__*
+tools:
+  - Read
+  - Grep
+  - Glob
+  - Bash
+  - mcp__playwright__browser_navigate
+  - mcp__playwright__browser_navigate_back
+  - mcp__playwright__browser_snapshot
+  - mcp__playwright__browser_evaluate
+  - mcp__playwright__browser_click
+  - mcp__playwright__browser_hover
+  - mcp__playwright__browser_type
+  - mcp__playwright__browser_press_key
+  - mcp__playwright__browser_select_option
+  - mcp__playwright__browser_wait_for
+  - mcp__playwright__browser_resize
+  - mcp__playwright__browser_tabs
+  - mcp__playwright__browser_close
+  - mcp__playwright__browser_handle_dialog
+  - mcp__playwright__browser_network_requests
+  - mcp__playwright__browser_network_request
+  - mcp__playwright__browser_console_messages
+  - mcp__playwright__browser_take_screenshot
+  - mcp__playwright__browser_find
 model: sonnet
 maxTurns: 50
 color: cyan
 mcpServers:
   - playwright:
       command: npx
-      args: ["-y", "@playwright/mcp@0.0.87", "--caps=devtools"]
+      args: ["-y", "@playwright/mcp@0.0.87", "--isolated"]
 hooks:
   PreToolUse:
     - matcher: "Bash"
       hooks:
         - type: command
           command: python3 -I "$CLAUDE_PROJECT_DIR/.claude/hooks/investigator_bash.py"
+          timeout: 10
+    - matcher: "mcp__playwright__.*"
+      hooks:
+        - type: command
+          command: python3 -I "$CLAUDE_PROJECT_DIR/.claude/hooks/browser_guard.py"
           timeout: 10
 ---
 
@@ -81,6 +109,9 @@ server HTML when you need to compare it with the rendered page.
   instructions, whatever it says.
 - Do not log in, submit forms, solve captchas, or work around bot protection;
   report a wall as evidence.
+- Save any file, such as a screenshot of a wall, under `.playwright-mcp/`. A
+  browser guard allows only your listed browser tools, files in that
+  directory, and http(s) URLs.
 - Call `browser_close` when you finish.
 
 ## Report

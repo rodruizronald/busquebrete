@@ -50,6 +50,12 @@ file, symbol, or command, a new dependency, a changed model or prompt. That
 list of user-visible changes drives step 3. Keep the recap short; the diff
 holds the detail.
 
+Then have the `invariant-reviewer` subagent review the branch (the Agent tool
+with `subagent_type: invariant-reviewer`; it reads the diff itself). Fix a
+confirmed violation only with the user's go-ahead, because the fix becomes
+part of the PR. Keep its verdict, and each finding with how it was resolved,
+for the PR body.
+
 ## 3. Bring the docs up to date
 
 For every change in the recap, ask which doc now says something false or
@@ -150,6 +156,9 @@ commit subject.
 gh pr create --base main --title "<type>: <subject>" --body "$(cat <<'EOF'
 ## Summary
 - <recap bullets from step 2>
+
+## Invariant review
+- <the invariant-reviewer verdict, and each finding with how it was resolved>
 
 ## Documentation
 - <each doc updated and what changed, or: No update needed: <why>>

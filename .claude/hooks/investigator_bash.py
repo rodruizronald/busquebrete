@@ -8,7 +8,8 @@ diagnostics it needs; anything else is denied before it runs:
 - ``uv run [--quiet] python
   .claude/skills/integrate-company/scripts/extractor_ground_truth.py ...``
 - ``curl`` GETs of exactly one http(s) URL, with flags from a read-only set
-- ``head``, ``tail``, ``wc``, ``grep``, ``sort``, ``uniq``, ``jq`` filters
+- ``head``, ``tail``, ``wc``, ``grep``, ``jq`` filters (not ``sort`` or ``uniq``,
+  which write files: ``sort -o FILE``, ``uniq IN OUT``)
 
 No redirection (except ``2>&1``, which merges stderr into stdout and writes
 no file), background jobs, command substitution, variables, or
@@ -41,7 +42,7 @@ SCRIPTS = frozenset(
 )
 CURL_FLAGS = frozenset({"-s", "-S", "-L", "-sL", "-Ls", "-sS", "-sSL", "-I", "-i"})
 CURL_FLAGS_WITH_VALUE = frozenset({"--max-time", "-m"})
-FILTERS = frozenset({"head", "tail", "wc", "grep", "sort", "uniq", "jq"})
+FILTERS = frozenset({"head", "tail", "wc", "grep", "jq"})
 FORBIDDEN_TOKENS = frozenset({"<", ">", ">>", "<<", "<<<", "&", ">&", "&>", "|&"})
 EXPANSION = re.compile(r"`|\$\(|\$\{|\$[A-Za-z_]")
 # The diagnostics print progress on stderr; merging it into a pipe is safe.
@@ -50,7 +51,7 @@ STDERR_TO_STDOUT = re.compile(r"(?<=\s)2>&1(?=\s|$)")
 DENIAL = (
     "board-investigator may only run scripts/probe_board.py, the "
     "integrate-company extractor_ground_truth.py script, curl GETs of one "
-    "URL, and head/tail/wc/grep/sort/uniq/jq filters, with no redirection or "
+    "URL, and head/tail/wc/grep/jq filters, with no redirection or "
     "shell expansion. Recommend any other command to the parent instead."
 )
 
