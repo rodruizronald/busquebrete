@@ -242,6 +242,13 @@ problem, or like success, when it was not.
 - **A hash-routed board is C22 and open.** When the job id lives only in the
   fragment (`#/jobs/5050`), the matcher strips it by design and every posting
   collapses to the board root. Report it; do not add a fragment rule.
+- **A Workday facet the tenant does not offer is silently ignored.** On World
+  Kinect and TOMIA, `locationCountry=<Costa Rica id>` returns the whole board
+  rather than an error, so check the facet exists before using it in a URL.
+  `locationCountry` and country-level `locationHierarchy` ids are the stable
+  ones; tenant `locations=` ids can be replaced, which emptied Amex GBT's
+  board URL. The facet list is in the `facets` of a POST to
+  `https://<tenant>.<wdN>.myworkdayjobs.com/wday/cxs/<tenant>/<site>/jobs`.
 - **Never add `San José` to `COSTA_RICA_LATAM`.** It is also Zscaler's
   California headquarters, worth 58 phantom postings in that fixture, and
   `tests/unit/test_region.py` pins the exclusion. When a facet-less ATS board

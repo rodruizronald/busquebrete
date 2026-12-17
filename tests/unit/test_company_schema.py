@@ -431,6 +431,7 @@ class TestPaginateField:
             "Accenture",
             "McKinsey & Company",
             "Edwards Lifesciences",
+            "SentinelOne",
         }
         actual_paginated = {c.name for c in COMPANIES if c.paginate}
         assert actual_paginated == expected_paginated, (
@@ -655,11 +656,9 @@ class TestHooksField:
             "Convera",
             "Smarsh",
             "Jobsity",
-            "Movate",
             "Hire With Near",
             "Cohesity",
             "Fortinet",
-            "American Express Global Business Travel",
             "Nextern",
             "Cirtec Medical",
             "DXC Technology",
@@ -938,6 +937,9 @@ class TestPreFilterUrlsField:
             "McKinsey & Company",
             "Edwards Lifesciences",
             "Deloitte",
+            "SentinelOne",
+            "Movate",
+            "American Express Global Business Travel",
         }
         actual_states = {c.name for c in COMPANIES if c.pre_filter_urls}
         assert actual_states == expected_states, (

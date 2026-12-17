@@ -1,11 +1,15 @@
 {
   "schema_version": 2,
   "company_name": "American Express Global Business Travel",
-  "job_board_url": "https://travelhrportal.wd1.myworkdayjobs.com/en-US/Jobs/jobs?locations=dfd470ecbdc910a5fa3bc4553ab8236b",
+  "job_board_url": "https://travelhrportal.wd1.myworkdayjobs.com/en-US/Jobs/jobs?locationHierarchy2=60f03a0f991210003b2630effa320000",
   "sample_job_url": "https://travelhrportal.wd1.myworkdayjobs.com/en-US/Jobs/jobs/details/PAM-Engineer_J-83503-1",
-  "expected_unfiltered_count": 1,
-  "captured_at": "2026-08-15T18:09:22.361002+00:00",
+  "expected_unfiltered_count": 2,
+  "captured_at": "2026-12-17T21:41:52.443240+00:00",
   "captured_with_filters": false,
   "notes": "",
-  "path_prefix": "/en-US/Jobs/job"
+  "path_prefix": "/en-US/Jobs/job",
+  "pre_filter_urls": [
+    "https://travelhrportal.wd1.myworkdayjobs.com/en-US/Jobs/jobs?locationHierarchy2=60f03a0f991210003b2630effa320000"
+  ],
+  "top_url": "https://travelhrportal.wd1.myworkdayjobs.com/en-US/Jobs/jobs?locationHierarchy2=60f03a0f991210003b2630effa320000"
 }

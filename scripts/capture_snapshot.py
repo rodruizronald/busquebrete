@@ -210,6 +210,13 @@ _BAKE_AND_SERIALIZE_JS = r"""
     const shadowRoots = [];
     const seenRoots = new WeakSet();
     let anchorCount = 0;
+    // Every inline ``display`` the bake overrides, restored once the HTML
+    // is serialized. The bake is for the frozen copy only: left on the
+    // live page, it leaks into later pagination states on boards that
+    // reuse DOM nodes across pages. SentinelOne's React list kept the
+    // forced ``display: none`` on the reused rows, so the walker saw
+    // none of page 2's postings and the capture froze 10 of 14.
+    const overridden = [];
 
     const isVisible = (el) => {
         if (typeof el.checkVisibility === 'function') {
@@ -230,6 +237,7 @@ _BAKE_AND_SERIALIZE_JS = r"""
             if (el.tagName === 'A') {
                 anchorCount++;
                 if (!isVisible(el)) {
+                    overridden.push([el, el.getAttribute('style')]);
                     // Inline !important beats any external stylesheet the
                     // snapshot would otherwise re-apply on replay.
                     el.style.setProperty('display', 'none', 'important');
@@ -294,6 +302,10 @@ _BAKE_AND_SERIALIZE_JS = r"""
     } else {
         // Older Chromium fallback: no declarative-shadow-DOM emission.
         html = document.documentElement.outerHTML;
+    }
+    for (const [el, style] of overridden) {
+        if (style === null) el.removeAttribute('style');
+        else el.setAttribute('style', style);
     }
     // ``getHTML`` returns the outer ``<html>...</html>``; prepend the
     // doctype so the framing matches Playwright's ``page.content()``

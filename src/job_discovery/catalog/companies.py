@@ -500,12 +500,13 @@ COMPANIES: list[Company] = [
         sample_job_url="https://www.sentinelone.com/jobs/?gh_jid=7766270003",
         link_rule=LinkRule(
             path_prefix="/jobs",
-            suppress_ancestor_selector='a[href^="#"]',
+            suppress_ancestor_selector='a[href^="#"], nav[aria-label="Pagination"]',
         ),
         hooks=RuntimeHooks(
             pre_extract_css=r".md\:hidden{display:block!important}",
-            filter_already_applied=True,
         ),
+        paginate=True,
+        pre_filter_urls=("https://www.sentinelone.com/jobs/?l=Costa+Rica",),
     ),
     Company(
         name="Jobsity",
@@ -629,8 +630,10 @@ COMPANIES: list[Company] = [
         job_posting_check="failed",
         aliases=(),
         job_board_url="https://www.movate.com/careers-at-movate-costa-rica/?search_keywords=&selected_location=costa-rica&selected_job_level=-1",
-        sample_job_url="https://www.movate.com/jobs/outbound-sales-representative-2/",
-        hooks=RuntimeHooks(filter_already_applied=True),
+        sample_job_url="https://www.movate.com/careers/job/42622-manager/",
+        pre_filter_urls=(
+            "https://www.movate.com/careers-at-movate-costa-rica/?search_keywords=&selected_location=costa-rica&selected_job_level=-1",
+        ),
     ),
     Company(
         name="Hire With Near",
@@ -706,10 +709,12 @@ COMPANIES: list[Company] = [
         name="American Express Global Business Travel",
         job_posting_check="passed",
         aliases=("amexgbt", "gbt"),
-        job_board_url="https://travelhrportal.wd1.myworkdayjobs.com/en-US/Jobs/jobs?locations=dfd470ecbdc910a5fa3bc4553ab8236b",
+        job_board_url="https://travelhrportal.wd1.myworkdayjobs.com/en-US/Jobs/jobs?locationHierarchy2=60f03a0f991210003b2630effa320000",
         sample_job_url="https://travelhrportal.wd1.myworkdayjobs.com/en-US/Jobs/jobs/details/PAM-Engineer_J-83503-1",
         link_rule=LinkRule(path_prefix="/en-US/Jobs/job"),
-        hooks=RuntimeHooks(filter_already_applied=True),
+        pre_filter_urls=(
+            "https://travelhrportal.wd1.myworkdayjobs.com/en-US/Jobs/jobs?locationHierarchy2=60f03a0f991210003b2630effa320000",
+        ),
     ),
     Company(
         name="Definity",
