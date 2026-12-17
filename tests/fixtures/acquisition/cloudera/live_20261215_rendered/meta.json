@@ -1,0 +1,68 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 1.0718591670738533,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 1.068122416967526,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 15.323477333993651,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.5315247500548139,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 14.773613208904862,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 5139,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T23:02:02.202115+00:00",
+  "company_slug": "cloudera",
+  "content_hash": "2b82f1c0256c9286e41759758c0cd55805f6b8ae26ddcc63c78e3f33a170f92b",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "06c1d8b65863109b534d5f53fc718ae3fe6374697d550d445945a420b8fd7472",
+    "page.html": "5a290e403489cd6d09e6b22febe6fee9ff4a0ed5d51af415aa9451c396ddec59"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "rendered_jsonld",
+  "resolved_url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Ireland-Remote/Sr-Staff-Platform-Operations-Engineer_261367-1",
+  "retrieved_at": "2026-12-15T23:01:47.297033+00:00",
+  "source_url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Ireland-Remote/Sr-Staff-Platform-Operations-Engineer_261367-1",
+  "status": "success",
+  "title": "Sr. Staff Platform Operations Engineer (with OpenStack)"
+}

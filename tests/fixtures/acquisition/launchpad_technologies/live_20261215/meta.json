@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.3614760000491515,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.3410422500455752,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 7874,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:50:38.329747+00:00",
+  "company_slug": "launchpad_technologies",
+  "content_hash": "43e21b49e46a086205d18dfbf5e8d60b48e980c063ed41042c988e737d4a3a37",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "4c887679a8a6e1c920faeb3fe0ab3275786a86dc6d83f821ddd49c6c7f387671",
+    "page.html": "9f3029455a63ec0138d9281b05a71fe4eec6d7ee239f1446c89c137ad3d2ba45"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://job-boards.greenhouse.io/launchpadtechnologiesinc/jobs/4725497006",
+  "retrieved_at": "2026-12-15T21:50:38.176028+00:00",
+  "source_url": "https://job-boards.greenhouse.io/launchpadtechnologiesinc/jobs/4725497006",
+  "status": "success",
+  "title": "Accountant"
+}

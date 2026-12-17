@@ -1,0 +1,48 @@
+{
+  "selected_url": "https://job-boards.greenhouse.io/admios/jobs/5322920002",
+  "final_browser_url": "https://job-boards.greenhouse.io/admios/jobs/5322920002",
+  "observation_started_at": "2026-12-15T21:48:39.472360+00:00",
+  "observation_finished_at": "2026-12-15T21:48:43.487225+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board": "https://job-boards.greenhouse.io/admios",
+      "url": "https://job-boards.greenhouse.io/admios/jobs/5322920002",
+      "observed_at": "2026-12-15",
+      "outcome": "first open posting in listing document order, selected earlier today during title/location check"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:48:39.475150+00:00",
+      "sha256": "7397ef671b805f09802cef79e7701adff0aceab0142dab740ed741a0346fae5b"
+    },
+    {
+      "observed_at": "2026-12-15T21:48:41.486561+00:00",
+      "sha256": "7397ef671b805f09802cef79e7701adff0aceab0142dab740ed741a0346fae5b"
+    }
+  ],
+  "snapshot": {
+    "title": "Fullstack JavaScript Engineer",
+    "description": "Who Are We?\nAdmios has been the leading Latin American nearshore software development firm since 2005 serving top technology companies in Silicon Valley. Our team of 50 engineers is located across Central and South America in 12 different countries. Our goal is to source the highest skilled developers in this region because we like to tackle tough engineering problems at the forefront of the industry. We may not be the biggest firm out there but we're definitely the most talented.\nHere are some things to look forward to that sets Admios apart from other roles you might be evaluating:\nContinuous Learning: We'll help you develop a holistic skillset of technical, soft, and management skills that will build a strong career foundation.\nTop Benefits: We have the best benefits package compared to any other services firm in Latin America, which includes: substantial personal time off, family leave, health benefits, and lots of personal & work reimbursements\nWork Directly with Clients: You’ll get to work directly with clients and build your own relationships that often last a lifetime. After 2 years on an account, we allow our Clients to hire our engineers directly if both parties are interested.\nWhat You'll Be Responsible For\nWrite clean and testable code with JavaScript and/or TypeScript\nCreate Front End components using any of the popular frontend frameworks (VueJS, React, Svelte), ideally React.\nCreate Unit, Integration and Full end-to-end automated tests using any of the popular testing tools (Jest, Cypress)\nCollaborate with business stakeholders and product owners to produce and ship top-notch software\nSupport your teammates to crush technical challenges, learn new skills, and innovate!\nBeing transparent, honest and committed to shipping code that makes you proud!\nSkills & Requirements\nBuilt and released at least half-dozen production-ready features\nAble to have a deep conversation about JavaScript frameworks and application architecture with senior developers demonstrating knowledge of core principles, pros/cons, and implementation strategies\nYou can implement the most common NodeJS patterns with your eyes closed\nYou gotta have experience with source control (e.g. git)\nWorked on a team and have preferably used SCRUM/Agile methodologies\nFluency in english. All email, slack, and video meetings with Client's will be in english.\nThis is a full-time, remote position that can work from anywhere in Latin America.",
+    "details_text": "",
+    "location_text": "Latin America",
+    "source_location_absent": false,
+    "scope": {
+      "title": ".job__title h1 (visible role heading)",
+      "description": ".job__description (complete visible Greenhouse job-description container, innerText per block line)",
+      "location": ".job__location (visible header location)",
+      "excluded": "Back to jobs link, job-alert box, application form (.application--container), footer"
+    }
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:48:58.521342+00:00",
+      "sha256": "7397ef671b805f09802cef79e7701adff0aceab0142dab740ed741a0346fae5b"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://job-boards.greenhouse.io/admios/jobs/5322920002",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:49:10.816218+00:00"
+}

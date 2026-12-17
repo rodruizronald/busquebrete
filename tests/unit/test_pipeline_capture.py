@@ -12,13 +12,17 @@ from pathlib import Path
 
 import pytest
 
+from job_pipeline.content.ladder import reselect
 from job_pipeline.content.model import AcquiredContent, AcquisitionFailure, hash_content
 from job_pipeline.runner import capture
 from job_pipeline.runner.capture import (
+    SECRET_MASK,
     CapturePublicationError,
     preflight_output,
     publish_capture,
+    secret_findings,
 )
+from tests.unit.acquisition_harness import synthetic_html
 
 
 @pytest.fixture
@@ -92,7 +96,9 @@ def test_success_schema_and_exact_hashes(
         "frame",
         "failure_category",
         "attempts",
+        "masked_secrets",
     }
+    assert metadata["masked_secrets"] == []
     assert metadata["context"] == context
     assert metadata["company_slug"] == "example"
     assert metadata["status"] == "success"
@@ -203,9 +209,7 @@ def test_urls_and_invocations_are_safe_without_mutating_caller(
         "sk-abcdefghijklmnopqrstuvwx",
     ],
 )
-@pytest.mark.parametrize(
-    "payload", ["page", "frame", "content", "meta", "review", "attempt", "failure"]
-)
+@pytest.mark.parametrize("payload", ["content", "meta", "review", "attempt", "failure"])
 def test_every_payload_scanned_before_writing(
     tmp_path: Path,
     content: AcquiredContent,
@@ -216,11 +220,7 @@ def test_every_payload_scanned_before_writing(
     output = tmp_path / "posting"
     result: AcquiredContent | AcquisitionFailure = content
     attempts: list[dict[str, object]] = []
-    if payload == "page":
-        result = replace(content, acquisition_html=secret)
-    elif payload == "frame":
-        result = replace(content, frame_html=secret)
-    elif payload == "content":
+    if payload == "content":
         result = replace(content, text=secret)
     elif payload == "meta":
         result = replace(content, title=secret)
@@ -243,6 +243,138 @@ def test_every_payload_scanned_before_writing(
         _publish(output, result, attempts=attempts)
     assert caught.value.category == "secret_refusal"
     assert secret not in str(caught.value)
+    assert not list(tmp_path.iterdir())
+
+
+MARKUP_SECRETS = [
+    ("api_key=PRIVATE", "PRIVATE"),
+    ("Authorization: Bearer abc.def.ghi", "abc.def.ghi"),
+    ("Authorization:\nBearer abc.def.ghi", "abc.def.ghi"),
+    ("Set-Cookie: session=PRIVATE", "PRIVATE"),
+    ('<a href="https://jobs.example.com/1?token=PRIVATE">job</a>', "PRIVATE"),
+    ('"api_key": "PRIVATE"', "PRIVATE"),
+    ('{\\"apiKey\\":\\"PRIVATE\\"}', "PRIVATE"),
+    ("sk-abcdefghijklmnopqrstuvwx", "abcdefghijklmnopqrstuvwx"),
+]
+_SHELL = "<html><head><title>Shell</title></head><body>Shell</body></html>"
+_URL = "https://jobs.example.com/1"
+_NOW = datetime(2026, 11, 1, tzinfo=UTC)
+
+
+def _posting_with_markup(secret: str, *, frame: bool) -> AcquiredContent:
+    """A posting acquisition whose hidden script holds ``secret``."""
+    posting = synthetic_html(structured=False).replace(
+        "</head>", f"<script>{secret}</script></head>"
+    )
+    page, frame_html = (_SHELL, posting) if frame else (posting, "")
+    result = reselect(
+        page,
+        frame_html,
+        method="rendered_frame_main" if frame else "main_content",
+        url=_URL,
+        http_status=200,
+        retrieved_at=_NOW,
+    )
+    assert isinstance(result, AcquiredContent)
+    assert secret not in result.text
+    return result
+
+
+def _published_strings(output: Path) -> list[str]:
+    values = []
+    for path in output.iterdir():
+        raw = path.read_text(encoding="utf-8")
+        values.append(raw)
+        if path.suffix == ".json":
+            values.extend(capture._string_values(json.loads(raw)))
+    return values
+
+
+@pytest.mark.parametrize(("secret", "value"), MARKUP_SECRETS)
+@pytest.mark.parametrize("frame", [False, True])
+def test_markup_secrets_are_masked_and_the_posting_published(
+    tmp_path: Path, secret: str, value: str, frame: bool
+) -> None:
+    result = _posting_with_markup(secret, frame=frame)
+    output = tmp_path / "posting"
+    masked = publish_capture(
+        output,
+        result=result,
+        company_slug="example",
+        source_url=_URL,
+        context="browser-fallback",
+        attempts=[],
+    )
+    assert masked >= 1
+    strings = _published_strings(output)
+    assert not secret_findings(*strings)
+    assert not any(value in text for text in strings)
+    markup = "frame.html" if frame else "page.html"
+    original = result.frame_html if frame else result.acquisition_html
+    saved = (output / markup).read_text(encoding="utf-8")
+    assert SECRET_MASK in saved
+    cursor = 0
+    for piece in saved.split(SECRET_MASK):
+        cursor = original.index(piece, cursor) + len(piece)
+    assert (output / "content.txt").read_text(encoding="utf-8") == result.text + "\n"
+    metadata = json.loads((output / "meta.json").read_bytes())
+    assert metadata["content_hash"] == result.content_hash
+    assert metadata["title"] == result.title
+    assert {record["file"] for record in metadata["masked_secrets"]} == {markup}
+    assert sum(record["count"] for record in metadata["masked_secrets"]) == masked
+    review = json.loads((output / "review.json").read_bytes())
+    for name, digest in metadata["file_digests"].items():
+        actual = hashlib.sha256((output / name).read_bytes()).hexdigest()
+        assert digest == actual == review["file_digests"][name]
+
+
+@pytest.mark.parametrize("outcome", ["different_text", "failure", "error"])
+def test_masking_that_would_change_the_posting_refuses(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, outcome: str
+) -> None:
+    result = _posting_with_markup("api_key=PRIVATE", frame=False)
+
+    def changed(*args: object, **kwargs: object) -> object:
+        if outcome == "error":
+            raise ValueError("unsupported")
+        if outcome == "failure":
+            return AcquisitionFailure("empty_content", "safe")
+        return replace(result, text=result.text + " more")
+
+    monkeypatch.setattr(capture, "reselect", changed)
+    with pytest.raises(CapturePublicationError) as caught:
+        _publish(tmp_path / "posting", result)
+    assert caught.value.category == "secret_refusal"
+    assert "PRIVATE" not in str(caught.value)
+    assert not list(tmp_path.iterdir())
+
+
+def test_nothing_masked_means_no_reselection(
+    tmp_path: Path, content: AcquiredContent, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    def forbidden(*args: object, **kwargs: object) -> object:
+        raise AssertionError("reselected without masking")
+
+    monkeypatch.setattr(capture, "reselect", forbidden)
+    assert (
+        publish_capture(
+            tmp_path / "posting",
+            result=content,
+            company_slug="example",
+            source_url=_URL,
+            context="http-only",
+            attempts=[],
+        )
+        == 0
+    )
+
+
+def test_markup_secret_also_in_the_posting_text_refuses(tmp_path: Path) -> None:
+    result = _posting_with_markup("api_key=PRIVATE", frame=False)
+    result = replace(result, text=result.text + "\napi_key=PRIVATE")
+    with pytest.raises(CapturePublicationError) as caught:
+        _publish(tmp_path / "posting", result)
+    assert caught.value.category == "secret_refusal"
     assert not list(tmp_path.iterdir())
 
 

@@ -17,8 +17,8 @@ no DOM, no LLM, which is why the report's ``metadata.model`` /
 
 Why an API adapter — the C12 closure for Citi
 ---------------------------------------------
-Citi shares BCG's C12 shape (see
-``blockers/INTEGRATION_BLOCKERS.md``): 3,529 unfiltered postings
+Citi shares BCG's C12 shape (see the integrate-company skill's
+``references/blocker-classes.md``): 3,529 unfiltered postings
 sit behind a country facet whose page-level UI does not encode the
 facet into the URL, so the pagination walker neither reaches everything
 (``MAX_PAGES=20`` against ~236 pages) nor can be frozen into a

@@ -88,18 +88,33 @@ async def acquire_posting(
             return await attempt(browser=resources.browser, force_rendered=True)
     async with resources.http_semaphore, host_semaphore:
         acquired = await attempt(browser=None, force_rendered=False)
-    if (
-        isinstance(acquired, AcquisitionFailure)
-        and acquired.category == "empty_content"
-        and resources.browser is not None
+    if resources.browser is None or not _needs_render(acquired):
+        return acquired
+    async with (
+        resources.http_semaphore,
+        host_semaphore,
+        resources.browser_semaphore,
     ):
-        async with (
-            resources.http_semaphore,
-            host_semaphore,
-            resources.browser_semaphore,
-        ):
-            return await attempt(browser=resources.browser, force_rendered=True)
-    return acquired
+        rendered = await attempt(browser=resources.browser, force_rendered=True)
+    if isinstance(acquired, AcquiredContent) and not isinstance(
+        rendered, AcquiredContent
+    ):
+        # A failed render never costs a posting the HTTP content it already had.
+        return acquired
+    return rendered
+
+
+def _needs_render(result: AcquiredContent | AcquisitionFailure) -> bool:
+    """Render after HTTP found no content, or found it only in structured data.
+
+    A structured-data-only success comes from a script-built page whose HTTP
+    HTML shows nothing, so the location and job details the browser displays
+    under the title (Workday's work mode, time type, and requisition id) exist
+    only once the page is rendered.
+    """
+    if isinstance(result, AcquisitionFailure):
+        return result.category == "empty_content"
+    return result.structured_only
 
 
 __all__ = [

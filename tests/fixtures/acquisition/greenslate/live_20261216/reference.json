@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://gslate.applytojob.com/apply/JNVJXhb5cK/Digital-Implementation-Specialist-II",
+  "observed_url": "https://gslate.applytojob.com/apply/JNVJXhb5cK/Digital-Implementation-Specialist-II",
+  "observation_started_at": "2026-12-16T01:34:57.260197+00:00",
+  "observation_finished_at": "2026-12-16T01:35:05.160661+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "https://gslate.applytojob.com/apply",
+      "observed_at": "2026-12-16T01:34:54.839310+00:00",
+      "visible_link": {
+        "url": "https://gslate.applytojob.com/apply/JNVJXhb5cK/Digital-Implementation-Specialist-II",
+        "title": "Digital Implementation Specialist II"
+      },
+      "outcome": "previously selected posting URL reopened and still shows the open posting; used"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:35:03.651922+00:00",
+      "sha256": "0427b5d8140a846e38eb9a35171a231352944820d080ab372bb2f49574547557"
+    },
+    {
+      "observed_at": "2026-12-16T01:35:05.160648+00:00",
+      "sha256": "0427b5d8140a846e38eb9a35171a231352944820d080ab372bb2f49574547557"
+    }
+  ],
+  "snapshot": {
+    "title": "Digital Implementation Specialist II",
+    "description": "JOB BRIEF\nAt GreenSlate, we build powerful, highly configurable software that powers some of the most complex productions in the entertainment industry. We’re looking for a technically sharp, process-driven individual who thrives on setting up and configuring complex systems to join our Implementation team. As a Digital Implementation Specialist II, you’ll spend most of your time executing continuous, high-volume project setups and configuring our platform to meet each production’s unique requirements. This role is for someone who loves working inside sophisticated software, mastering its full range of customization options, and delivering precise, accurate setups at scale. If you’re energized by technical problem-solving and the satisfaction of a perfectly configured project, this role is for you.\nThis role is remote within the United States and must be located in the Pacific timezone to be considered.\nWHO WE ARE\nGreenSlate is the fastest-growing provider of technology and business solutions for media productions. We provide the most advanced technology for production accounting and entertainment payroll. Our innovative cloud-based platform is evolving the entertainment industry’s back-office by replacing inefficient paper-based processes with digital solutions. The studios, film franchises, independent producers, and content creators we serve benefit from greater efficiencies, better access to data, and cost savings, and they minimize their impact on the environment. GreenSlate offers a full range of payroll, software application, production accounting, tax credit management, ACA compliance & benefits, production insurance, and consulting services. To learn more about the productions we partner with, please visit greenslate.com.\nWHAT WE EXPECT FROM YOU\nExecute a high volume of complex, multi-layered software project setups and configurations based on each production’s unique requirements\nManage inbound setup requests and written support tickets, prioritizing accuracy and throughput across concurrent projects\nUtilize Asana checklists and follow protocols for each project setup\nTransfer/escalate issues to other team members as required\nUtilize the Intercom ticketing system to track, organize, and complete setup requests efficiently\nSubmit software development requests and bugs to development on behalf of users\nTrain and provide ongoing support to new Implementation Specialists to assist with setups\nAssist with planning and coordinating user communications as necessary\nOccasionally support Technical Account Management by providing technical input on setup accuracy; primary client-facing communication is handled by account managers\nPartner with the Digital Project Manager on internal audits and project checklists to maintain setup quality and consistency across the platform\nWHO YOU ARE\nBachelor's degree\nExperience with complex, configurable software platforms (e.g., ERP, payroll, accounting, project management, or production systems): 2+ years\nSoftware implementation/Project Onboarding: 1+ years\nThe ability to deal with high volumes and work under pressure\nThe ability to hold oneself accountable for completing one's own tasks correctly\nSelf-monitoring, self-aware, and self-correcting\nA desire to find the solution, not just finish the task\nA systematic, process-oriented approach to work; you take pride in getting configurations exactly right, every time\nGenuine interest in becoming a deep technical expert in GreenSlate’s platform; you want to know every setting, option, and configuration available\nDemonstrated experience navigating and configuring complex, multi-layered software systems; the more customizable the platform, the better\nKnowledge of production workflows and accounting basics is a plus!\nStrong written communication skills; you can translate technical setup details clearly and concisely in written form\nExtremely focused and detail-oriented\nWHAT YOU CAN EXPECT FROM US\nCompensation that reflects your value: Competitive salary packages tailored to your experience with opportunities for regular reviews and raises\nComprehensive Benefits: Benefits that go beyond the basics, including a matching 401(k), Employee Assistance Program/mental health support, accident insurance, wellness discounts and perks through the Holisticly platform\nFull-Time Remote Flexibility: Enjoy working remotely with all the tools and support needed to stay connected and productive\nImpactful Work: Be part of projects that make a difference in the entertainment industry, with a direct influence on shaping our future and making tangible change\nA Thriving, Collaborative Culture: Join a team that values open communication and creativity. Quality, Urgency, Innovation, Service and Collaboration drive everything we do\nSALARY RANGE: $65K to $72K\nThe physical demands that are described here are representative of those that must be met by an employee to successfully perform the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. While performing the duties of this job, the employee is regularly required to hear and see. The employee is regularly required to stand and sit/ The employee is regularly required to practice manual dexterity sufficient to operate standard office equipment. Specific vision abilities required by this job include close vision and distant vision. While performing the duties of this job, the employee is exposed to standard office equipment. Occasionally called upon to work hours in excess of the normal daily schedule. The employee may need the ability to lift up to 50 pounds.\nGreenSlate is an equal opportunity employer and committed to providing equal employment opportunity to all applicants and team members regardless of race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, handicap, veteran status, marital status, criminal history, or any other category protected by applicable federal and state law. GreenSlate makes reasonable accommodations for handicapped and disabled team members. At GreenSlate, we take steps to ensure our customers and applicants remain safe from online fraud and scams. We never ask for credit card numbers, credit reports, or other sensitive information as part of our application process, and we do not require applicants to purchase training or pay a fee. We encourage applicants to do research before engaging in any transaction and never give out their credit card or bank account information to any unknown parties.\nGreenSlate is an E-Verify employer. E-Verify is an Internet based system operated by the Department of Homeland Security (DHS) in partnership with the Social Security Administration (SSA) that allows participating employers to electronically verify the employment eligibility of their newly hired employees in the United States.",
+    "details_text": "Remote\nFull Time\nMid Level",
+    "location_text": "Remote",
+    "scope": {
+      "title": "job header h2",
+      "description": "#job-description body (JOB BRIEF through SALARY RANGE)",
+      "location": "map-marker attribute in the job header (Remote)",
+      "excluded": "share button, application form, reCAPTCHA, cookie banner, footer"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:35:14.083674+00:00",
+      "sha256": "0427b5d8140a846e38eb9a35171a231352944820d080ab372bb2f49574547557"
+    },
+    {
+      "observed_at": "2026-12-16T01:35:15.591668+00:00",
+      "sha256": "0427b5d8140a846e38eb9a35171a231352944820d080ab372bb2f49574547557"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://gslate.applytojob.com/apply/JNVJXhb5cK/Digital-Implementation-Specialist-II",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-16T01:35:17.356485+00:00"
+}

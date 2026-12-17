@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 2.042946417001076,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 2.006131791975349,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 6665,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:51:08.869624+00:00",
+  "company_slug": "envista",
+  "content_hash": "64e34b14f67f0bb8a722671bce088a2cb50f0893eb8d8b953a8faf3af5a6dca2",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "8d7fe6dd614239a9965d60c74eefe422077758c5847a602e1d88cc017c4eec58",
+    "page.html": "1813c80f924374a5f95dfcdf30679718734223c31412a17e4ee2410cd7b381fe"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "jsonld",
+  "resolved_url": "https://careers.envistaco.com/job/fatima-costa-rica-graphic-designer-r5027860",
+  "retrieved_at": "2026-12-15T21:51:08.668938+00:00",
+  "source_url": "https://careers.envistaco.com/job/fatima-costa-rica-graphic-designer-r5027860",
+  "status": "success",
+  "title": "Graphic Designer"
+}

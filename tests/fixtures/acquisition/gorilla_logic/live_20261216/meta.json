@@ -1,0 +1,75 @@
+{
+  "attempts": [
+    {
+      "category": "empty_content",
+      "elapsed_s": 1.636969375074841,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": null,
+      "selected_frame": null,
+      "status": "failure",
+      "steps": [
+        {
+          "elapsed_s": 1.6326935830293223,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 15.010860249982215,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.5006669580470771,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 14.490955958026461,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 4430,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:39:53.031349+00:00",
+  "company_slug": "gorilla_logic",
+  "content_hash": "855d0c98ae45d0132f28c6d8d65dfb955def40ac79320641b0393316297e92df",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "8428dd59c3d98fac22c9dd0b35eda5028c1c6027d781f23ca357a4929f3249b9",
+    "page.html": "89b129292a44602210fcbdd1756fea917dd274601e280821e061d4a549ec7bf6"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 1,
+      "file": "page.html",
+      "rule": "credential_assignment"
+    }
+  ],
+  "method": "rendered_jsonld",
+  "resolved_url": "https://gorillalogic.bamboohr.com/careers/214",
+  "retrieved_at": "2026-12-16T01:39:38.359894+00:00",
+  "source_url": "https://gorillalogic.bamboohr.com/careers/214",
+  "status": "success",
+  "title": "Senior Full Stack Engineer - .NET / React / Azure - AA, Remote: Colombia - Costa Rica, Fulltime."
+}

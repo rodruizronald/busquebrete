@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "attribution": {
+    "commit": ""
+  },
+  "permissions": {
+    "deny": [
+      "Read(/.env)",
+      "Read(/.env.local)",
+      "Bash(git commit *--no-verify*)"
+    ],
+    "ask": [
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git push * --force*)",
+      "Bash(git push * -f*)"
+    ],
+    "allow": [
+      "Bash(uv run --group test pytest*)",
+      "Bash(uv run ruff *)",
+      "Bash(uv run --extra dev ruff *)",
+      "Bash(uv run mypy*)",
+      "Bash(uv run --extra dev mypy*)",
+      "Bash(uv run --extra dev pre-commit run*)",
+      "Bash(uv run alembic upgrade head)",
+      "Bash(uv run alembic current*)",
+      "Bash(uv run alembic heads*)",
+      "Bash(uv run job-discovery --help)",
+      "Bash(uv run job-discovery scan --dry-run*)",
+      "Bash(uv run job-pipeline --help)",
+      "Bash(uv run job-pipeline preview*)",
+      "Bash(uv run job-pipeline show *)",
+      "Bash(uv run python scripts/scan_health.py*)",
+      "Bash(uv run python scripts/probe_board.py *)",
+      "Bash(uv run python .claude/skills/integrate-company/scripts/extractor_ground_truth.py *)",
+      "Bash(sqlite3 -readonly data/*)",
+      "Bash(make help)",
+      "Bash(make -n *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard_bash.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/ruff_after_edit.py\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

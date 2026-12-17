@@ -1,0 +1,68 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.6992188330041245,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.6961823749588802,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 14.601016417029314,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.5865847079548985,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 0,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 13.99683387496043,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 3126,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T23:04:38.098737+00:00",
+  "company_slug": "unisys",
+  "content_hash": "6c3638a460aa79b08a7be803290afe010ad2fb4994a7069bdceba76e6dce4aab",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "7a7ab6f31e3a10f88f7f322ad3538b06303cf39dba2b30f1da49d3f754ce852f",
+    "page.html": "a6d234547557866714cab1f5c992a49b43914b7cb2917d2e00e50173beab1c2c"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "rendered_jsonld",
+  "resolved_url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/San-Jose-Costa-Rica/Soporte-y-Mantenimiento-de-Aplicaciones---Future-Project-_REQ575677",
+  "retrieved_at": "2026-12-15T23:04:23.973136+00:00",
+  "source_url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/San-Jose-Costa-Rica/Soporte-y-Mantenimiento-de-Aplicaciones---Future-Project-_REQ575677",
+  "status": "success",
+  "title": "Soporte y Mantenimiento de Aplicaciones ( Future Project)"
+}

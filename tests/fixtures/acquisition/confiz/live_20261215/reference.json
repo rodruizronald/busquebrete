@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://confiz.simplicant.com/jobs/63103-data-platform-engineer-python-gcp-airflow-terraform-level-iii-costa-rica-only/detail",
+  "browser_final_url": "https://confiz.simplicant.com/jobs/63103-data-platform-engineer-python-gcp-airflow-terraform-level-iii-costa-rica-only/detail",
+  "observation_started_at": "2026-12-15T21:51:52.111617+00:00",
+  "observation_finished_at": "2026-12-15T21:52:01.070752+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://confiz.simplicant.com/jobs/63103-data-platform-engineer-python-gcp-airflow-terraform-level-iii-costa-rica-only/detail"
+      },
+      "outcome": "open posting, first in document order on the Simplicant listing"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:51:58.066713+00:00",
+      "sha256": "d79207d9aaa6360de328ea1b89ea9d7f24a8abb43042cb14b4d521b07a23044c"
+    },
+    {
+      "observed_at": "2026-12-15T21:52:01.070738+00:00",
+      "sha256": "d79207d9aaa6360de328ea1b89ea9d7f24a8abb43042cb14b4d521b07a23044c"
+    }
+  ],
+  "stable_before_capture": true,
+  "snapshot": {
+    "title": "Data Platform Engineer (Python, GCP, Airflow & Terraform) Level III - Costa Rica Only",
+    "description": "IMPORTANT: This position is ONLY for candidates currently based in Costa Rica and legally authorized to work in Costa Rica. Applications from outside Costa Rica will be automatically REJECTED!\nCONSULTFIZ LATAM, a fully owned subsidiary of Confiz LLC, is looking for a Data Platform Engineer with strong experience in Python, GCP, Airflow, and Terraform to design, develop, and maintain scalable data orchestration platforms and self-service solutions. The ideal candidate will have hands-on experience with ETL/ELT pipelines, cloud data infrastructure, data orchestration, streaming technologies, and Infrastructure as Code (IaC). This role is for a Fortune 500 client.\nResponsibilities:\n• Design, evolve, and maintain scalable data orchestration platforms that simplify ETL/ELT operations and abstract the complexities of big data technologies.\n• Build and maintain self-service platform capabilities for engineers, data scientists, and analysts.\n• Develop and maintain integrations with diverse data sources and destinations, including Kafka, GCS, BigQuery, Postgres, and S3, supporting both batch and real-time processing.\n• Provision and manage cloud data infrastructure using Terraform, leveraging automated and version-controlled Infrastructure as Code pipelines.\n• Build, maintain, and orchestrate reliable data pipelines using Airflow and Kubernetes.\n• Develop platform tooling, automation, services, and CLIs using Python.\n• Build and operate metadata management, data cataloging, governance, and data-lineage capabilities to make enterprise data discoverable and trustworthy.\n• Design scalable and resilient solutions capable of handling large data volumes, high velocity, and diverse data formats.\n• Apply modern CI/CD and Git-based workflows to platform and data pipeline delivery.\n• Evaluate and incorporate emerging big data, ETL, and AI-assisted development technologies where appropriate.\n• Create and maintain comprehensive technical and user documentation for platform capabilities and workflows.\nRequirements:\n• Bachelor’s or Master’s degree in Computer Science, Engineering, or equivalent practical experience.\n• 5–7 years of professional experience in Data Engineering, Data Platform Engineering, or related software engineering roles.\n• Strong professional programming experience with Python, including building and maintaining automation, services, and/or command-line tools.\n• Strong proficiency in SQL, particularly within modern cloud data environments such as BigQuery.\n• Hands-on experience designing and maintaining ETL/ELT pipelines and a solid understanding of modern data pipeline architecture.\n• Experience with modern data transformation frameworks such as dbt.\n• Strong hands-on experience with Google Cloud Platform (GCP) data technologies, particularly BigQuery, GCS, and Dataproc Serverless.\n• Strong experience with Infrastructure as Code (IaC), particularly Terraform, for provisioning and managing cloud data infrastructure.\n• Hands-on experience building and orchestrating data pipelines using Apache Airflow.\n• Experience working with Kubernetes in data platform or cloud environments.\n• Experience with streaming and event-driven data technologies such as Kafka / Confluent Cloud.\n• Working knowledge of data governance, metadata management, data cataloging, and data lineage concepts.\n• Familiarity with CI/CD and Git-based development workflows, including tools such as GitHub Actions.\n• Experience using AI-assisted developer tooling, including LLMs, Model Context Protocol (MCP), and/or copilot-style productivity tools.\n• Excellent problem-solving and communication skills, with the ability to collaborate effectively across engineering and business teams.\nNice to Have:\n• Experience with AWS data and cloud technologies.\n• Hands-on experience with metadata, data cataloging, or data-lineage platforms such as DataHub, Collibra, Amundsen, or similar tools.\n• Experience with BI or semantic-layer technologies such as Looker / LookML.\n• Experience with data quality, observability, SLOs, error budgets, and production/on-call operations for data platforms.\n• Familiarity with distributed data processing frameworks such as Apache Spark.\n• Experience with Java and/or Scala is a plus.\nWe have a global team of amazing individuals working on highly innovative enterprise projects & products. Our customer base includes Fortune 100 retail and CPG companies, leading store chains, fast growth fintech, and multiple Silicon Valley startups.\nWhat makes Confiz stand out is our focus on processes and culture. Confiz is ISO 9001:2015 (QMS), ISO 27001:2022 (ISMS), ISO 20000-1:2018 (ITSM) and ISO 14001:2015 (EMS) Certified. We have a vibrant culture of learning via collaboration and making workplace fun.\nPeople who work with us work with cutting-edge technologies while contributing success to the company as well as to themselves.\nTo know more about Confiz Limited, visit https://www.linkedin.com/company/confiz/",
+    "details_text": "Fully Remote\nFull-time\nInformation Technology\n2170",
+    "scope": {
+      "title": "main h1.heading",
+      "description": "main div.job-details (full visible description)",
+      "location": "ul.list-job-specifics li with map-marker icon",
+      "details": "remaining ul.list-job-specifics items (work mode, employment type, department, job number)",
+      "excluded": "Back to Careers Home link, Share, Apply Now button, header, 'powered by' footer"
+    },
+    "location_text": "San Jose, Costa Rica",
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T21:52:10.598362+00:00",
+      "sha256": "d79207d9aaa6360de328ea1b89ea9d7f24a8abb43042cb14b4d521b07a23044c"
+    },
+    {
+      "observed_at": "2026-12-15T21:52:13.605331+00:00",
+      "sha256": "d79207d9aaa6360de328ea1b89ea9d7f24a8abb43042cb14b4d521b07a23044c"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://confiz.simplicant.com/jobs/63103-data-platform-engineer-python-gcp-airflow-terraform-level-iii-costa-rica-only/detail",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T21:52:15.270926+00:00"
+}

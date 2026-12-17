@@ -147,7 +147,9 @@ Case-specific judgments to keep in mind:
    - BL04: the location line reads "Remote in Chile / Remote in Philippines /
      Remote in Latin America / Remote in Argentina". The model called it
      ineligible 2 of 5 times and unknown 3 of 5, although Latin America includes
-     Costa Rica. Details and a proposed rule: `ISSUE_BL04_LATAM_COUNTRY_LIST.md`.
+     Costa Rica. Details and a proposed rule were in
+     `ISSUE_BL04_LATAM_COUNTRY_LIST.md`, removed in #33
+     (`git show ee2f466^:ISSUE_BL04_LATAM_COUNTRY_LIST.md`).
    - Borderline cases occasionally flip: a bare US region label (BL11), and on
      the held-out set a perks line ("anywhere in South America") overriding the
      role header (GOL04).
@@ -201,7 +203,7 @@ separate discovery onboarding first if the company is not in the catalog.
 
 A test protects the discovery-only boundary of `integrate-company`.
 
-[README.md](../README.md#reviewing-posting-acquisition)
+[posting-acquisition.md](../.claude/rules/posting-acquisition.md)
 records the exact flags, contexts, exit codes, no-clobber publication, and manual
 lock recovery. The command shares production acquisition orchestration under an
 equivalent context, not durable retries or browser-provisioning policy. Probe and

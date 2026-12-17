@@ -1,0 +1,68 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.4059248750563711,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.39735841704532504,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 46,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 12.498051000060514,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.11988229199778289,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 46,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 12.361921915900894,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 8366,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T23:09:50.014272+00:00",
+  "company_slug": "simspace",
+  "content_hash": "0968fd99bdf4a9532cf5a338d8f6045681254b91ea5010405f333af8a2672856",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "83533fadf1c12aaa37dc5813522f19f2769f65e8849d20fd555fb3a61b91b792",
+    "page.html": "fcb4cdd100ede144ca4b9acdf2d1eda02a473ca1d63008d9b8edaa0451ed8308"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "rendered_jsonld",
+  "resolved_url": "https://jobs.ashbyhq.com/simspace-corporation/b5f51280-cf9a-4cd5-a224-724d4f5d13e2",
+  "retrieved_at": "2026-12-15T23:09:37.528694+00:00",
+  "source_url": "https://jobs.ashbyhq.com/simspace-corporation/b5f51280-cf9a-4cd5-a224-724d4f5d13e2",
+  "status": "success",
+  "title": "Senior Cyber Range Engineer"
+}

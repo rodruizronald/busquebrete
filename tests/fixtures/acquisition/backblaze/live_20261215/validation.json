@@ -1,0 +1,55 @@
+{
+  "status": "success",
+  "validation_type": "automated_browser_comparison",
+  "human_approval": false,
+  "company": "backblaze",
+  "selected_url": "https://job-boards.greenhouse.io/backblaze/jobs/5440026008",
+  "acquisition_context": "browser-fallback",
+  "validated_at": "2026-12-15T21:49:32.298063+00:00",
+  "completeness_criterion": "full_reference_passages_unicode_nfkc_whitespace_any_order",
+  "checks": {
+    "title": true,
+    "description": true,
+    "location": true,
+    "capture_integrity": true
+  },
+  "source_location_absent": false,
+  "omissions": [],
+  "required_excerpts": [
+    "Site Reliability Engineer I",
+    "About Backblaze",
+    "Backblaze is the object storage leader in the open cloud movement, fueling customer success with cloud storage built purposefully to unlock budgets, unburden administrators, and unleash innovators. Together with our partners, we're helping customers break free from the restrictive, overpriced legacy solutions that hold them back, and blaze forward with the full power of the open cloud in their hands.",
+    "Founded in 2007, we scaled the business with less than $3 million in outside funding until 2021, when we did a traditional IPO on the Nasdaq stock exchange. Today, Backblaze generates over $100m in revenue and is the leading specialized storage cloud—managing over three billion gigabytes of data storage for 500K+ customers in 175+ countries, including businesses, developers, IT professionals, and individuals.",
+    "What You’ll Do",
+    "First Line of Defense: Act as the primary point of contact for customer-affecting technical issues and lead real-time incident resolution.",
+    "Incident Management: Adhere to incident management protocols and drive post-mortems to capture process improvements and root-cause analyses.",
+    "Monitoring & Alerting: Monitor and respond to Zabbix, Grafana and Opensearch alerts—taking direct remediation steps or managing seamless escalations.",
+    "Infrastructure & Pod Health: Ensure the health and reliability of storage pods across all sites (defining and refining monitoring alert definitions and completing daily tasks relating to hardware replacement diagnosis, system troubleshooting and executing needed configuration changes via Ansible and a Git repository framework).",
+    "Data Center Tech Support: Serve as an escalation point for Data Center Technicians regarding advanced pod troubleshooting, deployment queries, migration issues, and Ansible playbooks.",
+    "Migrations & Provisioning: Manage pre-deployment configuration and testing for Vault systems, initiate Vault migrations, and perform health checks on migration pods.",
+    "Code Deployments: Use Jenkins to deploy code updates across all our environments.",
+    "Network & Operations: Identify and escalate network anomalies, document network IP assignments for upcoming deployments, and track server farm releases/updates.",
+    "Automation & Process: Identify opportunities to automate daily operational tasks and document workflow procedures.",
+    "On-Call & Flexibility: Participate in an on-call rotation shift, with flexibility to work outside standard business hours (including weekends, evenings, or holidays) as operational needs arise.",
+    "The Right Fit",
+    "Experience: 2–4 years of hands-on experience in Systems Administration, Linux Operations, or SRE environments.",
+    "Technical Fundamentals: Strong foundational understanding of Linux systems, command-line interfaces, network cabling/topologies, and IP network classifications.",
+    "Problem Solving & Automation: Analytical mindset with a drive to learn, troubleshoot complex hardware/software interactions, and automate repetitive tasks.",
+    "Communication: Excellent cross-functional communication and collaboration skills with both technical and non-technical stakeholders.",
+    "Diversity, Equity, & Inclusion",
+    "Even if you don’t meet 100% of the qualifications listed above, we still encourage you to apply! Learning, developing, and growing are key parts of our culture.",
+    "At Backblaze, diversity, equity, and inclusion are core to our values. We are committed to fostering a workplace where all employees feel a sense of belonging regardless of race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, or veteran status.",
+    "Backblaze is an Equal Opportunity Employer (EOE) and participates in E-Verify.",
+    "Remote - Colombia ; Remote - Costa Rica ; Remote - Mexico"
+  ],
+  "content_hash": "7183c6a2b31760ed9d415e87ecceba15ff94e2961c19b6ba5de0982be1910d59",
+  "file_digests": {
+    "page.html": "7209b71d2f9158d18026c4f1d01b750b0edeceab402240a4377c85c2ba5fd2c3",
+    "content.txt": "3896586b8bf41b220b8f2909f6e2b776e844d5557f450459a4bb6623320fe068",
+    "meta.json": "e2cd0db37acb8c78e349a7f0b181b96c703d6cfcb715a9d8f3ddbfeb88f7c693",
+    "reference.json": "804ce7d3e13d9ccf6ac790c0bd59ef8241da6aab35f4daa0bf8fa595bd5b62b3"
+  },
+  "observations": {
+    "blocking": false
+  }
+}

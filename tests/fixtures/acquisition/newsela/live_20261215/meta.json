@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.49520062492229044,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.4696677910396829,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 4393,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:58:59.113311+00:00",
+  "company_slug": "newsela",
+  "content_hash": "2bc035fbf97cdbb5c17f054cc532b40d474e73acc49d87fd413cf5f06a047571",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "788c3c5324826b71146fc809bfab51ef55ab17b96dcd88dc9487df96f11c57e1",
+    "page.html": "d086f2629670daf85bc767694efcd4372ead32089753701ae97e3c41acb8f441"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://job-boards.greenhouse.io/newsela/jobs/8430641",
+  "retrieved_at": "2026-12-15T21:58:58.966734+00:00",
+  "source_url": "https://job-boards.greenhouse.io/newsela/jobs/8430641",
+  "status": "success",
+  "title": "Contractor: Customer Support Representative (Philippines, US hours)"
+}

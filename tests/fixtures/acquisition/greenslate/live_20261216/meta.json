@@ -1,0 +1,48 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.31781579204835,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.28678750002291054,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 7065,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:35:08.456381+00:00",
+  "company_slug": "greenslate",
+  "content_hash": "7fe6436f064892580eae33f8ea81fbf632d1e309b84fa487991bd0e38c9be8ec",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "85fc81acc01d7402186f8258840357c99a9c8a94a1f1908f27de2d787609d77e",
+    "page.html": "d345146ca8beb3ddc57ead5071b29815b741138fc118e7268c3445a29f8ed879"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 2,
+      "file": "page.html",
+      "rule": "credential_assignment"
+    }
+  ],
+  "method": "jsonld",
+  "resolved_url": "https://gslate.applytojob.com/apply/JNVJXhb5cK/Digital-Implementation-Specialist-II",
+  "retrieved_at": "2026-12-16T01:35:08.249613+00:00",
+  "source_url": "https://gslate.applytojob.com/apply/JNVJXhb5cK/Digital-Implementation-Specialist-II",
+  "status": "success",
+  "title": "Digital Implementation Specialist II"
+}

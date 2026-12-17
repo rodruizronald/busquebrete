@@ -1,0 +1,68 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.7009882089914754,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.6922536659985781,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 10,
+          "step": "http"
+        }
+      ]
+    },
+    {
+      "category": null,
+      "elapsed_s": 14.981145708006807,
+      "force_rendered": true,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "rendered_jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 1.2363514580065385,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 10,
+          "step": "http"
+        },
+        {
+          "elapsed_s": 13.69926258304622,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 4553,
+          "step": "render"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T23:07:15.312689+00:00",
+  "company_slug": "athenaworks",
+  "content_hash": "44f474918c8bcb10561a911d61bb4926627461df74bad26f193f7181c0468b41",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "1f7e90ab98dd8c8c309ff9297a4d99bea81bb769f476909ba0cc941200c6a2f9",
+    "page.html": "dd55d2599a8cbf575a3a130095fd868bebfcd19428f0bc45452a7e739c28804f"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "rendered_jsonld",
+  "resolved_url": "https://recruiterflow.com/db_84d9b0015205ce7ab8380a53a0ac4024/jobs/551",
+  "retrieved_at": "2026-12-15T23:07:01.460462+00:00",
+  "source_url": "https://recruiterflow.com/db_84d9b0015205ce7ab8380a53a0ac4024/jobs/551",
+  "status": "success",
+  "title": "Senior Product Owner"
+}

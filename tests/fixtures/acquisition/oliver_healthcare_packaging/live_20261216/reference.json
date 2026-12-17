@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://oliver1.csod.com/ux/ats/careersite/1/home/requisition/342",
+  "observed_url": "https://oliver1.csod.com/ux/ats/careersite/1/home/requisition/342?c=oliver1",
+  "observation_started_at": "2026-12-16T01:37:10.325430+00:00",
+  "observation_finished_at": "2026-12-16T01:37:25.245169+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "https://oliver1.csod.com/ux/ats/careersite/1/home?c=oliver1&lq=Costa%20Rica&pl=ChIJJcmsIWLlko8RK5qBNSX3VGI",
+      "observed_at": "2026-12-16T01:37:09.618549+00:00",
+      "visible_link": {
+        "url": "https://oliver1.csod.com/ux/ats/careersite/1/home/requisition/342",
+        "title": "Sr. Packaging Engineer- Costa Rica"
+      },
+      "outcome": "previously selected posting URL reopened and still shows the open posting; used"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:37:23.740931+00:00",
+      "sha256": "12c77077e67c3d56b775746b3f8832545f67e3c2b21cbc9252532961495e65d6"
+    },
+    {
+      "observed_at": "2026-12-16T01:37:25.245161+00:00",
+      "sha256": "12c77077e67c3d56b775746b3f8832545f67e3c2b21cbc9252532961495e65d6"
+    }
+  ],
+  "snapshot": {
+    "title": "Sr. Packaging Engineer- Costa Rica",
+    "description": "Sr. Packaging Engineer-Costa Rica (REMOTE)\nPosition Summary\nThe Senior Packaging Engineer Role is dedicated to the design, development, and lifecycle management of flexible sterile barrier systems. This role combines advanced packaging engineering expertise, hands-on laboratory expertise with direct customer engagement to support product design and development, defect investigations, regulatory compliance, and continuous improvement initiatives. The position independently serves as a key technical interface between customers, Sales, Quality, Operations, R&D, and global Oliver Healthcare Packaging sites.\nPrimary Responsibilities\nCommercial Support\nLead packaging design consultation, provide material selection guidance and product recommendations aligned with customer design requirements.\nDevelop and evaluate packaging concepts and prototypes for CleanCut Card, pouch, tray, and other types of sterile barrier systems.\nLead defect analysis investigations and provide corrective action recommendations.\nDeliver regulatory education and consultation related to ISO 11607 and sterile barrier systems.\nDevelop and deliver technical training materials to support customer engagement and understanding.\nUtilize CRM systems to track and manage customer technical requests and project activity.\nPartner with Marketing on technically driven initiatives to support growth.\nContribute to the development and refinement of technical marketing materials (e.g., product data sheets, comparison tools, and reference guides).\nLaboratory Setup, Operations & Technical Testing\nDesign and implement testing equipment, test methods and procedures for a packaging test laboratory the Costa Rica Technical Center.\nPerform packaging testing, material characterization, and analytical testing to support customers in the region. Includes sterile barrier systems and materials, protective packaging, packaging systems and ink systems for printed content.\nDevelop, maintain, and execute laboratory test procedures in alignment with ISO, ASTM, and industry standards.\nMaintain laboratory equipment, calibration schedules, and workspace organization.\nUtilize and improve lab management software platforms to prioritize, schedule, and track lab activities.\nTechnical Investigation & Continuous Improvement\nLead complex product-performance, defect, and root-cause investigations; define test plans, analyze data, document conclusions, and recommend corrective or preventive actions.\nAnalyze trends in product performance and field data.\nIdentify opportunities for process optimization and capability enhancement.\nPrepare clear technical reports and communicate findings, limitations, risks, and recommendations to internal and external stakeholders.\nSupport specification development and change management initiatives.\nOperations, Quality Assurance and Supply Chain support\nProvide technical support for customer complaints and CAPA investigations across multiple production sites.\nCollaborate with Process Engineering and Quality Assurance teams to support product evaluations and validations.\nPartner with the Product Specifications Team to develop and maintain specifications that align with internal standards and customer expectations.\nSupport supplier qualification, change control, and supplier CAPA processes, including technical evaluations and written summaries for customer communication.\nSafety\nWork with the EHS Department to ensure that test lab facility, equipment and procedures comply with Oliver’s standard regulatory requirements.\nEnsure that all potentially hazardous materials in lab and testing areas are properly stored and labeled.\nEnsure all new materials and testing procedures are evaluated for potential safety risks.\nPreferred Qualifications\nEducation and/or Experience:\nDegree in Packaging Engineering, Engineering, Chemistry, or related field.\n7+ years of relevant experience in packaging engineering or similar discipline.\nStrong understanding of sterile barrier systems and flexible packaging design.\nWorking knowledge of ISO 11607, ISO 13485, and applicable ASTM standards.\nFamiliarity with flexible packaging converting and sealing equipment.\nExperience applying quality and statistical tools such as DFMEA, DOE, Gauge R&R, SPC, and Process Capability.\nSkilled using statistical and analysis tools such as Excel and MiniTab.\nStrong analytical and problem-solving ability with demonstrated data interpretation skills.\nAbility to read and interpret technical standards, scientific documentation, and regulatory requirements.\nInterpersonal Skills:\nStrong written and verbal communication skills.\nFluency in English and Spanish.\nAbility to present technical information clearly to internal and external stakeholders.\nEffective collaboration with international Oliver technical services teams to troubleshoot issues and support global customers.\nOther Skills\nSelf-motivated and capable of working independently.\nOrganized and detail-oriented with strong project ownership.\nEssential Functions\nThe ability to predictably and regularly attend work and to be punctual.\nThe ability to read and understand documents and drawings.\nThe ability to work cooperatively with others.\nThe ability to deal politely and professionally with customers and/or coworkers.\nThe ability to follow direction or instruction.\nThe ability to use a computer to communicate, create, and access information.\nThe ability to lift up to 25 pounds.\nThe ability to sit, stand and walk.\nThe ability to clearly see and identify colors.\nWorking Conditions\nThis position operates in laboratory, manufacturing and professional office environments. This role routinely uses standard office equipment such as computers, phones and photocopiers. This role also uses laboratory equipment.\nSpecial Requirements\nAbility to travel (US and internationally)\nAbility to work evenings\nAbility to work weekends",
+    "details_text": "",
+    "location_text": "Costa Rica",
+    "scope": {
+      "title": "job details banner h1",
+      "description": "job details ad panel (posting body)",
+      "location": "first cell of the banner location row (Costa Rica)",
+      "excluded": "sign-in/profile/language menu, requisition id, apply/share/save buttons, posted-on date, Back to Search, footer"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:37:55.928260+00:00",
+      "sha256": "12c77077e67c3d56b775746b3f8832545f67e3c2b21cbc9252532961495e65d6"
+    },
+    {
+      "observed_at": "2026-12-16T01:37:57.442396+00:00",
+      "sha256": "12c77077e67c3d56b775746b3f8832545f67e3c2b21cbc9252532961495e65d6"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://oliver1.csod.com/ux/ats/careersite/1/home/requisition/342",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-16T01:37:59.101294+00:00"
+}

@@ -1,0 +1,59 @@
+{
+  "selected_url": "https://techwarely.com/careers/589ac8d3-82d8-4ad5-9741-3f95113f0c60",
+  "observed_url": "https://techwarely.com/careers/589ac8d3-82d8-4ad5-9741-3f95113f0c60",
+  "observation_started_at": "2026-12-15T22:03:30.499385+00:00",
+  "observation_finished_at": "2026-12-15T22:03:41.332753+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "catalog job_board_url",
+      "observed_at": "2026-12-15",
+      "visible_link": {
+        "url": "https://techwarely.com/careers/589ac8d3-82d8-4ad5-9741-3f95113f0c60",
+        "title": "Senior Full Stack Engineer"
+      },
+      "outcome": "open; selected earlier today from the visible listing during the earlier title/location check"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-15T22:03:39.823311+00:00",
+      "sha256": "e1402e561977e06093599127df70a8a11a82f4ce39da010cca4b5cb42fab7ba5"
+    },
+    {
+      "observed_at": "2026-12-15T22:03:41.332753+00:00",
+      "sha256": "e1402e561977e06093599127df70a8a11a82f4ce39da010cca4b5cb42fab7ba5"
+    }
+  ],
+  "snapshot": {
+    "title": "Senior Full Stack Engineer",
+    "description": "# Senior Full-Stack Engineer\nEnterprise applications | Senior engineering depth | AI-assisted delivery | Hands-on technical contribution\nAbout the Opportunity\nOur client is enhancing the enterprise web applications that support essential business processes across the NAM market. We're looking for a hands-on Senior Full-Stack Engineer to design and deliver production solutions, and to help the team strengthen its engineering practices and its use of AI-assisted development.\nThis role calls for more than familiarity with React, Node.js and PostgreSQL. You'll apply strong software-engineering fundamentals, turn business needs into maintainable designs, and take ownership of the correctness, security, reliability and supportability of what you build.\nYou'll design, build, test, deploy and support enterprise-grade web solutions with React, Vite, TypeScript, Node.js, PostgreSQL and AWS, following a Spec Driven Development approach in which clear specifications guide implementation, testing and delivery. You'll work closely with solution architecture, product, platform and DevOps, quality engineering, security, distributed delivery teams and business stakeholders.\nRole Purpose\nOwn features end to end across the application stack, from user experience and component design through Node.js services, enterprise APIs and data models, to AWS-hosted production environments. Combine hands-on delivery with sound design judgment, contribute to the team's technical decisions, and help make disciplined, AI-assisted engineering part of everyday practice.\nPrimary Focus\nDelivery Scope\nTeam Contribution\nFull-stack application engineering\nDesign, build, integration, testing, deployment and support\nDesign input, AI-assisted engineering practices and mentoring\nKey Responsibilities\nFull-Stack Application Engineering\nDevelop responsive, accessible and maintainable web applications using React, Vite and TypeScript.\nDesign reusable components, state-management approaches and consistent user-interface patterns.\nDesign, build and maintain Node.js and Express services, APIs and application business logic.\nModel data with PostgreSQL and Prisma, including appropriate transaction and concurrency strategies.\nApply asynchronous programming, structured error handling, logging, validation, auditability and performance engineering across the solution.\nArchitecture, API, Integration, Identity and Security\nDefine clear service boundaries and create versioned, maintainable REST APIs and OpenAPI 3.1 specifications.\nImplement and maintain API exposure and integration patterns, including approved routing, security, traffic-control and observability policies.\nImplement authentication and authorization requirements across front-end and back-end components.\nProtect sensitive data and apply least privilege, secure coding, input validation, dependency management and auditability practices.\nIntegrate applications with internal and external enterprise systems and maintain clear API and data contracts.\nAI-Assisted Engineering and Technical Contribution\nFollow a Spec Driven Development approach while retaining responsibility for correctness, security, maintainability and licensing compliance.\nWrite clear specifications, acceptance criteria, implementation plans and API/data contracts that guide human and AI-assisted implementation.\nUse AI agents to accelerate implementation, testing, refactoring and documentation within approved architectural boundaries.\nIndependently verify AI-generated code, tests, documentation and design recommendations before they are accepted into the product.\nHelp establish practical patterns and guardrails for AI-assisted delivery, and coach other engineers in using them effectively.\nContribute forward-looking ideas, challenge assumptions constructively and help drive adoption of modern engineering practices, while staying hands-on and delivery-focused.\nQuality, Delivery and Production Ownership\nCreate and maintain automated unit, integration and Playwright browser tests as part of feature delivery.\nParticipate in technical design, refinement, estimation, code reviews and agreed quality gates.\nWork with AWS Platform / DevOps engineers on CI/CD pipelines, environments, monitoring and release readiness.\nSupport deployment, hypercare, incident diagnosis, root-cause analysis and Level 3 production support.\nMaintain technical documentation, reusable standards and knowledge-transfer materials.\nRequired Technical Skills\nEngineering Depth\nStrong understanding of component and state design, asynchronous programming, API and service boundaries, data modelling, transactions and concurrency, authentication versus authorization, and application performance.\nAbility to apply these principles to unfamiliar requirements and technologies, explain trade-offs and make sound design decisions.\nStrong understanding of domain-driven design, bounded contexts, contract-first development, single-source-of-truth principles, deterministic logic and independently deployable services.\nStrong TypeScript practices, including strict type safety and disciplined avoidance of unsafe bypasses.\nStrong debugging and problem-solving skills across the browser, services, APIs, data, identity and production environment.\nCore Full-Stack and Delivery Skills\nReact, Vite, TypeScript and Node.js\nGitHub Spec Kit with GitHub Copilot / Claude Code\nPostgreSQL and practical relational data modelling\nREST APIs, OpenAPI 3.1, and Kong or a comparable enterprise API gateway\nOAuth 2.0, OpenID Connect, authentication, authorization, auditability and secure coding\nAutomated unit, integration and browser testing\nGit, CI/CD practices, application logging, monitoring and production diagnostics\nAWS-hosted application environments and awareness of containerized applications\nRequired Experience\n6+ years of experience\nStrong hands-on experience delivering and supporting production web applications using React, TypeScript, Node.js and PostgreSQL.\nHands-on experience with GitHub Spec Kit.\nTechnical contribution beyond your own tasks, such as design decisions, engineering standards, mentoring or cross-team collaboration.\nExperience designing service boundaries, enterprise APIs, data models, transaction handling and secure identity patterns.\nEvidence of solving performance, reliability, security or maintainability challenges in production systems.\nExperience using AI coding tools to accelerate delivery while independently reviewing and validating generated outputs.\nExperience collaborating with architects, platform engineers, quality engineers, security partners, business stakeholders and distributed delivery teams.\nAbility to take ownership from ambiguous requirements through design, implementation, deployment, support and continuous improvement.\nPreferred or Rapidly Learnable Skills\nPrisma, AsyncAPI, OpenTelemetry, Vitest, Supertest, and repository-specific specification and governance workflows\nEnterprise integration and event-driven architecture patterns\nInfrastructure-as-code, containerized applications and practical DevOps fundamentals on AWS\nWholesale, retail, B2B commerce, order management, supply chain, sales planning or enterprise operations experience\nExperience helping a team adopt new engineering methods, tools or practices\nExperience coaching engineers and influencing technical decisions without formal authority\nSuccess Measures: First 6 Months\nDeliver production-ready full-stack features that meet agreed priorities and engineering standards.\nOwn the design and implementation of assigned features, and contribute sound input to technical decisions and code reviews.\nWrite clear specifications, acceptance criteria and API/data contracts for the features you deliver.\nUse AI-assisted engineering to speed up delivery without compromising correctness, security or maintainability.\nImprove performance, reliability, security, test coverage, documentation and production-support readiness in your areas.\nShare reusable patterns and knowledge with NAM and distributed delivery teams.\nIdeal Candidate Profile\nA hands-on senior full-stack engineer with deep software-engineering fundamentals and a strong delivery track record. This person moves comfortably across the stack (React and TypeScript user experiences, Node.js services, APIs, identity, PostgreSQL, testing, performance and production diagnostics) while keeping the overall solution in view.\nThey bring a forward-looking mindset, especially around the responsible use of AI-assisted engineering, and share what they learn with the team. They are pragmatic, collaborative and accountable, and can turn ambiguous business needs into secure, maintainable, production-ready applications.",
+    "details_text": "Senior Full Stack Engineer\nRemote\n🇦🇷 🇧🇷 🇨🇴\nArgentina, Brazil, Colombia\nStack\nReact\nTypeScript\nNode.js\nPostgreSQL\nExpress\nREST API\nOpenAPI 3.1\nCI/CD\nLocation\nRemote\nHiring in\nArgentina, Brazil, Colombia\nCompensation\nUSD",
+    "location_text": "Argentina, Brazil, Colombia",
+    "scope": {
+      "title": "visible role title heading",
+      "description": "visible job description block, one block/list item per line",
+      "location": "visible location string in the job header",
+      "excluded": "site navigation, breadcrumb, I'm interested button, Back to all roles, Apply now / email CTA, site footer; site-wide template passages shown on every posting of this company (operator decision 2026-12-15): see excluded_template_passages",
+      "excluded_template_passages": [
+        "Software Engineer"
+      ],
+      "excluded_template_note": "Visible on the page and removed from the required reference after observation; stability_reads hash the full observed text including these passages."
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-15T22:03:54.120598+00:00",
+      "sha256": "e1402e561977e06093599127df70a8a11a82f4ce39da010cca4b5cb42fab7ba5"
+    },
+    {
+      "observed_at": "2026-12-15T22:03:55.625789+00:00",
+      "sha256": "e1402e561977e06093599127df70a8a11a82f4ce39da010cca4b5cb42fab7ba5"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://techwarely.com/careers/589ac8d3-82d8-4ad5-9741-3f95113f0c60",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-15T23:41:50.848882+00:00"
+}

@@ -3,10 +3,11 @@
 The pure derivation helper is the single "contract" every launch site
 depends on: given a Chromium UA string, strip the
 ``HeadlessChrome/<v>`` product token so the WAF class described in
-``blockers/INTEGRATION_BLOCKERS.md`` (C14) does not 403 the request.
+``.claude/skills/integrate-company/references/blocker-classes.md`` (C14)
+does not 403 the request.
 These tests lock in the byte-exact transform. The resolver's checks
 against a real Chromium launch live in
-``tests/snapshots/test_plausible_ua.py``, because this suite runs
+``tests/snapshots/test_runtime_browser.py``, because this suite runs
 without a browser installed.
 
 The async tests follow the same pattern as
@@ -38,7 +39,8 @@ from job_discovery.settings import (
 )
 
 # Representative Chromium headless UA at the time of the C14 isolation
-# experiment (Dev.Pro; see C14 in ``blockers/INTEGRATION_BLOCKERS.md``).
+# experiment (Dev.Pro, C14; recorded in the catalogue removed in #33:
+# ``git show ee2f466^:blockers/INTEGRATION_BLOCKERS.md``).
 # Fixed literal on purpose: the test locks the transform's byte-exact
 # behaviour, so version churn in Playwright's bundled Chromium must not
 # invalidate the golden.
@@ -212,9 +214,7 @@ class TestLaunchCaptureBrowser:
     tried first, what happens when it is missing, which exceptions are
     treated as "Chrome absent", and — the bug this class was written
     for — that the returned UA comes from the instance that actually
-    launched rather than from the module-level
-    :func:`plausible_headless_ua` cache, which is derived from a
-    *different* binary and would advertise the wrong major version.
+    launched, so it never advertises another binary's major version.
     """
 
     _CHROME_UA = (

@@ -1,8 +1,8 @@
 """Unit tests for the agent-less multi-state union path.
 
 Drives :meth:`DomStrategy._extract_prefiltered` directly with a stub
-:class:`BrowserSession` and monkeypatched
-:func:`collect_job_links` / :func:`plausible_headless_ua`, so no
+Playwright browser (``async_playwright`` and ``launch_capture_browser``
+are monkeypatched) and a monkeypatched :func:`collect_job_links`, so no
 network is opened and no Chromium binary is launched. The five
 acceptance-criteria areas map to one test class each below.
 
@@ -46,6 +46,7 @@ from job_discovery.domain.region import COSTA_RICA_LATAM
 from job_discovery.extraction.base import RunContext
 from job_discovery.extraction.dom import strategy as strategy_mod
 from job_discovery.extraction.dom.strategy import DomStrategy
+from job_discovery.settings import CaptureBrowser
 
 
 def _run[T](coro: Coroutine[Any, Any, T]) -> T:
@@ -86,56 +87,71 @@ def _run[T](coro: Coroutine[Any, Any, T]) -> T:
 
 
 class _StubPage:
-    """Minimal stub returned by :meth:`_StubBrowserSession.get_current_page`.
+    """Stub Playwright page recording ``goto`` and ``evaluate`` calls.
 
-    The only method :meth:`_extract_prefiltered` invokes on the page is
-    ``evaluate`` — inside the ``RENDER_SCROLL_COUNT`` scroll loop, with
-    the ``window.scrollBy(0, window.innerHeight)`` JS. The stub swallows
-    the call and returns ``None``.
+    ``evaluate`` is only called inside the ``RENDER_SCROLL_COUNT`` scroll
+    loop. ``raise_on_goto`` is an optional pre-seeded exception raised on
+    the first ``goto``.
     """
 
     def __init__(self) -> None:
+        self.goto_calls: list[str] = []
         self.evaluate_calls: list[str] = []
+        self.raise_on_goto: Exception | None = None
+
+    async def goto(self, url: str, **_kwargs: Any) -> None:
+        self.goto_calls.append(url)
+        if self.raise_on_goto is not None:
+            raise self.raise_on_goto
 
     async def evaluate(self, js: str, *args: Any) -> Any:
         self.evaluate_calls.append(js)
         return None
 
 
-class _StubBrowserSession:
-    """Stub :class:`BrowserSession` recording the navigate/start/stop trace.
+class _StubBrowser:
+    """Stub Playwright browser recording the launch/close trace."""
 
-    Constructed by :func:`_make_patched`'s fake factory (which replaces
-    ``strategy_mod.BrowserSession``); every field is a plain observable
-    the tests read after the run.
+    def __init__(self, headless: bool) -> None:
+        self.headless = headless
+        self.page = _StubPage()
+        self.user_agents: list[str | None] = []
+        self.close_count = 0
 
-    ``raise_on_navigate`` is an optional pre-seeded exception. When
-    non-``None`` it is raised on the first ``navigate_to`` call — used
-    by the error-path test to verify the ``finally`` still runs
-    ``stop``.
+    async def new_page(self, *, user_agent: str | None = None) -> _StubPage:
+        self.user_agents.append(user_agent)
+        return self.page
+
+    async def close(self) -> None:
+        self.close_count += 1
+
+
+class _StubPlaywright:
+    async def __aenter__(self) -> _StubPlaywright:
+        return self
+
+    async def __aexit__(self, *exc: object) -> None:
+        return None
+
+
+def _install_browser_stubs(
+    monkeypatch: pytest.MonkeyPatch, state: dict[str, Any]
+) -> None:
+    """Replace the Playwright launch in ``strategy`` with stubs.
+
+    The launched :class:`_StubBrowser` is stored in ``state["browser"]``;
+    ``state["launch_count"]`` counts launches.
     """
+    state.setdefault("launch_count", 0)
 
-    def __init__(self, browser_profile: Any = None) -> None:
-        self.browser_profile = browser_profile
-        self.navigate_calls: list[str] = []
-        self.start_count = 0
-        self.stop_count = 0
-        self._page: _StubPage = _StubPage()
-        self.raise_on_navigate: Exception | None = None
+    async def fake_launch(_playwright: Any, *, headless: bool = True) -> Any:
+        browser = _StubBrowser(headless)
+        state["browser"] = browser
+        state["launch_count"] += 1
+        return CaptureBrowser(browser=browser, user_agent="TestAgent/1.0 (Chrome/999)")  # type: ignore[arg-type]
 
-    async def start(self) -> None:
-        self.start_count += 1
-
-    async def stop(self) -> None:
-        self.stop_count += 1
-
-    async def navigate_to(self, url: str) -> None:
-        self.navigate_calls.append(url)
-        if self.raise_on_navigate is not None:
-            raise self.raise_on_navigate
-
-    async def get_current_page(self) -> _StubPage:
-        return self._page
+    monkeypatch.setattr(strategy_mod, "async_playwright", _StubPlaywright)
+    monkeypatch.setattr(strategy_mod, "launch_capture_browser", fake_launch)
 
 
 # ---------------------------------------------------------------------------
@@ -162,28 +178,19 @@ def patched(monkeypatch: pytest.MonkeyPatch) -> dict[str, Any]:
 
     - Seed with per-state collector return values via ``state["states"]``
       (a list-of-lists; index N is served on the N-th collector call).
-    - Read the constructed :class:`_StubBrowserSession` instance via
-      ``state["session"]`` (populated when
-      :meth:`_extract_prefiltered` constructs the session).
+    - Read the launched :class:`_StubBrowser` via ``state["browser"]``
+      and the launch count via ``state["launch_count"]``.
     - Read the recorded ``collect_job_links`` per-call kwargs via
       ``state["collect_calls"]``.
     """
     state: dict[str, Any] = {
-        "session": None,
+        "browser": None,
         "states": [],
         "collect_calls": [],
     }
 
-    def fake_session_factory(*, browser_profile: Any = None) -> _StubBrowserSession:
-        sess = _StubBrowserSession(browser_profile=browser_profile)
-        state["session"] = sess
-        return sess
-
-    async def fake_ua() -> str:
-        return "TestAgent/1.0 (Chrome/999)"
-
     async def fake_collect(
-        session: Any,
+        page: Any,
         base_path: str,
         origin: str,
         *,
@@ -202,7 +209,7 @@ def patched(monkeypatch: pytest.MonkeyPatch) -> dict[str, Any]:
         idx = len(state["collect_calls"])
         state["collect_calls"].append(
             {
-                "session": session,
+                "page": page,
                 "base_path": base_path,
                 "origin": origin,
                 "min_depth": min_depth,
@@ -216,8 +223,7 @@ def patched(monkeypatch: pytest.MonkeyPatch) -> dict[str, Any]:
     async def instant_sleep(_seconds: float) -> None:
         return None
 
-    monkeypatch.setattr(strategy_mod, "BrowserSession", fake_session_factory)
-    monkeypatch.setattr(strategy_mod, "plausible_headless_ua", fake_ua)
+    _install_browser_stubs(monkeypatch, state)
     monkeypatch.setattr(strategy_mod, "collect_job_links", fake_collect)
     monkeypatch.setattr(strategy_mod.asyncio, "sleep", instant_sleep)
     return state
@@ -277,7 +283,7 @@ class TestUnionAndDedup:
     ) -> None:
         """A state contributing no anchors is not an error — AC bullet 3.
 
-        The loop continues past an empty state, session.stop is called
+        The loop continues past an empty state, the browser is closed
         cleanly, and the report carries the surviving union from the
         other states with ``error=None``.
         """
@@ -292,7 +298,7 @@ class TestUnionAndDedup:
         assert report["jobs"] == ["https://example.com/jobs/a"]
         assert report["metadata"]["states_visited"] == 2
         assert report["metadata"]["error"] is None
-        assert patched["session"].stop_count == 1
+        assert patched["browser"].close_count == 1
 
 
 class TestPerStateThreading:
@@ -314,10 +320,12 @@ class TestPerStateThreading:
 
         _run(DomStrategy()._extract_prefiltered(company, ctx))
 
-        session = patched["session"]
-        assert session.start_count == 1
-        assert session.stop_count == 1
-        assert session.navigate_calls == [
+        browser = patched["browser"]
+        assert patched["launch_count"] == 1
+        assert browser.close_count == 1
+        assert browser.headless is True
+        assert browser.user_agents == ["TestAgent/1.0 (Chrome/999)"]
+        assert browser.page.goto_calls == [
             "https://example.com/careers?dept=eng",
             "https://example.com/careers?dept=ops",
         ]
@@ -422,11 +430,11 @@ class TestAgentLessProof:
 
 
 class TestErrorPath:
-    """Mid-run exception → error report, ``session.stop`` still runs — AC bullet 5.
+    """Mid-run exception → error report, the browser still closes — AC bullet 5.
 
     A collector raising on state 0 clears the union and folds the error
-    into the report; the ``finally`` block guarantees ``session.stop()``
-    is called exactly once. ``states_visited`` reflects the declared
+    into the report; the ``finally`` block guarantees the browser is
+    closed exactly once. ``states_visited`` reflects the declared
     URL count (not the successfully-completed count) per Task 3
     design.
     """
@@ -437,15 +445,7 @@ class TestErrorPath:
         # The ``patched`` fixture's scripted-list mechanism cannot make
         # collect_job_links raise, so this test re-installs the stubs
         # locally with a raising collector.
-        state: dict[str, Any] = {"session": None}
-
-        def fake_session_factory(*, browser_profile: Any = None) -> _StubBrowserSession:
-            sess = _StubBrowserSession(browser_profile=browser_profile)
-            state["session"] = sess
-            return sess
-
-        async def fake_ua() -> str:
-            return "TestAgent/1.0"
+        state: dict[str, Any] = {"browser": None}
 
         async def raising_collect(*args: Any, **kwargs: Any) -> list[str]:
             raise RuntimeError("matcher blew up")
@@ -453,8 +453,7 @@ class TestErrorPath:
         async def instant_sleep(_seconds: float) -> None:
             return None
 
-        monkeypatch.setattr(strategy_mod, "BrowserSession", fake_session_factory)
-        monkeypatch.setattr(strategy_mod, "plausible_headless_ua", fake_ua)
+        _install_browser_stubs(monkeypatch, state)
         monkeypatch.setattr(strategy_mod, "collect_job_links", raising_collect)
         monkeypatch.setattr(strategy_mod.asyncio, "sleep", instant_sleep)
 
@@ -467,13 +466,13 @@ class TestErrorPath:
 
         report = _run(DomStrategy()._extract_prefiltered(company, ctx))
 
-        # Union cleared, error string surfaced, session stopped once.
+        # Union cleared, error string surfaced, browser closed once.
         assert report["jobs"] == []
         assert report["metadata"]["error"] == "matcher blew up"
         assert report["metadata"]["total_jobs_found"] == 0
         # states_visited reflects the declared count, not the completed count.
         assert report["metadata"]["states_visited"] == 2
-        assert state["session"].stop_count == 1
+        assert state["browser"].close_count == 1
 
 
 class TestReportShapeByteStability:

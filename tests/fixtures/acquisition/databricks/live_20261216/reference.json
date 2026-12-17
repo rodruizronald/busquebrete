@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://www.databricks.com/company/careers/customer-success-operations-/scale-solution-engineer-8779018002",
+  "observed_url": "https://www.databricks.com/company/careers/customer-success-operations-/scale-solution-engineer-8779018002",
+  "observation_started_at": "2026-12-16T01:50:24.970851+00:00",
+  "observation_finished_at": "2026-12-16T01:50:37.322458+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "https://www.databricks.com/company/careers/open-positions?location=Costa%20Rica",
+      "observed_at": "2026-12-16T01:30:00+00:00",
+      "visible_link": {
+        "url": "https://www.databricks.com/company/careers/customer-success-operations-/scale-solution-engineer-8779018002",
+        "title": "Scale Solution Engineer"
+      },
+      "outcome": "previously selected posting URL still open with full posting body; reused"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:50:35.809371+00:00",
+      "sha256": "40a2e6cb6fdaa0e3b062e51555abdce26b49a6c231b2f567745e1a7fd3add307"
+    },
+    {
+      "observed_at": "2026-12-16T01:50:37.322446+00:00",
+      "sha256": "40a2e6cb6fdaa0e3b062e51555abdce26b49a6c231b2f567745e1a7fd3add307"
+    }
+  ],
+  "snapshot": {
+    "title": "Scale Solution Engineer",
+    "description": "CSQ427R351\nAt Databricks, we aim to empower our customers to solve the world's most challenging problems using the Data + AI Platform while putting trusted data and AI in the hands of every business user. As a Scale Solution Engineer, you play a critical role in advising customers across many stages of their lifecycle: from pre-sales evaluation through onboarding and into production, by building and working with AI-augmented workflows that enable one engineer to deliver quality guidance at scale.\nThe impact you will have:\nYou will ensure customers have an excellent experience by providing technical assistance across their lifecycle.\nYou will become an expert on the Databricks Data + AI Platform and guide customers in making the best technical decisions through AI-augmented workflows.\nYou will work directly with multiple customers concurrently to provide technical solutions.\nWhat we look for:\nExcellent communication and interpersonal skills, with the ability to assess customer needs, foster relationships, address objections, and effectively showcase the value of the Databricks Data + AI Platform.\nUndergraduate degree or higher in Computer Science, Information Systems, or similar relevant experience.\n1+ years of experience in a technical role, preferably in the Data, AI, or Cloud field.\nKnowledge of at least one of the following cloud platforms, AWS, Azure, or GCP, is required.\nKnowledge of AI-driven development with programming languages like Python or SQL.\nUnderstanding of the end-to-end data analytics and data engineering workflow.\nExcellent time management and prioritization skills.\nBonus: Experience in consulting or pre-sales roles, or with agentic solutions.\nAbout Databricks\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn, X, YouTube, and Instagram.\nBenefits\nAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here.\nOur Commitment to Diversity and Inclusion\nAt Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.\nCompliance\nIf access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.",
+    "details_text": "",
+    "location_text": "Heredia, Costa Rica",
+    "scope": {
+      "title": "hero h1",
+      "description": "main posting column (requisition code and body)",
+      "location": "hero location text node (read from the visible DOM; its container also holds the Apply now button, so the text node value is recorded)",
+      "excluded": "Apply now button, applicant privacy notice column, cookie banner, navigation, footer"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:51:07.548162+00:00",
+      "sha256": "40a2e6cb6fdaa0e3b062e51555abdce26b49a6c231b2f567745e1a7fd3add307"
+    },
+    {
+      "observed_at": "2026-12-16T01:51:09.062940+00:00",
+      "sha256": "40a2e6cb6fdaa0e3b062e51555abdce26b49a6c231b2f567745e1a7fd3add307"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://www.databricks.com/company/careers/customer-success-operations-/scale-solution-engineer-8779018002",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-16T01:51:26.867802+00:00"
+}

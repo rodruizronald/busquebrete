@@ -69,3 +69,26 @@ def test_identifier_never_falls_back_to_the_organization_name() -> None:
     assert property_value.identifier == "R-42"
     assert name_only.identifier is None
     assert plain.identifier == "R-43"
+
+
+def test_title_and_locations_decode_double_encoded_entities() -> None:
+    posting = extract_job_postings(
+        '<script type="application/ld+json">'
+        '{"@type":"JobPosting","title":"Security Engineer (AI &amp; Copilot)",'
+        '"identifier":{"value":"R&amp;D-1"},'
+        '"jobLocation":[{"address":{"addressLocality":"Bel&eacute;n",'
+        '"addressCountry":"CR"}},"Remote &amp; Hybrid"]}'
+        "</script>"
+    )[0]
+    assert posting.title == "Security Engineer (AI & Copilot)"
+    assert posting.locations == ("Belén, CR", "Remote & Hybrid")
+    assert posting.identifier == "R&amp;D-1"
+
+
+def test_decoded_title_is_unchanged_when_already_plain() -> None:
+    posting = extract_job_postings(
+        '<script type="application/ld+json">'
+        '{"@type":"JobPosting","title":"Research & Development Lead"}'
+        "</script>"
+    )[0]
+    assert posting.title == "Research & Development Lead"

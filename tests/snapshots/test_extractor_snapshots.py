@@ -223,7 +223,7 @@ def test_extractor_matches_expected_count(
     # whose ``Company`` entry declared non-empty ``pre_filter_urls``.
     # Identical union semantics to ``pages``: each state doc replays
     # under its recorded URL. The runtime path (``DomStrategy`` prefilter
-    # branch) unions the same states via successive ``navigate_to`` +
+    # branch) unions the same states via successive ``page.goto`` +
     # ``collect_job_links`` calls, so the harness mirrors it.
     states_meta: list[dict[str, Any]] = metadata.get("states", [])
     # A state entry may carry its own ``frames`` list, replayed under the

@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.14041570900008082,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.12425116694066674,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 4860,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T22:04:08.837748+00:00",
+  "company_slug": "sapphire_labs",
+  "content_hash": "18e45b8a3f697fb4c36d83d3de696b306fecc2991f2dcd3a92c506b488bb3a48",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "d1de80b4d5f83084f5f6cd786adeba119fc9d007c72574ff0b046b1feb4565fb",
+    "page.html": "590a4bb6c7f4abd94420bb718bc615cc7d83f5e9937f7539a17972ebd3e34e26"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://careers.sapphirelabs.io/jobs/684561-business-development-executive-u-s-market",
+  "retrieved_at": "2026-12-15T22:04:08.698620+00:00",
+  "source_url": "https://careers.sapphirelabs.io/jobs/684561-business-development-executive-u-s-market",
+  "status": "success",
+  "title": "Business Development Executive – U.S. Market"
+}

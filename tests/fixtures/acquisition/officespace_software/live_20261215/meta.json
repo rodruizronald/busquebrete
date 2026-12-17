@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.44284975004848093,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.4226322500035167,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 7073,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:50:53.202671+00:00",
+  "company_slug": "officespace_software",
+  "content_hash": "4c359c2e1d195e89c2b5ec85c712c1c5915323e6efe7158990e1dbfb8cac282c",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "309d47ef8701b7d0586079e656ae1b404f87c2c9191d3c5e25b9d84dbda6fc21",
+    "page.html": "a2fc618f2ab604ae4131216d48a12e4617da5d409ce9d99df53de8534cda8cbe"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://job-boards.greenhouse.io/officespacesoftware/jobs/5494921008",
+  "retrieved_at": "2026-12-15T21:50:53.035241+00:00",
+  "source_url": "https://job-boards.greenhouse.io/officespacesoftware/jobs/5494921008",
+  "status": "success",
+  "title": "Director, Professional Services (Remote)"
+}

@@ -1,0 +1,55 @@
+{
+  "selected_url": "https://careers.encorecapital.com/en/job/houston/staff-counsel-ii/29781/101665747616",
+  "observed_url": "https://careers.encorecapital.com/en/job/houston/staff-counsel-ii/29781/101665747616",
+  "observation_started_at": "2026-12-16T01:46:36.227563+00:00",
+  "observation_finished_at": "2026-12-16T01:46:49.182610+00:00",
+  "selection_attempts": [
+    {
+      "attempt": 1,
+      "board_url": "https://careers.encorecapital.com/en/search-jobs",
+      "observed_at": "2026-12-16T01:33:13+00:00",
+      "visible_link": {
+        "url": "https://careers.encorecapital.com/en/job/houston/staff-counsel-ii/29781/101665747616",
+        "title": "Staff Counsel II"
+      },
+      "outcome": "previously selected posting URL reopened and still shows the open posting with Apply Now; used"
+    }
+  ],
+  "stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:46:47.667974+00:00",
+      "sha256": "4af8ca66a9a553d41b98006325abfa4381fccd3cab90d30a7f85aa0c89be0c19"
+    },
+    {
+      "observed_at": "2026-12-16T01:46:49.182599+00:00",
+      "sha256": "4af8ca66a9a553d41b98006325abfa4381fccd3cab90d30a7f85aa0c89be0c19"
+    }
+  ],
+  "snapshot": {
+    "title": "Staff Counsel II",
+    "description": "Job Description\nApplicants must have current authorization to work in the United States on a full-time basis.\nThe Staff Counsel I manages and resolves the company’s collection litigation matters. This role supports corporate compliance with laws and regulations governing debt collection and related activities.\nRESPONSIBILITIES\nCreate, review, direct and resolve collection litigation matters cost-effectively and in a compliant manner.\nEnsure adherence to relevant company policies, state, federal and local regulations.\nMaintain and enhance company reputation with courts, venders, outside counsel, and consumers. Limit company exposure through effective advocacy on behalf of the Company in hearings, trials, and mediations. Negotiate with opposing counsel, conduct discovery, and respond to discovery.\nPrepare and attend hearings and trials.\nPerform other duties, as assigned.\nMINIMUM REQUIREMENTS\nEDUCATION: Master's or Advanced FIELD OF STUDY: JD degree from an accredited law school\nEXPERIENCE: No legal work experience required\nCERTIFICATION(S): Juris Doctorate\nKNOWLEDGE, SKILLS, ABILITIES, AND OTHER ATTRIBUTES:\n· Good attention to detail, accuracy and follow-through abilities\n· Sound judgment and discretion\n· Good communication, organizational and interpersonal skills\nPREFERRED QUALIFICATIONS\nEDUCATION: Master's or Advanced FIELD OF STUDY: JD degree from an ABA accredited law school\nEXPERIENCE: No legal work experience required\nCERTIFICATION(S): Juris Doctorate\nKNOWLEDGE, SKILLS, ABILITIES, AND OTHER ATTRIBUTES:\n· Experience with the Microsoft suite of products\n#LI-KL1\nIf you are wondering why you should work for us, here is something to help you decide:\nPay and Bonuses: Earn a competitive salary. All employees are eligible for monthly incentives or annual bonus.\nCareer Progression: Grow at MCM with paid training and development programs – including our very own MCM Academy – as well as a promote-from-within philosophy.\nReward and Recognition: We are committed to honoring great results – ranging from informal accolades to formal company-wide awards and prizes like all-inclusive vacations.\nTuition Assistance: Pursue a degree or coursework related to your current role, or the role you are striving for.\nHealthcare Insurance: Take advantage of comprehensive healthcare plans and options to ensure your continued health, plus fitness membership reimbursements, weight watchers, our wellness rewards Program and more.\nVolunteering Opportunities: Enjoy up to eight hours of paid time off each year to volunteer. We also offer volunteer grants and matching financial donations, up to US$ 2,500 per employee annually.\nRetirement Savings: Build a strong financial foundation and reach your goals for the future. With all the effort you invest in us, we’re proud to invest in you.\nNew Family Support: Celebrate your new arrival with company paid leave, new parent flex time, and child back-up care options.\nTeam-building: Enjoy experiences that inspire bonds with your colleagues through a wide range of company-sponsored team-building events, such as holiday celebrations and department outings.\nWork-Life Balance: Enjoy paid and floating holidays, as well as generous paid-time-off.\nOur compensation and benefits programs were created with an 'Employee-First Approach' focused on supporting, developing, and recognizing YOU. We offer a wide array of wellness and mental health initiatives, support volunteerism, and environmental efforts, encourage employee education through leadership training, skill-building, and tuition reimbursements, and always strive to provide promotion opportunities from within.\nAbout Us\nHeadquartered in the United States, Encore Capital Group\n(Encore) is a publicly traded international specialty finance company operating in various countries around the globe. Through our businesses - such as Midland Credit Management and Cabot Credit Management - we help consumers to restore their financial health as we further our Mission of creating pathways to economic freedom. Our commitment to building a positive workplace culture and a best-in-class employee experience have earned us accolades including Great Place to Work® certifications in many geographies where we operate. If you have a passion for helping others and thrive at a company that values innovation, inclusion and excellence, then Encore Capital Group is the right place for you.\nEncore Capital Group and all of its subsidiaries are proud to be an equal opportunity employer and are committed to fostering an inclusive and welcoming environment where everyone feels they belong. We encourage candidates from all backgrounds to apply. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender perception or identity, national origin, age, marital status, protected veteran status, disability status, or any other status protected under applicable law. If you wish to discuss potential accommodations related to applying for employment, please contact Talent@mcmcg.com",
+    "details_text": "",
+    "location_text": "Houston, Texas",
+    "scope": {
+      "title": "visible h1 job title in the job header",
+      "description": "Job Description heading and full ATS description; screen-reader '(opens in new window)' link hints and a stray period split off by a link are dropped",
+      "location": "location line under the job title",
+      "excluded": "cookie banner, site navigation, hero banner, Apply Now/Save buttons, section anchor links, share widget, site-wide Success Profile and Total Rewards template sections, values and awards carousels, video, Jobs For You, job alerts form, footer, Apply/Save/Read More controls inside the description section"
+    },
+    "source_location_absent": false
+  },
+  "post_capture_stability_reads": [
+    {
+      "observed_at": "2026-12-16T01:47:00.584156+00:00",
+      "sha256": "4af8ca66a9a553d41b98006325abfa4381fccd3cab90d30a7f85aa0c89be0c19"
+    },
+    {
+      "observed_at": "2026-12-16T01:47:02.094088+00:00",
+      "sha256": "4af8ca66a9a553d41b98006325abfa4381fccd3cab90d30a7f85aa0c89be0c19"
+    }
+  ],
+  "unchanged_after_capture": true,
+  "resolved_url": "https://careers.encorecapital.com/en/job/houston/staff-counsel-ii/29781/101665747616",
+  "source": "independent Playwright visible DOM; no JSON-LD or acquired content used",
+  "comparison_finished_at": "2026-12-16T01:47:33.998720+00:00"
+}

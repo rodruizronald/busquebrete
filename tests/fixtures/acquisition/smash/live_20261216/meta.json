@@ -1,0 +1,48 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.32029308401979506,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.29854908294510096,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 5441,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-16T01:38:57.315443+00:00",
+  "company_slug": "smash",
+  "content_hash": "f291ee7fd71060a9f88424aed8950e184431a73429b7f961f90adb0c05489046",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "c264855c0ca46d34bc7c6746737ae4d70629306dc188a54ad1a9bba3050363ba",
+    "page.html": "14ae54bfa7205162aec311ea6bd3c3f5f59c6af74ba9f24b2015bfa8c97bdd25"
+  },
+  "frame": false,
+  "http_status": 200,
+  "masked_secrets": [
+    {
+      "count": 2,
+      "file": "page.html",
+      "rule": "credential_assignment"
+    }
+  ],
+  "method": "jsonld",
+  "resolved_url": "https://smashcr.applytojob.com/apply/XxuZhs9e4A/Bilingual-Sales-Customer-Support-Agent-C574",
+  "retrieved_at": "2026-12-16T01:38:57.146741+00:00",
+  "source_url": "https://smashcr.applytojob.com/apply/XxuZhs9e4A/Bilingual-Sales-Customer-Support-Agent-C574",
+  "status": "success",
+  "title": "Bilingual Sales & Customer Support Agent (C-574)"
+}

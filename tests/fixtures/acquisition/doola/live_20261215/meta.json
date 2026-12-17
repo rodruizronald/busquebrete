@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.37905650003813207,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "jsonld",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.3604807499796152,
+          "has_jsonld": true,
+          "http_status": 200,
+          "page_chars": 3282,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T21:54:54.109554+00:00",
+  "company_slug": "doola",
+  "content_hash": "5f08cf34c8b4e6f50f5ded62618bf41af405e16f064377ef73ecb9c72e4edecb",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "5414b1f8c8297dddd7681b109a31a0afb9b126d3a91ef1210ba1dcc04702273d",
+    "page.html": "278ed855de2651432412f69cd0ee62515874e93c2b354833e8009ae9a8dd85b0"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "jsonld",
+  "resolved_url": "https://jobs.lever.co/doola/999a0f10-0738-42f7-a9f6-5c7192e74873",
+  "retrieved_at": "2026-12-15T21:54:53.953946+00:00",
+  "source_url": "https://jobs.lever.co/doola/999a0f10-0738-42f7-a9f6-5c7192e74873",
+  "status": "success",
+  "title": "Customer Care Agent"
+}

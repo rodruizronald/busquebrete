@@ -1,0 +1,41 @@
+{
+  "attempts": [
+    {
+      "category": null,
+      "elapsed_s": 0.38314637495204806,
+      "force_rendered": false,
+      "frames": [],
+      "frames_found": 0,
+      "http_status": 200,
+      "method": "main_content",
+      "selected_frame": null,
+      "status": "success",
+      "steps": [
+        {
+          "elapsed_s": 0.35471524996683,
+          "has_jsonld": false,
+          "http_status": 200,
+          "page_chars": 3884,
+          "step": "http"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-15T23:06:32.826405+00:00",
+  "company_slug": "edwards_lifesciences",
+  "content_hash": "078441cf58371e17542f8f2d5c10183649be450d7e4502a27241c31d54522fc0",
+  "context": "browser-fallback",
+  "failure_category": null,
+  "file_digests": {
+    "content.txt": "288409e8c9a0be4b088f185e8e4267ec2fe6a42dc3413f9bf1411c6a50d55685",
+    "page.html": "ed1ced073053c9f9b08fc62c1102e597fc19325fa1be0a9798ed21f16bebf13f"
+  },
+  "frame": false,
+  "http_status": 200,
+  "method": "main_content",
+  "resolved_url": "https://www.edwards.com/job/52779/senior-business-analyst-customer-experience",
+  "retrieved_at": "2026-12-15T23:06:32.681762+00:00",
+  "source_url": "https://www.edwards.com/job/52779/senior-business-analyst-customer-experience",
+  "status": "success",
+  "title": "Senior Business Analyst, Customer Experience"
+}

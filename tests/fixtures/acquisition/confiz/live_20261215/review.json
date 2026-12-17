@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "description": null,
+    "location": null,
+    "title": null
+  },
+  "content_hash": "1e82cb5ea7ad3b20462b1cd09e2689384369df9e8ffc7adce3849ca16d083476",
+  "file_digests": {
+    "content.txt": "1cfe05e0a12207307c7bae6dc046251b4780ba7cf2cd7427aa3e43fd9212c139",
+    "meta.json": "ab247beee1d01542f64e277526a74efa104cfed93aac21a455560f07b08e3f0d",
+    "page.html": "6b2cdf7a48df99b4adb415f7610ac692cd9b316653d070f10607105582afee66"
+  },
+  "forbidden_excerpts": [],
+  "location_absent_at_source": null,
+  "omissions": [],
+  "required_excerpts": [],
+  "review_date": null,
+  "reviewer": null,
+  "status": "pending"
+}
