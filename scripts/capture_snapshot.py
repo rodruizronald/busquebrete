@@ -73,7 +73,7 @@ flag is capture-side only.
 
 Under the bounded expansion loop has been extracted into
 :func:`~job_discovery.extraction.dom.collector.expand_all` — one
-production loop shared between runtime (driven by ``ActorPageDriver``)
+production loop shared between runtime (driven by ``PlaywrightPageDriver``)
 and capture (driven by :class:`_PlaywrightPageDriver`). Its cap
 constant and settle sleep now live on the collector module and are
 imported here so both surfaces agree by construction. The
@@ -158,6 +158,7 @@ from job_discovery.catalog import find_company, slugify
 from job_discovery.domain.company import Company, RuntimeHooks
 from job_discovery.extraction.dom import EXTRACT_JOB_LINKS_JS
 from job_discovery.extraction.dom.collector import (
+    PlaywrightPageDriver,
     apply_pre_extract_css,
     expand_all,
     walk_and_collect,
@@ -178,7 +179,7 @@ SNAPSHOTS_DIR = (
 # The bounded expansion loop lives in
 # :func:`~job_discovery.extraction.dom.collector.expand_all` as of
 # — one production loop, two adapters (runtime uses
-# ``ActorPageDriver``; capture uses ``_PlaywrightPageDriver`` below).
+# ``PlaywrightPageDriver``; capture uses ``_PlaywrightPageDriver`` below).
 # The round cap and settle-sleep constants live on the collector
 # module (``EXPAND_MAX_ROUNDS`` and ``EXPAND_SETTLE_SEC``) so the two
 # surfaces are guaranteed to agree; this script no longer owns them
@@ -451,27 +452,13 @@ def resolve_render_settle(
     return wait_s, scroll_n
 
 
-class _PlaywrightPageDriver:
-    """Adapter satisfying :class:`PageDriver` over a Playwright ``Page``.
+class _PlaywrightPageDriver(PlaywrightPageDriver):
+    """The runtime's :class:`PlaywrightPageDriver` with a native click first.
 
-    Kept local to the capture script rather than promoted to the
-    ``collector`` module because Playwright is a scripts-side dependency
-    and the runtime uses browser-use's page handle (served by
-    :class:`~job_discovery.extraction.dom.collector.ActorPageDriver`).
-    The two adapters share the same three-method protocol so
-    :func:`~job_discovery.extraction.dom.collector.walk_and_collect` is
-    driven identically from both surfaces — one production loop, two
-    minimal adapters.
+    ``evaluate`` and ``url`` are the runtime's. Only ``click`` differs,
+    for the reason given in it: anchor-based next controls want
+    Playwright's navigation auto-wait while capturing.
     """
-
-    def __init__(self, page: Page) -> None:
-        self._page = page
-
-    async def evaluate(self, js: str, arg: Any) -> Any:
-        # ``page.evaluate`` in the async API returns the JS value
-        # already parsed, so no JSON decode is needed here (in
-        # contrast to :class:`ActorPageDriver`).
-        return await self._page.evaluate(js, arg)
 
     async def click(self, selector: str) -> None:
         # ``page.click`` performs a CDP mouse-event click *plus*
@@ -481,7 +468,7 @@ class _PlaywrightPageDriver:
         # board keeps byte-identical semantics.
         #
         # It is not, however, universally equivalent to the runtime's
-        # click. ActorPageDriver fires ``HTMLElement.click()`` via
+        # click. PlaywrightPageDriver fires ``HTMLElement.click()`` via
         # ``evaluate``, which has no actionability gate. Nextern's
         # Workable board is the counter-example that retired the
         # earlier "the observable click contract is the same either
@@ -500,15 +487,7 @@ class _PlaywrightPageDriver:
         try:
             await self._page.click(selector, timeout=_CLICK_TIMEOUT_MS)
         except PlaywrightTimeoutError:
-            await self._page.evaluate(
-                "(sel) => { const el = document.querySelector(sel);"
-                " if (el) el.click(); }",
-                selector,
-            )
-
-    async def url(self) -> str:
-        result: str = self._page.url
-        return result
+            await super().click(selector)
 
 
 async def _capture(
@@ -616,18 +595,14 @@ async def _capture(
     async with async_playwright() as p:
         browser, user_agent = await launch_capture_browser(p)
         try:
-            # The capture-side launch config lives in
-            # ``settings.launch_capture_browser`` so this script and
-            # ``probe_board`` cannot drift apart: same channel, same
-            # flags, same UA. The helper returns the UA read from the
-            # instance it launched — not the module-level
-            # ``plausible_headless_ua`` cache, which is derived from the
-            # *bundled* Chromium and would advertise that build's major
-            # version while a real-Chrome engine runs underneath. The
-            # ``HeadlessChrome/<v>`` → ``Chrome/<v>`` strip still applies,
-            # closing the C14 WAF-403 class (see the integrate-company skill's
-            # ``references/blocker-classes.md``); the channel and the
-            # AutomationControlled flag close the two capture-only
+            # The launch config lives in ``settings.launch_capture_browser``
+            # so this script, ``probe_board`` and the runtime cannot drift
+            # apart: same channel, same flags, same UA. The helper returns
+            # the UA read from the instance it launched, so its version
+            # matches the engine. The ``HeadlessChrome/<v>`` →
+            # ``Chrome/<v>`` strip closes the C14 WAF-403 class (see the
+            # integrate-company skill's ``references/blocker-classes.md``);
+            # the channel and the AutomationControlled flag close the two
             # rejections described in ``settings``.
             page = await browser.new_page(user_agent=user_agent)
             # when ``pre_filter_urls`` is non-empty the runtime
@@ -645,7 +620,7 @@ async def _capture(
             # execution order: css → expand → bake →
             # frames → walker. The Playwright adapter is constructed
             # once here and reused across every hook that needs it,
-            # mirroring the runtime's single-``ActorPageDriver``
+            # mirroring the runtime's single-``PlaywrightPageDriver``
             # convention inside ``collect_job_links``.
             driver = _PlaywrightPageDriver(page)
 
@@ -664,7 +639,7 @@ async def _capture(
             # anchors are captured in the frozen HTML. The bounded
             # loop lives in ``collector.expand_all`` — one production
             # loop, driven here via ``_PlaywrightPageDriver`` and at
-            # runtime via ``ActorPageDriver``.
+            # runtime via ``PlaywrightPageDriver``.
             if expand_selector is not None:
                 clicks = await expand_all(driver, expand_selector)
                 print(f"   expand-selector '{expand_selector}': {clicks} click(s)")

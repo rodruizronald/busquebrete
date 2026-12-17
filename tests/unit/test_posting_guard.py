@@ -39,8 +39,8 @@ import pytest
 
 from job_discovery.catalog import COMPANIES
 from job_discovery.extraction.ats.talentbrew import apply_link_rule
-from job_discovery.extraction.dom.agent import controller as controller_module
-from job_discovery.extraction.dom.agent.controller import build_controller
+from job_discovery.extraction.dom.agent import tools as tools_module
+from job_discovery.extraction.dom.agent.tools import JobLinkTools, build_tools
 from job_discovery.extraction.dom.rules import derive_path_prefix, is_posting_url
 from tests.unit.asyncio_harness import run_async
 
@@ -292,18 +292,7 @@ class TestCorpusSafety:
 
 class _FakePage:
     def __init__(self, url: str) -> None:
-        self._url = url
-
-    async def get_url(self) -> str:
-        return self._url
-
-
-class _FakeSession:
-    def __init__(self, url: str) -> None:
-        self._page = _FakePage(url)
-
-    async def get_current_page(self) -> _FakePage:
-        return self._page
+        self.url = url
 
 
 class TestExtractJobLinksToolGuard:
@@ -313,9 +302,13 @@ class TestExtractJobLinksToolGuard:
     _SAMPLE = "https://carrera.deloitteslatam.com/job/Costa-Rica-Consultor/1377581033/"
     _POSTING = "https://carrera.deloitteslatam.com/job/Costa-Rica-Gerente-Business-Tax/1377581099/"
 
-    def _tool(self) -> Any:
-        controller = build_controller(self._BOARD, self._SAMPLE, path_prefix="/job")
-        return controller.registry.registry.actions["extract_job_links"].function
+    def _tools(self, url: str) -> JobLinkTools:
+        async def _resolve() -> Any:
+            return _FakePage(url)
+
+        return build_tools(
+            self._BOARD, self._SAMPLE, resolve_page=_resolve, path_prefix="/job"
+        )
 
     def test_refuses_on_a_posting_page_with_an_actionable_error(
         self, monkeypatch: pytest.MonkeyPatch, caplog: pytest.LogCaptureFixture
@@ -326,11 +319,10 @@ class TestExtractJobLinksToolGuard:
             called.append(a)
             return ["should-not-happen"]
 
-        monkeypatch.setattr(controller_module, "collect_job_links", _never)
-        with caplog.at_level(logging.WARNING, logger=controller_module.__name__):
-            result = run_async(
-                self._tool()(browser_session=_FakeSession(self._POSTING))
-            )
+        monkeypatch.setattr(tools_module, "collect_job_links", _never)
+        tools = self._tools(self._POSTING)
+        with caplog.at_level(logging.WARNING, logger=tools_module.__name__):
+            result = run_async(tools.extract_job_links())
         # A scan operator reads logs, not ActionResults: the refusal must
         # surface there too, naming the page and the listing to return to.
         warnings = [r for r in caplog.records if r.levelno == logging.WARNING]
@@ -339,8 +331,8 @@ class TestExtractJobLinksToolGuard:
         assert result.error, "expected a refusal error"
         assert "job posting" in result.error and "listings page" in result.error
         assert self._BOARD in result.error, "the error must tell the agent where to go"
-        assert result.is_done is False, "a refusal must not end the run"
         assert result.extracted_content is None
+        assert tools.capture.jobs is None, "a refusal must record nothing"
         assert called == [], "the matcher must not run on a refused page"
 
     def test_proceeds_to_the_matcher_on_the_listing_page(
@@ -349,13 +341,14 @@ class TestExtractJobLinksToolGuard:
         async def _fake_collect(*a: Any, **k: Any) -> list[str]:
             return [self._POSTING, self._SAMPLE]
 
-        monkeypatch.setattr(controller_module, "collect_job_links", _fake_collect)
-        result = run_async(self._tool()(browser_session=_FakeSession(self._BOARD)))
+        monkeypatch.setattr(tools_module, "collect_job_links", _fake_collect)
+        tools = self._tools(self._BOARD)
+        result = run_async(tools.extract_job_links())
         assert result.error is None
-        assert result.is_done is True
-        assert json.loads(result.extracted_content or "{}") == {
-            "jobs": [self._POSTING, self._SAMPLE]
-        }
+        assert "Recorded 2 job links" in (result.extracted_content or "")
+        assert "finish" in (result.extracted_content or "")
+        assert tools.capture.jobs == [self._POSTING, self._SAMPLE]
+        assert tools.capture.source == "extract_job_links"
 
     def test_a_filtered_listing_url_still_proceeds(
         self, monkeypatch: pytest.MonkeyPatch
@@ -364,7 +357,53 @@ class TestExtractJobLinksToolGuard:
         async def _fake_collect(*a: Any, **k: Any) -> list[str]:
             return []
 
-        monkeypatch.setattr(controller_module, "collect_job_links", _fake_collect)
+        monkeypatch.setattr(tools_module, "collect_job_links", _fake_collect)
         filtered = "https://carrera.deloitteslatam.com/search/?createNewAlert=false&q=tax&locationsearch=costa+rica"
-        result = run_async(self._tool()(browser_session=_FakeSession(filtered)))
-        assert result.error is None and result.is_done is True
+        tools = self._tools(filtered)
+        result = run_async(tools.extract_job_links())
+        assert result.error is None
+        assert tools.capture.jobs == []
+
+
+class TestExtractionCapture:
+    """The capture is the run's only job list; the last tool call wins."""
+
+    _BOARD = "https://example.com/careers"
+    _SAMPLE = "https://example.com/careers/123"
+
+    def _tools(self) -> JobLinkTools:
+        async def _resolve() -> Any:
+            return _FakePage(self._BOARD)
+
+        return build_tools(self._BOARD, self._SAMPLE, resolve_page=_resolve)
+
+    def test_capture_starts_empty(self) -> None:
+        tools = self._tools()
+        assert tools.capture.jobs is None and tools.capture.source is None
+
+    def test_no_match_records_an_empty_list(self) -> None:
+        tools = self._tools()
+        result = run_async(tools.report_no_matching_location_filter())
+        assert tools.capture.jobs == []
+        assert tools.capture.source == "report_no_matching_location_filter"
+        assert "finish" in (result.extracted_content or "")
+
+    def test_last_call_wins(self, monkeypatch: pytest.MonkeyPatch) -> None:
+        batches = iter(
+            [["https://example.com/careers/1"], ["https://example.com/careers/2"]]
+        )
+
+        async def _fake_collect(*a: Any, **k: Any) -> list[str]:
+            return next(batches)
+
+        monkeypatch.setattr(tools_module, "collect_job_links", _fake_collect)
+        tools = self._tools()
+        run_async(tools.extract_job_links())
+        run_async(tools.extract_job_links())
+        assert tools.capture.jobs == ["https://example.com/careers/2"]
+        run_async(tools.report_no_matching_location_filter())
+        assert tools.capture.jobs == []
+
+    def test_both_tools_are_registered(self) -> None:
+        names = {tool.name for tool in self._tools().tools.functions}
+        assert names == {"extract_job_links", "report_no_matching_location_filter"}

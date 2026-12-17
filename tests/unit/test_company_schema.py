@@ -830,7 +830,7 @@ class TestPreFilterUrlsField:
         # ``urlparse`` on a relative URL yields empty scheme and
         # netloc; the origin tuple compares unequal against any
         # absolute ``job_board_url``, and the error surfaces at
-        # catalog-import time rather than at ``navigate_to`` time
+        # catalog-import time rather than at ``page.goto`` time
         # where base-href resolution would fail cryptically.
         with pytest.raises(ValidationError, match="share origin"):
             Company(

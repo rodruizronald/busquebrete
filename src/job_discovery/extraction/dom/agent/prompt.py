@@ -73,6 +73,14 @@ Dev.Pro, the motivating board, is discovered correctly by the existing
 combobox sentence (3/3 pre-clause runs opened its ``Location``
 widget).
 
+browser-use 1.0 changed three sentences. The agent now writes Python in
+a REPL instead of choosing built-in actions, so the IMPORTANT bullet
+that banned the 0.x ``find_elements`` action now bans collecting links
+with Python or JavaScript, and says such links are discarded: only the
+``extract_job_links`` tool's own result is kept. A tool can no longer
+end the run either, so STEP 2 and Case C tell the agent to call
+``finish`` after the tool returns.
+
 Each clause is authored as a triple-quoted string with real newlines
 in the source (rather than escape sequences), so file round-trips
 cannot silently drop or merge line breaks. Ruff's line-length rule
@@ -127,19 +135,19 @@ Case A — no location/region filter of any kind exists on the page. Go straight
 
 Case B — the filter's options include {quoted}. Select the first matching option, preferring {preference} when both are offered. Filter options may be ISO country codes rather than full country names — treat "CR" or "CRI" as Costa Rica. If the filter sits in a form with a Search, Apply, Submit, or Filter button, click that button after selecting the option so the filter is applied. That button must belong to the filter control itself; a button labelled "Apply Here", "Apply Now", "Apply for this job", or "View and Apply" is a job-application affordance, not a filter submit — never click it. If selecting the option already updates the listings, no button click is needed. Then go to STEP 2 and extract the filtered listings.
 
-Case C — the filter's options are visible, and none of {quoted} appear among them. Do NOT extract. Call the report_no_matching_location_filter tool. This finishes the run with an empty result, meaning the company has no listings applicable to the target region.
+Case C — the filter's options are visible, and none of {quoted} appear among them. Do NOT extract. Call the report_no_matching_location_filter tool (a tool call of its own, not python code), then call finish. This ends the run with an empty result, meaning the company has no listings applicable to the target region.
 
 """
 
 _STEP_2_EXTRACT_CLAUSE: str = """STEP 2 — EXTRACT (Cases A and B only):
-Before extracting, if listings are grouped under collapsed section headers — for example headers labelled with a role count like "3 open roles", "5 positions", or "10 jobs", or an explicit Expand or Show affordance — click each such header first to reveal its listings. Do not expand unrelated accordions (FAQ, cookie banner, footer, help). Once the page is ready (filter applied if applicable, collapsed sections revealed, content loaded, scrolled to reveal all listings), call the extract_job_links tool. It takes no arguments — the tool already knows how to identify valid job link URLs based on the company configuration.
+Before extracting, if listings are grouped under collapsed section headers — for example headers labelled with a role count like "3 open roles", "5 positions", or "10 jobs", or an explicit Expand or Show affordance — click each such header first to reveal its listings. Do not expand unrelated accordions (FAQ, cookie banner, footer, help). Once the page is ready (filter applied if applicable, collapsed sections revealed, content loaded, scrolled to reveal all listings), call the extract_job_links tool. It is a tool call of its own, like finish — never call it from python code, where it does not exist. It takes no arguments — the tool already knows how to identify valid job link URLs based on the company configuration. When it returns the job list, call finish right away; the tool has already recorded the list, so you do not need to repeat it.
 
 """
 
 _IMPORTANT_BULLETS_CLAUSE: str = """IMPORTANT:
 - Do NOT click into individual job pages. Stay on the listing page.
 - If you need to scroll to reveal more listings, do so before extracting.
-- Use the extract_job_links tool to extract — do NOT use find_elements.
+- Use the extract_job_links tool to extract — do NOT collect job links yourself with Python or JavaScript. Links you collect yourself are discarded.
 - In Case C, call report_no_matching_location_filter INSTEAD of extract_job_links. Do not fall back to extract_job_links in Case C.
 - A closed dropdown/combobox labelled with a location-like term (Office, Location, Region, Country, City, ...) is a filter. Open it before deciding between Cases B and C.
 - Scrolling alone does not expand collapsed sections — click each section header to reveal the listings it contains.

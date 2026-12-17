@@ -2,8 +2,8 @@
     // Locate the "next page" pagination affordance on the current DOM
     // state and — unless ``dryRun`` — stamp it with the ``data-jal-next``
     // marker attribute so Python-side code can click it via a trusted
-    // driver-side selector (browser-use's Element.click / Playwright's
-    // page.click). Marker-bridge instead of an in-JS click is deliberate:
+    // driver-side selector (the runtime's JS el.click() / the capture
+    // script's Playwright page.click). Marker-bridge instead of an in-JS click is deliberate:
     // page.evaluate clicks are untrusted and known to fail on SPAs that
     // gate their pagination pipeline on real user gestures
     // (blockers/INTEGRATION_BLOCKERS.md, C7 / BCG).

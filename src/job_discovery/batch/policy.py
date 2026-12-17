@@ -69,7 +69,7 @@ def concurrency_class(company: Company) -> ConcurrencyClass:
     :class:`Company` and not a strategy name. Splitting on the name
     alone gets exactly one case wrong: a ``coveo`` company with
     ``browser_token_key`` set opens a real
-    :class:`~browser_use.BrowserSession` to read the JWT its own page
+    Playwright browser to read the JWT its own page
     minted into ``sessionStorage`` (the C19 closure), so it costs a
     Chromium context despite being an API strategy. Twenty of those in
     the HTTP bucket would exhaust memory.

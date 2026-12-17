@@ -30,15 +30,13 @@ consumer needs no refactor, but it is lazily imported by its single
 caller today so the rest of :mod:`job_discovery.extraction.ats` stays
 importable — and unit-testable — without the browser stack.
 
-**Why the launch recipe is copied rather than shared.** The profile
-below mirrors
-:meth:`~job_discovery.extraction.dom.strategy.DomStrategy._extract_prefiltered`
-exactly: the plausible User-Agent and the two Chromium flags that
-suppress the macOS keychain prompt. The UA is not cosmetic here — it is
-the C14 closure, and a default headless UA advertising ``HeadlessChrome``
-is precisely what a bot-management gate greps for. Every launch site in
-this codebase must go through :func:`plausible_headless_ua`; this is now
-one of them.
+**The launch is shared.** The browser comes from
+:func:`~job_discovery.settings.launch_capture_browser`, the same launcher
+as :meth:`~job_discovery.extraction.dom.strategy.DomStrategy._extract_prefiltered`
+and the capture tools: same channel, flags and plausible User-Agent. The
+UA is not cosmetic here — it is the C14 closure, and a default headless
+UA advertising ``HeadlessChrome`` is precisely what a bot-management
+gate greps for.
 
 Failure is loud and informative. A missing key raises :class:`ValueError`
 naming both the key that was expected and the keys actually present, so
@@ -55,10 +53,9 @@ import json
 import logging
 from typing import Any
 
-from browser_use.browser.profile import BrowserProfile
-from browser_use.browser.session import BrowserSession
+from playwright.async_api import async_playwright
 
-from job_discovery.settings import plausible_headless_ua
+from job_discovery.settings import launch_capture_browser, navigation_timeout_ms
 
 logger = logging.getLogger(__name__)
 
@@ -123,22 +120,9 @@ def extract_token(raw: str) -> str:
 
 
 async def _read_key(page: Any, key: str) -> str | None:
-    """Read one ``sessionStorage`` key, tolerating both page APIs.
-
-    browser-use's ``Page.evaluate`` stringifies primitives, so a genuine
-    JS ``null`` can arrive as the *string* ``"null"``. Both are treated
-    as absent — the same defensive parse
-    :class:`~job_discovery.extraction.dom.collector.ActorPageDriver`
-    performs for the matcher.
-    """
+    """Read one ``sessionStorage`` key; empty or missing reads as ``None``."""
     raw = await page.evaluate(_READ_KEY_JS % json.dumps(key))
-    if raw is None:
-        return None
-    if not isinstance(raw, str):
-        return str(raw)
-    if raw in ("", "null", "undefined"):
-        return None
-    return raw
+    return str(raw) if raw else None
 
 
 async def read_session_storage_token(url: str, key: str, *, headless: bool) -> str:
@@ -164,42 +148,33 @@ async def read_session_storage_token(url: str, key: str, *, headless: bool) -> s
             no usable token. The message names the keys that *were*
             present, which is the diagnosis for a tenant-side rename.
     """
-    user_agent = await plausible_headless_ua()
-    browser_profile = BrowserProfile(
-        headless=headless,
-        user_agent=user_agent,
-        args=["--password-store=basic", "--use-mock-keychain"],
-    )
-    browser_session = BrowserSession(browser_profile=browser_profile)
-
     present: str = "<unread>"
-    try:
-        await browser_session.start()
-        await browser_session.navigate_to(url)
+    async with async_playwright() as playwright:
+        capture = await launch_capture_browser(playwright, headless=headless)
+        try:
+            page = await capture.browser.new_page(user_agent=capture.user_agent)
+            await page.goto(url, timeout=navigation_timeout_ms(_POLL_INTERVAL_SEC))
 
-        for attempt in range(1, _POLL_ATTEMPTS + 1):
-            await asyncio.sleep(_POLL_INTERVAL_SEC)
-            page = await browser_session.get_current_page()
-            if page is None:
-                raise ValueError(
-                    f"BrowserSession returned no page after navigating to {url}"
+            for attempt in range(1, _POLL_ATTEMPTS + 1):
+                await asyncio.sleep(_POLL_INTERVAL_SEC)
+                raw = await _read_key(page, key)
+                if raw is not None:
+                    logger.info(
+                        "Borrowed token from sessionStorage[%r] on attempt %s",
+                        key,
+                        attempt,
+                    )
+                    return extract_token(raw)
+                present = str(await page.evaluate(_LIST_KEYS_JS))
+                logger.warning(
+                    "sessionStorage[%r] not populated on attempt %s/%s for %s",
+                    key,
+                    attempt,
+                    _POLL_ATTEMPTS,
+                    url,
                 )
-            raw = await _read_key(page, key)
-            if raw is not None:
-                logger.info(
-                    "Borrowed token from sessionStorage[%r] on attempt %s", key, attempt
-                )
-                return extract_token(raw)
-            present = str(await page.evaluate(_LIST_KEYS_JS))
-            logger.warning(
-                "sessionStorage[%r] not populated on attempt %s/%s for %s",
-                key,
-                attempt,
-                _POLL_ATTEMPTS,
-                url,
-            )
-    finally:
-        await browser_session.stop()
+        finally:
+            await capture.browser.close()
 
     raise ValueError(
         f"sessionStorage[{key!r}] was never populated after "

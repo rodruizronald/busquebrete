@@ -37,7 +37,7 @@ for boards whose location filter can only be applied via URL and whose
 target region maps to several such URLs (C18 — Plan A Technologies'
 PeopleForce board exposes one ``?location_id=<n>`` URL per city, and the
 Costa Rica target spans two cities). When non-empty, the DOM strategy
-skips the browser-use agent entirely: one ``BrowserSession`` visits each
+skips the browser-use agent entirely: one Playwright page visits each
 declared URL, runs the deterministic matcher (honoring
 ``paginate`` and ``hooks`` per state), and unions the resulting URL sets.
 No ``OPENAI_API_KEY`` is consumed on this path. Two cross-field
@@ -576,7 +576,7 @@ class Company(BaseModel):
             leaves every single-state code path byte-identical (the
             ``DomStrategy.extract`` dispatch branch is a no-op when this
             field is empty). When non-empty, ``DomStrategy`` skips the
-            browser-use agent entirely: one ``BrowserSession`` visits
+            browser-use agent entirely: one Playwright page visits
             each URL in order, runs ``collect_job_links`` per state
             (honoring ``paginate`` and ``hooks`` per state — hooks
             re-apply on each hard navigation), and unions the resulting

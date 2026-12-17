@@ -6,7 +6,7 @@ region-scoped extraction:
 - ``filter_tokens`` — the UI-visible options the agent may click in a
   location/region filter. Rendered into ``GOAL_PROMPT`` (Cases B and C)
   in :mod:`job_discovery.extraction.dom.agent.prompt` and into the Case C tool
-  description in :mod:`job_discovery.extraction.dom.agent.controller`. The first
+  description in :mod:`job_discovery.extraction.dom.agent.tools`. The first
   half of the tuple is the *preferred* group and the second half the
   *fallback* group: on a board offering both, the agent picks from the
   preferred group first.
@@ -98,7 +98,7 @@ class TargetRegion:
             Costa Rica, CR, LATAM, or Latin America
 
         Consumed by the Case C tool description in
-        :mod:`job_discovery.extraction.dom.agent.controller`.
+        :mod:`job_discovery.extraction.dom.agent.tools`.
         """
         return _oxford_or_join(self.filter_tokens)
 

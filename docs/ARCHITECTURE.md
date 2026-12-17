@@ -117,9 +117,11 @@ inert by default, sit between page load and the matcher:
   an expand control, name the next-page selector, or tell the agent the filter
   is already applied (clicking it again can toggle it off).
 
-All page interaction goes through a small `PageDriver` protocol, so the same
-collector serves the live browser-use session and the capture script's raw
-Playwright page.
+All page interaction goes through a small `PageDriver` protocol over a
+Playwright page, so the same collector serves the agent's tab and the capture
+script. On the agent path Playwright launches the browser and browser-use 1.0
+attaches to it over CDP; the agent's tools record the matcher's result, and
+the model's final answer is never parsed.
 
 ### Region as data
 
