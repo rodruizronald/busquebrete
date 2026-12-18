@@ -421,7 +421,6 @@ class TestPaginateField:
         # of this set is exactly what the guardrail exists to catch.
         expected_paginated = {
             "Techwarely",
-            "APM Terminals",
             "Svitla",
             "Dev.Pro",
             "Hire With Near",
@@ -652,12 +651,10 @@ class TestHooksField:
             "Ulteig",
             "SentinelOne",
             "Find Job Latam",
-            "TOMIA",
             "Convera",
             "Smarsh",
             "Jobsity",
             "Hire With Near",
-            "Cohesity",
             "Fortinet",
             "Nextern",
             "Cirtec Medical",
@@ -917,12 +914,10 @@ class TestPreFilterUrlsField:
             "Sapphire Labs",
             "CSC Generation",
             "AireSpring",
-            "LSEG",
             "Oliver Healthcare Packaging",
             "Progress",
             "Vintti",
             "Concentrix",
-            "Medtronic",
             "Auxis",
             "Johnson & Johnson",
             "CommandLink",
@@ -940,7 +935,6 @@ class TestPreFilterUrlsField:
             "Deloitte",
             "SentinelOne",
             "Movate",
-            "American Express Global Business Travel",
         }
         actual_states = {c.name for c in COMPANIES if c.pre_filter_urls}
         assert actual_states == expected_states, (
@@ -1451,6 +1445,40 @@ class TestWorkdayStrategyValidator:
     def test_paginate_is_rejected(self) -> None:
         with pytest.raises(ValidationError, match="paginate=True has no effect"):
             self._make(paginate=True)
+
+    def test_workday_strategy_corpus_entries_are_whitelisted(self) -> None:
+        # Every Workday board in the corpus runs on this adapter; their
+        # regression artifacts are the recorded tenants under
+        # ``tests/fixtures/api/workday/`` replayed by
+        # ``tests/unit/test_workday.py``. A Workday board back on
+        # ``strategy="dom"`` would need a facet id in its URL again —
+        # the stale-id failure this adapter exists to remove — so the
+        # second assertion keeps the DOM path off the platform.
+        expected_workday = {
+            "World Kinect",
+            "Intel",
+            "Cloudera",
+            "APM Terminals",
+            "TOMIA",
+            "Babel",
+            "Cohesity",
+            "American Express Global Business Travel",
+            "LSEG",
+            "Medtronic",
+            "Unisys",
+        }
+        actual_workday = {c.name for c in COMPANIES if c.strategy == "workday"}
+        assert actual_workday == expected_workday, (
+            f"strategy='workday' corpus set drift: "
+            f"unexpected={actual_workday - expected_workday}, "
+            f"missing={expected_workday - actual_workday}"
+        )
+        on_other_paths = {
+            c.name
+            for c in COMPANIES
+            if ".myworkdayjobs.com" in c.job_board_url and c.strategy != "workday"
+        }
+        assert on_other_paths == set()
 
     def test_the_url_rule_does_not_apply_to_dom_entries(self) -> None:
         c = self._make(

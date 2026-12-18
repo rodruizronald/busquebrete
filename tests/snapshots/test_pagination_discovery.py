@@ -670,6 +670,8 @@ _SWEEP_EXPECTED: list[tuple[str, str, dict[str, Any]]] = [
         "pages/page-3.html",
         {"found": False, "signal": None, "text": None},
     ),
+    # APM Terminals — the board itself now runs on ``strategy="workday"``;
+    # its recorded pages stay as the walker's aria-label fixture.
     # APM Terminals — aria-label "next" on every non-last state. Under
     # the tightening this remains a signal-2 win because ``next``
     # tokenizes to the single token ``[next]`` which trivially satisfies
