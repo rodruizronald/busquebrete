@@ -368,13 +368,21 @@ async def extract_jobs(
             # A slow load is not fatal: the tab still shows the board, and
             # the agent is told to go there and waits for it itself.
             try:
-                await runtime.page.goto(
+                response = await runtime.page.goto(
                     job_board_url,
                     wait_until="domcontentloaded",
                     timeout=navigation_timeout_ms(RENDER_WAIT_SEC),
                 )
             except PlaywrightTimeoutError:
+                response = None
                 logger.warning("Slow initial load of %s; continuing", job_board_url)
+            # An error page is a failed run, not an empty board: the agent
+            # would extract zero links from it, and the batch would store
+            # that zero over the board's last good URL set, while an error
+            # keeps it. Checked before the agent is built, so a dead board
+            # costs no model call.
+            if response is not None and response.status >= 400:
+                raise RuntimeError(f"HTTP {response.status} from {job_board_url}")
 
             async def resolve_page() -> Page:
                 return await resolve_agent_page(runtime.context, browser.name)
