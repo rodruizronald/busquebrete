@@ -670,22 +670,6 @@ _SWEEP_EXPECTED: list[tuple[str, str, dict[str, Any]]] = [
         "pages/page-3.html",
         {"found": False, "signal": None, "text": None},
     ),
-    # Nearshore Business Solutions — same Prev/Next anchor shape.
-    (
-        "nearshore_business_solutions",
-        "page.html",
-        {"found": True, "signal": "text-next", "text": "Next"},
-    ),
-    (
-        "nearshore_business_solutions",
-        "pages/page-2.html",
-        {"found": True, "signal": "text-next", "text": "Next"},
-    ),
-    (
-        "nearshore_business_solutions",
-        "pages/page-3.html",
-        {"found": False, "signal": None, "text": None},
-    ),
     # APM Terminals — aria-label "next" on every non-last state. Under
     # the tightening this remains a signal-2 win because ``next``
     # tokenizes to the single token ``[next]`` which trivially satisfies

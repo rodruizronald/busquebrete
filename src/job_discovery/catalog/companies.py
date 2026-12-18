@@ -384,10 +384,12 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="3Pillar",
-        job_posting_check="failed",
+        job_posting_check="unchecked",
         aliases=("3pillar",),
-        job_board_url="https://jobs.lever.co/3pillarglobal",
-        sample_job_url="https://jobs.lever.co/3pillarglobal/3a8611ed-6048-49e1-9601-9fa564a61da7",
+        job_board_url="https://3pillar.darwinbox.com/ms/candidatev2/main/careers/allJobs",
+        sample_job_url="https://3pillar.darwinbox.com/ms/candidatev2/main/careers/jobDetails/a6ae4d7bf73d58",
+        paginate=True,
+        hooks=RuntimeHooks(next_control_selector="div.load-more-section span"),
     ),
     Company(
         name="Supabase",
@@ -405,11 +407,10 @@ COMPANIES: list[Company] = [
     ),
     Company(
         name="Nearshore Business Solutions",
-        job_posting_check="passed",
+        job_posting_check="unchecked",
         aliases=(),
-        job_board_url="https://www.careers-page.com/nearshore-business-solutions?page=1",
-        sample_job_url="https://www.careers-page.com/nearshore-business-solutions/job/5W93YR63",
-        paginate=True,
+        job_board_url="https://nearshorebusinesssolutions.com/jobs/",
+        sample_job_url="https://nearshorebusinesssolutions.com/jobs/corporate-lawyer-costa-rica-712b65f2/",
     ),
     Company(
         name="SimSpace",

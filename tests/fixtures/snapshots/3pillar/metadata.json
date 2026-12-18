@@ -1,10 +1,30 @@
 {
   "schema_version": 2,
   "company_name": "3Pillar",
-  "job_board_url": "https://jobs.lever.co/3pillarglobal",
-  "sample_job_url": "https://jobs.lever.co/3pillarglobal/3a8611ed-6048-49e1-9601-9fa564a61da7",
-  "expected_unfiltered_count": 92,
-  "captured_at": "2026-07-18T00:42:12.059376+00:00",
+  "job_board_url": "https://3pillar.darwinbox.com/ms/candidatev2/main/careers/allJobs",
+  "sample_job_url": "https://3pillar.darwinbox.com/ms/candidatev2/main/careers/jobDetails/a6ae4d7bf73d58",
+  "expected_unfiltered_count": 42,
+  "captured_at": "2026-12-18T17:57:39.798767+00:00",
   "captured_with_filters": false,
-  "notes": ""
+  "notes": "Darwinbox candidatev2 board. Postings are <a> 'View and Apply' links under /ms/candidatev2/main/careers/jobDetails/<id>, 10 per load. 'Load More Jobs' is a bare <span> in div.load-more-section that the next-control cascade does not detect, hence hooks.next_control_selector. The Country filter is a custom widget with no URL form, so the live run goes through the agent (2 Costa Rica postings at capture time, per the board's own alljobs API).",
+  "pages": [
+    {
+      "file": "pages/page-2.html",
+      "url": "https://3pillar.darwinbox.com/ms/candidatev2/main/careers/allJobs"
+    },
+    {
+      "file": "pages/page-3.html",
+      "url": "https://3pillar.darwinbox.com/ms/candidatev2/main/careers/allJobs"
+    },
+    {
+      "file": "pages/page-4.html",
+      "url": "https://3pillar.darwinbox.com/ms/candidatev2/main/careers/allJobs"
+    },
+    {
+      "file": "pages/page-5.html",
+      "url": "https://3pillar.darwinbox.com/ms/candidatev2/main/careers/allJobs"
+    }
+  ],
+  "next_control_selector": "div.load-more-section span",
+  "render_wait_sec": 15
 }

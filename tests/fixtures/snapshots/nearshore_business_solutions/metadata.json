@@ -1,20 +1,10 @@
 {
   "schema_version": 2,
   "company_name": "Nearshore Business Solutions",
-  "job_board_url": "https://www.careers-page.com/nearshore-business-solutions?page=1",
-  "sample_job_url": "https://www.careers-page.com/nearshore-business-solutions/job/5W93YR63",
-  "expected_unfiltered_count": 60,
-  "captured_at": "2026-07-19T00:46:49.885263+00:00",
+  "job_board_url": "https://nearshorebusinesssolutions.com/jobs/",
+  "sample_job_url": "https://nearshorebusinesssolutions.com/jobs/corporate-lawyer-costa-rica-712b65f2/",
+  "expected_unfiltered_count": 50,
+  "captured_at": "2026-12-18T17:57:10.677787+00:00",
   "captured_with_filters": false,
-  "notes": "",
-  "pages": [
-    {
-      "file": "pages/page-2.html",
-      "url": "https://www.careers-page.com/nearshore-business-solutions?page=2"
-    },
-    {
-      "file": "pages/page-3.html",
-      "url": "https://www.careers-page.com/nearshore-business-solutions?page=3"
-    }
-  ]
+  "notes": "Own WordPress board. All 50 postings render on one page as <a> links under /jobs/<slug>/. The country filter is a native <select name=country> inside a GET form, but the page filters client-side on change and ignores ?country= in the URL, so the live run goes through the agent, which drives the select (Costa Rica showed 1 posting at capture time)."
 }
