@@ -181,17 +181,13 @@ class TestEvaluateFingerprints:
         hits = probe.evaluate_fingerprints("careers.example.com", {}, [])
         assert hits == []
 
-    def test_only_greenhouse_maps_to_greenhouse_strategy(
-        self, probe: ModuleType
-    ) -> None:
-        """Every non-Greenhouse fingerprint suggests ``dom``; the plan is explicit."""
+    def test_api_fingerprints_map_to_their_strategies(self, probe: ModuleType) -> None:
+        """Greenhouse and Workday map to their adapters; the rest suggest ``dom``."""
+        api = {"Greenhouse": "greenhouse", "Workday": "workday"}
         for fp in probe.FINGERPRINT_TABLE:
-            if fp.platform == "Greenhouse":
-                assert fp.strategy_suggestion == "greenhouse"
-            else:
-                assert fp.strategy_suggestion == "dom", (
-                    f"{fp.platform} unexpectedly maps to {fp.strategy_suggestion!r}"
-                )
+            assert fp.strategy_suggestion == api.get(fp.platform, "dom"), (
+                f"{fp.platform} unexpectedly maps to {fp.strategy_suggestion!r}"
+            )
 
 
 # ---------------------------------------------------------------------------
@@ -282,6 +278,53 @@ class TestBuildSuggestion:
         assert "paginate" not in sug["company_snippet"]
         # Notes mention the API-payload workflow explicitly.
         assert any("tests/fixtures/api/greenhouse" in n for n in sug["notes"])
+
+    def test_workday_snippet(self, probe: ModuleType) -> None:
+        kwargs = self._default_kwargs()
+        kwargs["job_board_url"] = (
+            "https://acme.wd5.myworkdayjobs.com/Careers?locationCountry=abc"
+        )
+        kwargs["sample_job_url"] = (
+            "https://acme.wd5.myworkdayjobs.com/en-US/Careers/job/CR/Eng_R1?locations=x"
+        )
+        kwargs["paginate_found"] = True
+        kwargs["fingerprint_hits"] = [
+            probe.FingerprintHit(
+                platform="Workday", signals=("host",), strategy_suggestion="workday"
+            )
+        ]
+        sug = probe.build_suggestion(**kwargs)
+        snippet = sug["company_snippet"]
+        assert sug["strategy"] == "workday"
+        assert 'strategy="workday"' in snippet
+        assert (
+            'job_board_url="https://acme.wd5.myworkdayjobs.com/en-US/Careers"'
+            in snippet
+        )
+        assert "?" not in snippet
+        assert "link_rule" not in snippet
+        assert "paginate" not in snippet
+        assert any("tests/fixtures/api/workday" in n for n in sug["notes"])
+
+    @pytest.mark.parametrize(
+        ("url", "expected"),
+        [
+            (
+                "https://wfscorp.wd5.myworkdayjobs.com/wfscareers/jobs?locations=d9",
+                "https://wfscorp.wd5.myworkdayjobs.com/en-US/wfscareers",
+            ),
+            (
+                "https://babelgroup.wd103.myworkdayjobs.com/es/REC_External_Career_Site",
+                "https://babelgroup.wd103.myworkdayjobs.com/es/REC_External_Career_Site",
+            ),
+            ("https://acme.wd5.myworkdayjobs.com/", None),
+            ("https://careers.acme.com/en-US/Careers", None),
+        ],
+    )
+    def test_workday_board_url(
+        self, probe: ModuleType, url: str, expected: str | None
+    ) -> None:
+        assert probe.workday_board_url(url) == expected
 
     def test_min_depth_lands_in_snippet(self, probe: ModuleType) -> None:
         kwargs = self._default_kwargs()

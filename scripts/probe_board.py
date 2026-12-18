@@ -72,6 +72,7 @@ import argparse
 import asyncio
 import io
 import json
+import re
 import sys
 from dataclasses import dataclass
 from datetime import UTC, datetime
@@ -164,10 +165,10 @@ class Fingerprint:
             observed response URLs during the render window. Any hit
             fires the ``network`` signal.
         strategy_suggestion: The ``Company.strategy`` value implied by
-            this fingerprint. Only "greenhouse" maps to a shipped
-            adapter today; everything else maps to "dom" — the
-            fingerprint is reported for a human's read of the report,
-            not as a config-time decision.
+            this fingerprint. "greenhouse" and "workday" map to shipped
+            adapters; everything else maps to "dom" — the fingerprint
+            is reported for a human's read of the report, not as a
+            config-time decision.
     """
 
     platform: str
@@ -205,7 +206,7 @@ FINGERPRINT_TABLE: tuple[Fingerprint, ...] = (
         host_patterns=("myworkdayjobs.com", "myworkday.com"),
         dom_selectors=("[data-automation-id='jobResults']",),
         network_patterns=("myworkdayjobs.com", "wday/cxs"),
-        strategy_suggestion="dom",
+        strategy_suggestion="workday",
     ),
     Fingerprint(
         platform="Phenom",
@@ -798,6 +799,31 @@ def find_unclassified_job_apis(
     return candidates
 
 
+_WORKDAY_LOCALE = re.compile(r"^[a-z]{2}(-[A-Z]{2})?$")
+
+
+def workday_board_url(url: str) -> str | None:
+    """Normalise a Workday URL to the board form ``strategy="workday"`` needs.
+
+    ``https://<host>/<locale>/<site>``: the locale is kept when present
+    and defaults to ``en-US`` (the locale Workday renders posting links
+    in when the URL names none), and any query or deeper path —
+    ``/jobs``, a facet filter — is dropped. Returns ``None`` when the
+    URL is not on a ``myworkdayjobs.com`` tenant or names no site.
+    """
+    parts = urlparse(url)
+    host = (parts.hostname or "").lower()
+    if not host.endswith(".myworkdayjobs.com"):
+        return None
+    segments = [s for s in parts.path.split("/") if s]
+    locale = "en-US"
+    if segments and _WORKDAY_LOCALE.match(segments[0]):
+        locale = segments.pop(0)
+    if not segments:
+        return None
+    return f"https://{host}/{locale}/{segments[0]}"
+
+
 def build_suggestion(
     *,
     company_snippet_name: str,
@@ -824,12 +850,14 @@ def build_suggestion(
     Suggestion logic (conservative — never write to config; the human
     verifies via the existing ground-truth + snapshot steps):
 
-    - ``strategy``: ``"greenhouse"`` iff a Greenhouse fingerprint fired,
-      because that is the only adapter registered today. Every other
-      fingerprint reports its platform but still suggests ``"dom"``.
+    - ``strategy``: ``"greenhouse"`` or ``"workday"`` iff that platform's
+      fingerprint fired, because those are the API adapters a
+      fingerprint maps to. Every other fingerprint reports its platform
+      but still suggests ``"dom"``. A Workday snippet carries the clean
+      board URL (``/<locale>/<site>``, no query) the schema requires.
     - ``paginate``: ``True`` iff :func:`FIND_NEXT_CONTROL_JS` dryRun
-      reported a control on state 1. Suppressed when
-      ``strategy="greenhouse"`` — the API strategy ignores paginate.
+      reported a control on state 1. Suppressed under an API strategy,
+      which pages its API itself.
     - ``min_depth`` + ``min_depth_prefix``: whatever :func:`suggest_min_depth`
       returned against the best-fit candidate's diagnostic depth
       histogram. If ``min_depth_prefix`` differs from ``derived_prefix``,
@@ -838,11 +866,14 @@ def build_suggestion(
       posixpath.dirname on the sample URL would re-derive the too-narrow
       prefix at runtime and lose the depth fix.
     """
-    greenhouse_hit = next(
-        (h for h in fingerprint_hits if h.platform == "Greenhouse"),
+    api_hit = next(
+        (h for h in fingerprint_hits if h.strategy_suggestion != "dom"),
         None,
     )
-    strategy = greenhouse_hit.strategy_suggestion if greenhouse_hit else "dom"
+    strategy = api_hit.strategy_suggestion if api_hit else "dom"
+    if strategy == "workday":
+        job_board_url = workday_board_url(job_board_url) or job_board_url
+        sample_job_url = sample_job_url.split("?", 1)[0]
 
     # Compose the ``Company(...)`` snippet. Greenhouse entries do not
     # need link_rule / paginate; DOM entries carry the link_rule only
@@ -853,8 +884,8 @@ def build_suggestion(
         f'    job_board_url="{job_board_url}",',
         f'    sample_job_url="{sample_job_url}",',
     ]
-    if strategy == "greenhouse":
-        lines.append('    strategy="greenhouse",')
+    if strategy != "dom":
+        lines.append(f'    strategy="{strategy}",')
     else:
         if min_depth_suggestion is not None:
             if min_depth_prefix and min_depth_prefix != derived_prefix:
@@ -876,7 +907,17 @@ def build_suggestion(
     snippet = "\n".join(lines)
 
     notes: list[str] = []
-    if greenhouse_hit is not None:
+    if strategy == "workday":
+        notes.append(
+            "Workday fingerprint detected — WorkdayStrategy reads the "
+            "tenant's jobs API and resolves the Costa Rica facet values by "
+            "name on every run, so no facet id is configured. job_board_url "
+            "must be https://<tenant>.<wdN>.myworkdayjobs.com/<locale>/<site> "
+            "with no query. Record the tenant's exchanges under "
+            "tests/fixtures/api/workday/<slug>.json and extend "
+            "tests/unit/test_workday.py instead of capturing a snapshot."
+        )
+    elif strategy == "greenhouse":
         notes.append(
             "Greenhouse fingerprint detected — GreenhouseStrategy sidesteps "
             "the DOM path (C2/C5 for Greenhouse tenants). Record an API "
@@ -895,7 +936,7 @@ def build_suggestion(
     # Skip the paginate note under the greenhouse strategy — the API path
     # ignores pagination on the DOM listing and the note would contradict
     # the emitted snippet (which correctly omits paginate=True).
-    if paginate_found and strategy != "greenhouse":
+    if paginate_found and strategy == "dom":
         notes.append(
             "Pagination affordance found on state 1 — set paginate=True and "
             "capture the snapshot with --paginate (C7)."

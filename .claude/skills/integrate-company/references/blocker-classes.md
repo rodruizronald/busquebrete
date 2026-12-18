@@ -58,7 +58,9 @@ predict which. Measured failures, three runs each: doola (8/1/1 without the hook
 only "All" and a typo'd "Headquater"), CSC Generation (7/465/7 — a cleared Lever
 facet exposing the whole board), AireSpring (12/0/12), LSEG (20/7/7 — Workday's
 unfiltered page size), Progress (4/1/1). Measured holds: Cirtec Medical, DXC
-Technology, Cohesity, AmEx GBT, TOMIA, Babel. Workday and Lever each appear on
+Technology, Cohesity, AmEx GBT, TOMIA, Babel (the four Workday boards in that
+list have since moved to `strategy="workday"` and no longer use the hook).
+Workday and Lever each appear on
 both sides, and DXC holds despite carrying more region-facet chrome than any
 board in the corpus, so chrome presence is not the discriminator either. Treat
 "URL carries the filter **and** the page renders filter chrome" as presumed
