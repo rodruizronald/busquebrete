@@ -421,7 +421,6 @@ class TestPaginateField:
         # of this set is exactly what the guardrail exists to catch.
         expected_paginated = {
             "Techwarely",
-            "Nearshore Business Solutions",
             "APM Terminals",
             "Svitla",
             "Dev.Pro",
@@ -432,6 +431,7 @@ class TestPaginateField:
             "McKinsey & Company",
             "Edwards Lifesciences",
             "SentinelOne",
+            "3Pillar",
         }
         actual_paginated = {c.name for c in COMPANIES if c.paginate}
         assert actual_paginated == expected_paginated, (
@@ -676,6 +676,7 @@ class TestHooksField:
             # with render_scroll_count=6 is what makes the agent-less
             # path deterministic. See the Edwards snapshot notes.
             "Edwards Lifesciences",
+            "3Pillar",
         }
         actual_non_inert = {c.name for c in COMPANIES if not c.hooks.is_inert}
         assert actual_non_inert == expected_non_inert, (
