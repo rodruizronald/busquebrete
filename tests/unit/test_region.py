@@ -336,3 +336,63 @@ class TestRecordedFixturesAreUnaffected:
             "expected San José to introduce a large number of California "
             f"false positives; got {len(newly)}"
         )
+
+
+class TestMatchesPreferred:
+    """``matches_preferred`` — Costa Rica without the LATAM fallback.
+
+    The positives are the location facet values recorded on the eleven
+    Workday tenants on 2026-12-18 (``tests/fixtures/api/workday/``): the
+    Workday strategy selects a server-side facet value by name, and a
+    broader-region value such as Amex GBT's "Latin America Region" (17
+    postings, against 2 for "Costa Rica") must never be taken for the
+    country.
+    """
+
+    @pytest.mark.parametrize(
+        "location",
+        [
+            "SAN JOSE, COSTA RICA",  # World Kinect
+            "Costa Rica, San Jose",  # Intel
+            "Costa Rica-Remote",  # Cloudera
+            "Costa Rica, Limon, 70101",  # APM Terminals
+            "Alajuela Coyol, Alajuela, Costa Rica",  # Medtronic
+            "Alajuela",  # Medtronic locationRegionStateProvince
+            "CRI-Lagunilla de Heredia-Ultra",  # LSEG
+            "Costa Rica",  # locationCountry on six tenants
+            "Escazu, CRI",
+            "LATAM - Costa Rica",  # names both: the country wins
+        ],
+    )
+    def test_costa_rica_values_match(self, location: str) -> None:
+        assert COSTA_RICA_LATAM.matches_preferred(location)
+
+    @pytest.mark.parametrize(
+        "location",
+        ["Latin America Region", "LATAM", "Remote - LATAM", "latin america"],
+    )
+    def test_fallback_only_values_do_not_match(self, location: str) -> None:
+        assert not COSTA_RICA_LATAM.matches_preferred(location)
+        # ...while the union predicate other adapters use is unchanged.
+        assert COSTA_RICA_LATAM.matches(location)
+
+    @pytest.mark.parametrize("location", ["", "San José", "San Jose, CA", "Cracow"])
+    def test_negatives_stay_negative(self, location: str) -> None:
+        assert not COSTA_RICA_LATAM.matches_preferred(location)
+
+    def test_fallback_patterns_are_the_latam_ones(self) -> None:
+        assert set(COSTA_RICA_LATAM.fallback_ci_patterns) == {
+            r"latam",
+            r"latin\s+america",
+        }
+
+    def test_fallback_patterns_must_be_a_subset(self) -> None:
+        with pytest.raises(ValueError, match="subset of ci_patterns"):
+            TargetRegion(
+                name="x",
+                intro_label="x",
+                filter_tokens=("x",),
+                ci_patterns=(r"costa\s+rica",),
+                cs_patterns=(),
+                fallback_ci_patterns=(r"latam",),
+            )

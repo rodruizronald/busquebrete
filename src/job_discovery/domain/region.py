@@ -24,6 +24,16 @@ region-scoped extraction:
   but it has never been observed as an actual UI filter option, so it
   is deliberately absent from ``filter_tokens``.
 
+- ``matches_preferred(location_name)`` — the same predicate restricted
+  to the *preferred* half of the region: every pattern except the
+  broader-region ones named in ``fallback_ci_patterns``. For
+  :data:`COSTA_RICA_LATAM` that is Costa Rica alone (the country, its
+  admitted provinces, ``CR``/``CRI``) without ``LATAM`` / ``Latin
+  America``. Used where a server-side facet is chosen by name and a
+  broader-region value must not be taken in place of the country —
+  :mod:`job_discovery.extraction.ats.workday`, whose tenants offer
+  values such as "Latin America Region" next to "Costa Rica".
+
 ``COSTA_RICA_LATAM`` is the canonical instance and the only region
 current needs. Additional regions can be added as sibling module
 constants when a second target region is on-boarded.
@@ -52,6 +62,10 @@ class TargetRegion:
         cs_patterns: Case-sensitive regex fragments (word-bounded at
             match time) used by :meth:`matches`. Reserved for acronyms
             whose lowercase form would collide with common words.
+        fallback_ci_patterns: The subset of ``ci_patterns`` naming the
+            broader fallback region rather than the preferred one.
+            :meth:`matches` ignores the split; :meth:`matches_preferred`
+            skips these. Must be a subset of ``ci_patterns``.
     """
 
     name: str
@@ -59,6 +73,15 @@ class TargetRegion:
     filter_tokens: tuple[str, ...]
     ci_patterns: tuple[str, ...]
     cs_patterns: tuple[str, ...]
+    fallback_ci_patterns: tuple[str, ...] = ()
+
+    def __post_init__(self) -> None:
+        stray = set(self.fallback_ci_patterns) - set(self.ci_patterns)
+        if stray:
+            raise ValueError(
+                f"fallback_ci_patterns must be a subset of ci_patterns; "
+                f"not in ci_patterns: {sorted(stray)!r}"
+            )
 
     def matches(self, location_name: str) -> bool:
         """Return ``True`` if ``location_name`` mentions this region.
@@ -71,6 +94,29 @@ class TargetRegion:
         if not location_name:
             return False
         for frag in self.ci_patterns:
+            if re.search(rf"\b{frag}\b", location_name, re.IGNORECASE):
+                return True
+        for frag in self.cs_patterns:
+            if re.search(rf"\b{frag}\b", location_name):
+                return True
+        return False
+
+    def matches_preferred(self, location_name: str) -> bool:
+        """Return ``True`` if ``location_name`` names the preferred region.
+
+        :meth:`matches` minus ``fallback_ci_patterns``: a name that
+        mentions only the broader fallback region (``"Latin America
+        Region"``) returns ``False``, a name that also names the
+        preferred one (``"LATAM - Costa Rica"``) returns ``True``. The
+        case-sensitive acronyms count as preferred. Empty input returns
+        ``False``.
+        """
+        if not location_name:
+            return False
+        fallback = set(self.fallback_ci_patterns)
+        for frag in self.ci_patterns:
+            if frag in fallback:
+                continue
             if re.search(rf"\b{frag}\b", location_name, re.IGNORECASE):
                 return True
         for frag in self.cs_patterns:
@@ -188,4 +234,5 @@ COSTA_RICA_LATAM = TargetRegion(
         *_COSTA_RICA_PROVINCES,
     ),
     cs_patterns=(r"CR", r"CRI"),
+    fallback_ci_patterns=(r"latam", r"latin\s+america"),
 )
