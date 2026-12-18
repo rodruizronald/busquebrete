@@ -1,0 +1,1178 @@
+{
+ "board_url": "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career",
+ "recorded_on": "2026-12-18",
+ "exchanges": [
+  {
+   "request": {
+    "appliedFacets": {},
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 37,
+    "jobPostings": [
+     {
+      "bulletFields": [
+       "261594"
+      ]
+     },
+     {
+      "title": "Senior Solutions Consultant",
+      "externalPath": "/job/Singapore-Remote/Senior-Solutions-Consultant_261601",
+      "locationsText": "Singapore-Remote",
+      "postedOn": "Posted 2 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "261601",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Solutions Architect, Strategic Strike Team",
+      "externalPath": "/job/Ireland-Remote/Solutions-Architect--Strategic-Strike-Team_261641",
+      "locationsText": "Ireland-Remote",
+      "postedOn": "Posted 8 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "261641",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Product Manager - Cloudera Kubernetes",
+      "externalPath": "/job/Czech-Republic-Prague/Product-Manager---Cloudera-Kubernetes_261651",
+      "locationsText": "Czech Republic-Prague",
+      "postedOn": "Posted 9 Days Ago",
+      "remoteType": "Hybrid",
+      "bulletFields": [
+       "261651",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Junior IT Services Technician",
+      "externalPath": "/job/Hungary--Budapest/Junior-IT-Services-Technician_261535-2",
+      "locationsText": "Hungary > Budapest",
+      "postedOn": "Posted 10 Days Ago",
+      "remoteType": "Office (In Office 4 days/week)",
+      "bulletFields": [
+       "261535",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Sales Account Director",
+      "externalPath": "/job/Singapore--Singapore/Sales-Account-Director_261531",
+      "locationsText": "Singapore > Singapore",
+      "postedOn": "Posted 10 Days Ago",
+      "remoteType": "Hybrid",
+      "bulletFields": [
+       "261531",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Forward Deployed AI Engineer, Singapore",
+      "externalPath": "/job/Singapore--Singapore/Forward-Deployed-AI-Engineer_261079",
+      "locationsText": "Singapore > Singapore",
+      "postedOn": "Posted 10 Days Ago",
+      "remoteType": "Hybrid",
+      "bulletFields": [
+       "261079",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Identity and Access Analyst (IAM)",
+      "externalPath": "/job/Ireland-Cork/Identity-and-Access-Analyst--IAM-_261373",
+      "locationsText": "Ireland-Cork",
+      "postedOn": "Posted 11 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "261373",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Senior Staff Premier Support Engineer (Security Clearance Required)",
+      "externalPath": "/job/Israel-Remote/Senior-Staff-Premier-Support-Engineer--Security-Clearence-_261613",
+      "locationsText": "Israel-Remote",
+      "postedOn": "Posted 11 Days Ago",
+      "remoteType": "Office (In Office 4 days/week)",
+      "bulletFields": [
+       "261613",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Platform Engineer I",
+      "externalPath": "/job/Singapore-Remote/Platform-Engineer-I_261550",
+      "locationsText": "Singapore-Remote",
+      "postedOn": "Posted 14 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "261550",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Senior Backend Engineer - Kubernetes Platform",
+      "externalPath": "/job/Hungary--Budapest/Senior-Platform-Engineer_261490-1",
+      "locationsText": "Hungary > Budapest",
+      "postedOn": "Posted 15 Days Ago",
+      "remoteType": "Hybrid",
+      "bulletFields": [
+       "261490",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Manager, Product Design",
+      "externalPath": "/job/Hungary--Budapest/Manager--Product-Design_261591",
+      "locationsText": "Hungary > Budapest",
+      "postedOn": "Posted 15 Days Ago",
+      "remoteType": "Hybrid",
+      "bulletFields": [
+       "261591",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Key Account Director",
+      "externalPath": "/job/US-North-Carolina-Remote/Key-Account-Director_260879-1",
+      "locationsText": "4 Locations",
+      "postedOn": "Posted 16 Days Ago",
+      "remoteType": "Hybrid",
+      "bulletFields": [
+       "260879",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Senior Sales Account Manager",
+      "externalPath": "/job/France-Remote/Senior-Sales-Account-Manager_261529-1",
+      "locationsText": "France-Remote",
+      "postedOn": "Posted 17 Days Ago",
+      "remoteType": "Hybrid",
+      "bulletFields": [
+       "261529",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Lead Data Mesh Engineer",
+      "externalPath": "/job/Hungary-Budapest/Lead-Data-Mesh-Engineer_261290-1",
+      "locationsText": "Hungary-Budapest",
+      "postedOn": "Posted 21 Days Ago",
+      "remoteType": "Hybrid",
+      "bulletFields": [
+       "261290",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Proposal Manager",
+      "externalPath": "/job/Ireland-Cork/Proposal-Manager_261579-1",
+      "locationsText": "Ireland-Cork",
+      "postedOn": "Posted 23 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "261579",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Staff DevSecOps Engineer - Product Security",
+      "externalPath": "/job/USA--Texas--Austin/Staff-DevSecOps-Engineer---Product-Security_261399-2",
+      "locationsText": "USA > Texas > Austin",
+      "postedOn": "Posted 28 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "261399",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Security Architect",
+      "externalPath": "/job/US-Texas-Austin/Security-Architect_261541",
+      "locationsText": "US-Texas-Austin",
+      "postedOn": "Posted 28 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "261541",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Forward Deployed AI Engineer, Singapore (Senior/Principal Level)",
+      "externalPath": "/job/Singapore--Singapore/Forward-Deployed-AI-Engineer_261130",
+      "locationsText": "Singapore > Singapore",
+      "postedOn": "Posted 28 Days Ago",
+      "remoteType": "Hybrid",
+      "bulletFields": [
+       "261130",
+       "Regular"
+      ]
+     },
+     {
+      "title": "Senior Product Designer",
+      "externalPath": "/job/Hungary--Budapest/Senior-Product-Designer_261540",
+      "locationsText": "Hungary > Budapest",
+      "postedOn": "Posted 28 Days Ago",
+      "remoteType": "Hybrid",
+      "bulletFields": [
+       "261540",
+       "Regular"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "remoteType",
+      "descriptor": "Remote Type",
+      "values": [
+       {
+        "descriptor": "Remote",
+        "id": "648856a73acb1001a30bbdb5cbb70002",
+        "count": 19
+       },
+       {
+        "descriptor": "Hybrid",
+        "id": "648856a73acb1001a30bbdb5cbb70000",
+        "count": 15
+       },
+       {
+        "descriptor": "Office (In Office 4 days/week)",
+        "id": "648856a73acb1001a30bbdb5cbb70001",
+        "count": 3
+       }
+      ]
+     },
+     {
+      "facetParameter": "Business_Area",
+      "descriptor": "Business Area",
+      "values": [
+       {
+        "descriptor": "Sales-Team",
+        "id": "f853f08c27131022d183ed2a2b4a292f",
+        "count": 18
+       },
+       {
+        "descriptor": "Engineering-Team",
+        "id": "f853f08c27131022d118a7c835002927",
+        "count": 8
+       },
+       {
+        "descriptor": "Info Systems/Technology-Team",
+        "id": "f853f08c27131022d14c52ed753f292b",
+        "count": 6
+       },
+       {
+        "descriptor": "Professional Services-Team",
+        "id": "f853f08c271310235aeaba0bf61b40a9",
+        "count": 2
+       },
+       {
+        "descriptor": "Technical Support-Team",
+        "id": "f853f08c271310235b0c5a6d0f5540bc",
+        "count": 1
+       },
+       {
+        "descriptor": "Product Mgmt-Team",
+        "id": "f853f08c271310235ad58c1d8207409d",
+        "count": 1
+       },
+       {
+        "descriptor": "Finance-Team",
+        "id": "f853f08c271310235a7ac61525834080",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Location Country",
+        "values": [
+         {
+          "descriptor": "Brazil",
+          "id": "1a29bb1357b240ab99a2fa755cc87c0e",
+          "count": 2
+         },
+         {
+          "descriptor": "Chile",
+          "id": "53fe09ef12b9408682a1d2439823f2e0",
+          "count": 1
+         },
+         {
+          "descriptor": "China",
+          "id": "6cb77610a8a543aea2d6bc10457e35d4",
+          "count": 1
+         },
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 1
+         },
+         {
+          "descriptor": "Czechia",
+          "id": "fc078443155c4ad294201ecf5a61a499",
+          "count": 3
+         },
+         {
+          "descriptor": "France",
+          "id": "54c5b6971ffb4bf0b116fe7651ec789a",
+          "count": 1
+         },
+         {
+          "descriptor": "Hungary",
+          "id": "9db257f5937e4421b2fac64eec6832f8",
+          "count": 7
+         },
+         {
+          "descriptor": "India",
+          "id": "c4f78be1a8f14da0ab49ce1162348a5e",
+          "count": 1
+         },
+         {
+          "descriptor": "Ireland",
+          "id": "04a05835925f45b3a59406a2a6b72c8a",
+          "count": 4
+         },
+         {
+          "descriptor": "Israel",
+          "id": "084562884af243748dad7c84c304d89a",
+          "count": 1
+         },
+         {
+          "descriptor": "Italy",
+          "id": "8cd04a563fd94da7b06857a79faaf815",
+          "count": 1
+         },
+         {
+          "descriptor": "Japan",
+          "id": "8b705da2becf43cfaccc091da0988ab2",
+          "count": 1
+         },
+         {
+          "descriptor": "Netherlands",
+          "id": "9696868b09c64d52a62ee13b052383cc",
+          "count": 1
+         },
+         {
+          "descriptor": "Singapore",
+          "id": "80938777cac5440fab50d729f9634969",
+          "count": 6
+         },
+         {
+          "descriptor": "South Africa",
+          "id": "4db3c26940b944919b83612cc1193eed",
+          "count": 1
+         },
+         {
+          "descriptor": "United Kingdom",
+          "id": "29247e57dbaf46fb855b224e03170bc7",
+          "count": 2
+         },
+         {
+          "descriptor": "United States of America",
+          "id": "bc33aa3152ec42d4995f4791a106ed09",
+          "count": 10
+         }
+        ]
+       },
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Brazil > Sao Paulo",
+          "id": "7bd22efbbf390167febb3620fa4dec84",
+          "count": 1
+         },
+         {
+          "descriptor": "Brazil-Remote",
+          "id": "7bd22efbbf39016659ea986c754dff73",
+          "count": 1
+         },
+         {
+          "descriptor": "Chile-Remote",
+          "id": "b526d50bd516102e5aba0a6c6a3f6539",
+          "count": 1
+         },
+         {
+          "descriptor": "China-Remote",
+          "id": "86c953e76ca1102d1cfd5b4fa25e13cf",
+          "count": 1
+         },
+         {
+          "descriptor": "Costa Rica-Remote",
+          "id": "12e2d57df4021001f70760b05bc40000",
+          "count": 1
+         },
+         {
+          "descriptor": "Czech Republic > Remote",
+          "id": "f7aa45d19d130101125a1486d6a00000",
+          "count": 1
+         },
+         {
+          "descriptor": "Czech Republic-Prague",
+          "id": "0babb1a29fc71002009fc71a8a8b0000",
+          "count": 2
+         },
+         {
+          "descriptor": "France-Remote",
+          "id": "86c953e76ca1102d1ba1d5275f121335",
+          "count": 1
+         },
+         {
+          "descriptor": "Hungary > Budapest",
+          "id": "0dd096c96476019ee57ebc9c0f62b507",
+          "count": 5
+         },
+         {
+          "descriptor": "Hungary-Budapest",
+          "id": "f862df312544107b1a24fb29cd6b7ea0",
+          "count": 1
+         },
+         {
+          "descriptor": "Hungary-Remote",
+          "id": "21b4e6331dc910695487261a158691ba",
+          "count": 1
+         },
+         {
+          "descriptor": "India > Mumbai > Remote",
+          "id": "be3e6bb240661001fec8845b12700000",
+          "count": 1
+         },
+         {
+          "descriptor": "Ireland-Cork",
+          "id": "00e96471db7901ef0a6bf40a5a16a21b",
+          "count": 2
+         },
+         {
+          "descriptor": "Ireland-Remote",
+          "id": "e743d7c7ba1c100c3bd59015caf82463",
+          "count": 2
+         },
+         {
+          "descriptor": "Israel-Remote",
+          "id": "a2269ff7d029104080ec4b6ac6b09bbc",
+          "count": 1
+         },
+         {
+          "descriptor": "Italy-Remote",
+          "id": "c450c1cacd3b1060c8659f869122a0bd",
+          "count": 1
+         },
+         {
+          "descriptor": "Japan>Tokyo",
+          "id": "0dd096c964760188f04911fde961fa03",
+          "count": 1
+         },
+         {
+          "descriptor": "Netherlands-Remote",
+          "id": "86c953e76ca1102d1c73e4ced31d13b0",
+          "count": 1
+         },
+         {
+          "descriptor": "Singapore > Singapore",
+          "id": "0dd096c9647601e29c8485ec0f624108",
+          "count": 4
+         },
+         {
+          "descriptor": "Singapore-Remote",
+          "id": "86c953e76ca1102d1c9ce49cdf6313c1",
+          "count": 2
+         },
+         {
+          "descriptor": "South Africa-Remote",
+          "id": "3710b3c56070101694fd0f6400a2561f",
+          "count": 1
+         },
+         {
+          "descriptor": "UK-Remote",
+          "id": "86c953e76ca1102d1cc1abc206e013c8",
+          "count": 2
+         },
+         {
+          "descriptor": "USA > DC > Washington D.C.",
+          "id": "1007b5ee771701d83520eb1a394f450c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA > Texas > Austin",
+          "id": "8c8d71a5466e01f69fcaa0283851c604",
+          "count": 1
+         },
+         {
+          "descriptor": "US-California-Remote",
+          "id": "099bd8052f77105bfed63f228c0a37a6",
+          "count": 1
+         },
+         {
+          "descriptor": "US-California-San Jose",
+          "id": "e1a10027bc900134ffa5e6feae191e7f",
+          "count": 1
+         },
+         {
+          "descriptor": "US-Maryland-Remote",
+          "id": "099bd8052f77105bfed665c094423801",
+          "count": 2
+         },
+         {
+          "descriptor": "US-Massachusetts-Remote",
+          "id": "099bd8052f77105bfed66882e8923808",
+          "count": 1
+         },
+         {
+          "descriptor": "US-New Mexico-Remote",
+          "id": "7f1a06aa68121001b7adfd699a9d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "US-New York-Remote",
+          "id": "86c953e76ca1102cd6bc3cec52f00b18",
+          "count": 1
+         },
+         {
+          "descriptor": "US-North Carolina-Remote",
+          "id": "3ef09e9a93ee102b4217cb18ae79c05c",
+          "count": 2
+         },
+         {
+          "descriptor": "US-Pennsylvania-Remote",
+          "id": "099bd8052f77105bfed68e25e72a3863",
+          "count": 1
+         },
+         {
+          "descriptor": "US-Tennessee-Remote",
+          "id": "099bd8052f77105bfed6943b8cfa3871",
+          "count": 1
+         },
+         {
+          "descriptor": "US-Texas-Austin",
+          "id": "099bd8052f77105bfed6977a8f423878",
+          "count": 1
+         },
+         {
+          "descriptor": "US-Texas-Remote",
+          "id": "099bd8052f77105bfed69a9cf552387f",
+          "count": 4
+         },
+         {
+          "descriptor": "US-Virginia-Remote",
+          "id": "05a385081741103af3252113f6ddf0fb",
+          "count": 1
+         },
+         {
+          "descriptor": "US-Washington DC-Remote",
+          "id": "53a96bd627ab1048cf3404c3668a3173",
+          "count": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "facetParameter": "distance",
+      "descriptor": "Distance",
+      "values": [
+       {
+        "descriptor": "10 miles",
+        "id": "a538cdb60a631000078a2c60ed1700f3",
+        "count": 1
+       },
+       {
+        "descriptor": "25 miles",
+        "id": "a538cdb60a631000078a2c6a410300f4",
+        "count": 1
+       },
+       {
+        "descriptor": "50 miles",
+        "id": "a538cdb60a631000078a2c6eadd300f5",
+        "count": 1
+       },
+       {
+        "descriptor": "100 miles",
+        "id": "a538cdb60a631000078a2c71efcc00f6",
+        "count": 1
+       },
+       {
+        "descriptor": "Any Distance",
+        "id": "a538cdb60a631000078a2c74f73b00f7",
+        "count": 1
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  },
+  {
+   "request": {
+    "appliedFacets": {
+     "locationCountry": [
+      "99abe7e6bb3f4c108aebebf01a369ec5"
+     ]
+    },
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 1,
+    "jobPostings": [
+     {
+      "title": "Sr. Staff Platform Operations Engineer (with OpenStack)",
+      "externalPath": "/job/Ireland-Remote/Sr-Staff-Platform-Operations-Engineer_261367-1",
+      "locationsText": "9 Locations",
+      "postedOn": "Posted 29 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "261367",
+       "Regular"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "remoteType",
+      "descriptor": "Remote Type",
+      "values": [
+       {
+        "descriptor": "Remote",
+        "id": "648856a73acb1001a30bbdb5cbb70002",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "Business_Area",
+      "descriptor": "Business Area",
+      "values": [
+       {
+        "descriptor": "Info Systems/Technology-Team",
+        "id": "f853f08c27131022d14c52ed753f292b",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Location Country",
+        "values": [
+         {
+          "descriptor": "United States of America",
+          "id": "bc33aa3152ec42d4995f4791a106ed09",
+          "count": 11
+         },
+         {
+          "descriptor": "Hungary",
+          "id": "9db257f5937e4421b2fac64eec6832f8",
+          "count": 7
+         },
+         {
+          "descriptor": "Singapore",
+          "id": "80938777cac5440fab50d729f9634969",
+          "count": 6
+         },
+         {
+          "descriptor": "Ireland",
+          "id": "04a05835925f45b3a59406a2a6b72c8a",
+          "count": 4
+         },
+         {
+          "descriptor": "Czechia",
+          "id": "fc078443155c4ad294201ecf5a61a499",
+          "count": 3
+         },
+         {
+          "descriptor": "Brazil",
+          "id": "1a29bb1357b240ab99a2fa755cc87c0e",
+          "count": 2
+         },
+         {
+          "descriptor": "United Kingdom",
+          "id": "29247e57dbaf46fb855b224e03170bc7",
+          "count": 2
+         },
+         {
+          "descriptor": "France",
+          "id": "54c5b6971ffb4bf0b116fe7651ec789a",
+          "count": 1
+         },
+         {
+          "descriptor": "India",
+          "id": "c4f78be1a8f14da0ab49ce1162348a5e",
+          "count": 1
+         },
+         {
+          "descriptor": "Israel",
+          "id": "084562884af243748dad7c84c304d89a",
+          "count": 1
+         },
+         {
+          "descriptor": "Netherlands",
+          "id": "9696868b09c64d52a62ee13b052383cc",
+          "count": 1
+         },
+         {
+          "descriptor": "Japan",
+          "id": "8b705da2becf43cfaccc091da0988ab2",
+          "count": 1
+         },
+         {
+          "descriptor": "Italy",
+          "id": "8cd04a563fd94da7b06857a79faaf815",
+          "count": 1
+         },
+         {
+          "descriptor": "South Africa",
+          "id": "4db3c26940b944919b83612cc1193eed",
+          "count": 1
+         },
+         {
+          "descriptor": "Chile",
+          "id": "53fe09ef12b9408682a1d2439823f2e0",
+          "count": 1
+         },
+         {
+          "descriptor": "China",
+          "id": "6cb77610a8a543aea2d6bc10457e35d4",
+          "count": 1
+         },
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 1
+         }
+        ]
+       },
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Hungary-Remote",
+          "id": "21b4e6331dc910695487261a158691ba",
+          "count": 1
+         },
+         {
+          "descriptor": "Italy-Remote",
+          "id": "c450c1cacd3b1060c8659f869122a0bd",
+          "count": 1
+         },
+         {
+          "descriptor": "China-Remote",
+          "id": "86c953e76ca1102d1cfd5b4fa25e13cf",
+          "count": 1
+         },
+         {
+          "descriptor": "UK-Remote",
+          "id": "86c953e76ca1102d1cc1abc206e013c8",
+          "count": 1
+         },
+         {
+          "descriptor": "Costa Rica-Remote",
+          "id": "12e2d57df4021001f70760b05bc40000",
+          "count": 1
+         },
+         {
+          "descriptor": "Brazil-Remote",
+          "id": "7bd22efbbf39016659ea986c754dff73",
+          "count": 1
+         },
+         {
+          "descriptor": "South Africa-Remote",
+          "id": "3710b3c56070101694fd0f6400a2561f",
+          "count": 1
+         },
+         {
+          "descriptor": "Chile-Remote",
+          "id": "b526d50bd516102e5aba0a6c6a3f6539",
+          "count": 1
+         },
+         {
+          "descriptor": "Ireland-Remote",
+          "id": "e743d7c7ba1c100c3bd59015caf82463",
+          "count": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "facetParameter": "distance",
+      "descriptor": "Distance",
+      "values": [
+       {
+        "descriptor": "10 miles",
+        "id": "a538cdb60a631000078a2c60ed1700f3",
+        "count": 1
+       },
+       {
+        "descriptor": "25 miles",
+        "id": "a538cdb60a631000078a2c6a410300f4",
+        "count": 1
+       },
+       {
+        "descriptor": "50 miles",
+        "id": "a538cdb60a631000078a2c6eadd300f5",
+        "count": 1
+       },
+       {
+        "descriptor": "100 miles",
+        "id": "a538cdb60a631000078a2c71efcc00f6",
+        "count": 1
+       },
+       {
+        "descriptor": "Any Distance",
+        "id": "a538cdb60a631000078a2c74f73b00f7",
+        "count": 1
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  },
+  {
+   "request": {
+    "appliedFacets": {
+     "locations": [
+      "12e2d57df4021001f70760b05bc40000"
+     ]
+    },
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 1,
+    "jobPostings": [
+     {
+      "title": "Sr. Staff Platform Operations Engineer (with OpenStack)",
+      "externalPath": "/job/Ireland-Remote/Sr-Staff-Platform-Operations-Engineer_261367-1",
+      "locationsText": "9 Locations",
+      "postedOn": "Posted 29 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "261367",
+       "Regular"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "remoteType",
+      "descriptor": "Remote Type",
+      "values": [
+       {
+        "descriptor": "Remote",
+        "id": "648856a73acb1001a30bbdb5cbb70002",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "Business_Area",
+      "descriptor": "Business Area",
+      "values": [
+       {
+        "descriptor": "Info Systems/Technology-Team",
+        "id": "f853f08c27131022d14c52ed753f292b",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Location Country",
+        "values": [
+         {
+          "descriptor": "South Africa",
+          "id": "4db3c26940b944919b83612cc1193eed",
+          "count": 1
+         },
+         {
+          "descriptor": "Brazil",
+          "id": "1a29bb1357b240ab99a2fa755cc87c0e",
+          "count": 1
+         },
+         {
+          "descriptor": "Chile",
+          "id": "53fe09ef12b9408682a1d2439823f2e0",
+          "count": 1
+         },
+         {
+          "descriptor": "China",
+          "id": "6cb77610a8a543aea2d6bc10457e35d4",
+          "count": 1
+         },
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 1
+         },
+         {
+          "descriptor": "United Kingdom",
+          "id": "29247e57dbaf46fb855b224e03170bc7",
+          "count": 1
+         },
+         {
+          "descriptor": "Hungary",
+          "id": "9db257f5937e4421b2fac64eec6832f8",
+          "count": 1
+         },
+         {
+          "descriptor": "Ireland",
+          "id": "04a05835925f45b3a59406a2a6b72c8a",
+          "count": 1
+         },
+         {
+          "descriptor": "Italy",
+          "id": "8cd04a563fd94da7b06857a79faaf815",
+          "count": 1
+         }
+        ]
+       },
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Hungary > Budapest",
+          "id": "0dd096c96476019ee57ebc9c0f62b507",
+          "count": 5
+         },
+         {
+          "descriptor": "US-Texas-Remote",
+          "id": "099bd8052f77105bfed69a9cf552387f",
+          "count": 4
+         },
+         {
+          "descriptor": "Singapore > Singapore",
+          "id": "0dd096c9647601e29c8485ec0f624108",
+          "count": 4
+         },
+         {
+          "descriptor": "US-California-Remote",
+          "id": "099bd8052f77105bfed63f228c0a37a6",
+          "count": 2
+         },
+         {
+          "descriptor": "Ireland-Remote",
+          "id": "e743d7c7ba1c100c3bd59015caf82463",
+          "count": 2
+         },
+         {
+          "descriptor": "UK-Remote",
+          "id": "86c953e76ca1102d1cc1abc206e013c8",
+          "count": 2
+         },
+         {
+          "descriptor": "Singapore-Remote",
+          "id": "86c953e76ca1102d1c9ce49cdf6313c1",
+          "count": 2
+         },
+         {
+          "descriptor": "US-North Carolina-Remote",
+          "id": "3ef09e9a93ee102b4217cb18ae79c05c",
+          "count": 2
+         },
+         {
+          "descriptor": "Czech Republic-Prague",
+          "id": "0babb1a29fc71002009fc71a8a8b0000",
+          "count": 2
+         },
+         {
+          "descriptor": "US-Maryland-Remote",
+          "id": "099bd8052f77105bfed665c094423801",
+          "count": 2
+         },
+         {
+          "descriptor": "Ireland-Cork",
+          "id": "00e96471db7901ef0a6bf40a5a16a21b",
+          "count": 2
+         },
+         {
+          "descriptor": "Japan>Tokyo",
+          "id": "0dd096c964760188f04911fde961fa03",
+          "count": 1
+         },
+         {
+          "descriptor": "USA > Texas > Austin",
+          "id": "8c8d71a5466e01f69fcaa0283851c604",
+          "count": 1
+         },
+         {
+          "descriptor": "USA > DC > Washington D.C.",
+          "id": "1007b5ee771701d83520eb1a394f450c",
+          "count": 1
+         },
+         {
+          "descriptor": "Brazil > Sao Paulo",
+          "id": "7bd22efbbf390167febb3620fa4dec84",
+          "count": 1
+         },
+         {
+          "descriptor": "Brazil-Remote",
+          "id": "7bd22efbbf39016659ea986c754dff73",
+          "count": 1
+         },
+         {
+          "descriptor": "South Africa-Remote",
+          "id": "3710b3c56070101694fd0f6400a2561f",
+          "count": 1
+         },
+         {
+          "descriptor": "Chile-Remote",
+          "id": "b526d50bd516102e5aba0a6c6a3f6539",
+          "count": 1
+         },
+         {
+          "descriptor": "Hungary-Budapest",
+          "id": "f862df312544107b1a24fb29cd6b7ea0",
+          "count": 1
+         },
+         {
+          "descriptor": "Hungary-Remote",
+          "id": "21b4e6331dc910695487261a158691ba",
+          "count": 1
+         },
+         {
+          "descriptor": "Italy-Remote",
+          "id": "c450c1cacd3b1060c8659f869122a0bd",
+          "count": 1
+         },
+         {
+          "descriptor": "US-Washington DC-Remote",
+          "id": "53a96bd627ab1048cf3404c3668a3173",
+          "count": 1
+         },
+         {
+          "descriptor": "Israel-Remote",
+          "id": "a2269ff7d029104080ec4b6ac6b09bbc",
+          "count": 1
+         },
+         {
+          "descriptor": "US-Virginia-Remote",
+          "id": "05a385081741103af3252113f6ddf0fb",
+          "count": 1
+         },
+         {
+          "descriptor": "China-Remote",
+          "id": "86c953e76ca1102d1cfd5b4fa25e13cf",
+          "count": 1
+         },
+         {
+          "descriptor": "Netherlands-Remote",
+          "id": "86c953e76ca1102d1c73e4ced31d13b0",
+          "count": 1
+         },
+         {
+          "descriptor": "France-Remote",
+          "id": "86c953e76ca1102d1ba1d5275f121335",
+          "count": 1
+         },
+         {
+          "descriptor": "US-New York-Remote",
+          "id": "86c953e76ca1102cd6bc3cec52f00b18",
+          "count": 1
+         },
+         {
+          "descriptor": "US-Texas-Austin",
+          "id": "099bd8052f77105bfed6977a8f423878",
+          "count": 1
+         },
+         {
+          "descriptor": "US-Tennessee-Remote",
+          "id": "099bd8052f77105bfed6943b8cfa3871",
+          "count": 1
+         },
+         {
+          "descriptor": "US-Pennsylvania-Remote",
+          "id": "099bd8052f77105bfed68e25e72a3863",
+          "count": 1
+         },
+         {
+          "descriptor": "US-New Mexico-Remote",
+          "id": "7f1a06aa68121001b7adfd699a9d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "India > Mumbai > Remote",
+          "id": "be3e6bb240661001fec8845b12700000",
+          "count": 1
+         },
+         {
+          "descriptor": "Costa Rica-Remote",
+          "id": "12e2d57df4021001f70760b05bc40000",
+          "count": 1
+         },
+         {
+          "descriptor": "Czech Republic > Remote",
+          "id": "f7aa45d19d130101125a1486d6a00000",
+          "count": 1
+         },
+         {
+          "descriptor": "US-Massachusetts-Remote",
+          "id": "099bd8052f77105bfed66882e8923808",
+          "count": 1
+         },
+         {
+          "descriptor": "US-California-San Jose",
+          "id": "e1a10027bc900134ffa5e6feae191e7f",
+          "count": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "facetParameter": "distance",
+      "descriptor": "Distance",
+      "values": [
+       {
+        "descriptor": "10 miles",
+        "id": "a538cdb60a631000078a2c60ed1700f3",
+        "count": 1
+       },
+       {
+        "descriptor": "25 miles",
+        "id": "a538cdb60a631000078a2c6a410300f4",
+        "count": 1
+       },
+       {
+        "descriptor": "50 miles",
+        "id": "a538cdb60a631000078a2c6eadd300f5",
+        "count": 1
+       },
+       {
+        "descriptor": "100 miles",
+        "id": "a538cdb60a631000078a2c71efcc00f6",
+        "count": 1
+       },
+       {
+        "descriptor": "Any Distance",
+        "id": "a538cdb60a631000078a2c74f73b00f7",
+        "count": 1
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  }
+ ]
+}

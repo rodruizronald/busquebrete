@@ -100,13 +100,69 @@ _PEOPLEFORCE_HOST_SUFFIX: str = ".peopleforce.io"
 # precedent rather than the Phenom/Talentbrew/Coveo one.
 _BAMBOOHR_HOST_SUFFIX: str = ".bamboohr.com"
 
+# Workday serves every tenant from ``<tenant>.<wdN>.myworkdayjobs.com``.
+# ``strategy="workday"`` is gated by this host plus the board-path shape
+# :func:`workday_board_parts` checks, the PeopleForce/BambooHR precedent:
+# the URL *is* the tenant's identity and no per-tenant config exists.
+_WORKDAY_HOST_SUFFIX: str = ".myworkdayjobs.com"
+_WORKDAY_LOCALE = re.compile(r"^[a-z]{2}(-[A-Z]{2})?$")
+
+
+def workday_board_parts(url: str) -> tuple[str, str, str, str]:
+    """Split a Workday board URL into ``(host, tenant, locale, site)``.
+
+    The accepted form is exactly
+    ``https://<tenant>.<wdN>.myworkdayjobs.com/<locale>/<site>``: an
+    explicit locale (``en-US``, ``es``) because the posting URLs the
+    Workday strategy builds carry it, a site segment because the jobs
+    API is addressed by it, and no query string because a facet id in
+    the URL is the stale-id failure that strategy exists to remove.
+
+    Lives in the domain layer so the schema validator and the adapter
+    (:mod:`job_discovery.extraction.ats.workday`) share one definition.
+
+    Raises:
+        ValueError: The URL does not have that form; the message names
+            the expected one.
+    """
+    parts = urlparse(url)
+    host = (parts.hostname or "").lower()
+    segments = [s for s in parts.path.split("/") if s]
+    expected = (
+        "expected https://<tenant>.<wdN>.myworkdayjobs.com/<locale>/<site> "
+        "with an explicit locale (e.g. en-US) and no query string"
+    )
+    if (
+        parts.scheme != "https"
+        or not host.endswith(_WORKDAY_HOST_SUFFIX)
+        or host.count(".") < 3
+    ):
+        raise ValueError(f"not a Workday tenant board URL: {url!r}; {expected}")
+    if parts.query or parts.fragment:
+        raise ValueError(
+            f"Workday board URL carries a query or fragment: {url!r}; {expected}"
+        )
+    if len(segments) != 2 or not _WORKDAY_LOCALE.match(segments[0]):
+        raise ValueError(
+            f"Workday board URL path is not /<locale>/<site>: {url!r}; {expected}"
+        )
+    return host, host.split(".", 1)[0], segments[0], segments[1]
+
+
 # The authoritative list of extraction strategies. Every registered
 # implementation in :mod:`job_discovery.extraction.STRATEGIES` must map
 # to a member here; a unit test enforces the two stay in sync so an
 # unknown ``strategy=...`` value in the catalog is rejected at pydantic
 # validation time (via ``Literal``) rather than at dispatch time.
 StrategyName = Literal[
-    "dom", "greenhouse", "phenom", "talentbrew", "coveo", "peopleforce", "bamboohr"
+    "dom",
+    "greenhouse",
+    "phenom",
+    "talentbrew",
+    "coveo",
+    "peopleforce",
+    "bamboohr",
+    "workday",
 ]
 
 
@@ -905,6 +961,32 @@ class Company(BaseModel):
                 f"job_board_url at the tenant board "
                 f"(https://<tenant>{_BAMBOOHR_HOST_SUFFIX}/careers), not at "
                 f"the company's marketing site."
+            )
+        return self
+
+    @model_validator(mode="after")
+    def _validate_workday_board(self) -> Self:
+        """Enforce the Workday board-URL convention and reject dead config.
+
+        ``strategy="workday"`` requires ``job_board_url`` in the form
+        :func:`workday_board_parts` accepts. The adapter talks to the
+        tenant's jobs API and never renders a page, so ``link_rule`` and
+        ``paginate`` would be silently ignored; both are rejected here
+        rather than left as no-ops (hooks and ``pre_filter_urls`` are
+        already rejected for every non-``dom`` strategy).
+        """
+        if self.strategy != "workday":
+            return self
+        workday_board_parts(self.job_board_url)
+        if self.link_rule != LinkRule():
+            raise ValueError(
+                f"link_rule has no effect on strategy='workday' (the adapter "
+                f"builds posting URLs from the jobs API); got {self.link_rule!r}."
+            )
+        if self.paginate:
+            raise ValueError(
+                "paginate=True has no effect on strategy='workday'; the adapter "
+                "pages the jobs API itself."
             )
         return self
 

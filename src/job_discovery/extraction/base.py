@@ -57,7 +57,8 @@ class RunContext:
             (via
             :func:`job_discovery.extraction.dom.agent.prompt.build_goal_prompt`);
             API strategies use its :meth:`~TargetRegion.matches`
-            predicate to filter payloads.
+            predicate to filter payloads (Workday uses the narrower
+            :meth:`~TargetRegion.matches_preferred` to pick facet values).
     """
 
     model: str

@@ -1,0 +1,910 @@
+{
+ "board_url": "https://maersk.wd3.myworkdayjobs.com/en-US/APMT_Careers",
+ "recorded_on": "2026-12-18",
+ "exchanges": [
+  {
+   "request": {
+    "appliedFacets": {},
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 136,
+    "jobPostings": [
+     {
+      "title": "Asset Management Planning Specialist, BIM",
+      "externalPath": "/job/NLGWV03---The-Hague---De-Kroon/Asset-Management-Planning-Specialist--BIM_R188161",
+      "timeType": "Full time",
+      "locationsText": "3 Locations",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R188161"
+      ]
+     },
+     {
+      "title": "Talent Acquisition Manager",
+      "externalPath": "/job/India-Chennai-600116/Talent-Acquisition-Manager_R196387-1",
+      "timeType": "Full time",
+      "locationsText": "India, Chennai, 600116",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R196387"
+      ]
+     },
+     {
+      "title": "Regional Operations Planner",
+      "externalPath": "/job/Panama-Panam-Panama-City/Regional-Operations-Planner_R205792",
+      "timeType": "Full time",
+      "locationsText": "Panama, Panamá, Panama City",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R205792"
+      ]
+     },
+     {
+      "title": "End-of-Studies Internship | Human Resources",
+      "externalPath": "/job/Morocco-Tangier-90150/End-of-Studies-Internship---Human-Resources_R203514",
+      "timeType": "Full time",
+      "locationsText": "Morocco, Tangier, 90150",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R203514"
+      ]
+     },
+     {
+      "title": "MHC Operator",
+      "externalPath": "/job/LR---Monrovia/MHC-Operator_R207709",
+      "timeType": "Full time",
+      "locationsText": "LR - Monrovia",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R207709"
+      ]
+     },
+     {
+      "title": "People Operations Specialist",
+      "externalPath": "/job/Denmark-Aarhus-8000/People-Operations-Specialist_R207674",
+      "timeType": "Full time",
+      "locationsText": "Denmark, Aarhus, 8000",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R207674"
+      ]
+     },
+     {
+      "title": "Abogado",
+      "externalPath": "/job/PECAL03---Lima---Av-Contralmirante-Raygada-111-Entrada-del-Puerto---Muelle-Norte/Lawyer_R202891-2",
+      "timeType": "Full time",
+      "locationsText": "PECAL03 - Lima - Av. Contralmirante Raygada 111 Entrada del Puerto - Muelle Norte",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R202891"
+      ]
+     },
+     {
+      "title": "Shift Manager, HSSE",
+      "externalPath": "/job/USA-California-Los-Angeles-90731/Shift-Manager--HSSE_R194188",
+      "timeType": "Full time",
+      "locationsText": "USA, California, Los Angeles, 90731",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R194188"
+      ]
+     },
+     {
+      "title": "Head of Equipment & Automation Category Management",
+      "externalPath": "/job/Spain-Barcelona-08039/Head-of-Equipment---Automation-Category-Management_R207498",
+      "timeType": "Full time",
+      "locationsText": "Spain, Barcelona, 08039",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R207498"
+      ]
+     },
+     {
+      "title": "Operations Performance & Insights Analyst",
+      "externalPath": "/job/Morocco-Tangier-90000/Operations-Performance---Insights-Analyst_R207331",
+      "timeType": "Full time",
+      "locationsText": "Morocco, Tangier, 90000",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R207331"
+      ]
+     },
+     {
+      "title": "Docker (Variable)",
+      "externalPath": "/job/Georgia-Poti-4400/Docker--Variable-_R206628",
+      "timeType": "Part time",
+      "locationsText": "Georgia, Poti, 4400",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R206628"
+      ]
+     },
+     {
+      "title": "Yard Strategy Manager",
+      "externalPath": "/job/USA-New-Jersey-Elizabeth-07207/Yard-Strategy-Manager_R207379",
+      "timeType": "Full time",
+      "locationsText": "USA, New Jersey, Elizabeth, 07207",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R207379"
+      ]
+     },
+     {
+      "title": "Planning Project Manager",
+      "externalPath": "/job/USA-New-Jersey-Elizabeth-07207/Planning-Project-Manager_R207381-1",
+      "timeType": "Full time",
+      "locationsText": "USA, New Jersey, Elizabeth, 07207",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R207381"
+      ]
+     },
+     {
+      "title": "Landside Summer Intern",
+      "externalPath": "/job/USA-New-Jersey-Elizabeth-07207/Landside-Summer-Intern_R207117",
+      "timeType": "Full time",
+      "locationsText": "USA, New Jersey, Elizabeth, 07207",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R207117"
+      ]
+     },
+     {
+      "title": "Truck Driver",
+      "externalPath": "/job/Brazil-Cear-Pecem-62674-000/Truck-Driver_R181635-1",
+      "timeType": "Full time",
+      "locationsText": "Brazil, Ceará, Pecem, 62674-000",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R181635"
+      ]
+     },
+     {
+      "title": "Builder",
+      "externalPath": "/job/Georgia-Poti-4400/Builder_R206640",
+      "timeType": "Full time",
+      "locationsText": "Georgia, Poti, 4400",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R206640"
+      ]
+     },
+     {
+      "title": "Customer Care Agent (Part-Time)",
+      "externalPath": "/job/Sweden-Gothenburg-S-403-13/Customer-Care-Agent--Part-Time-_R206430",
+      "timeType": "Part time",
+      "locationsText": "Sweden, Gothenburg, S-403 13",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R206430"
+      ]
+     },
+     {
+      "title": "Planning Summer Intern",
+      "externalPath": "/job/USA-New-Jersey-Elizabeth-07207/Planning-Summer-Intern_R207367",
+      "timeType": "Full time",
+      "locationsText": "USA, New Jersey, Elizabeth, 07207",
+      "postedOn": "Posted 3 Days Ago",
+      "bulletFields": [
+       "R207367"
+      ]
+     },
+     {
+      "title": "Port Terminal Maintenance Engineer",
+      "externalPath": "/job/USA-California-Los-Angeles-90731/Maintenance-Shift-Manager_R195597-1",
+      "timeType": "Full time",
+      "locationsText": "USA, California, Los Angeles, 90731",
+      "postedOn": "Posted 3 Days Ago",
+      "bulletFields": [
+       "R195597"
+      ]
+     },
+     {
+      "title": "Maintenance Shift Manager (Asset Flow Monitoring)",
+      "externalPath": "/job/USA-California-Los-Angeles-90731/Maintenance-Shift-Manager--Asset-Flow-Monitoring-_R206511",
+      "timeType": "Full time",
+      "locationsText": "USA, California, Los Angeles, 90731",
+      "postedOn": "Posted 3 Days Ago",
+      "bulletFields": [
+       "R206511"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "timeType",
+      "descriptor": "Full/Part-time",
+      "values": [
+       {
+        "descriptor": "Full time",
+        "id": "a14634b7611b0137fe2ca232611a5900",
+        "count": 130
+       },
+       {
+        "descriptor": "Part time",
+        "id": "a14634b7611b011e4a13a232611a5800",
+        "count": 4
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Fixed Term (Fixed Term)",
+        "id": "51a22a099796018fc14d62d7691b8512",
+        "count": 23
+       },
+       {
+        "descriptor": "In a Position",
+        "id": "51a22a09979601ab6a8b41d7691bf411",
+        "count": 2
+       },
+       {
+        "descriptor": "Local",
+        "id": "51a22a0997960160542762d7691b8412",
+        "count": 111
+       }
+      ]
+     },
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+       {
+        "descriptor": "Asset Acquisition & Management",
+        "id": "0dba1604be481001ef27a300a5750000",
+        "count": 27
+       },
+       {
+        "descriptor": "Business Support",
+        "id": "56dbc69993671001ef27b0e5acb90000",
+        "count": 37
+       },
+       {
+        "descriptor": "Commercial",
+        "id": "0d1a9a0723441001ef289c7f000f0000",
+        "count": 3
+       },
+       {
+        "descriptor": "External Relations",
+        "id": "56dbc69993671001ef278df5c46a0000",
+        "count": 1
+       },
+       {
+        "descriptor": "Finance",
+        "id": "0dba1604be481001ef27cb6666260000",
+        "count": 6
+       },
+       {
+        "descriptor": "Legal, Compliance & Risk",
+        "id": "0dba1604be481001ef27ac0e8c790000",
+        "count": 2
+       },
+       {
+        "descriptor": "Operations - Service Delivery",
+        "id": "0dba1604be481001ef2794656fef0000",
+        "count": 36
+       },
+       {
+        "descriptor": "People",
+        "id": "56dbc69993671001ef27bff6c25c0000",
+        "count": 8
+       },
+       {
+        "descriptor": "Procurement",
+        "id": "0dba1604be481001ef27c4c60ea80000",
+        "count": 4
+       },
+       {
+        "descriptor": "Products",
+        "id": "0d1a9a0723441001ef28d02b146a0000",
+        "count": 1
+       },
+       {
+        "descriptor": "Technology",
+        "id": "0d1a9a0723441001ef28e3fa8deb0000",
+        "count": 11
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Argentina, Buenos Aires, 1104",
+          "id": "7b88c76f001e10009e2fe7626e120000",
+          "count": 2
+         },
+         {
+          "descriptor": "Bangladesh, Dhaka, 1212",
+          "id": "7b88c76f001e10009e1abbf293f10000",
+          "count": 1
+         },
+         {
+          "descriptor": "Brazil, Ceará, Pecem, 62674-000",
+          "id": "15350d48499210009e267ee1f2b40000",
+          "count": 6
+         },
+         {
+          "descriptor": "Brazil, Pernambuco, Ipojuca, 55594-900",
+          "id": "853120f5cc8a10009e1ed4cd51750000",
+          "count": 1
+         },
+         {
+          "descriptor": "BRCTO10 - Pecem - Explanada do Pecem",
+          "id": "4e4d26638c450107879e351797600000",
+          "count": 2
+         },
+         {
+          "descriptor": "BRIJA01 - Ipojuca - Estaleiro Atlântico Sul - Complexo Industrial Portuário Gov. Eraldo Gueiros, Suape - Ipojuca - PE",
+          "id": "a9d30a50b5fb1001a5372aa2b50f0000",
+          "count": 2
+         },
+         {
+          "descriptor": "BR - Pecem",
+          "id": "4e4d26638c45010787a1c5f98a790000",
+          "count": 1
+         },
+         {
+          "descriptor": "CO - Buenaventura",
+          "id": "4e4d26638c45010787a1e1a38f350000",
+          "count": 2
+         },
+         {
+          "descriptor": "Colombia, Buenaventura",
+          "id": "9de49f588a0f10009e39dadd5cde0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Costa Rica, Limon, 70101",
+          "id": "7b88c76f001e10009e2397bec8f90000",
+          "count": 5
+         },
+         {
+          "descriptor": "Croatia, Rijeka, 51000",
+          "id": "9de49f588a0f10009e2a2ba263350000",
+          "count": 1
+         },
+         {
+          "descriptor": "Denmark, Aarhus, 8000",
+          "id": "853120f5cc8a10009e428c5e8f5b0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Egypt, Port Said, Port Said, 42111",
+          "id": "e27b2cd8aca310009e2ee51072200000",
+          "count": 1
+         },
+         {
+          "descriptor": "ESALR11 - Algeciras - Centro de Negocios Nexus",
+          "id": "78d93461f8fe01ca2d5eba3d7e019632",
+          "count": 1
+         },
+         {
+          "descriptor": "Georgia, Poti, 4400",
+          "id": "26c4d72049dc10009e2e6c2aa24f0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Germany, Bremerhaven, 27572",
+          "id": "15350d48499210009e0936db33220000",
+          "count": 2
+         },
+         {
+          "descriptor": "Germany, Bremerhaven, 27580",
+          "id": "d8801e5af43d10009e0e2ea2b9960000",
+          "count": 12
+         },
+         {
+          "descriptor": "India, Chennai, 600116",
+          "id": "d8801e5af43d10009e0f6cca3a670000",
+          "count": 1
+         },
+         {
+          "descriptor": "India, Mumbai, 400707",
+          "id": "e78dddcb583810009e1b32f6dc380000",
+          "count": 1
+         },
+         {
+          "descriptor": "India, Pipavav, 365560",
+          "id": "5fb6db3471ab10009e1c4676598a0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Italy, Savona, Savona, 17028",
+          "id": "7b88c76f001e10009e242c046ba30000",
+          "count": 1
+         },
+         {
+          "descriptor": "LR - Monrovia",
+          "id": "4e4d26638c45010787a080a539a20000",
+          "count": 2
+         },
+         {
+          "descriptor": "MATNG02 - Tangier - admin building",
+          "id": "4e4d26638c450107879db318c1030000",
+          "count": 1
+         },
+         {
+          "descriptor": "MATNG04 - Tangier - Zone Franche Ksal Al Majaz",
+          "id": "4e4d26638c450107879db4e6d5ca0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Mexico, Lazaro Cardenas, 60950",
+          "id": "26c4d72049dc10009e2c0ea3aaab0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Mexico, Progreso, 97320",
+          "id": "26c4d72049dc10009e2567e406910000",
+          "count": 1
+         },
+         {
+          "descriptor": "Morocco, Tangier, 90000",
+          "id": "7b88c76f001e10009e22b12ddb6f0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Morocco, Tangier, 90150",
+          "id": "15350d48499210009e22b7146be50000",
+          "count": 5
+         },
+         {
+          "descriptor": "Netherlands, Rotterdam, 3011 XB",
+          "id": "d8801e5af43d10009e1666c089ef0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Netherlands, Rotterdam, 3199 LC",
+          "id": "d8801e5af43d10009e1703e937040000",
+          "count": 2
+         },
+         {
+          "descriptor": "Netherlands, The Hague, 2511 DP",
+          "id": "5fb6db3471ab10009e170aa611060000",
+          "count": 9
+         },
+         {
+          "descriptor": "NLGWV03 - The Hague - De Kroon",
+          "id": "4e4d26638c450107879dd09055ab0000",
+          "count": 2
+         },
+         {
+          "descriptor": "NLROT17 - Rotterdam - Europaweg 910",
+          "id": "4e4d26638c450107879dc9f23e2c0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Panama, Panamá, Panama City",
+          "id": "7b88c76f001e10009e2a537a5aae0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Panama, Panamá, Panama Pacifico",
+          "id": "7b88c76f001e10009dff5099417f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "PECAL03 - Lima - Av. Contralmirante Raygada 111 Entrada del Puerto - Muelle Norte",
+          "id": "4e4d26638c450107879e9266bc860000",
+          "count": 5
+         },
+         {
+          "descriptor": "Peru, Lima, Lima, 7021",
+          "id": "5fb6db3471ab10009e1ad287c2b20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Singapore, Singapore, 068906",
+          "id": "cef188fb758d10009df1c64bd7a80000",
+          "count": 1
+         },
+         {
+          "descriptor": "Spain, Algeciras, 11204",
+          "id": "ddba4775944910009e43665a15950000",
+          "count": 2
+         },
+         {
+          "descriptor": "Spain, Barcelona, 08039",
+          "id": "e78dddcb583810009e155e0a90b50000",
+          "count": 2
+         },
+         {
+          "descriptor": "Sweden, Gothenburg, S-403 13",
+          "id": "cef188fb758d10009e092b022dfe0000",
+          "count": 1
+         },
+         {
+          "descriptor": "USA, California, Los Angeles, 90731",
+          "id": "853120f5cc8a10009e3b9eabf4e60000",
+          "count": 4
+         },
+         {
+          "descriptor": "USA, New Jersey, Elizabeth, 07207",
+          "id": "ddba4775944910009e3ee1b65cfe0000",
+          "count": 22
+         },
+         {
+          "descriptor": "USA, North Carolina, Charlotte, 28273",
+          "id": "9de49f588a0f10009e3495af6c550000",
+          "count": 2
+         },
+         {
+          "descriptor": "USCNC05 - Charlotte - 9300 Arrowpoint Boulevard",
+          "id": "4e4d26638c450107879eb4b3ef9d0000",
+          "count": 1
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  },
+  {
+   "request": {
+    "appliedFacets": {
+     "locations": [
+      "7b88c76f001e10009e2397bec8f90000"
+     ]
+    },
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 5,
+    "jobPostings": [
+     {
+      "title": "IT Manager",
+      "externalPath": "/job/Costa-Rica-Limon-70101/IT-Manager_R203547-1",
+      "timeType": "Full time",
+      "locationsText": "Costa Rica, Limon, 70101",
+      "postedOn": "Posted 8 Days Ago",
+      "bulletFields": [
+       "R203547"
+      ]
+     },
+     {
+      "title": "People Function Assistant",
+      "externalPath": "/job/Costa-Rica-Limon-70101/People-Function-Assistant_R206127",
+      "timeType": "Full time",
+      "locationsText": "Costa Rica, Limon, 70101",
+      "postedOn": "Posted 9 Days Ago",
+      "bulletFields": [
+       "R206127"
+      ]
+     },
+     {
+      "title": "Receptionist",
+      "externalPath": "/job/Costa-Rica-Limon-70101/Receptionist_R206125",
+      "timeType": "Full time",
+      "locationsText": "Costa Rica, Limon, 70101",
+      "postedOn": "Posted 9 Days Ago",
+      "bulletFields": [
+       "R206125"
+      ]
+     },
+     {
+      "title": "Workshop Electromechanic",
+      "externalPath": "/job/Costa-Rica-Limon-70101/Workshop-Electromechanic_R206043",
+      "timeType": "Full time",
+      "locationsText": "Costa Rica, Limon, 70101",
+      "postedOn": "Posted 10 Days Ago",
+      "bulletFields": [
+       "R206043"
+      ]
+     },
+     {
+      "title": "IT/OT Terminal Support Analyst",
+      "externalPath": "/job/Costa-Rica-Limon-70101/IT-OT-Terminal-Support-Analyst_R198283",
+      "timeType": "Full time",
+      "locationsText": "Costa Rica, Limon, 70101",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R198283"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "timeType",
+      "descriptor": "Full/Part-time",
+      "values": [
+       {
+        "descriptor": "Full time",
+        "id": "a14634b7611b0137fe2ca232611a5900",
+        "count": 5
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Local",
+        "id": "51a22a0997960160542762d7691b8412",
+        "count": 5
+       }
+      ]
+     },
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+       {
+        "descriptor": "Asset Acquisition & Management",
+        "id": "0dba1604be481001ef27a300a5750000",
+        "count": 1
+       },
+       {
+        "descriptor": "Business Support",
+        "id": "56dbc69993671001ef27b0e5acb90000",
+        "count": 1
+       },
+       {
+        "descriptor": "People",
+        "id": "56dbc69993671001ef27bff6c25c0000",
+        "count": 1
+       },
+       {
+        "descriptor": "Technology",
+        "id": "0d1a9a0723441001ef28e3fa8deb0000",
+        "count": 2
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Argentina, Buenos Aires, 1104",
+          "id": "7b88c76f001e10009e2fe7626e120000",
+          "count": 2
+         },
+         {
+          "descriptor": "Bangladesh, Dhaka, 1212",
+          "id": "7b88c76f001e10009e1abbf293f10000",
+          "count": 1
+         },
+         {
+          "descriptor": "Brazil, Ceará, Pecem, 62674-000",
+          "id": "15350d48499210009e267ee1f2b40000",
+          "count": 6
+         },
+         {
+          "descriptor": "Brazil, Pernambuco, Ipojuca, 55594-900",
+          "id": "853120f5cc8a10009e1ed4cd51750000",
+          "count": 1
+         },
+         {
+          "descriptor": "BRCTO10 - Pecem - Explanada do Pecem",
+          "id": "4e4d26638c450107879e351797600000",
+          "count": 2
+         },
+         {
+          "descriptor": "BRIJA01 - Ipojuca - Estaleiro Atlântico Sul - Complexo Industrial Portuário Gov. Eraldo Gueiros, Suape - Ipojuca - PE",
+          "id": "a9d30a50b5fb1001a5372aa2b50f0000",
+          "count": 2
+         },
+         {
+          "descriptor": "BR - Pecem",
+          "id": "4e4d26638c45010787a1c5f98a790000",
+          "count": 1
+         },
+         {
+          "descriptor": "CO - Buenaventura",
+          "id": "4e4d26638c45010787a1e1a38f350000",
+          "count": 2
+         },
+         {
+          "descriptor": "Colombia, Buenaventura",
+          "id": "9de49f588a0f10009e39dadd5cde0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Costa Rica, Limon, 70101",
+          "id": "7b88c76f001e10009e2397bec8f90000",
+          "count": 5
+         },
+         {
+          "descriptor": "Croatia, Rijeka, 51000",
+          "id": "9de49f588a0f10009e2a2ba263350000",
+          "count": 1
+         },
+         {
+          "descriptor": "Denmark, Aarhus, 8000",
+          "id": "853120f5cc8a10009e428c5e8f5b0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Egypt, Port Said, Port Said, 42111",
+          "id": "e27b2cd8aca310009e2ee51072200000",
+          "count": 1
+         },
+         {
+          "descriptor": "ESALR11 - Algeciras - Centro de Negocios Nexus",
+          "id": "78d93461f8fe01ca2d5eba3d7e019632",
+          "count": 1
+         },
+         {
+          "descriptor": "Georgia, Poti, 4400",
+          "id": "26c4d72049dc10009e2e6c2aa24f0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Germany, Bremerhaven, 27572",
+          "id": "15350d48499210009e0936db33220000",
+          "count": 2
+         },
+         {
+          "descriptor": "Germany, Bremerhaven, 27580",
+          "id": "d8801e5af43d10009e0e2ea2b9960000",
+          "count": 12
+         },
+         {
+          "descriptor": "India, Chennai, 600116",
+          "id": "d8801e5af43d10009e0f6cca3a670000",
+          "count": 1
+         },
+         {
+          "descriptor": "India, Mumbai, 400707",
+          "id": "e78dddcb583810009e1b32f6dc380000",
+          "count": 1
+         },
+         {
+          "descriptor": "India, Pipavav, 365560",
+          "id": "5fb6db3471ab10009e1c4676598a0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Italy, Savona, Savona, 17028",
+          "id": "7b88c76f001e10009e242c046ba30000",
+          "count": 1
+         },
+         {
+          "descriptor": "LR - Monrovia",
+          "id": "4e4d26638c45010787a080a539a20000",
+          "count": 2
+         },
+         {
+          "descriptor": "MATNG02 - Tangier - admin building",
+          "id": "4e4d26638c450107879db318c1030000",
+          "count": 1
+         },
+         {
+          "descriptor": "MATNG04 - Tangier - Zone Franche Ksal Al Majaz",
+          "id": "4e4d26638c450107879db4e6d5ca0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Mexico, Lazaro Cardenas, 60950",
+          "id": "26c4d72049dc10009e2c0ea3aaab0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Mexico, Progreso, 97320",
+          "id": "26c4d72049dc10009e2567e406910000",
+          "count": 1
+         },
+         {
+          "descriptor": "Morocco, Tangier, 90000",
+          "id": "7b88c76f001e10009e22b12ddb6f0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Morocco, Tangier, 90150",
+          "id": "15350d48499210009e22b7146be50000",
+          "count": 5
+         },
+         {
+          "descriptor": "Netherlands, Rotterdam, 3011 XB",
+          "id": "d8801e5af43d10009e1666c089ef0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Netherlands, Rotterdam, 3199 LC",
+          "id": "d8801e5af43d10009e1703e937040000",
+          "count": 2
+         },
+         {
+          "descriptor": "Netherlands, The Hague, 2511 DP",
+          "id": "5fb6db3471ab10009e170aa611060000",
+          "count": 9
+         },
+         {
+          "descriptor": "NLGWV03 - The Hague - De Kroon",
+          "id": "4e4d26638c450107879dd09055ab0000",
+          "count": 2
+         },
+         {
+          "descriptor": "NLROT17 - Rotterdam - Europaweg 910",
+          "id": "4e4d26638c450107879dc9f23e2c0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Panama, Panamá, Panama City",
+          "id": "7b88c76f001e10009e2a537a5aae0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Panama, Panamá, Panama Pacifico",
+          "id": "7b88c76f001e10009dff5099417f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "PECAL03 - Lima - Av. Contralmirante Raygada 111 Entrada del Puerto - Muelle Norte",
+          "id": "4e4d26638c450107879e9266bc860000",
+          "count": 5
+         },
+         {
+          "descriptor": "Peru, Lima, Lima, 7021",
+          "id": "5fb6db3471ab10009e1ad287c2b20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Singapore, Singapore, 068906",
+          "id": "cef188fb758d10009df1c64bd7a80000",
+          "count": 1
+         },
+         {
+          "descriptor": "Spain, Algeciras, 11204",
+          "id": "ddba4775944910009e43665a15950000",
+          "count": 2
+         },
+         {
+          "descriptor": "Spain, Barcelona, 08039",
+          "id": "e78dddcb583810009e155e0a90b50000",
+          "count": 2
+         },
+         {
+          "descriptor": "Sweden, Gothenburg, S-403 13",
+          "id": "cef188fb758d10009e092b022dfe0000",
+          "count": 1
+         },
+         {
+          "descriptor": "USA, California, Los Angeles, 90731",
+          "id": "853120f5cc8a10009e3b9eabf4e60000",
+          "count": 4
+         },
+         {
+          "descriptor": "USA, New Jersey, Elizabeth, 07207",
+          "id": "ddba4775944910009e3ee1b65cfe0000",
+          "count": 22
+         },
+         {
+          "descriptor": "USA, North Carolina, Charlotte, 28273",
+          "id": "9de49f588a0f10009e3495af6c550000",
+          "count": 2
+         },
+         {
+          "descriptor": "USCNC05 - Charlotte - 9300 Arrowpoint Boulevard",
+          "id": "4e4d26638c450107879eb4b3ef9d0000",
+          "count": 1
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  }
+ ]
+}

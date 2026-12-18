@@ -42,6 +42,12 @@ Seven strategies are registered here at import time:
   anchors carrying no location — so the DOM path can only ever return
   the whole board. The JSON listing carries structured location, which
   is the only region discriminator BambooHR provides.
+- :class:`~job_discovery.extraction.ats.workday.WorkdayStrategy` — the
+  Workday jobs-API adapter. The DOM path reaches Workday boards, but
+  only through a facet id frozen into the board URL, and a tenant can
+  replace that id without notice (Amex GBT's was). This adapter reads
+  the tenant's facet list on every run and selects the Costa Rica
+  values by name, so no id is ever stored.
 
 Registration happens in this file (rather than each strategy module
 mutating :data:`~job_discovery.extraction.base.STRATEGIES` on import)
@@ -57,6 +63,7 @@ from job_discovery.extraction.ats.greenhouse import GreenhouseStrategy
 from job_discovery.extraction.ats.peopleforce import PeopleForceStrategy
 from job_discovery.extraction.ats.phenom import PhenomStrategy
 from job_discovery.extraction.ats.talentbrew import TalentbrewStrategy
+from job_discovery.extraction.ats.workday import WorkdayStrategy
 from job_discovery.extraction.base import STRATEGIES
 from job_discovery.extraction.dom.strategy import DomStrategy
 
@@ -67,3 +74,4 @@ STRATEGIES[TalentbrewStrategy.name] = TalentbrewStrategy()
 STRATEGIES[CoveoStrategy.name] = CoveoStrategy()
 STRATEGIES[PeopleForceStrategy.name] = PeopleForceStrategy()
 STRATEGIES[BambooHrStrategy.name] = BambooHrStrategy()
+STRATEGIES[WorkdayStrategy.name] = WorkdayStrategy()

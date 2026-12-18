@@ -1,0 +1,780 @@
+{
+ "board_url": "https://wfscorp.wd5.myworkdayjobs.com/en-US/wfscareers",
+ "recorded_on": "2026-12-18",
+ "exchanges": [
+  {
+   "request": {
+    "appliedFacets": {},
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 42,
+    "jobPostings": [
+     {
+      "title": "Commercial Support Operations Pricing Analyst",
+      "externalPath": "/job/SAN-JOSE-COSTA-RICA/Commercial-Support-Operations-Pricing-Analyst_R23248",
+      "timeType": "Full time",
+      "locationsText": "SAN JOSE, COSTA RICA",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R23248"
+      ]
+     },
+     {
+      "title": "Responsable De Site",
+      "externalPath": "/job/NICE--FRANCE/Responsable-De-Site_R23220",
+      "timeType": "Full time",
+      "locationsText": "NICE , FRANCE",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R23220"
+      ]
+     },
+     {
+      "title": "Lead, Internal Communications",
+      "externalPath": "/job/MIAMI-FL/Lead--Internal-Communications_R23144",
+      "timeType": "Full time",
+      "locationsText": "3 Locations",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R23144"
+      ]
+     },
+     {
+      "title": "Territory Sales Executive | Commercial Fuel & Fleet",
+      "externalPath": "/job/BLOOMINGTON-CA-Remote/Commercial-Fuel-Sales-Executive---Cardlock---Fleet-Fueling_R23170-1",
+      "timeType": "Full time",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R23170"
+      ]
+     },
+     {
+      "title": "Territory Sales Executive II | Fuel & Convenience Retail",
+      "externalPath": "/job/LITTLE-ROCK-AR-P/Territory-Sales-Executive-II---Fuel---Convenience-Retail_R23217",
+      "timeType": "Full time",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R23217"
+      ]
+     },
+     {
+      "title": "Territory Sales Executive | Commercial Fuel & Fleet",
+      "externalPath": "/job/REDDING-CA-Remote-P/Territory-Sales-Manager---Fleet-Fuel---Cardlock-Solutions_R23171",
+      "timeType": "Full time",
+      "locationsText": "REDDING, CA (Remote) [P]",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R23171"
+      ]
+     },
+     {
+      "title": "Agente de Rampa | Aviación General",
+      "externalPath": "/job/MANTA-ECUADOR/Agente-de-Rampa---Aviacin-General_R23250",
+      "timeType": "Full time",
+      "locationsText": "MANTA, ECUADOR",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R23250"
+      ]
+     },
+     {
+      "title": "Avitailleur(se) Carburant Aviation (H/F)",
+      "externalPath": "/job/TOULOUSE--FRANCE/Aircraft-Refuelling--Operator_R23198",
+      "timeType": "Full time",
+      "locationsText": "TOULOUSE , FRANCE",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R23198"
+      ]
+     },
+     {
+      "title": "Aviation Fuel Operations Manager | Birmingham & East Midlands Airports",
+      "externalPath": "/job/BIRMINGHAM-INTL-AIRPORT-UK/Aviation-Fuel-Operations-Manager---Birmingham---East-Midlands-Airports_R23258-1",
+      "timeType": "Full time",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R23258"
+      ]
+     },
+     {
+      "title": "Maintenance Team Lead",
+      "externalPath": "/job/BRISBANE-WAREHOUSE-AU/Maintenance-Team-Lead_R23184",
+      "timeType": "Full time",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R23184"
+      ]
+     },
+     {
+      "title": "Category Manager, Indirect Procurement – Marketing & Professional Services",
+      "externalPath": "/job/LONDON-CANARY-WHARF-UK-Remote/Category-Manager--Indirect-Procurement---Marketing---Professional-Services_R23227",
+      "timeType": "Full time",
+      "locationsText": "LONDON CANARY WHARF, UK (Remote)",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R23227"
+      ]
+     },
+     {
+      "title": "Aviation Trip Support Advisor",
+      "externalPath": "/job/WEBSTER-TX-Remote/Aviation-Trip-Support-Advisor_R23257",
+      "timeType": "Full time",
+      "locationsText": "WEBSTER, TX (Remote)",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R23257"
+      ]
+     },
+     {
+      "title": "Aviation Flight Operations Coordinator",
+      "externalPath": "/job/LONDON-STANSTED-AIRPORT-UK/Aviation-Flight-Operations-Coordinator_R23152",
+      "timeType": "Full time",
+      "locationsText": "LONDON STANSTED AIRPORT, UK",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R23152"
+      ]
+     },
+     {
+      "title": "Trip Support Specialist",
+      "externalPath": "/job/WEBSTER-TX-Remote/Trip-Support-Specialist-I---Aviation_R23028-1",
+      "timeType": "Full time",
+      "locationsText": "WEBSTER, TX (Remote)",
+      "postedOn": "Posted 3 Days Ago",
+      "bulletFields": [
+       "R23028"
+      ]
+     },
+     {
+      "title": "Bunker Trader – Marine Fuel (Korean Speaker)",
+      "externalPath": "/job/SINGAPORE/Bunker-Trader---Marine-Fuel_R22676",
+      "timeType": "Full time",
+      "locationsText": "SINGAPORE",
+      "postedOn": "Posted 3 Days Ago",
+      "bulletFields": [
+       "R22676"
+      ]
+     },
+     {
+      "title": "Account Executive | Aviation",
+      "externalPath": "/job/WEBSTER-TX-Remote/Account-Executive---Aviation_R23209",
+      "timeType": "Full time",
+      "locationsText": "WEBSTER, TX (Remote)",
+      "postedOn": "Posted 3 Days Ago",
+      "bulletFields": [
+       "R23209"
+      ]
+     },
+     {
+      "title": "Account Executive II | Aviation Trip Support",
+      "externalPath": "/job/WEBSTER-TX-Remote/Account-Executive-II---Aviation-Trip-Support_R23226-1",
+      "timeType": "Full time",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 3 Days Ago",
+      "bulletFields": [
+       "R23226"
+      ]
+     },
+     {
+      "title": "InfoSec Identity Engineering Lead",
+      "externalPath": "/job/MIAMI-FL-Remote/InfoSec-Identity-Engineering-Lead_R23197",
+      "timeType": "Full time",
+      "locationsText": "MIAMI, FL (Remote)",
+      "postedOn": "Posted 7 Days Ago",
+      "bulletFields": [
+       "R23197"
+      ]
+     },
+     {
+      "title": "Operations Supervisor | Regional Maintenance",
+      "externalPath": "/job/AUBURN-LINDBERGH-CA/Operations-Supervisor---Regional-Maintenance_R23079",
+      "timeType": "Full time",
+      "locationsText": "AUBURN (LINDBERGH), CA",
+      "postedOn": "Posted 8 Days Ago",
+      "bulletFields": [
+       "R23079"
+      ]
+     },
+     {
+      "title": "Senior Manager | Aviation Sales & FBO Solutions",
+      "externalPath": "/job/WEBSTER-TX-Remote/Senior-Manager--FBO---Airport-Solution-Sales_R23199",
+      "timeType": "Full time",
+      "locationsText": "WEBSTER, TX (Remote)",
+      "postedOn": "Posted 8 Days Ago",
+      "bulletFields": [
+       "R23199"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+       {
+        "descriptor": "Administration",
+        "id": "d9b07447948d107272f33c34e94e2c8b",
+        "count": 2
+       },
+       {
+        "descriptor": "Audit",
+        "id": "d9b07447948d107272f33fa51d562c8d",
+        "count": 1
+       },
+       {
+        "descriptor": "Finance & Accounting",
+        "id": "d9b07447948d107272f34fa8d4ae2c97",
+        "count": 4
+       },
+       {
+        "descriptor": "Human Resources",
+        "id": "d9b07447948d107272f35aa15d0e2c9f",
+        "count": 1
+       },
+       {
+        "descriptor": "Information Technology",
+        "id": "d9b07447948d107272f34d1c941e2c95",
+        "count": 5
+       },
+       {
+        "descriptor": "Legal",
+        "id": "d9b07447948d107272f363ddc2362ca5",
+        "count": 1
+       },
+       {
+        "descriptor": "Marketing",
+        "id": "d9b07447948d107272f36bb655862cab",
+        "count": 1
+       },
+       {
+        "descriptor": "Operations",
+        "id": "d9b07447948d107272f345d2c3ae2c91",
+        "count": 13
+       },
+       {
+        "descriptor": "Real Estate & Facilities",
+        "id": "d9b07447948d107272f3775e67662cb3",
+        "count": 3
+       },
+       {
+        "descriptor": "Sales",
+        "id": "d9b07447948d107272f349e746362c93",
+        "count": 8
+       },
+       {
+        "descriptor": "Strategic Planning",
+        "id": "d9b07447948d107272f385babfee2cbd",
+        "count": 1
+       },
+       {
+        "descriptor": "Supply",
+        "id": "d9b07447948d107272f382f8b9be2cbb",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Contract EMEA only (Fixed Term)",
+        "id": "6fee5e0af0890113cb0885e2732b0acb",
+        "count": 2
+       },
+       {
+        "descriptor": "Regular",
+        "id": "b9df95c060ae107125496d510916f7f7",
+        "count": 40
+       }
+      ]
+     },
+     {
+      "facetParameter": "timeType",
+      "descriptor": "Full/Part-time",
+      "values": [
+       {
+        "descriptor": "Full time",
+        "id": "165b487a1fb8106f89adf1854a6edee0",
+        "count": 41
+       },
+       {
+        "descriptor": "Part time",
+        "id": "165b487a1fb8106f89adf18419bededf",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "AUBURN (LINDBERGH), CA",
+          "id": "27e13d6ad39e10011a94183cb63f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "BIRMINGHAM INTL AIRPORT, UK",
+          "id": "3352b1c8a5fe10d402fe99415396c8fa",
+          "count": 1
+         },
+         {
+          "descriptor": "BLOOMINGTON, CA (Remote)",
+          "id": "bae3f149e41e1001aa67c54d32820000",
+          "count": 1
+         },
+         {
+          "descriptor": "BRISBANE, AU",
+          "id": "4f4d0a82a30610010acd9b82e53b0000",
+          "count": 1
+         },
+         {
+          "descriptor": "BRISBANE WAREHOUSE, AU",
+          "id": "131053e386af10011ad025dfe62f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "CAPE TOWN, SOUTH AFRICA",
+          "id": "d9b07447948d1073092439a198860356",
+          "count": 1
+         },
+         {
+          "descriptor": "DALLAS, TX (Remote)",
+          "id": "bb8f66596be91001f867d4c8fb460000",
+          "count": 1
+         },
+         {
+          "descriptor": "DENVER, CO (Remote)",
+          "id": "91d0b95856871001b79a112757020000",
+          "count": 1
+         },
+         {
+          "descriptor": "EAST MIDLANDS AIRPORT, UK",
+          "id": "bffc4a3c75c101b03cf30faa9401ab9f",
+          "count": 1
+         },
+         {
+          "descriptor": "HOUSTON, TX (Remote)",
+          "id": "d9b07447948d1073a3f3843e17f6ce71",
+          "count": 1
+         },
+         {
+          "descriptor": "HOUSTON UNIVERSAL, TX",
+          "id": "13f524a963ce1000c2c0c821f79c0000",
+          "count": 1
+         },
+         {
+          "descriptor": "JOHANNESBURG, SOUTH AFRICA (Remote)",
+          "id": "7f33866b91081000ab94f66cac440000",
+          "count": 1
+         },
+         {
+          "descriptor": "LITTLE ROCK, AR [P]",
+          "id": "7cb1db100c991001b518837411720000",
+          "count": 1
+         },
+         {
+          "descriptor": "LONDON CANARY WHARF, UK",
+          "id": "d9b07447948d107309249d929e260405",
+          "count": 3
+         },
+         {
+          "descriptor": "LONDON CANARY WHARF, UK (Remote)",
+          "id": "e184a266948210599840c21de45b2775",
+          "count": 2
+         },
+         {
+          "descriptor": "LONDON STANSTED AIRPORT, UK",
+          "id": "13f524a963ce1000c29218780fde0000",
+          "count": 1
+         },
+         {
+          "descriptor": "MANTA, ECUADOR",
+          "id": "2aeaa4b61a13100203e3842c59100000",
+          "count": 1
+         },
+         {
+          "descriptor": "MIAMI, FL",
+          "id": "d9b07447948d10730924adf244a60423",
+          "count": 4
+         },
+         {
+          "descriptor": "MIAMI, FL (Remote)",
+          "id": "d9b07447948d1073a3f38c5b0f16ce80",
+          "count": 3
+         },
+         {
+          "descriptor": "MINNETONKA, MN (Remote)",
+          "id": "d9b07447948d1073a3f3970e167ece94",
+          "count": 1
+         },
+         {
+          "descriptor": "NEWARK, CA",
+          "id": "27e13d6ad39e100125a8d484e6770000",
+          "count": 1
+         },
+         {
+          "descriptor": "NICE , FRANCE",
+          "id": "28bea6afe0ea017125467fdb0a01c27a",
+          "count": 2
+         },
+         {
+          "descriptor": "OAKLAND, CA",
+          "id": "27e13d6ad39e10012602989ebe560000",
+          "count": 1
+         },
+         {
+          "descriptor": "ONTARIO, CA (Remote) [P]",
+          "id": "23b4f8e2656610019ca214bacc900000",
+          "count": 1
+         },
+         {
+          "descriptor": "REDDING, CA (Remote) [P]",
+          "id": "81b70047fec310019c7046d647120000",
+          "count": 1
+         },
+         {
+          "descriptor": "S. SAN FRANCISCO (OYSTER), CA",
+          "id": "27e13d6ad39e10015f0c978a643b0000",
+          "count": 1
+         },
+         {
+          "descriptor": "SAN JOSE, CA",
+          "id": "27e13d6ad39e1001a00d0201efa00000",
+          "count": 1
+         },
+         {
+          "descriptor": "SAN JOSE, COSTA RICA",
+          "id": "d9b07447948d10730925087695ee04c3",
+          "count": 3
+         },
+         {
+          "descriptor": "SAN RAFAEL, CA",
+          "id": "d9b07447948d107309250b40b65604c8",
+          "count": 1
+         },
+         {
+          "descriptor": "SINGAPORE",
+          "id": "d9b07447948d1073092516f4553e04dc",
+          "count": 4
+         },
+         {
+          "descriptor": "SPAIN, SP [P]",
+          "id": "db33371d414f1000ba069a53dc150000",
+          "count": 1
+         },
+         {
+          "descriptor": "SPARKS (STANFORD), NV",
+          "id": "27e13d6ad39e1001a0e83ce8e3af0000",
+          "count": 1
+         },
+         {
+          "descriptor": "TOULOUSE , FRANCE",
+          "id": "28bea6afe0ea01df7ba292580b01887b",
+          "count": 1
+         },
+         {
+          "descriptor": "WEBSTER, TX",
+          "id": "d36ab35b39551034285ba0c0cc02a3b2",
+          "count": 1
+         },
+         {
+          "descriptor": "WEBSTER, TX (Remote)",
+          "id": "04564d975aa310649bd82949cfd7cbd9",
+          "count": 5
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  },
+  {
+   "request": {
+    "appliedFacets": {
+     "locations": [
+      "d9b07447948d10730925087695ee04c3"
+     ]
+    },
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 3,
+    "jobPostings": [
+     {
+      "title": "Commercial Support Operations Pricing Analyst",
+      "externalPath": "/job/SAN-JOSE-COSTA-RICA/Commercial-Support-Operations-Pricing-Analyst_R23248",
+      "timeType": "Full time",
+      "locationsText": "SAN JOSE, COSTA RICA",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R23248"
+      ]
+     },
+     {
+      "title": "IT Cloud Engineer III",
+      "externalPath": "/job/SAN-JOSE-COSTA-RICA/IT-Cloud-Engineer-III_R23191",
+      "timeType": "Full time",
+      "locationsText": "SAN JOSE, COSTA RICA",
+      "postedOn": "Posted 23 Days Ago",
+      "bulletFields": [
+       "R23191"
+      ]
+     },
+     {
+      "title": "IT Principal Business Analyst II (Oracle ERP SCM) ",
+      "externalPath": "/job/SAN-JOSE-COSTA-RICA/IT-Principal-Business-Analyst-II--Oracle-ERP-SCM--_R22961",
+      "timeType": "Full time",
+      "locationsText": "SAN JOSE, COSTA RICA",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R22961"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+       {
+        "descriptor": "Information Technology",
+        "id": "d9b07447948d107272f34d1c941e2c95",
+        "count": 2
+       },
+       {
+        "descriptor": "Operations",
+        "id": "d9b07447948d107272f345d2c3ae2c91",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Regular",
+        "id": "b9df95c060ae107125496d510916f7f7",
+        "count": 3
+       }
+      ]
+     },
+     {
+      "facetParameter": "timeType",
+      "descriptor": "Full/Part-time",
+      "values": [
+       {
+        "descriptor": "Full time",
+        "id": "165b487a1fb8106f89adf1854a6edee0",
+        "count": 3
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "AUBURN (LINDBERGH), CA",
+          "id": "27e13d6ad39e10011a94183cb63f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "BIRMINGHAM INTL AIRPORT, UK",
+          "id": "3352b1c8a5fe10d402fe99415396c8fa",
+          "count": 1
+         },
+         {
+          "descriptor": "BLOOMINGTON, CA (Remote)",
+          "id": "bae3f149e41e1001aa67c54d32820000",
+          "count": 1
+         },
+         {
+          "descriptor": "BRISBANE, AU",
+          "id": "4f4d0a82a30610010acd9b82e53b0000",
+          "count": 1
+         },
+         {
+          "descriptor": "BRISBANE WAREHOUSE, AU",
+          "id": "131053e386af10011ad025dfe62f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "CAPE TOWN, SOUTH AFRICA",
+          "id": "d9b07447948d1073092439a198860356",
+          "count": 1
+         },
+         {
+          "descriptor": "DALLAS, TX (Remote)",
+          "id": "bb8f66596be91001f867d4c8fb460000",
+          "count": 1
+         },
+         {
+          "descriptor": "DENVER, CO (Remote)",
+          "id": "91d0b95856871001b79a112757020000",
+          "count": 1
+         },
+         {
+          "descriptor": "EAST MIDLANDS AIRPORT, UK",
+          "id": "bffc4a3c75c101b03cf30faa9401ab9f",
+          "count": 1
+         },
+         {
+          "descriptor": "HOUSTON, TX (Remote)",
+          "id": "d9b07447948d1073a3f3843e17f6ce71",
+          "count": 1
+         },
+         {
+          "descriptor": "HOUSTON UNIVERSAL, TX",
+          "id": "13f524a963ce1000c2c0c821f79c0000",
+          "count": 1
+         },
+         {
+          "descriptor": "JOHANNESBURG, SOUTH AFRICA (Remote)",
+          "id": "7f33866b91081000ab94f66cac440000",
+          "count": 1
+         },
+         {
+          "descriptor": "LITTLE ROCK, AR [P]",
+          "id": "7cb1db100c991001b518837411720000",
+          "count": 1
+         },
+         {
+          "descriptor": "LONDON CANARY WHARF, UK",
+          "id": "d9b07447948d107309249d929e260405",
+          "count": 3
+         },
+         {
+          "descriptor": "LONDON CANARY WHARF, UK (Remote)",
+          "id": "e184a266948210599840c21de45b2775",
+          "count": 2
+         },
+         {
+          "descriptor": "LONDON STANSTED AIRPORT, UK",
+          "id": "13f524a963ce1000c29218780fde0000",
+          "count": 1
+         },
+         {
+          "descriptor": "MANTA, ECUADOR",
+          "id": "2aeaa4b61a13100203e3842c59100000",
+          "count": 1
+         },
+         {
+          "descriptor": "MIAMI, FL",
+          "id": "d9b07447948d10730924adf244a60423",
+          "count": 4
+         },
+         {
+          "descriptor": "MIAMI, FL (Remote)",
+          "id": "d9b07447948d1073a3f38c5b0f16ce80",
+          "count": 3
+         },
+         {
+          "descriptor": "MINNETONKA, MN (Remote)",
+          "id": "d9b07447948d1073a3f3970e167ece94",
+          "count": 1
+         },
+         {
+          "descriptor": "NEWARK, CA",
+          "id": "27e13d6ad39e100125a8d484e6770000",
+          "count": 1
+         },
+         {
+          "descriptor": "NICE , FRANCE",
+          "id": "28bea6afe0ea017125467fdb0a01c27a",
+          "count": 2
+         },
+         {
+          "descriptor": "OAKLAND, CA",
+          "id": "27e13d6ad39e10012602989ebe560000",
+          "count": 1
+         },
+         {
+          "descriptor": "ONTARIO, CA (Remote) [P]",
+          "id": "23b4f8e2656610019ca214bacc900000",
+          "count": 1
+         },
+         {
+          "descriptor": "REDDING, CA (Remote) [P]",
+          "id": "81b70047fec310019c7046d647120000",
+          "count": 1
+         },
+         {
+          "descriptor": "S. SAN FRANCISCO (OYSTER), CA",
+          "id": "27e13d6ad39e10015f0c978a643b0000",
+          "count": 1
+         },
+         {
+          "descriptor": "SAN JOSE, CA",
+          "id": "27e13d6ad39e1001a00d0201efa00000",
+          "count": 1
+         },
+         {
+          "descriptor": "SAN JOSE, COSTA RICA",
+          "id": "d9b07447948d10730925087695ee04c3",
+          "count": 3
+         },
+         {
+          "descriptor": "SAN RAFAEL, CA",
+          "id": "d9b07447948d107309250b40b65604c8",
+          "count": 1
+         },
+         {
+          "descriptor": "SINGAPORE",
+          "id": "d9b07447948d1073092516f4553e04dc",
+          "count": 4
+         },
+         {
+          "descriptor": "SPAIN, SP [P]",
+          "id": "db33371d414f1000ba069a53dc150000",
+          "count": 1
+         },
+         {
+          "descriptor": "SPARKS (STANFORD), NV",
+          "id": "27e13d6ad39e1001a0e83ce8e3af0000",
+          "count": 1
+         },
+         {
+          "descriptor": "TOULOUSE , FRANCE",
+          "id": "28bea6afe0ea01df7ba292580b01887b",
+          "count": 1
+         },
+         {
+          "descriptor": "WEBSTER, TX",
+          "id": "d36ab35b39551034285ba0c0cc02a3b2",
+          "count": 1
+         },
+         {
+          "descriptor": "WEBSTER, TX (Remote)",
+          "id": "04564d975aa310649bd82949cfd7cbd9",
+          "count": 5
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  }
+ ]
+}

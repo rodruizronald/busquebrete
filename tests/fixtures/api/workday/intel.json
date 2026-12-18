@@ -1,0 +1,974 @@
+{
+ "board_url": "https://intel.wd1.myworkdayjobs.com/en-US/External",
+ "recorded_on": "2026-12-18",
+ "exchanges": [
+  {
+   "request": {
+    "appliedFacets": {},
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 822,
+    "jobPostings": [
+     {
+      "title": "Defect Metrology Engineer",
+      "externalPath": "/job/Ireland-Leixlip/Defect-Metrology-Engineer_JR0284843",
+      "locationsText": "Ireland, Leixlip",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0284843"
+      ]
+     },
+     {
+      "title": "Senior Memory Design Engineer",
+      "externalPath": "/job/US-Texas-Austin/Senior-Memory-Design-Engineer_JR0289870",
+      "locationsText": "US, Texas, Austin",
+      "postedOn": "Posted 7 Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0289870"
+      ]
+     },
+     {
+      "title": "Senior Memory Design Engineer",
+      "externalPath": "/job/US-Texas-Austin/Senior-Memory-Design-Engineer_JR0288996",
+      "locationsText": "US, Texas, Austin",
+      "postedOn": "Posted 7 Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0288996"
+      ]
+     },
+     {
+      "title": "Senior IP Design Verification Engineer",
+      "externalPath": "/job/US-Texas-Austin/Senior-IP-Design-Verification-Engineer_JR0289882",
+      "locationsText": "US, Texas, Austin",
+      "postedOn": "Posted 8 Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0289882"
+      ]
+     },
+     {
+      "title": "Construction Project Engineer (Civil, Structural, Architectural)",
+      "externalPath": "/job/US-Arizona-Phoenix/Construction-Project-Engineer--Civil--Structural--Architectural-_JR0287556",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 8 Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0287556"
+      ]
+     },
+     {
+      "title": "Senior Staff Foundry Customer Engineer",
+      "externalPath": "/job/US-Oregon-Hillsboro/Senior-Staff-Foundry-Customer-Engineer_JR0289642",
+      "locationsText": "5 Locations",
+      "postedOn": "Posted 15 Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0289642"
+      ]
+     },
+     {
+      "title": "Staff Chemical Mechanical Planarization (CMP) Engineer",
+      "externalPath": "/job/US-Oregon-Hillsboro/Staff-Chemical-Mechanical-Planarization--CMP--Engineer_JR0285228",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 16 Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0285228"
+      ]
+     },
+     {
+      "title": "3DIC Device Development Engineer",
+      "externalPath": "/job/US-Oregon-Hillsboro/XMLNAME-3DIC-Device-Development-Engineer_JR0289044-1",
+      "locationsText": "3 Locations",
+      "postedOn": "Posted 16 Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0289044"
+      ]
+     },
+     {
+      "title": "Staff Thin Films Engineer",
+      "externalPath": "/job/US-Oregon-Hillsboro/Staff-Thin-Films-Engineer_JR0289475",
+      "locationsText": "US, Oregon, Hillsboro",
+      "postedOn": "Posted 24 Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0289475"
+      ]
+     },
+     {
+      "title": "Memory IP Architect",
+      "externalPath": "/job/US-Texas-Austin/Memory-IP-Architect_JR0289008",
+      "locationsText": "3 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0289008"
+      ]
+     },
+     {
+      "title": "RF Lab Engineer",
+      "externalPath": "/job/US-Oregon-Hillsboro/RF-Lab-Engineer_JR0288778",
+      "locationsText": "US, Oregon, Hillsboro",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0288778"
+      ]
+     },
+     {
+      "title": "AMHS Intelligent Systems Engineer",
+      "externalPath": "/job/US-Oregon-Hillsboro/AMHS-Intelligent-Systems-Engineer_JR0288539",
+      "locationsText": "US, Oregon, Hillsboro",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0288539"
+      ]
+     },
+     {
+      "title": "Software Application Development Engineer",
+      "externalPath": "/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627",
+      "locationsText": "US, Arizona, Phoenix",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0283627"
+      ]
+     },
+     {
+      "title": "Database Administrator PL/SQL Developer",
+      "externalPath": "/job/US-Arizona-Phoenix/Database-Administrator-PL-SQL-Developer_JR0286800",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0286800"
+      ]
+     },
+     {
+      "title": "Senior Business Development Manager",
+      "externalPath": "/job/US-Washington-DC/Senior-Business-Development-Manager_JR0287384",
+      "locationsText": "3 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0287384"
+      ]
+     },
+     {
+      "title": "Senior Analog and Mixed Signal Design Engineer",
+      "externalPath": "/job/US-Oregon-Hillsboro/Senior-Analog-and-Mixed-Signal-Design-Engineer_JR0288356",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0288356"
+      ]
+     },
+     {
+      "title": "Early Careers Manufacturing Technician",
+      "externalPath": "/job/Ireland-Leixlip/Manufacturing-Technician_JR0284021",
+      "locationsText": "Ireland, Leixlip",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0284021"
+      ]
+     },
+     {
+      "title": "Senior Wet Etch Manufacturing Development Engineer",
+      "externalPath": "/job/US-Oregon-Hillsboro/Senior-Wet-Etch-Manufacturing-Development-Engineer_JR0282069-1",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0282069"
+      ]
+     },
+     {
+      "title": "Experienced Manufacturing Technician",
+      "externalPath": "/job/Ireland-Leixlip/Manufacturing-Technician_JR0284458",
+      "locationsText": "Ireland, Leixlip",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0284458"
+      ]
+     },
+     {
+      "title": "Senior DFT Logic Design Engineer",
+      "externalPath": "/job/US-Arizona-Phoenix/Senior-DFT-Logic-Design-Engineer_JR0287131",
+      "locationsText": "3 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "Spotlight Job",
+       "JR0287131"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+       {
+        "descriptor": "Manufacturing and Process Development",
+        "id": "dc8bf79476611087d67b5159c64a703c",
+        "count": 233
+       },
+       {
+        "descriptor": "Silicon Hardware Engineering",
+        "id": "c37a9eaa90371000c6fd2261025d0000",
+        "count": 164
+       },
+       {
+        "descriptor": "Software Engineering",
+        "id": "ace7a3d23b7e01a0544279031a0ec85c",
+        "count": 99
+       },
+       {
+        "descriptor": "Contract Employee",
+        "id": "dc8bf79476611087d67bc98084127048",
+        "count": 73
+       },
+       {
+        "descriptor": "Platform Hardware and Systems Engineering",
+        "id": "c37a9eaa90371000c6fd29069de10000",
+        "count": 69
+       },
+       {
+        "descriptor": "Intern",
+        "id": "dc8bf79476611087d67b36517cf17036",
+        "count": 48
+       },
+       {
+        "descriptor": "Construction and Corporate Services",
+        "id": "259d777b50b21000c6fcae2828b50000",
+        "count": 34
+       },
+       {
+        "descriptor": "Supply Chain",
+        "id": "c37a9eaa90371000c6fd6537fef70000",
+        "count": 32
+       },
+       {
+        "descriptor": "Business Strategy and Enablement",
+        "id": "6fbee4bf2e511000c6fd6a78c26e0000",
+        "count": 15
+       },
+       {
+        "descriptor": "Project and Program Management",
+        "id": "f31a130ea31c1000c6fd81ebbafd0000",
+        "count": 11
+       },
+       {
+        "descriptor": "Finance",
+        "id": "dc8bf79476611087d67aed516c5e702c",
+        "count": 9
+       },
+       {
+        "descriptor": "Sales",
+        "id": "dc8bf79476611087d67bb92d84227044",
+        "count": 9
+       },
+       {
+        "descriptor": "Information Technology",
+        "id": "dc8bf79476611087d67b2cccdde47034",
+        "count": 7
+       },
+       {
+        "descriptor": "Legal, Trade and Government Affairs",
+        "id": "dc8bf79476611087d67b456992ce703a",
+        "count": 7
+       },
+       {
+        "descriptor": "Data, UX, and Ecosystem Sciences",
+        "id": "a55ea4dd831d1000c6fce5a0c4d30000",
+        "count": 6
+       },
+       {
+        "descriptor": "Marketing",
+        "id": "dc8bf79476611087d67b67d653eb703e",
+        "count": 5
+       },
+       {
+        "descriptor": "Communication",
+        "id": "49b69133c4381000c6fceabf354a0000",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Regular",
+        "id": "dc8bf79476611087dfde9c6b065bae76",
+        "count": 698
+       },
+       {
+        "descriptor": "Intel Contract Employee (Fixed Term)",
+        "id": "dc8bf79476611087dfde8d38b882ae74",
+        "count": 76
+       },
+       {
+        "descriptor": "Student / Intern (Fixed Term)",
+        "id": "dc8bf79476611087dfde99931439ae75",
+        "count": 48
+       }
+      ]
+     },
+     {
+      "facetParameter": "timeType",
+      "descriptor": "Time Type",
+      "values": [
+       {
+        "descriptor": "Full time",
+        "id": "dc193d6170de10860883d9bf7c0e01a9",
+        "count": 803
+       },
+       {
+        "descriptor": "Part time",
+        "id": "dc193d6170de10860883d9a5954a01a8",
+        "count": 19
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Belgium, Brussels",
+          "id": "1e4a4eb3adf101b2ad12d377bf814ed0",
+          "count": 1
+         },
+         {
+          "descriptor": "Canada, Toronto",
+          "id": "1e4a4eb3adf1019f4237e975bf81b3ce",
+          "count": 5
+         },
+         {
+          "descriptor": "Costa Rica, San Jose",
+          "id": "1e4a4eb3adf101888ff41a77bf81a2cf",
+          "count": 6
+         },
+         {
+          "descriptor": "Germany, Munich",
+          "id": "1e4a4eb3adf101311d06d076bf815ccf",
+          "count": 3
+         },
+         {
+          "descriptor": "India, Bangalore",
+          "id": "1e4a4eb3adf101f44070f976bf8184cf",
+          "count": 83
+         },
+         {
+          "descriptor": "Ireland, Leixlip",
+          "id": "1e4a4eb3adf101424c5a8574bf8175cd",
+          "count": 12
+         },
+         {
+          "descriptor": "Israel, Haifa",
+          "id": "1e4a4eb3adf1013563ba9174bf817fcd",
+          "count": 2
+         },
+         {
+          "descriptor": "Israel, Jerusalem",
+          "id": "1e4a4eb3adf101f41cd29774bf8184cd",
+          "count": 2
+         },
+         {
+          "descriptor": "Israel, Kiryat-Gat",
+          "id": "1e4a4eb3adf101cb242c9e74bf8189cd",
+          "count": 15
+         },
+         {
+          "descriptor": "Israel, Petah-Tikva",
+          "id": "1e4a4eb3adf101aaeda8a474bf818ecd",
+          "count": 3
+         },
+         {
+          "descriptor": "Japan, Tokyo",
+          "id": "1e4a4eb3adf1017e01a9cd74bf81b1cd",
+          "count": 10
+         },
+         {
+          "descriptor": "Malaysia, Kulim",
+          "id": "1e4a4eb3adf101740c9ff674bf81d4cd",
+          "count": 55
+         },
+         {
+          "descriptor": "Malaysia, Penang",
+          "id": "1e4a4eb3adf1016620eafb74bf81d9cd",
+          "count": 102
+         },
+         {
+          "descriptor": "Mexico, Guadalajara",
+          "id": "1e4a4eb3adf101717b7c0175bf81decd",
+          "count": 14
+         },
+         {
+          "descriptor": "Netherlands, Groningen",
+          "id": "1b89c0d8b5b6013e37a81cd1160101f8",
+          "count": 1
+         },
+         {
+          "descriptor": "Poland, Gdansk",
+          "id": "1e4a4eb3adf10124b3604375bf811ace",
+          "count": 7
+         },
+         {
+          "descriptor": "PRC, Beijing",
+          "id": "1e4a4eb3adf101274b92fb75bf81c2ce",
+          "count": 4
+         },
+         {
+          "descriptor": "PRC, Chengdu",
+          "id": "1e4a4eb3adf101b8e4180176bf81c7ce",
+          "count": 12
+         },
+         {
+          "descriptor": "PRC, Shanghai",
+          "id": "1e4a4eb3adf1017ae1675974bf8152cd",
+          "count": 30
+         },
+         {
+          "descriptor": "PRC, Shenzhen",
+          "id": "1e4a4eb3adf1018866765f74bf8157cd",
+          "count": 5
+         },
+         {
+          "descriptor": "Scotland, Livingston",
+          "id": "fc7234720c341001136ec5a0a01e0000",
+          "count": 4
+         },
+         {
+          "descriptor": "South Korea, Seoul",
+          "id": "1e4a4eb3adf1016cebea8c75bf815bce",
+          "count": 4
+         },
+         {
+          "descriptor": "Taiwan, Hsinchu",
+          "id": "1e4a4eb3adf101e2d0f3b175bf817ece",
+          "count": 5
+         },
+         {
+          "descriptor": "Taiwan, Taipei",
+          "id": "1e4a4eb3adf101a35ab0bc75bf8188ce",
+          "count": 27
+         },
+         {
+          "descriptor": "US, Arizona, Phoenix",
+          "id": "1e4a4eb3adf101b8aec18a77bf810dd0",
+          "count": 186
+         },
+         {
+          "descriptor": "US, California, Folsom",
+          "id": "1e4a4eb3adf1018c4bf78f77bf8112d0",
+          "count": 55
+         },
+         {
+          "descriptor": "US, California, San Diego",
+          "id": "1e4a4eb3adf1013ddb7bd877bf8153d0",
+          "count": 2
+         },
+         {
+          "descriptor": "US, California, Santa Clara",
+          "id": "1e4a4eb3adf10118b1dfe877bf8162d0",
+          "count": 104
+         },
+         {
+          "descriptor": "US, Colorado, Fort Collins",
+          "id": "1e4a4eb3adf101989587fd77bf8176d0",
+          "count": 1
+         },
+         {
+          "descriptor": "US, Massachusetts, Beaver Brook",
+          "id": "da6b8032b879100204a63a809f6c0000",
+          "count": 3
+         },
+         {
+          "descriptor": "US, New Mexico, Albuquerque",
+          "id": "1e4a4eb3adf10146fd5c5276bf81eece",
+          "count": 61
+         },
+         {
+          "descriptor": "US, New York, New York",
+          "id": "1e4a4eb3adf1017f0a3f5776bf81f3ce",
+          "count": 1
+         },
+         {
+          "descriptor": "US, Ohio, New Albany",
+          "id": "9225dd5a24931001586f2d984f1e0000",
+          "count": 3
+         },
+         {
+          "descriptor": "US, Oregon, Hillsboro",
+          "id": "1e4a4eb3adf1011246675c76bf81f8ce",
+          "count": 243
+         },
+         {
+          "descriptor": "US, Pennsylvania, Allentown",
+          "id": "1e4a4eb3adf1019877cb6176bf81fdce",
+          "count": 1
+         },
+         {
+          "descriptor": "US, Texas, Austin",
+          "id": "1e4a4eb3adf1016541777876bf8111cf",
+          "count": 56
+         },
+         {
+          "descriptor": "US, Virginia, Fairfax",
+          "id": "1e4a4eb3adf101fa2a777d76bf8116cf",
+          "count": 3
+         },
+         {
+          "descriptor": "US, Washington, D.C.",
+          "id": "1e4a4eb3adf10174f0548376bf811bcf",
+          "count": 2
+         },
+         {
+          "descriptor": "US, Washington,  Multiple Cities",
+          "id": "1e4a4eb3adf101770f350977bf8193cf",
+          "count": 1
+         },
+         {
+          "descriptor": "Vietnam, Ho_Chi_Minh_City",
+          "id": "1e4a4eb3adf101bf12a99b76bf812fcf",
+          "count": 15
+         },
+         {
+          "descriptor": "Virtual China",
+          "id": "04a88582f0711000b7e81d112c410000",
+          "count": 2
+         },
+         {
+          "descriptor": "Virtual Germany",
+          "id": "b37ada9ee1bc1002082aad97120d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Virtual India",
+          "id": "fabab36f05f51000ba74e9448dc20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Virtual Japan",
+          "id": "c559ea5919e51000bbde44fcd8d20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Virtual South Korea",
+          "id": "04a88582f0711000bf71a4efcc680000",
+          "count": 1
+         },
+         {
+          "descriptor": "Virtual United Kingdom",
+          "id": "fabab36f05f51000cba5731014dd0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Virtual US",
+          "id": "1e4a4eb3adf101cc4e292078bf8199d0",
+          "count": 1
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  },
+  {
+   "request": {
+    "appliedFacets": {
+     "locations": [
+      "1e4a4eb3adf101888ff41a77bf81a2cf"
+     ]
+    },
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 6,
+    "jobPostings": [
+     {
+      "title": "Systems and Solutions Engineer",
+      "externalPath": "/job/Costa-Rica-San-Jose/Systems-and-Solutions-Engineer_JR0289558",
+      "locationsText": "Costa Rica, San Jose",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "JR0289558"
+      ]
+     },
+     {
+      "title": "Software Asset Management Analyst",
+      "externalPath": "/job/Costa-Rica-San-Jose/Software-Asset-Management-Analyst_JR0289754",
+      "locationsText": "Costa Rica, San Jose",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "JR0289754"
+      ]
+     },
+     {
+      "title": "Software Application Development Engineer",
+      "externalPath": "/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0290000",
+      "locationsText": "Costa Rica, San Jose",
+      "postedOn": "Posted 3 Days Ago",
+      "bulletFields": [
+       "JR0290000"
+      ]
+     },
+     {
+      "title": "AI Platforms Engineer",
+      "externalPath": "/job/Costa-Rica-San-Jose/AI-Platforms-Engineer_JR0289991",
+      "locationsText": "Costa Rica, San Jose",
+      "postedOn": "Posted 8 Days Ago",
+      "bulletFields": [
+       "JR0289991"
+      ]
+     },
+     {
+      "title": "IT LTG Student Systems Analyst",
+      "externalPath": "/job/Costa-Rica-San-Jose/IT-LTG-Student-Systems-Analyst_JR0288638",
+      "locationsText": "Costa Rica, San Jose",
+      "postedOn": "Posted 15 Days Ago",
+      "bulletFields": [
+       "JR0288638"
+      ]
+     },
+     {
+      "title": "PnP Lab Eng. Intern Worker",
+      "externalPath": "/job/Costa-Rica-San-Jose/PnP-Lab-Eng-Intern-Worker_JR0289168",
+      "locationsText": "Costa Rica, San Jose",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "JR0289168"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+       {
+        "descriptor": "Software Engineering",
+        "id": "ace7a3d23b7e01a0544279031a0ec85c",
+        "count": 2
+       },
+       {
+        "descriptor": "Intern",
+        "id": "dc8bf79476611087d67b36517cf17036",
+        "count": 2
+       },
+       {
+        "descriptor": "Information Technology",
+        "id": "dc8bf79476611087d67b2cccdde47034",
+        "count": 1
+       },
+       {
+        "descriptor": "Platform Hardware and Systems Engineering",
+        "id": "c37a9eaa90371000c6fd29069de10000",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Regular",
+        "id": "dc8bf79476611087dfde9c6b065bae76",
+        "count": 4
+       },
+       {
+        "descriptor": "Student / Intern (Fixed Term)",
+        "id": "dc8bf79476611087dfde99931439ae75",
+        "count": 2
+       }
+      ]
+     },
+     {
+      "facetParameter": "timeType",
+      "descriptor": "Time Type",
+      "values": [
+       {
+        "descriptor": "Full time",
+        "id": "dc193d6170de10860883d9bf7c0e01a9",
+        "count": 5
+       },
+       {
+        "descriptor": "Part time",
+        "id": "dc193d6170de10860883d9a5954a01a8",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "US, Oregon, Hillsboro",
+          "id": "1e4a4eb3adf1011246675c76bf81f8ce",
+          "count": 243
+         },
+         {
+          "descriptor": "US, Arizona, Phoenix",
+          "id": "1e4a4eb3adf101b8aec18a77bf810dd0",
+          "count": 186
+         },
+         {
+          "descriptor": "US, California, Santa Clara",
+          "id": "1e4a4eb3adf10118b1dfe877bf8162d0",
+          "count": 104
+         },
+         {
+          "descriptor": "Malaysia, Penang",
+          "id": "1e4a4eb3adf1016620eafb74bf81d9cd",
+          "count": 102
+         },
+         {
+          "descriptor": "India, Bangalore",
+          "id": "1e4a4eb3adf101f44070f976bf8184cf",
+          "count": 83
+         },
+         {
+          "descriptor": "US, New Mexico, Albuquerque",
+          "id": "1e4a4eb3adf10146fd5c5276bf81eece",
+          "count": 61
+         },
+         {
+          "descriptor": "US, Texas, Austin",
+          "id": "1e4a4eb3adf1016541777876bf8111cf",
+          "count": 56
+         },
+         {
+          "descriptor": "US, California, Folsom",
+          "id": "1e4a4eb3adf1018c4bf78f77bf8112d0",
+          "count": 55
+         },
+         {
+          "descriptor": "Malaysia, Kulim",
+          "id": "1e4a4eb3adf101740c9ff674bf81d4cd",
+          "count": 55
+         },
+         {
+          "descriptor": "PRC, Shanghai",
+          "id": "1e4a4eb3adf1017ae1675974bf8152cd",
+          "count": 30
+         },
+         {
+          "descriptor": "Taiwan, Taipei",
+          "id": "1e4a4eb3adf101a35ab0bc75bf8188ce",
+          "count": 27
+         },
+         {
+          "descriptor": "Vietnam, Ho_Chi_Minh_City",
+          "id": "1e4a4eb3adf101bf12a99b76bf812fcf",
+          "count": 15
+         },
+         {
+          "descriptor": "Israel, Kiryat-Gat",
+          "id": "1e4a4eb3adf101cb242c9e74bf8189cd",
+          "count": 15
+         },
+         {
+          "descriptor": "Mexico, Guadalajara",
+          "id": "1e4a4eb3adf101717b7c0175bf81decd",
+          "count": 14
+         },
+         {
+          "descriptor": "PRC, Chengdu",
+          "id": "1e4a4eb3adf101b8e4180176bf81c7ce",
+          "count": 12
+         },
+         {
+          "descriptor": "Ireland, Leixlip",
+          "id": "1e4a4eb3adf101424c5a8574bf8175cd",
+          "count": 12
+         },
+         {
+          "descriptor": "Japan, Tokyo",
+          "id": "1e4a4eb3adf1017e01a9cd74bf81b1cd",
+          "count": 10
+         },
+         {
+          "descriptor": "Poland, Gdansk",
+          "id": "1e4a4eb3adf10124b3604375bf811ace",
+          "count": 7
+         },
+         {
+          "descriptor": "Costa Rica, San Jose",
+          "id": "1e4a4eb3adf101888ff41a77bf81a2cf",
+          "count": 6
+         },
+         {
+          "descriptor": "Canada, Toronto",
+          "id": "1e4a4eb3adf1019f4237e975bf81b3ce",
+          "count": 5
+         },
+         {
+          "descriptor": "Taiwan, Hsinchu",
+          "id": "1e4a4eb3adf101e2d0f3b175bf817ece",
+          "count": 5
+         },
+         {
+          "descriptor": "PRC, Shenzhen",
+          "id": "1e4a4eb3adf1018866765f74bf8157cd",
+          "count": 5
+         },
+         {
+          "descriptor": "Scotland, Livingston",
+          "id": "fc7234720c341001136ec5a0a01e0000",
+          "count": 4
+         },
+         {
+          "descriptor": "PRC, Beijing",
+          "id": "1e4a4eb3adf101274b92fb75bf81c2ce",
+          "count": 4
+         },
+         {
+          "descriptor": "South Korea, Seoul",
+          "id": "1e4a4eb3adf1016cebea8c75bf815bce",
+          "count": 4
+         },
+         {
+          "descriptor": "US, Massachusetts, Beaver Brook",
+          "id": "da6b8032b879100204a63a809f6c0000",
+          "count": 3
+         },
+         {
+          "descriptor": "US, Ohio, New Albany",
+          "id": "9225dd5a24931001586f2d984f1e0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Germany, Munich",
+          "id": "1e4a4eb3adf101311d06d076bf815ccf",
+          "count": 3
+         },
+         {
+          "descriptor": "US, Virginia, Fairfax",
+          "id": "1e4a4eb3adf101fa2a777d76bf8116cf",
+          "count": 3
+         },
+         {
+          "descriptor": "Israel, Petah-Tikva",
+          "id": "1e4a4eb3adf101aaeda8a474bf818ecd",
+          "count": 3
+         },
+         {
+          "descriptor": "Israel, Jerusalem",
+          "id": "1e4a4eb3adf101f41cd29774bf8184cd",
+          "count": 2
+         },
+         {
+          "descriptor": "Israel, Haifa",
+          "id": "1e4a4eb3adf1013563ba9174bf817fcd",
+          "count": 2
+         },
+         {
+          "descriptor": "Virtual United Kingdom",
+          "id": "fabab36f05f51000cba5731014dd0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Virtual China",
+          "id": "04a88582f0711000b7e81d112c410000",
+          "count": 2
+         },
+         {
+          "descriptor": "US, California, San Diego",
+          "id": "1e4a4eb3adf1013ddb7bd877bf8153d0",
+          "count": 2
+         },
+         {
+          "descriptor": "US, Washington, D.C.",
+          "id": "1e4a4eb3adf10174f0548376bf811bcf",
+          "count": 2
+         },
+         {
+          "descriptor": "Virtual Germany",
+          "id": "b37ada9ee1bc1002082aad97120d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Virtual India",
+          "id": "fabab36f05f51000ba74e9448dc20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Virtual South Korea",
+          "id": "04a88582f0711000bf71a4efcc680000",
+          "count": 1
+         },
+         {
+          "descriptor": "Virtual Japan",
+          "id": "c559ea5919e51000bbde44fcd8d20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Netherlands, Groningen",
+          "id": "1b89c0d8b5b6013e37a81cd1160101f8",
+          "count": 1
+         },
+         {
+          "descriptor": "Virtual US",
+          "id": "1e4a4eb3adf101cc4e292078bf8199d0",
+          "count": 1
+         },
+         {
+          "descriptor": "US, Colorado, Fort Collins",
+          "id": "1e4a4eb3adf101989587fd77bf8176d0",
+          "count": 1
+         },
+         {
+          "descriptor": "Belgium, Brussels",
+          "id": "1e4a4eb3adf101b2ad12d377bf814ed0",
+          "count": 1
+         },
+         {
+          "descriptor": "US, Washington,  Multiple Cities",
+          "id": "1e4a4eb3adf101770f350977bf8193cf",
+          "count": 1
+         },
+         {
+          "descriptor": "US, Pennsylvania, Allentown",
+          "id": "1e4a4eb3adf1019877cb6176bf81fdce",
+          "count": 1
+         },
+         {
+          "descriptor": "US, New York, New York",
+          "id": "1e4a4eb3adf1017f0a3f5776bf81f3ce",
+          "count": 1
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  }
+ ]
+}

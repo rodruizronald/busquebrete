@@ -69,7 +69,7 @@ Every run goes through one port in `extraction/base.py`: an
 Every strategy reports the same shape however it found the jobs.
 
 The **DOM strategy** is the default and covers most of the corpus: agent plus
-matcher. Six **API adapters** (`extraction/ats/`) skip the browser and query
+matcher. Seven **API adapters** (`extraction/ats/`) skip the browser and query
 the ATS or search platform behind the board, filtering records by region. A
 board earns an adapter when the DOM path cannot produce an honest regression
 fixture or cannot reach the postings at all:
@@ -79,6 +79,10 @@ fixture or cannot reach the postings at all:
 - The unfiltered board is far larger than the pagination cap, so any frozen
   count reflects where the walker stopped, not the board.
 - There are no anchors: postings exist only as fields in a search response.
+- The DOM path can apply the region only through a filter id frozen into the
+  board URL, and the platform can replace that id without notice. Workday is
+  the case: its adapter reads each tenant's facet list on every run and picks
+  the Costa Rica values by name, so no id is stored.
 
 ### The deterministic matcher
 
@@ -128,6 +132,9 @@ the model's final answer is never parsed.
 The target region is one object with two surfaces: the filter labels the agent
 may click, and a predicate that decides whether a location string belongs to
 the region. The prompt renders the first; the API adapters apply the second.
+The predicate also has a narrower form that accepts the preferred country but
+not the broader fallback region. The Workday adapter uses it to choose facet
+values, so a "Latin America" value is never taken in place of Costa Rica.
 With one definition, the DOM and API paths cannot disagree about what the
 region means.
 

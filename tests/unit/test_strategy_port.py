@@ -28,6 +28,7 @@ from job_discovery.extraction.ats.coveo import CoveoStrategy
 from job_discovery.extraction.ats.greenhouse import GreenhouseStrategy
 from job_discovery.extraction.ats.phenom import PhenomStrategy
 from job_discovery.extraction.ats.talentbrew import TalentbrewStrategy
+from job_discovery.extraction.ats.workday import WorkdayStrategy
 from job_discovery.extraction.base import (
     STRATEGIES,
     RunContext,
@@ -79,27 +80,28 @@ class TestRegistryCompleteness:
         assert isinstance(STRATEGIES["phenom"], PhenomStrategy)
         assert isinstance(STRATEGIES["talentbrew"], TalentbrewStrategy)
         assert isinstance(STRATEGIES["coveo"], CoveoStrategy)
+        assert isinstance(STRATEGIES["workday"], WorkdayStrategy)
 
 
 class TestGetStrategy:
     """``get_strategy`` looks up by name and fails loudly on unknowns."""
 
     @pytest.mark.parametrize(
-        "name", ["dom", "greenhouse", "phenom", "talentbrew", "coveo"]
+        "name", ["dom", "greenhouse", "phenom", "talentbrew", "coveo", "workday"]
     )
     def test_returns_the_registered_instance(self, name: str) -> None:
         assert get_strategy(name) is STRATEGIES[name]
 
     def test_unknown_name_raises_value_error(self) -> None:
         with pytest.raises(ValueError, match="Unknown strategy"):
-            get_strategy("workday")
+            get_strategy("not-a-strategy")
 
     def test_unknown_name_error_lists_registered(self) -> None:
         # The error message should name every registered strategy so
         # the caller can tell at a glance whether the mismatch is a
         # typo or a missing registration.
         with pytest.raises(ValueError, match="dom, greenhouse"):
-            get_strategy("workday")
+            get_strategy("not-a-strategy")
 
 
 class TestBuildReportShape:

@@ -1,0 +1,1305 @@
+{
+ "board_url": "https://cohesity.wd5.myworkdayjobs.com/en-US/Cohesity_Careers",
+ "recorded_on": "2026-12-18",
+ "exchanges": [
+  {
+   "request": {
+    "appliedFacets": {},
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 165,
+    "jobPostings": [
+     {
+      "title": "Commercial Sales District Manager",
+      "externalPath": "/job/Germany---Remote/Commercial-Sales-District-Manager_R04915",
+      "locationsText": "Germany - Remote",
+      "postedOn": "Posted 30+ Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "R04915",
+       "1"
+      ]
+     },
+     {
+      "title": "Sr Mgr, Critical Accounts",
+      "externalPath": "/job/Cork---Ireland-Office/Sr-Mgr--Critical-Accounts_R05437",
+      "locationsText": "Cork - Ireland (Office)",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R05437",
+       "0"
+      ]
+     },
+     {
+      "title": "Senior Enterprise Account Executive",
+      "externalPath": "/job/USA---Tennessee---Remote/Senior-Enterprise-Account-Executive_R05460",
+      "locationsText": "USA - Tennessee - Remote",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R05460",
+       "0"
+      ]
+     },
+     {
+      "title": "Staff Software Engineer",
+      "externalPath": "/job/Cohesity---Bangalore---Elnath/Software-Engineer--Storage-Filesystem_R02376",
+      "locationsText": "Cohesity - Bangalore - Elnath",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R02376",
+       "0"
+      ]
+     },
+     {
+      "title": "Staff Software Engineer",
+      "externalPath": "/job/Cohesity---Bangalore---Elnath/Staff-Software-Engineer--C----Distributed-Storage--filesystems---cloud-skills_R02467",
+      "locationsText": "Cohesity - Bangalore - Elnath",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R02467",
+       "0"
+      ]
+     },
+     {
+      "title": "Senior Product Manager, Distributed Storage Filesystem",
+      "externalPath": "/job/Santa-Clara-CA---USA-Office/Product-Manager_R04914",
+      "locationsText": "Santa Clara, CA - USA (Office)",
+      "postedOn": "Posted Yesterday",
+      "remoteType": "Hybrid",
+      "bulletFields": [
+       "R04914",
+       "1"
+      ]
+     },
+     {
+      "title": "Security Solutions Specialist (Federal)",
+      "externalPath": "/job/Washington-DC-Metro-Area---USA-Remote/Security-Solutions-Specialist--Federal-_R05492",
+      "locationsText": "Washington DC Metro Area - USA (Remote)",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "R05492",
+       "0"
+      ]
+     },
+     {
+      "title": "Sr. Security Sales Specialist - Strategic East and Canada",
+      "externalPath": "/job/USA---Pennsylvania---Remote/Sr-Security-Sales-Specialist_R04786",
+      "locationsText": "USA - Pennsylvania - Remote",
+      "postedOn": "Posted 2 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "R04786",
+       "1"
+      ]
+     },
+     {
+      "title": "Sr. Security Sales Specialist - Enterprise East & Healthcare",
+      "externalPath": "/job/USA---New-York---Remote/Sr-Security-Sales-Specialist_R04784-1",
+      "locationsText": "USA - New York - Remote",
+      "postedOn": "Posted 2 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "R04784",
+       "1"
+      ]
+     },
+     {
+      "title": "Manager, Sales Engineering (Federal)",
+      "externalPath": "/job/Washington-DC-Metro-Area---USA-Remote/Manager--Sales-Engineering--Federal-_R05036",
+      "locationsText": "Washington DC Metro Area - USA (Remote)",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R05036",
+       "0"
+      ]
+     },
+     {
+      "title": "Sr. Manager, Sales Engineering - Federal/DOD",
+      "externalPath": "/job/Washington-DC-Metro-Area---USA-Remote/Sr-Manager--Sales-Engineering---Federal-DOD_R05284",
+      "locationsText": "Washington DC Metro Area - USA (Remote)",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R05284",
+       "0"
+      ]
+     },
+     {
+      "title": "Sr. Security Sales Specialist",
+      "externalPath": "/job/Santa-Clara-CA---USA-Office/Sr-Security-Sales-Specialist_R05457",
+      "locationsText": "Santa Clara, CA - USA (Office)",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R05457",
+       "0"
+      ]
+     },
+     {
+      "title": "Accountant",
+      "externalPath": "/job/Cork---Ireland-Office/Accountant_R05506",
+      "locationsText": "Cork - Ireland (Office)",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R05506",
+       "0"
+      ]
+     },
+     {
+      "title": "Senior Security Solution Specialist",
+      "externalPath": "/job/Austin-Metro-Area---Texas---USA-Remote/Security-Solution-Architect_R04787",
+      "locationsText": "Austin Metro Area - Texas - USA (Remote)",
+      "postedOn": "Posted 2 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "R04787",
+       "1"
+      ]
+     },
+     {
+      "title": "Senior Security Solution Specialist (CO/AZ)",
+      "externalPath": "/job/Denver-Metro-Area---Colorado---USA-Remote/Security-Solution-Architect_R04779",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 2 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "R04779",
+       "1"
+      ]
+     },
+     {
+      "title": "Senior Security Solution Specialist",
+      "externalPath": "/job/San-Francisco-CA---USA-Office/Security-Solution-Architect_R04781",
+      "locationsText": "San Francisco, CA - USA (Office)",
+      "postedOn": "Posted 2 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "R04781",
+       "1"
+      ]
+     },
+     {
+      "title": "Senior Security Solution Specialist (Ft. Lauderdale)",
+      "externalPath": "/job/USA---Florida---Remote/Security-Solution-Architect_R04783-1",
+      "locationsText": "USA - Florida - Remote",
+      "postedOn": "Posted 2 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "R04783",
+       "1"
+      ]
+     },
+     {
+      "title": "Senior Security Solution Specialist (Philadelphia, PA)",
+      "externalPath": "/job/USA---Pennsylvania---Remote/Solution-Architect---Security_R04785",
+      "locationsText": "USA - Pennsylvania - Remote",
+      "postedOn": "Posted 2 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "R04785",
+       "1"
+      ]
+     },
+     {
+      "title": "Senior Security Sales Specialist",
+      "externalPath": "/job/United-Kingdom---Remote/Security-Sales-Specialist_R04773",
+      "locationsText": "United Kingdom - Remote",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "R04773",
+       "0"
+      ]
+     },
+     {
+      "title": "Account Executive Public Sector",
+      "externalPath": "/job/Italy---Remote/Account-Executive-Public-Sector_R05393",
+      "locationsText": "Italy - Remote",
+      "postedOn": "Posted 2 Days Ago",
+      "remoteType": "Remote",
+      "bulletFields": [
+       "R05393",
+       "1"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+       {
+        "descriptor": "Sales Function",
+        "id": "bc49ac1bdf4701c0d59b34a5bee7aed7",
+        "count": 108
+       },
+       {
+        "descriptor": "Engineering Function",
+        "id": "bc49ac1bdf470163505619a5bee79ed7",
+        "count": 21
+       },
+       {
+        "descriptor": "Customer Services & Support Function",
+        "id": "bc49ac1bdf4701f602e215a5bee79cd7",
+        "count": 11
+       },
+       {
+        "descriptor": "Marketing Function",
+        "id": "bc49ac1bdf4701285edc30a5bee7acd7",
+        "count": 7
+       },
+       {
+        "descriptor": "Internships Function",
+        "id": "bc49ac1bdf4701228f212aa5bee7a8d7",
+        "count": 4
+       },
+       {
+        "descriptor": "People Function",
+        "id": "bc49ac1bdf4701403db423a5bee7a4d7",
+        "count": 3
+       },
+       {
+        "descriptor": "Finance & Accounting Function",
+        "id": "bc49ac1bdf4701f52fd31ca5bee7a0d7",
+        "count": 3
+       },
+       {
+        "descriptor": "Manufacturing Operations Function",
+        "id": "bc49ac1bdf470112c2592da5bee7aad7",
+        "count": 2
+       },
+       {
+        "descriptor": "Information Technology Function",
+        "id": "bc49ac1bdf47010330fc26a5bee7a6d7",
+        "count": 2
+       },
+       {
+        "descriptor": "Sales Support Function",
+        "id": "bc49ac1bdf470189c12338a5bee7b0d7",
+        "count": 2
+       },
+       {
+        "descriptor": "Legal Function",
+        "id": "7bb1100686040134a76aad9e7601a509",
+        "count": 1
+       },
+       {
+        "descriptor": "Administration Function",
+        "id": "bc49ac1bdf4701ff78680ea5bee798d7",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "jobFamily",
+      "descriptor": "Sub Category",
+      "values": [
+       {
+        "descriptor": "Field Sales - Direct",
+        "id": "d1c80cf1820a1001fc96435143360000",
+        "count": 45
+       },
+       {
+        "descriptor": "Sales Engineering",
+        "id": "d1c80cf1820a1001fc9761b593c90000",
+        "count": 36
+       },
+       {
+        "descriptor": "Software Engineering",
+        "id": "d1c80cf1820a1001fc9787a18b7f0000",
+        "count": 12
+       },
+       {
+        "descriptor": "Field Sales - Direct - Security",
+        "id": "9f03ec9d900c100101658fff28090000",
+        "count": 6
+       },
+       {
+        "descriptor": "Sales Engineering - Security",
+        "id": "9f03ec9d900c1001015a7eb7ddd10000",
+        "count": 6
+       },
+       {
+        "descriptor": "Internships",
+        "id": "f4b6629414761001fbbada0a93c80000",
+        "count": 4
+       },
+       {
+        "descriptor": "Implementation Consulting",
+        "id": "d1c80cf1820a1001fc96737617870000",
+        "count": 4
+       },
+       {
+        "descriptor": "Field Sales - Direct - AI",
+        "id": "9f03ec9d900c1001016af2025e5c0000",
+        "count": 3
+       },
+       {
+        "descriptor": "Sales Development",
+        "id": "f4b6629414761001fbbac75ca6210000",
+        "count": 3
+       },
+       {
+        "descriptor": "Field Sales - Channel Sales",
+        "id": "f4b6629414761001fbba6ba876440000",
+        "count": 3
+       },
+       {
+        "descriptor": "Channel Marketing",
+        "id": "d1c80cf1820a1001fc95c365d92f0000",
+        "count": 3
+       },
+       {
+        "descriptor": "Alliance Partnership",
+        "id": "d1c80cf1820a1001fc959921efec0000",
+        "count": 3
+       },
+       {
+        "descriptor": "Accounting",
+        "id": "d1c80cf1820a1001fc95792c66fb0000",
+        "count": 3
+       },
+       {
+        "descriptor": "Sales Business Development",
+        "id": "57cfa4afed6b100110ad24772c680000",
+        "count": 2
+       },
+       {
+        "descriptor": "Technical Project/Program Management",
+        "id": "eb0976f0557e100102d94588f6970000",
+        "count": 2
+       },
+       {
+        "descriptor": "Technical Customer Support",
+        "id": "d1c80cf1820a1001fc97a7873f6e0000",
+        "count": 2
+       },
+       {
+        "descriptor": "Product Management",
+        "id": "d1c80cf1820a1001fc972c947a440000",
+        "count": 2
+       },
+       {
+        "descriptor": "Software QA Engineering",
+        "id": "f4b6629414761001fbbbbc05cd180000",
+        "count": 2
+       },
+       {
+        "descriptor": "Field Marketing",
+        "id": "d1c80cf1820a1001fc9637435ec70000",
+        "count": 2
+       },
+       {
+        "descriptor": "Critical Accounts",
+        "id": "d1c80cf1820a1001fc95f45cdad00000",
+        "count": 2
+       },
+       {
+        "descriptor": "Sales Engineering - AI",
+        "id": "9f03ec9d900c1001015ed05995020000",
+        "count": 1
+       },
+       {
+        "descriptor": "Software Engineering - AI",
+        "id": "c8973af259d11001fc1ad00ff8bf0000",
+        "count": 1
+       },
+       {
+        "descriptor": "Applied Scientist",
+        "id": "94e94d6c6d221001a4869ea6e1050000",
+        "count": 1
+       },
+       {
+        "descriptor": "Customer Business Operations",
+        "id": "9c6d6d8c343e1001fdb9da42f26e0000",
+        "count": 1
+       },
+       {
+        "descriptor": "Technical Account Management",
+        "id": "277b103b44381001fdadc74d46c40000",
+        "count": 1
+       },
+       {
+        "descriptor": "Corporate Security",
+        "id": "8014487d92591001fdaf0abb14c00000",
+        "count": 1
+       },
+       {
+        "descriptor": "IT Software Engineer",
+        "id": "b66de0eea27d1001fbcf97725b150000",
+        "count": 1
+       },
+       {
+        "descriptor": "Employee Relations",
+        "id": "c33bb08f84b11001231edaca844b0000",
+        "count": 1
+       },
+       {
+        "descriptor": "Technical Writing",
+        "id": "f4b6629414761001fbbbee0962370000",
+        "count": 1
+       },
+       {
+        "descriptor": "Sales Operations",
+        "id": "d1c80cf1820a1001fc9768555ff30000",
+        "count": 1
+       },
+       {
+        "descriptor": "Proposals",
+        "id": "d1c80cf1820a1001fc97440a92a90000",
+        "count": 1
+       },
+       {
+        "descriptor": "Program Management",
+        "id": "d1c80cf1820a1001fc973e05d8de0000",
+        "count": 1
+       },
+       {
+        "descriptor": "Procurement",
+        "id": "d1c80cf1820a1001fc971e26a7690000",
+        "count": 1
+       },
+       {
+        "descriptor": "People Partners",
+        "id": "d1c80cf1820a1001fc9718234eff0000",
+        "count": 1
+       },
+       {
+        "descriptor": "Manufacturing Engineering",
+        "id": "f4b6629414761001fbbafe3ae6fd0000",
+        "count": 1
+       },
+       {
+        "descriptor": "Demand Generation",
+        "id": "f4b6629414761001fbba42a566570000",
+        "count": 1
+       },
+       {
+        "descriptor": "Specialist Attorney",
+        "id": "f4b6629414761001fbb9d443dbcc0000",
+        "count": 1
+       },
+       {
+        "descriptor": "Marketing Communications",
+        "id": "65b57829f22a0191c6fa4a32b1010219",
+        "count": 1
+       },
+       {
+        "descriptor": "Enablement",
+        "id": "dd379224f469014a08d988f40801b002",
+        "count": 1
+       },
+       {
+        "descriptor": "Systems Engineer",
+        "id": "82c52a113b2f01b9ee28132f25003b00",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Regular",
+        "id": "bc49ac1bdf4701767c7306c476e7970e",
+        "count": 159
+       },
+       {
+        "descriptor": "Intern (Fixed Term)",
+        "id": "bc49ac1bdf4701ad41124dc476e79b0e",
+        "count": 4
+       },
+       {
+        "descriptor": "PEO (Professional Employment Organization)",
+        "id": "ebd053a33db20153d8c3f7ea5001091c",
+        "count": 2
+       }
+      ]
+     },
+     {
+      "facetParameter": "timeType",
+      "descriptor": "Time Type",
+      "values": [
+       {
+        "descriptor": "Full time",
+        "id": "bbfc54853c3c013f2bc9dd319ee46e00",
+        "count": 165
+       }
+      ]
+     },
+     {
+      "facetParameter": "remoteType",
+      "descriptor": "Remote Type",
+      "values": [
+       {
+        "descriptor": "Remote",
+        "id": "a7ef2e904b301001fec93cd9e6280000",
+        "count": 31
+       },
+       {
+        "descriptor": "Hybrid",
+        "id": "a7ef2e904b301001fec93d737d1b0000",
+        "count": 16
+       },
+       {
+        "descriptor": "On-site",
+        "id": "a7ef2e904b301001fec93cd9e6280001",
+        "count": 4
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Location Country",
+        "values": [
+         {
+          "descriptor": "Australia",
+          "id": "d903bb3fedad45039383f6de334ad4db",
+          "count": 3
+         },
+         {
+          "descriptor": "Brazil",
+          "id": "1a29bb1357b240ab99a2fa755cc87c0e",
+          "count": 1
+         },
+         {
+          "descriptor": "Bulgaria",
+          "id": "25f4875dc598484dbeee857eb2d81652",
+          "count": 1
+         },
+         {
+          "descriptor": "Canada",
+          "id": "a30a87ed25634629aa6c3958aa2b91ea",
+          "count": 2
+         },
+         {
+          "descriptor": "France",
+          "id": "54c5b6971ffb4bf0b116fe7651ec789a",
+          "count": 4
+         },
+         {
+          "descriptor": "Germany",
+          "id": "dcc5b7608d8644b3a93716604e78e995",
+          "count": 8
+         },
+         {
+          "descriptor": "Hong Kong",
+          "id": "d4afdeb461d446e4babd204bd102dba8",
+          "count": 1
+         },
+         {
+          "descriptor": "India",
+          "id": "c4f78be1a8f14da0ab49ce1162348a5e",
+          "count": 19
+         },
+         {
+          "descriptor": "Ireland",
+          "id": "04a05835925f45b3a59406a2a6b72c8a",
+          "count": 9
+         },
+         {
+          "descriptor": "Israel",
+          "id": "084562884af243748dad7c84c304d89a",
+          "count": 2
+         },
+         {
+          "descriptor": "Italy",
+          "id": "8cd04a563fd94da7b06857a79faaf815",
+          "count": 2
+         },
+         {
+          "descriptor": "Japan",
+          "id": "8b705da2becf43cfaccc091da0988ab2",
+          "count": 4
+         },
+         {
+          "descriptor": "Korea, Republic of",
+          "id": "7a5a2aadf9d34086a2bfbfd408bc28da",
+          "count": 3
+         },
+         {
+          "descriptor": "Malaysia",
+          "id": "972dc4ba8d454bc0b893ff84b1529077",
+          "count": 2
+         },
+         {
+          "descriptor": "Mexico",
+          "id": "e2adff9272454660ac4fdb56fc70bb51",
+          "count": 1
+         },
+         {
+          "descriptor": "Netherlands",
+          "id": "9696868b09c64d52a62ee13b052383cc",
+          "count": 2
+         },
+         {
+          "descriptor": "Norway",
+          "id": "d07f8ca8625e4345b98a91d0558b872a",
+          "count": 1
+         },
+         {
+          "descriptor": "Saudi Arabia",
+          "id": "50423b5190ad49bb89e94cd58dfaad69",
+          "count": 1
+         },
+         {
+          "descriptor": "Singapore",
+          "id": "80938777cac5440fab50d729f9634969",
+          "count": 4
+         },
+         {
+          "descriptor": "Sweden",
+          "id": "6a800a4736884df5826858d435650f45",
+          "count": 1
+         },
+         {
+          "descriptor": "Switzerland",
+          "id": "187134fccb084a0ea9b4b95f23890dbe",
+          "count": 1
+         },
+         {
+          "descriptor": "United Arab Emirates",
+          "id": "7b4fa1f369bd4604ba3692682fcbe345",
+          "count": 2
+         },
+         {
+          "descriptor": "United Kingdom",
+          "id": "29247e57dbaf46fb855b224e03170bc7",
+          "count": 8
+         },
+         {
+          "descriptor": "United States of America",
+          "id": "bc33aa3152ec42d4995f4791a106ed09",
+          "count": 87
+         },
+         {
+          "descriptor": "Vietnam",
+          "id": "db69e8c8446c11de98360015c5e6daf6",
+          "count": 2
+         }
+        ]
+       },
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Amsterdam - Netherlands (Office)",
+          "id": "cfcb51f19904100123360865d4c00000",
+          "count": 1
+         },
+         {
+          "descriptor": "Arlington, VA - USA (Office)",
+          "id": "2ea2dab5251a1001f5c9558bdc010000",
+          "count": 2
+         },
+         {
+          "descriptor": "Atlanta Metro Area - Georgia - USA (Remote)",
+          "id": "bd1e42669a4b10020bb3e54e5d440000",
+          "count": 5
+         },
+         {
+          "descriptor": "Austin, TX - USA (Office)",
+          "id": "256f2e7ded8410009d3e61316da60000",
+          "count": 1
+         },
+         {
+          "descriptor": "Austin Metro Area - Texas - USA (Remote)",
+          "id": "2a6a57992b5c1000bbb9765b040b0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Australia - Victoria - Remote",
+          "id": "7e9d70f554d91000eee0447c965b0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Bangalore - India (Office)",
+          "id": "c7cf3a6056fc10012236accc9a6c0000",
+          "count": 11
+         },
+         {
+          "descriptor": "Boston Metro Area - Massachusetts - USA (Remote)",
+          "id": "3be2528eef471000bbe481e30a600000",
+          "count": 5
+         },
+         {
+          "descriptor": "Canada - Remote",
+          "id": "d25c79e79ff20158b49170e3e8e9a50d",
+          "count": 1
+         },
+         {
+          "descriptor": "Chicago, IL - USA (Office)",
+          "id": "bd1e42669a4b10009d76ffc9e79e0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Cohesity - Bangalore - Elnath",
+          "id": "c388b672b6ab100154fb8e85fe2c0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Cohesity - Heathrow",
+          "id": "f633dcf9ea011000eede07fe5f880000",
+          "count": 1
+         },
+         {
+          "descriptor": "Cohesity - London",
+          "id": "9c42d2514b2e100110e2b803b1a20000",
+          "count": 3
+         },
+         {
+          "descriptor": "Cohesity - Pune - Panchshil",
+          "id": "19cd3d4a10421000eee00a0bb0b50000",
+          "count": 1
+         },
+         {
+          "descriptor": "Cohesity - Santa Clara",
+          "id": "19cd3d4a10421000eee038533bf60000",
+          "count": 2
+         },
+         {
+          "descriptor": "Cohesity - Seoul",
+          "id": "7e9d70f554d91000eee13c0636ba0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Cohesity - Tokyo",
+          "id": "7e9d70f554d91000eee1718335970000",
+          "count": 1
+         },
+         {
+          "descriptor": "Cork - Ireland (Office)",
+          "id": "89261e5cfffb1001f9ea7fa968150000",
+          "count": 4
+         },
+         {
+          "descriptor": "Dallas, TX - USA (Office)",
+          "id": "bd1e42669a4b10009d8c7dd4ec4d0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Denver Metro Area - Colorado - USA (Remote)",
+          "id": "256f2e7ded841000bb9c8ca7cb380000",
+          "count": 12
+         },
+         {
+          "descriptor": "Dubai - United Arab Emirates (Office)",
+          "id": "f025ea462ab010015fab313cabd00000",
+          "count": 2
+         },
+         {
+          "descriptor": "Dublin - Ireland (Office)",
+          "id": "c7cf3a6056fc10015fd0fa5e71720000",
+          "count": 4
+         },
+         {
+          "descriptor": "Durham / Raleigh Metro Area - North Carolina - USA (Remote)",
+          "id": "8d7a88da7f551000bb8a7f33cf350000",
+          "count": 4
+         },
+         {
+          "descriptor": "France - Remote",
+          "id": "d25c79e79ff20123b7a568e3e8e99b0d",
+          "count": 4
+         },
+         {
+          "descriptor": "Germany - Baden W.berg - Remote",
+          "id": "f633dcf9ea011000eedebde895a30000",
+          "count": 2
+         },
+         {
+          "descriptor": "Germany - Bavaria - Remote",
+          "id": "19cd3d4a10421000eee0a78e51a10000",
+          "count": 1
+         },
+         {
+          "descriptor": "Germany - Hamburg - Remote",
+          "id": "19cd3d4a10421000eee0b738d5e00000",
+          "count": 2
+         },
+         {
+          "descriptor": "Germany - Hesse - Remote",
+          "id": "7e9d70f554d91000eee1b13c74d40000",
+          "count": 2
+         },
+         {
+          "descriptor": "Germany - Nthrhine West - Remote",
+          "id": "7e9d70f554d91000eee1b90a87b00000",
+          "count": 2
+         },
+         {
+          "descriptor": "Germany - Remote",
+          "id": "d25c79e79ff20188362264e3e8e9960d",
+          "count": 7
+         },
+         {
+          "descriptor": "Germany - Saxony - Remote",
+          "id": "19cd3d4a10421000eee0cf4a29eb0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Heathrow, FL - USA (Office)",
+          "id": "f025ea462ab0100160a1b35f02c70000",
+          "count": 6
+         },
+         {
+          "descriptor": "Hong Kong - Remote",
+          "id": "6d5b69cf561101e3cec56fee11673c2c",
+          "count": 1
+         },
+         {
+          "descriptor": "Ireland - Remote",
+          "id": "d25c79e79ff2018c54ad5be3e8e98c0d",
+          "count": 1
+         },
+         {
+          "descriptor": "Italy - Remote",
+          "id": "d25c79e79ff20134be1457e3e8e9870d",
+          "count": 2
+         },
+         {
+          "descriptor": "Los Angeles, CA - USA (Office)",
+          "id": "2a6a57992b5c10009f0727cd18c50000",
+          "count": 4
+         },
+         {
+          "descriptor": "Malaysia - Remote",
+          "id": "98bb0ab8362e012018090ebc12042827",
+          "count": 1
+         },
+         {
+          "descriptor": "Mexico - Remote",
+          "id": "3081637cef0f0138305221f6c200b007",
+          "count": 1
+         },
+         {
+          "descriptor": "Mumbai - India (Office)",
+          "id": "7f38d5311946100161077a7d3f080000",
+          "count": 2
+         },
+         {
+          "descriptor": "Netherlands - Remote",
+          "id": "d25c79e79ff2010490ab52e3e8e9820d",
+          "count": 2
+         },
+         {
+          "descriptor": "New York / New Jersey Metro Area - USA (Remote)",
+          "id": "bd1e42669a4b1000bb411bd6a9de0000",
+          "count": 3
+         },
+         {
+          "descriptor": "New York - USA (Office)",
+          "id": "58efd3acc7c61001fa93e40648dd0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Norway - Remote",
+          "id": "d25c79e79ff201c206714ee3e8e97d0d",
+          "count": 1
+         },
+         {
+          "descriptor": "Ottawa Metro Area",
+          "id": "bd1e42669a4b1000bbff400211fe0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Phoenix, AZ - USA (Office)",
+          "id": "3ff9472c0f491000a1445707e95c0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Phoenix Metro Area - Arizona - USA (Remote)",
+          "id": "2a6a57992b5c1000bb75086546d70000",
+          "count": 6
+         },
+         {
+          "descriptor": "Portland Metro Area - Oregon - USA (Remote)",
+          "id": "8d7a88da7f551000bbabf85f0ae90000",
+          "count": 3
+         },
+         {
+          "descriptor": "Pune - Panchshil - India (Office)",
+          "id": "c7cf3a6056fc100161a6d10dedbe0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Roseville, MN - USA (Office)",
+          "id": "5ac1dfb9a34810014ee1a1945fcc0000",
+          "count": 5
+         },
+         {
+          "descriptor": "San Diego, CA - USA (Office)",
+          "id": "3ff9472c0f491000a2cde905ba620000",
+          "count": 1
+         },
+         {
+          "descriptor": "San Francisco, CA - USA (Office)",
+          "id": "4471c95ff7be1000a309f323f7d50000",
+          "count": 1
+         },
+         {
+          "descriptor": "Santa Clara, CA - USA (Office)",
+          "id": "44a164ec736a1001edcc90ac22170000",
+          "count": 16
+         },
+         {
+          "descriptor": "Sao Paulo - Brazil (Office)",
+          "id": "6db38394f1621001f5d34663e2890000",
+          "count": 1
+         },
+         {
+          "descriptor": "Saudi Arabia - Remote",
+          "id": "c682ef4c75a50192036b182b05022526",
+          "count": 1
+         },
+         {
+          "descriptor": "Seattle, WA - USA (Office)",
+          "id": "883abd24edea1000a32dbc98be180000",
+          "count": 1
+         },
+         {
+          "descriptor": "Seattle Metro Area - Washington - USA (Remote)",
+          "id": "4471c95ff7be1000bb62a1fa053b0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Selangor - Malaysia (Office)",
+          "id": "e944ee45cfa51000cfd089018c8f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Seoul - Korea, Republic of (Office)",
+          "id": "e6cf84a86f531001f66d1ffded980000",
+          "count": 2
+         },
+         {
+          "descriptor": "Singapore - Remote",
+          "id": "6d5b69cf561101e44a9c323a2566670b",
+          "count": 1
+         },
+         {
+          "descriptor": "Singapore - Singapore (Office)",
+          "id": "44a164ec736a1001f718348702150000",
+          "count": 3
+         },
+         {
+          "descriptor": "Sofia - Bulgaria (Office)",
+          "id": "58efd3acc7c61001f7a2609491fe0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Sweden - Remote",
+          "id": "d25c79e79ff2014237fe49e3e8e9780d",
+          "count": 1
+         },
+         {
+          "descriptor": "Switzerland - Remote",
+          "id": "d25c79e79ff2010db69745e3e8e9730d",
+          "count": 1
+         },
+         {
+          "descriptor": "Sydney - Salesforce Tower - Australia (Office)",
+          "id": "58efd3acc7c61001f7d6038760400000",
+          "count": 1
+         },
+         {
+          "descriptor": "Tokyo - Japan (Office)",
+          "id": "44a164ec736a1001f8981d30e6dd0000",
+          "count": 3
+         },
+         {
+          "descriptor": "United Kingdom - Remote",
+          "id": "d25c79e79ff201bf85943ce3e8e9690d",
+          "count": 5
+         },
+         {
+          "descriptor": "USA - Alabama - Remote",
+          "id": "d25c79e79ff201e848b237e3e8e9640d",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Alaska - Remote",
+          "id": "d25c79e79ff20131e70c33e3e8e95f0d",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Arizona - Remote",
+          "id": "d25c79e79ff201a561e22de3e8e95a0d",
+          "count": 5
+         },
+         {
+          "descriptor": "USA - Arkansas - Remote",
+          "id": "d25c79e79ff201b1d13429e3e8e9550d",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - California - Remote",
+          "id": "d25c79e79ff2010fc97124e3e8e9500d",
+          "count": 7
+         },
+         {
+          "descriptor": "USA - Colorado - Remote",
+          "id": "d25c79e79ff201294eec1fe3e8e94b0d",
+          "count": 5
+         },
+         {
+          "descriptor": "USA - Connecticut - Remote",
+          "id": "d25c79e79ff201e04c4a1be3e8e9460d",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - Delaware - Remote",
+          "id": "d25c79e79ff2010dbf4b15e3e8e9410d",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Florida - Remote",
+          "id": "d25c79e79ff2017518d40be3e8e9370d",
+          "count": 3
+         },
+         {
+          "descriptor": "USA - Hawaii - Remote",
+          "id": "d25c79e79ff201685f4503e3e8e92d0d",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - Idaho - Remote",
+          "id": "d25c79e79ff2019a5534ffe2e8e9280d",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Illinois - Remote",
+          "id": "d25c79e79ff201608453fbe2e8e9230d",
+          "count": 7
+         },
+         {
+          "descriptor": "USA - Indiana - Remote",
+          "id": "d25c79e79ff201676a6af7e2e8e91e0d",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - Iowa - Remote",
+          "id": "19cd3d4a10421000eee0f95bc28f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Kansas - Remote",
+          "id": "d25c79e79ff201dd8a6eeee2e8e9140d",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Kentucky - Remote",
+          "id": "d25c79e79ff20106bb29eae2e8e90f0d",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - Louisiana - Remote",
+          "id": "d25c79e79ff20183a02ee6e2e8e90a0d",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Maine - Remote",
+          "id": "d25c79e79ff20128d446e2e2e8e9050d",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Maryland - Remote",
+          "id": "d25c79e79ff201e8c317dde2e8e9000d",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - Michigan - Remote",
+          "id": "d25c79e79ff201475ff1d4e2e8e9f60c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Minnesota, Eagan",
+          "id": "19cd3d4a10421000eee1012b54d40000",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Minnesota - Remote",
+          "id": "d25c79e79ff201a16954d1e2e8e9f10c",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - Mississippi - Remote",
+          "id": "d25c79e79ff20132ecaccde2e8e9ec0c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Missouri - Remote",
+          "id": "d25c79e79ff201401de0c9e2e8e9e70c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Montana - Remote",
+          "id": "d25c79e79ff201bebc00c6e2e8e9e20c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Nebraska - Remote",
+          "id": "d25c79e79ff20177be37c2e2e8e9dd0c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Nevada - Remote",
+          "id": "d25c79e79ff2015f51a4bee2e8e9d80c",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - New Hampshire - Remote",
+          "id": "d25c79e79ff201c45bb3bae2e8e9d30c",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - New York - Remote",
+          "id": "323dee6eaf8f1002062e038a302d0000",
+          "count": 3
+         },
+         {
+          "descriptor": "USA - North Carolina - Remote",
+          "id": "d25c79e79ff201c702d6a9e2e8e9bf0c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Ohio - Remote",
+          "id": "d25c79e79ff20110cea6a0e2e8e9b50c",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - Oklahoma - Remote",
+          "id": "d25c79e79ff20151ae2f9ce2e8e9b00c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Oregon - Remote",
+          "id": "d25c79e79ff201f1164697e2e8e9ab0c",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - Pennsylvania - Remote",
+          "id": "d25c79e79ff201ceeea092e2e8e9a60c",
+          "count": 3
+         },
+         {
+          "descriptor": "USA - Rhode Island - Remote",
+          "id": "d25c79e79ff2016196378ee2e8e9a10c",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - South Carolina - Remote",
+          "id": "d25c79e79ff2015e956189e2e8e99c0c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - South Dakota - Remote",
+          "id": "d25c79e79ff2011855af84e2e8e9970c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Tennessee - Remote",
+          "id": "d25c79e79ff20165161e80e2e8e9920c",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - Texas - Remote",
+          "id": "d25c79e79ff20184cea57be2e8e98d0c",
+          "count": 5
+         },
+         {
+          "descriptor": "USA - Utah - Remote",
+          "id": "d25c79e79ff201c6c83377e2e8e9880c",
+          "count": 3
+         },
+         {
+          "descriptor": "USA - Vermont - Remote",
+          "id": "35cacfd0c38b10011f4054af4eaa0000",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Virginia - Remote",
+          "id": "d25c79e79ff201f776a16ee2e8e97e0c",
+          "count": 3
+         },
+         {
+          "descriptor": "USA - Washington DC - Remote",
+          "id": "f633dcf9ea011000eedf28ae8d6a0000",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Washington - Remote",
+          "id": "d25c79e79ff2019bd8946ae2e8e9790c",
+          "count": 2
+         },
+         {
+          "descriptor": "USA - West Virginia - Remote",
+          "id": "d25c79e79ff2013bb31c66e2e8e9740c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Wisconsin - Remote",
+          "id": "d25c79e79ff201321e4161e2e8e96f0c",
+          "count": 1
+         },
+         {
+          "descriptor": "USA - Wyoming - Remote",
+          "id": "d25c79e79ff20156b6385ae2e8e96a0c",
+          "count": 1
+         },
+         {
+          "descriptor": "Vietnam - Remote",
+          "id": "bad7e3f7380610015a3341456f940000",
+          "count": 2
+         },
+         {
+          "descriptor": "Washington DC Metro Area - USA (Remote)",
+          "id": "bd1e42669a4b1000bb15201770260000",
+          "count": 9
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "facetParameter": "distance",
+      "descriptor": "Distance",
+      "values": [
+       {
+        "descriptor": "10 miles",
+        "id": "a538cdb60a631000078a2c60ed1700f3",
+        "count": 1
+       },
+       {
+        "descriptor": "25 miles",
+        "id": "a538cdb60a631000078a2c6a410300f4",
+        "count": 1
+       },
+       {
+        "descriptor": "50 miles",
+        "id": "a538cdb60a631000078a2c6eadd300f5",
+        "count": 1
+       },
+       {
+        "descriptor": "100 miles",
+        "id": "a538cdb60a631000078a2c71efcc00f6",
+        "count": 1
+       },
+       {
+        "descriptor": "Any Distance",
+        "id": "a538cdb60a631000078a2c74f73b00f7",
+        "count": 1
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "board_url": "https://babelgroup.wd103.myworkdayjobs.com/es/REC_External_Career_Site",
+ "recorded_on": "2026-12-18",
+ "exchanges": [
+  {
+   "request": {
+    "appliedFacets": {},
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 141,
+    "jobPostings": [
+     {
+      "title": "Analista Contable",
+      "externalPath": "/job/BOGOT/Analista-Contable_JR109861-1",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "JR109861"
+      ]
+     },
+     {
+      "title": "Python AI Semi Senior",
+      "externalPath": "/job/CIUDAD-DE-MXICO/Python-AI-Semi-Senior_JR109962",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "JR109962"
+      ]
+     },
+     {
+      "title": "Data & AI Engineer",
+      "externalPath": "/job/MADRID/Data---AI-Engineer_JR110049",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "JR110049"
+      ]
+     },
+     {
+      "title": "Senior Analyst MLOps",
+      "externalPath": "/job/MADRID/Senior-Analyst-MLOps_JR110011",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "JR110011"
+      ]
+     },
+     {
+      "title": "Observability Engineer Datadog",
+      "externalPath": "/job/MADRID/Observability-Engineer-Datadog_JR110015",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "JR110015"
+      ]
+     },
+     {
+      "title": "Administrador/a de sistemas Windows",
+      "externalPath": "/job/MADRID/Administrador-a-de-sistemas-Windows_JR109743",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "JR109743"
+      ]
+     },
+     {
+      "title": "Analista Senior Low Code (Appian)",
+      "externalPath": "/job/MADRID/Analista-Senior-Low-Code--Appian-_JR110042",
+      "postedOn": "Posted Yesterday",
+      "bulletFields": [
+       "JR110042"
+      ]
+     },
+     {
+      "title": "Agile Coach",
+      "externalPath": "/job/BARCELONA/Agile-Coach_JR110030",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "JR110030"
+      ]
+     },
+     {
+      "title": "Preventa Servicos Gestionados (Engineering)",
+      "externalPath": "/job/MADRID/Preventa-Servicos-Gestionados--Engineering-_JR110023",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "JR110023"
+      ]
+     },
+     {
+      "title": "Analista experto en IA",
+      "externalPath": "/job/MADRID/Analista-experto-en-IA_JR109807",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+       "JR109807"
+      ]
+     },
+     {
+      "title": "Business Analyst Receivables/Factoring",
+      "externalPath": "/job/MADRID/Business-Analyst-Receivables-Factoring_JR110021",
+      "postedOn": "Posted 3 Days Ago",
+      "bulletFields": [
+       "JR110021"
+      ]
+     },
+     {
+      "title": "Desarrollador Java (Nacar)",
+      "externalPath": "/job/CIUDAD-DE-MXICO/Desarrollador-Java--Nacar-_JR109873",
+      "postedOn": "Posted 7 Days Ago",
+      "bulletFields": [
+       "JR109873"
+      ]
+     },
+     {
+      "title": "PMO – Oficina de Proyectos Corporativa",
+      "externalPath": "/job/MADRID/Project-Recovery-Lead_JR109254",
+      "postedOn": "Posted 7 Days Ago",
+      "bulletFields": [
+       "JR109254"
+      ]
+     },
+     {
+      "title": "Data Engineer | Apache Airflow & dbt",
+      "externalPath": "/job/MADRID/Data-Engineer---Apache-Airflow---dbt_JR109928",
+      "postedOn": "Posted 7 Days Ago",
+      "bulletFields": [
+       "JR109928"
+      ]
+     },
+     {
+      "title": "💻 Técnico/a de Soporte IT – N0/N1 | Madrid",
+      "externalPath": "/job/MADRID/XMLNAME----Tcnico-a-de-Soporte-IT---N0-N1---Madrid_JR109903",
+      "postedOn": "Posted 8 Days Ago",
+      "bulletFields": [
+       "JR109903"
+      ]
+     },
+     {
+      "title": "Intern Marketing",
+      "externalPath": "/job/CASABLANCA/Marketing-LEAD--Intern-_JR109959",
+      "postedOn": "Posted 8 Days Ago",
+      "bulletFields": [
+       "JR109959"
+      ]
+     },
+     {
+      "title": "Consultor en Gobierno de Datos",
+      "externalPath": "/job/SAN-JOS/Consultor-en-Gobierno-de-Datos_JR109961",
+      "postedOn": "Posted 9 Days Ago",
+      "bulletFields": [
+       "JR109961"
+      ]
+     },
+     {
+      "title": "Ingeniero de Pruebas de Software (QA Tester) Senior",
+      "externalPath": "/job/CIUDAD-DE-MXICO/Ingeniero-de-Pruebas-de-Software--QA-Tester--Senior_JR109426",
+      "postedOn": "Posted 11 Days Ago",
+      "bulletFields": [
+       "JR109426"
+      ]
+     },
+     {
+      "title": "Ingeniero QA",
+      "externalPath": "/job/SANTO-DOMINGO/Ingeniero-QA_JR109948",
+      "postedOn": "Posted 14 Days Ago",
+      "bulletFields": [
+       "JR109948"
+      ]
+     },
+     {
+      "title": "Becario - Atracción de Talento",
+      "externalPath": "/job/CIUDAD-DE-MXICO/Becario---Atraccin-de-Talento_JR109478",
+      "postedOn": "Posted 15 Days Ago",
+      "bulletFields": [
+       "JR109478"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+       {
+        "descriptor": "Software Family Group",
+        "id": "c0db74aaa56f1000983fd517af530000",
+        "count": 64
+       },
+       {
+        "descriptor": "Software Engineering Group",
+        "id": "528644868aec1001648adf37ccfc0000",
+        "count": 15
+       },
+       {
+        "descriptor": "Project Manager Family Group",
+        "id": "c0db74aaa56f1000983fcc8038f60000",
+        "count": 9
+       },
+       {
+        "descriptor": "Infrastructure Engineering & Operations Group",
+        "id": "528644868aec1001648ac138e5560000",
+        "count": 9
+       },
+       {
+        "descriptor": "Data Engineering Group",
+        "id": "eddaf2e70a6c1001648ab46bb4830000",
+        "count": 8
+       },
+       {
+        "descriptor": "Consulting Family Group",
+        "id": "c0db74aaa56f1000983fd8b2e2060000",
+        "count": 5
+       },
+       {
+        "descriptor": "Data & Analytics Family Group",
+        "id": "c0db74aaa56f1000983fbf4386ef0000",
+        "count": 5
+       },
+       {
+        "descriptor": "Early Career Family Group",
+        "id": "78bbe403e367100123342b980e150000",
+        "count": 4
+       },
+       {
+        "descriptor": "Executive Family Group",
+        "id": "c0db74aaa56f1000983fc378c6420000",
+        "count": 4
+       },
+       {
+        "descriptor": "QA Engineering Group",
+        "id": "a7c118d5a5b610016479f764541a0000",
+        "count": 4
+       },
+       {
+        "descriptor": "Automation Engineering Group",
+        "id": "a7c118d5a5b610016479bdc694ef0000",
+        "count": 3
+       },
+       {
+        "descriptor": "Project & Service Management Group",
+        "id": "eddaf2e70a6c1001648ad3a137740000",
+        "count": 2
+       },
+       {
+        "descriptor": "Architecture Group",
+        "id": "eddaf2e70a6c1001648a979b0be50000",
+        "count": 2
+       },
+       {
+        "descriptor": "Agility Group",
+        "id": "eddaf2e70a6c1001648a8fcd0b330000",
+        "count": 2
+       },
+       {
+        "descriptor": "Agile Family Group",
+        "id": "c0db74aaa56f1000983fc244fcda0000",
+        "count": 2
+       },
+       {
+        "descriptor": "Structure Services Group",
+        "id": "528644868aec1001648ae49dc65d0000",
+        "count": 1
+       },
+       {
+        "descriptor": "Customer Success Group",
+        "id": "dc7a09d39b291001648aaed059200000",
+        "count": 1
+       },
+       {
+        "descriptor": "Business Consulting Group",
+        "id": "a7c118d5a5b610016479c46130190000",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Country",
+        "values": [
+         {
+          "descriptor": "Colombia",
+          "id": "e8106cd6a3534f2dba6fdee2d41db89d",
+          "count": 3
+         },
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 1
+         },
+         {
+          "descriptor": "Dominican Republic",
+          "id": "cec6aab2cee74a53a21629cd61000ea5",
+          "count": 1
+         },
+         {
+          "descriptor": "Mexico",
+          "id": "e2adff9272454660ac4fdb56fc70bb51",
+          "count": 32
+         },
+         {
+          "descriptor": "Morocco",
+          "id": "7aaca3f6fc774f16802a4df4718a5b53",
+          "count": 56
+         },
+         {
+          "descriptor": "Portugal",
+          "id": "2e8c5034deb045d49315417c347472ca",
+          "count": 6
+         },
+         {
+          "descriptor": "Spain",
+          "id": "bd34c524a6a04ae6915f5d96fa086199",
+          "count": 42
+         }
+        ]
+       },
+       {
+        "facetParameter": "locationRegionStateProvince",
+        "descriptor": "Region",
+        "values": [
+         {
+          "descriptor": "Asturias",
+          "id": "794f816596a5451f9d47eb45dc2e7f2f",
+          "count": 2
+         },
+         {
+          "descriptor": "Barcelona",
+          "id": "606f501c3a4f4fdc92fdc8000fc9be83",
+          "count": 3
+         },
+         {
+          "descriptor": "Casablanca",
+          "id": "c2dc0b9c0fee4a52a09baa6aca914f4c",
+          "count": 56
+         },
+         {
+          "descriptor": "Ciudad de Mexico",
+          "id": "d22bee76e28110000edbaff29a73005a",
+          "count": 32
+         },
+         {
+          "descriptor": "Distrito Capital de Bogotá",
+          "id": "a2b67cd4a7c742abb74218ef226aef4d",
+          "count": 3
+         },
+         {
+          "descriptor": "Lisbon",
+          "id": "43584f6c76274236a093563b68331b22",
+          "count": 6
+         },
+         {
+          "descriptor": "Madrid",
+          "id": "0321ceabe7ca4740bd2d5f2e2e6e5d68",
+          "count": 39
+         },
+         {
+          "descriptor": "Malaga",
+          "id": "1035e51f215c4564851cc8f225b57b82",
+          "count": 3
+         },
+         {
+          "descriptor": "San Jose",
+          "id": "df77fed834644c6ba61f05339911e4c3",
+          "count": 1
+         },
+         {
+          "descriptor": "Santo Domingo",
+          "id": "cc80e353b82f1000025c2910c9ba0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Sevilla",
+          "id": "769bd5c4b1c048e1b2857fd100b23f9f",
+          "count": 4
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  },
+  {
+   "request": {
+    "appliedFacets": {
+     "locationCountry": [
+      "99abe7e6bb3f4c108aebebf01a369ec5"
+     ]
+    },
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 1,
+    "jobPostings": [
+     {
+      "title": "Consultor en Gobierno de Datos",
+      "externalPath": "/job/SAN-JOS/Consultor-en-Gobierno-de-Datos_JR109961",
+      "postedOn": "Posted 9 Days Ago",
+      "bulletFields": [
+       "JR109961"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+       {
+        "descriptor": "Data Engineering Group",
+        "id": "eddaf2e70a6c1001648ab46bb4830000",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Country",
+        "values": [
+         {
+          "descriptor": "Morocco",
+          "id": "7aaca3f6fc774f16802a4df4718a5b53",
+          "count": 56
+         },
+         {
+          "descriptor": "Spain",
+          "id": "bd34c524a6a04ae6915f5d96fa086199",
+          "count": 42
+         },
+         {
+          "descriptor": "Mexico",
+          "id": "e2adff9272454660ac4fdb56fc70bb51",
+          "count": 32
+         },
+         {
+          "descriptor": "Portugal",
+          "id": "2e8c5034deb045d49315417c347472ca",
+          "count": 6
+         },
+         {
+          "descriptor": "Colombia",
+          "id": "e8106cd6a3534f2dba6fdee2d41db89d",
+          "count": 3
+         },
+         {
+          "descriptor": "Dominican Republic",
+          "id": "cec6aab2cee74a53a21629cd61000ea5",
+          "count": 1
+         },
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 1
+         }
+        ]
+       },
+       {
+        "facetParameter": "locationRegionStateProvince",
+        "descriptor": "Region",
+        "values": [
+         {
+          "descriptor": "San Jose",
+          "id": "df77fed834644c6ba61f05339911e4c3",
+          "count": 1
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  }
+ ]
+}

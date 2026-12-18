@@ -1,0 +1,1470 @@
+{
+ "board_url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers",
+ "recorded_on": "2026-12-18",
+ "exchanges": [
+  {
+   "request": {
+    "appliedFacets": {},
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 650,
+    "jobPostings": [
+     {
+      "title": "Senior Content Specialist",
+      "externalPath": "/job/IND-Bangalore-TowerERMZ-Infin/Content-Infrastructure-Owner---Research_R0122760",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 11 Days Ago",
+      "bulletFields": [
+       "R0122760",
+       "Division: Operations"
+      ]
+     },
+     {
+      "title": "Senior Content Analyst",
+      "externalPath": "/job/PHL-Taguig-City-CitiPlaza/Senior-Content-Analyst_R0125531-1",
+      "locationsText": "PHL-Taguig City-CitiPlaza",
+      "postedOn": "Posted 11 Days Ago",
+      "bulletFields": [
+       "R0125531",
+       "Division: Operations"
+      ]
+     },
+     {
+      "title": "Lead Cloud AI/ML Engineer",
+      "externalPath": "/job/USA-St-Louis-795-Office-Pkwy/Lead-Cloud-AI-ML-Engineer_R0126045",
+      "locationsText": "USA-St. Louis-795 Office Pkwy",
+      "postedOn": "Posted 14 Days Ago",
+      "bulletFields": [
+       "R0126045",
+       "Division: Engineering"
+      ]
+     },
+     {
+      "title": "Senior Attestations and Client Audit Manager (D&A DORA)",
+      "externalPath": "/job/London-United-Kingdom/Senior-Attestations-and-Client-Audit-Manager--D-A-DORA-_R0121916",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0121916",
+       "Division: Engineering"
+      ]
+     },
+     {
+      "title": "FX Operations Support – APAC Region (Japanese Speaker)",
+      "externalPath": "/job/SGP-Singapore-1-Raffles-Quay/FX-Operations-Support---APAC-Region_R0124646-1",
+      "locationsText": "SGP-Singapore-1 Raffles Quay",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0124646",
+       "Division: Markets"
+      ]
+     },
+     {
+      "title": "Director, AI Product Management",
+      "externalPath": "/job/London-United-Kingdom/Director--AI-Products_R0124140",
+      "locationsText": "London, United Kingdom",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0124140",
+       "Division: Engineering"
+      ]
+     },
+     {
+      "title": "Senior Software Developer (DotNet)",
+      "externalPath": "/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Software-Developer--DotNet-_R0119140",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0119140",
+       "Division: Engineering"
+      ]
+     },
+     {
+      "title": "Senior Software Developer (Java, network programming)",
+      "externalPath": "/job/Cluj---21-Decembrie-1989-Boulevard/Senior-Software-Developer--Java-_R0119138",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0119138",
+       "Division: Engineering"
+      ]
+     },
+     {
+      "title": "Senior Software Engineer C++",
+      "externalPath": "/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Software-Engineer-C--_R0122742",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0122742",
+       "Division: Engineering"
+      ]
+     },
+     {
+      "title": "Content Infrastructure Owner -Estimates",
+      "externalPath": "/job/IND-Bangalore-TowerERMZ-Infin/Content-Infrastructure-Owner--Estimates_R0122761",
+      "locationsText": "2 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0122761",
+       "Division: Operations"
+      ]
+     },
+     {
+      "title": "Principal Engineer - Kubernetes",
+      "externalPath": "/job/London-United-Kingdom/Principal-Engineer---Kubernetes_R0122298",
+      "locationsText": "London, United Kingdom",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0122298",
+       "Division: Engineering"
+      ]
+     },
+     {
+      "title": "Senior Oracle Developer",
+      "externalPath": "/job/Bucharest-Romania/Senior-Oracle-Engineer_R0114160-1",
+      "locationsText": "Bucharest, Romania",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0114160",
+       "Division: Engineering"
+      ]
+     },
+     {
+      "title": "Business Consultant - Risk Intelligence",
+      "externalPath": "/job/SGP-Singapore-1-Raffles-Quay/Business-Consultant---Risk-Intelligence_R0122122",
+      "locationsText": "11 Locations",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0122122"
+      ]
+     },
+     {
+      "title": "Senior DevOps Engineer",
+      "externalPath": "/job/London-United-Kingdom/Senior-DevOps-Engineer_R0121137",
+      "locationsText": "London, United Kingdom",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0121137",
+       "Division: Engineering"
+      ]
+     },
+     {
+      "title": "Senior .Net Engineer - Real Time Product Engineering",
+      "externalPath": "/job/USA-St-Louis-795-Office-Pkwy/Senior-Net-Engineer---Real-Time-Product-Engineering_R0120014",
+      "locationsText": "USA-St. Louis-795 Office Pkwy",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0120014",
+       "Division: Engineering"
+      ]
+     },
+     {
+      "title": "Senior Product Manager, Applied AI — Financial Markets",
+      "externalPath": "/job/New-York-City-United-States/Senior-Product-Manager--Applied-AI---Financial-Markets_R0120678",
+      "locationsText": "New York City, United States",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0120678",
+       "Division: Data & Analytics"
+      ]
+     },
+     {
+      "title": "Manager, Financial Accounting and Control",
+      "externalPath": "/job/Colombo-Sri-Lanka/Manager--Financial-Accounting-and-Control_R0117559",
+      "locationsText": "Colombo, Sri Lanka",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0117559",
+       "Division: Finance"
+      ]
+     },
+     {
+      "title": "Associate Manager, Financial Accounting and Control",
+      "externalPath": "/job/Colombo-Sri-Lanka/Associate-Manager--Financial-Accounting-and-Control_R0117536",
+      "locationsText": "Colombo, Sri Lanka",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0117536",
+       "Division: Finance"
+      ]
+     },
+     {
+      "title": "Lead Software Engineer (C++)",
+      "externalPath": "/job/THA-Bangkok-One-Bangkok/Lead-Software-Engineer--C---_R0100379",
+      "locationsText": "THA-Bangkok-One Bangkok",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0100379",
+       "Division: Engineering"
+      ]
+     },
+     {
+      "title": "Senior Software Engineer (Snowflake & dbt)",
+      "externalPath": "/job/IND-BLR-Divyasree-Technopolis/Senior-Software-Engineer--Snowflake---dbt-_R0125993-1",
+      "locationsText": "IND-BLR-Divyasree Technopolis",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R0125993",
+       "Division: Engineering"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "CF_Lookup_Business_Unit_Level_02__Job_Posting_Anchor__Extended",
+      "descriptor": "Division",
+      "values": [
+       {
+        "descriptor": "Division: Engineering",
+        "id": "9c1f71183c10016d116d72382401ff75",
+        "count": 263
+       },
+       {
+        "descriptor": "Division: Operations",
+        "id": "9c1f71183c1001f6f29e50382401c775",
+        "count": 94
+       },
+       {
+        "descriptor": "Division: Sales & Account Management",
+        "id": "2c7ef84de2f11001eeedb90070a40000",
+        "count": 72
+       },
+       {
+        "descriptor": "Division: Markets",
+        "id": "5ad0f0506ed201a3d1d2fee5b1001c1d",
+        "count": 49
+       },
+       {
+        "descriptor": "Division: Data & Analytics",
+        "id": "9c1f71183c100199d5844b382401bf75",
+        "count": 44
+       },
+       {
+        "descriptor": "Division: People",
+        "id": "9c1f71183c100103ed6064382401e775",
+        "count": 29
+       },
+       {
+        "descriptor": "Division: Finance",
+        "id": "9c1f71183c100114ccff5a382401d775",
+        "count": 25
+       },
+       {
+        "descriptor": "Division: Legal & Compliance",
+        "id": "9c1f71183c10010f1ca85f382401df75",
+        "count": 19
+       },
+       {
+        "descriptor": "Division: FTSE Russell",
+        "id": "fc9d12dfa4b01001ec7358180ea60000",
+        "count": 17
+       },
+       {
+        "descriptor": "Division: Risk Intelligence",
+        "id": "c673cd258cc31001e2c6c1d558420000",
+        "count": 15
+       },
+       {
+        "descriptor": "Division: Risk",
+        "id": "0eafab443d27018a734786eab1004516",
+        "count": 7
+       },
+       {
+        "descriptor": "Division: Corporate Affairs & Marketing",
+        "id": "9c1f71183c10016bce1769382401ef75",
+        "count": 5
+       },
+       {
+        "descriptor": "Division: Internal Audit",
+        "id": "5ad0f0506ed2010d1859f4e5b100141d",
+        "count": 2
+       },
+       {
+        "descriptor": "Division: Company Secretariat",
+        "id": "5ad0f0506ed20150d886d3e5b1000c1d",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Country/Territory",
+        "values": [
+         {
+          "descriptor": "Australia",
+          "id": "d903bb3fedad45039383f6de334ad4db",
+          "count": 2
+         },
+         {
+          "descriptor": "Bahrain",
+          "id": "01d8b98083af4f919601e5dba982afc4",
+          "count": 1
+         },
+         {
+          "descriptor": "Canada",
+          "id": "a30a87ed25634629aa6c3958aa2b91ea",
+          "count": 3
+         },
+         {
+          "descriptor": "China",
+          "id": "6cb77610a8a543aea2d6bc10457e35d4",
+          "count": 11
+         },
+         {
+          "descriptor": "Colombia",
+          "id": "e8106cd6a3534f2dba6fdee2d41db89d",
+          "count": 1
+         },
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 3
+         },
+         {
+          "descriptor": "Denmark",
+          "id": "49ab063f422741e2aef271de00efeac8",
+          "count": 2
+         },
+         {
+          "descriptor": "Egypt",
+          "id": "d865e83093ad42319653b08e61f7db49",
+          "count": 3
+         },
+         {
+          "descriptor": "France",
+          "id": "54c5b6971ffb4bf0b116fe7651ec789a",
+          "count": 11
+         },
+         {
+          "descriptor": "Germany",
+          "id": "dcc5b7608d8644b3a93716604e78e995",
+          "count": 7
+         },
+         {
+          "descriptor": "Hong Kong",
+          "id": "d4afdeb461d446e4babd204bd102dba8",
+          "count": 7
+         },
+         {
+          "descriptor": "India",
+          "id": "c4f78be1a8f14da0ab49ce1162348a5e",
+          "count": 196
+         },
+         {
+          "descriptor": "Italy",
+          "id": "8cd04a563fd94da7b06857a79faaf815",
+          "count": 3
+         },
+         {
+          "descriptor": "Japan",
+          "id": "8b705da2becf43cfaccc091da0988ab2",
+          "count": 12
+         },
+         {
+          "descriptor": "Korea, Republic of",
+          "id": "7a5a2aadf9d34086a2bfbfd408bc28da",
+          "count": 3
+         },
+         {
+          "descriptor": "Malaysia",
+          "id": "972dc4ba8d454bc0b893ff84b1529077",
+          "count": 12
+         },
+         {
+          "descriptor": "Mexico",
+          "id": "e2adff9272454660ac4fdb56fc70bb51",
+          "count": 11
+         },
+         {
+          "descriptor": "Netherlands",
+          "id": "9696868b09c64d52a62ee13b052383cc",
+          "count": 2
+         },
+         {
+          "descriptor": "Norway",
+          "id": "d07f8ca8625e4345b98a91d0558b872a",
+          "count": 1
+         },
+         {
+          "descriptor": "Philippines",
+          "id": "e56f1daf83e04bacae794ba5c5593560",
+          "count": 67
+         },
+         {
+          "descriptor": "Poland",
+          "id": "131d5ac7e3ee4d7b962bdc96e498e412",
+          "count": 27
+         },
+         {
+          "descriptor": "Romania",
+          "id": "f2e609fe92974a55a05fc1cdc2852122",
+          "count": 45
+         },
+         {
+          "descriptor": "Singapore",
+          "id": "80938777cac5440fab50d729f9634969",
+          "count": 12
+         },
+         {
+          "descriptor": "South Africa",
+          "id": "4db3c26940b944919b83612cc1193eed",
+          "count": 5
+         },
+         {
+          "descriptor": "Spain",
+          "id": "bd34c524a6a04ae6915f5d96fa086199",
+          "count": 2
+         },
+         {
+          "descriptor": "Sri Lanka",
+          "id": "db69e062446c11de98360015c5e6daf6",
+          "count": 22
+         },
+         {
+          "descriptor": "Sweden",
+          "id": "6a800a4736884df5826858d435650f45",
+          "count": 2
+         },
+         {
+          "descriptor": "Switzerland",
+          "id": "187134fccb084a0ea9b4b95f23890dbe",
+          "count": 2
+         },
+         {
+          "descriptor": "Taiwan",
+          "id": "a4e08b475d6a4176853c9d1cb9854e02",
+          "count": 3
+         },
+         {
+          "descriptor": "Thailand",
+          "id": "873d0f604e3b458c990cb4d83a5c0f14",
+          "count": 15
+         },
+         {
+          "descriptor": "United Arab Emirates",
+          "id": "7b4fa1f369bd4604ba3692682fcbe345",
+          "count": 2
+         },
+         {
+          "descriptor": "United Kingdom",
+          "id": "29247e57dbaf46fb855b224e03170bc7",
+          "count": 122
+         },
+         {
+          "descriptor": "United States of America",
+          "id": "bc33aa3152ec42d4995f4791a106ed09",
+          "count": 91
+         }
+        ]
+       },
+       {
+        "facetParameter": "primaryLocation",
+        "descriptor": "Office Location/City",
+        "values": [
+         {
+          "descriptor": "Allen, Texas",
+          "id": "dccba1761967100102b41a5194e10000",
+          "count": 1
+         },
+         {
+          "descriptor": "ARE-Dubai-Dubai Media City",
+          "id": "0f261dfbc35841a9802f1b98a8e85d1a",
+          "count": 2
+         },
+         {
+          "descriptor": "AUS-Sydney-60 Margaret St",
+          "id": "584b9a0ae27c42a49cf82e61193ac7c3",
+          "count": 2
+         },
+         {
+          "descriptor": "BHR-Manama-Bahrain Financial",
+          "id": "c077614677ee4a51ac413bed3ba35a17",
+          "count": 1
+         },
+         {
+          "descriptor": "Bucharest, Romania",
+          "id": "51df219f279a01680b0c050012000f02",
+          "count": 13
+         },
+         {
+          "descriptor": "Bucharest - Iuliu Maniu Boulevard",
+          "id": "dd23a527968201bae7dd701e12007702",
+          "count": 21
+         },
+         {
+          "descriptor": "Buffalo - Fountain Plaza",
+          "id": "bfb8731495b201ca1570a31d12003c02",
+          "count": 1
+         },
+         {
+          "descriptor": "CAN-Toronto-100 King St West",
+          "id": "828c3305db5a10348698ac754ac70000",
+          "count": 3
+         },
+         {
+          "descriptor": "Charlotte, United States",
+          "id": "dd23a527968201f08c08ce1e12008102",
+          "count": 4
+         },
+         {
+          "descriptor": "CHE-Geneva-17 Rue de Lausanne",
+          "id": "2aa1effc54761000fdc01d7fe53c0000",
+          "count": 1
+         },
+         {
+          "descriptor": "CHN-Beijing-Oriental Plaza",
+          "id": "d96c3728c0cb01cb3bad9620a80c4e2a",
+          "count": 1
+         },
+         {
+          "descriptor": "CHN-Beijing-Zhong Guan Cun No.1",
+          "id": "b784a33c8ebf0101fbfeaed28e019840",
+          "count": 5
+         },
+         {
+          "descriptor": "CHN-Shanghai-Azia Centre 30/F",
+          "id": "0095699a10fc45ffb2603294e19c09c4",
+          "count": 3
+         },
+         {
+          "descriptor": "Cluj - 21 Decembrie 1989 Boulevard",
+          "id": "f2f0c86f4c0e101b0526df2e37e40000",
+          "count": 2
+         },
+         {
+          "descriptor": "COL-Bogota- Calle 81",
+          "id": "e177fb1ca25001e6557b49a79501f6cc",
+          "count": 1
+         },
+         {
+          "descriptor": "Colombo, Sri Lanka",
+          "id": "51df219f279a018651969fff11000502",
+          "count": 8
+         },
+         {
+          "descriptor": "Colombo, Sri Lanka",
+          "id": "51df219f279a01211cc5181a12003202",
+          "count": 6
+         },
+         {
+          "descriptor": "Colombo, Sri Lanka",
+          "id": "bfb8731495b201b0532dc91d12004102",
+          "count": 4
+         },
+         {
+          "descriptor": "CRI-Lagunilla de Heredia-Ultra",
+          "id": "bf44fb3353914691bc39ffe2e46eb82b",
+          "count": 3
+         },
+         {
+          "descriptor": "DEU-Duesseldorf-Koenigsallee",
+          "id": "91dd1d5ac76410018f3087b707ed0000",
+          "count": 1
+         },
+         {
+          "descriptor": "DEU-Frankfurt-Messeturm Friedr",
+          "id": "bd2d6398d64a4496b20061b24cc7805c",
+          "count": 6
+         },
+         {
+          "descriptor": "Edinburgh, United Kingdom",
+          "id": "51df219f279a01ebb00da23712007402",
+          "count": 1
+         },
+         {
+          "descriptor": "EGY- Cairo-Oilibya Building, Plot 187- 90th North St",
+          "id": "e2d9faa1d625011d37a090521534c125",
+          "count": 3
+         },
+         {
+          "descriptor": "ESP-Madrid-Paseo de la Castellana",
+          "id": "554a4bd17f9f016c8d96524c9a017d96",
+          "count": 2
+         },
+         {
+          "descriptor": "Exeter, United Kingdom",
+          "id": "223e322fd372100101e88e07514d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "FRA- Paris-18 Rue du 4 septembre",
+          "id": "4289a00705f901019a42ae46ae570000",
+          "count": 4
+         },
+         {
+          "descriptor": "GBR-Edinburgh-5th Floor, Exchange Tower",
+          "id": "b9702f57909e010b3fc9e650a501c740",
+          "count": 2
+         },
+         {
+          "descriptor": "GBR-Exeter-The Senate",
+          "id": "e6d974417b774a1185beadfe6b9386a2",
+          "count": 1
+         },
+         {
+          "descriptor": "GBR-London-10 Paternoster Square",
+          "id": "4e73033d1b8e01ffe59d2570f001938e",
+          "count": 12
+         },
+         {
+          "descriptor": "GBR-London-5 Canada Square",
+          "id": "6711148db36310e563c5269cfec0102e",
+          "count": 17
+         },
+         {
+          "descriptor": "GBR-Nottingham-1 Chapel Qtr",
+          "id": "9b48ab504d9246d3a1fa012509242a35",
+          "count": 8
+         },
+         {
+          "descriptor": "Greater Charlotte Area, United States",
+          "id": "dd23a5279682012b040bad0412005602",
+          "count": 2
+         },
+         {
+          "descriptor": "HKG-Hong Kong-ICBC Tower",
+          "id": "4445d3e24f5e10ab83c7ba15dc18914d",
+          "count": 5
+         },
+         {
+          "descriptor": "Hong Kong, Hong Kong",
+          "id": "bfb8731495b201ed84b5601e12006302",
+          "count": 1
+         },
+         {
+          "descriptor": "IND-Bangalore-A, RMZ Infinity",
+          "id": "1136a4bcc77543f6b7e4ef3317bc9622",
+          "count": 21
+         },
+         {
+          "descriptor": "IND-Bangalore-TowerE,RMZ Infin",
+          "id": "d7b26a420c6f44f39fde26c2e9bc5886",
+          "count": 28
+         },
+         {
+          "descriptor": "IND-BLR-Divyasree Technopolis",
+          "id": "6723530f60d3476493c6f70873a3918a",
+          "count": 116
+         },
+         {
+          "descriptor": "IND-Hyderabad-CapitaLand",
+          "id": "85fcb4c116cc1001ed602e25ce830000",
+          "count": 8
+         },
+         {
+          "descriptor": "IND-Mumbai-One World Center",
+          "id": "5678881b47f61012abcca16c3fb1d435",
+          "count": 9
+         },
+         {
+          "descriptor": "ITA-Milan-Piazza Armando Diaz 2",
+          "id": "5e8a9e7fbd52100a4f4eeb91b3a5492f",
+          "count": 3
+         },
+         {
+          "descriptor": "JPN-Tokyo-Akasaka Biz Tower 30",
+          "id": "8342a3246ef2436aa8ff4b2ff5a0983f",
+          "count": 10
+         },
+         {
+          "descriptor": "KOR-Seoul-9/F S Tower",
+          "id": "590f775e25d90198f8da0e294331e1d3",
+          "count": 3
+         },
+         {
+          "descriptor": "London, United Kingdom",
+          "id": "5afc3d6cf1ac0182e4eef09da9012676",
+          "count": 32
+         },
+         {
+          "descriptor": "London, United Kingdom",
+          "id": "bfb8731495b201f3b3cdbc0312002102",
+          "count": 25
+         },
+         {
+          "descriptor": "London, United Kingdom",
+          "id": "51df219f279a01ae1e8a231a12003a02",
+          "count": 10
+         },
+         {
+          "descriptor": "London-St Martin's Court",
+          "id": "c7619a6fc6981049df4546b455750000",
+          "count": 5
+         },
+         {
+          "descriptor": "MEX-Distrito Federal-Blvd Manu",
+          "id": "c6d5cf864e7b4df88f4f19a85ee1ac0c",
+          "count": 11
+         },
+         {
+          "descriptor": "MYS-Kuala Lumpur-Menara Prestige Level 31",
+          "id": "6d2fe10e13cc10013a9ff7a2460d0000",
+          "count": 5
+         },
+         {
+          "descriptor": "MYS-Penang-One Precinct",
+          "id": "5a66141090cb1021ffe27efb2b5e5c3c",
+          "count": 6
+         },
+         {
+          "descriptor": "New York, United States",
+          "id": "dd23a52796820182006e8b1e12007c02",
+          "count": 15
+         },
+         {
+          "descriptor": "New York City, United States",
+          "id": "dd23a5279682012ef986c20412005b02",
+          "count": 3
+         },
+         {
+          "descriptor": "NLD-Amsterdam-2Amsterdam",
+          "id": "145364d14b181000e8a1ddaee6fb0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Paris, France",
+          "id": "51df219f279a01d7894a7a1a12005102",
+          "count": 4
+         },
+         {
+          "descriptor": "Paris, France",
+          "id": "51df219f279a0152fd59c33b1200f702",
+          "count": 2
+         },
+         {
+          "descriptor": "PHL-Taguig City-CitiPlaza",
+          "id": "505855826a5e100b785d8e0ec0c90000",
+          "count": 59
+         },
+         {
+          "descriptor": "POL-Gdynia-3T Office Park, Tower C",
+          "id": "943cdb4230ec100183d3bd2c17a90000",
+          "count": 24
+         },
+         {
+          "descriptor": "POL-Warsaw-Centrum Marszałkowska",
+          "id": "cb3ad7a5050e012d6cba29d4be0086a9",
+          "count": 1
+         },
+         {
+          "descriptor": "ROU-Bucharest-Iuliu Maniu Boulevard",
+          "id": "4c434b2e97441001f386a76d863d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "SGP-Singapore-1 Raffles Quay",
+          "id": "8642e994d1b642ee959ce16eed65bc45",
+          "count": 9
+         },
+         {
+          "descriptor": "Singapore",
+          "id": "51df219f279a016fc433981a12005b02",
+          "count": 1
+         },
+         {
+          "descriptor": "Singapore - Raffles Quay",
+          "id": "4e73033d1b8e0128dcfda0daa9012092",
+          "count": 1
+         },
+         {
+          "descriptor": "St. Loui, Missouri",
+          "id": "4c58e45258be100105e4b99082f00000",
+          "count": 7
+         },
+         {
+          "descriptor": "St. Louis, Missouri",
+          "id": "4c58e45258be100105da51640cc00000",
+          "count": 3
+         },
+         {
+          "descriptor": "SWE-Stockholm-Kungsgatan 9",
+          "id": "3a750a936d70101ec31caeae2b6d0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Taipei City, Taiwan",
+          "id": "dd23a5279682016912ab601e12007202",
+          "count": 3
+         },
+         {
+          "descriptor": "THA-Bangkok-One Bangkok",
+          "id": "0595c8c304464d078fd48e83f50078e9",
+          "count": 14
+         },
+         {
+          "descriptor": "Tokyo-Akasaka Biz Tower 30",
+          "id": "aa510a2a1a03100107d36e1380240000",
+          "count": 1
+         },
+         {
+          "descriptor": "United Kingdom - Home Based",
+          "id": "dd23a527968201592fb8684012000e03",
+          "count": 2
+         },
+         {
+          "descriptor": "USA-Allen-700 Central Expressway",
+          "id": "b228cf43ac26013615a9d9299801d026",
+          "count": 6
+         },
+         {
+          "descriptor": "USA-Houston-1801 Main Street",
+          "id": "b96006e0c3dc102dcb078aa890ed0000",
+          "count": 1
+         },
+         {
+          "descriptor": "USA-New York-28 Liberty Street",
+          "id": "68ebb4d12581013da33e1d80b600cd2f",
+          "count": 33
+         },
+         {
+          "descriptor": "USA-San Francisco-595 Market Street",
+          "id": "4a4bba9f768a103cd6b06beee2340000",
+          "count": 1
+         },
+         {
+          "descriptor": "USA-St. Louis-795 Office Pkwy",
+          "id": "af1eb6e7836d4544a5437a713a1661f7",
+          "count": 11
+         },
+         {
+          "descriptor": "ZAF-Cape Town-1st Floor, The Apex",
+          "id": "88c5cbcdfffa10afc7b507446ecb9812",
+          "count": 3
+         },
+         {
+          "descriptor": "ZAF-Johannesburg-138 West Stre",
+          "id": "08b168664b4f4d1d9ed07a926bca7bca",
+          "count": 2
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  },
+  {
+   "request": {
+    "appliedFacets": {
+     "locationCountry": [
+      "99abe7e6bb3f4c108aebebf01a369ec5"
+     ]
+    },
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 3,
+    "jobPostings": [
+     {
+      "title": "Sales Order Specialist",
+      "externalPath": "/job/CRI-Lagunilla-de-Heredia-Ultra/Sales-Order-Specialist_R0124276",
+      "locationsText": "CRI-Lagunilla de Heredia-Ultra",
+      "postedOn": "Posted 18 Days Ago",
+      "bulletFields": [
+       "R0124276",
+       "Division: Operations"
+      ]
+     },
+     {
+      "title": "Senior Specialist, Product Marketing (Fixed-term)",
+      "externalPath": "/job/CRI-Lagunilla-de-Heredia-Ultra/Senior-Specialist--Product-Marketing--Fixed-term-_R0125318-1",
+      "locationsText": "CRI-Lagunilla de Heredia-Ultra",
+      "postedOn": "Posted 24 Days Ago",
+      "bulletFields": [
+       "R0125318",
+       "Division: Corporate Affairs & Marketing"
+      ]
+     },
+     {
+      "title": "Senior Marketing Specialist, Partner Marketing",
+      "externalPath": "/job/CRI-Lagunilla-de-Heredia-Ultra/Senior-Marketing-Specialist--Partner-Marketing_R0122839-1",
+      "locationsText": "CRI-Lagunilla de Heredia-Ultra",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0122839",
+       "Division: Corporate Affairs & Marketing"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "CF_Lookup_Business_Unit_Level_02__Job_Posting_Anchor__Extended",
+      "descriptor": "Division",
+      "values": [
+       {
+        "descriptor": "Division: Corporate Affairs & Marketing",
+        "id": "9c1f71183c10016bce1769382401ef75",
+        "count": 2
+       },
+       {
+        "descriptor": "Division: Operations",
+        "id": "9c1f71183c1001f6f29e50382401c775",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Country/Territory",
+        "values": [
+         {
+          "descriptor": "India",
+          "id": "c4f78be1a8f14da0ab49ce1162348a5e",
+          "count": 196
+         },
+         {
+          "descriptor": "United Kingdom",
+          "id": "29247e57dbaf46fb855b224e03170bc7",
+          "count": 122
+         },
+         {
+          "descriptor": "United States of America",
+          "id": "bc33aa3152ec42d4995f4791a106ed09",
+          "count": 91
+         },
+         {
+          "descriptor": "Philippines",
+          "id": "e56f1daf83e04bacae794ba5c5593560",
+          "count": 67
+         },
+         {
+          "descriptor": "Romania",
+          "id": "f2e609fe92974a55a05fc1cdc2852122",
+          "count": 45
+         },
+         {
+          "descriptor": "Poland",
+          "id": "131d5ac7e3ee4d7b962bdc96e498e412",
+          "count": 27
+         },
+         {
+          "descriptor": "Sri Lanka",
+          "id": "db69e062446c11de98360015c5e6daf6",
+          "count": 22
+         },
+         {
+          "descriptor": "Thailand",
+          "id": "873d0f604e3b458c990cb4d83a5c0f14",
+          "count": 15
+         },
+         {
+          "descriptor": "Malaysia",
+          "id": "972dc4ba8d454bc0b893ff84b1529077",
+          "count": 12
+         },
+         {
+          "descriptor": "Japan",
+          "id": "8b705da2becf43cfaccc091da0988ab2",
+          "count": 12
+         },
+         {
+          "descriptor": "Singapore",
+          "id": "80938777cac5440fab50d729f9634969",
+          "count": 12
+         },
+         {
+          "descriptor": "Mexico",
+          "id": "e2adff9272454660ac4fdb56fc70bb51",
+          "count": 11
+         },
+         {
+          "descriptor": "France",
+          "id": "54c5b6971ffb4bf0b116fe7651ec789a",
+          "count": 11
+         },
+         {
+          "descriptor": "China",
+          "id": "6cb77610a8a543aea2d6bc10457e35d4",
+          "count": 11
+         },
+         {
+          "descriptor": "Hong Kong",
+          "id": "d4afdeb461d446e4babd204bd102dba8",
+          "count": 7
+         },
+         {
+          "descriptor": "Germany",
+          "id": "dcc5b7608d8644b3a93716604e78e995",
+          "count": 7
+         },
+         {
+          "descriptor": "South Africa",
+          "id": "4db3c26940b944919b83612cc1193eed",
+          "count": 5
+         },
+         {
+          "descriptor": "Taiwan",
+          "id": "a4e08b475d6a4176853c9d1cb9854e02",
+          "count": 3
+         },
+         {
+          "descriptor": "Korea, Republic of",
+          "id": "7a5a2aadf9d34086a2bfbfd408bc28da",
+          "count": 3
+         },
+         {
+          "descriptor": "Italy",
+          "id": "8cd04a563fd94da7b06857a79faaf815",
+          "count": 3
+         },
+         {
+          "descriptor": "Egypt",
+          "id": "d865e83093ad42319653b08e61f7db49",
+          "count": 3
+         },
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 3
+         },
+         {
+          "descriptor": "Canada",
+          "id": "a30a87ed25634629aa6c3958aa2b91ea",
+          "count": 3
+         },
+         {
+          "descriptor": "United Arab Emirates",
+          "id": "7b4fa1f369bd4604ba3692682fcbe345",
+          "count": 2
+         },
+         {
+          "descriptor": "Switzerland",
+          "id": "187134fccb084a0ea9b4b95f23890dbe",
+          "count": 2
+         },
+         {
+          "descriptor": "Sweden",
+          "id": "6a800a4736884df5826858d435650f45",
+          "count": 2
+         },
+         {
+          "descriptor": "Spain",
+          "id": "bd34c524a6a04ae6915f5d96fa086199",
+          "count": 2
+         },
+         {
+          "descriptor": "Netherlands",
+          "id": "9696868b09c64d52a62ee13b052383cc",
+          "count": 2
+         },
+         {
+          "descriptor": "Denmark",
+          "id": "49ab063f422741e2aef271de00efeac8",
+          "count": 2
+         },
+         {
+          "descriptor": "Australia",
+          "id": "d903bb3fedad45039383f6de334ad4db",
+          "count": 2
+         },
+         {
+          "descriptor": "Norway",
+          "id": "d07f8ca8625e4345b98a91d0558b872a",
+          "count": 1
+         },
+         {
+          "descriptor": "Colombia",
+          "id": "e8106cd6a3534f2dba6fdee2d41db89d",
+          "count": 1
+         },
+         {
+          "descriptor": "Bahrain",
+          "id": "01d8b98083af4f919601e5dba982afc4",
+          "count": 1
+         }
+        ]
+       },
+       {
+        "facetParameter": "primaryLocation",
+        "descriptor": "Office Location/City",
+        "values": [
+         {
+          "descriptor": "CRI-Lagunilla de Heredia-Ultra",
+          "id": "bf44fb3353914691bc39ffe2e46eb82b",
+          "count": 3
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  },
+  {
+   "request": {
+    "appliedFacets": {
+     "primaryLocation": [
+      "bf44fb3353914691bc39ffe2e46eb82b"
+     ]
+    },
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 3,
+    "jobPostings": [
+     {
+      "title": "Sales Order Specialist",
+      "externalPath": "/job/CRI-Lagunilla-de-Heredia-Ultra/Sales-Order-Specialist_R0124276",
+      "locationsText": "CRI-Lagunilla de Heredia-Ultra",
+      "postedOn": "Posted 18 Days Ago",
+      "bulletFields": [
+       "R0124276",
+       "Division: Operations"
+      ]
+     },
+     {
+      "title": "Senior Specialist, Product Marketing (Fixed-term)",
+      "externalPath": "/job/CRI-Lagunilla-de-Heredia-Ultra/Senior-Specialist--Product-Marketing--Fixed-term-_R0125318-1",
+      "locationsText": "CRI-Lagunilla de Heredia-Ultra",
+      "postedOn": "Posted 24 Days Ago",
+      "bulletFields": [
+       "R0125318",
+       "Division: Corporate Affairs & Marketing"
+      ]
+     },
+     {
+      "title": "Senior Marketing Specialist, Partner Marketing",
+      "externalPath": "/job/CRI-Lagunilla-de-Heredia-Ultra/Senior-Marketing-Specialist--Partner-Marketing_R0122839-1",
+      "locationsText": "CRI-Lagunilla de Heredia-Ultra",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R0122839",
+       "Division: Corporate Affairs & Marketing"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "CF_Lookup_Business_Unit_Level_02__Job_Posting_Anchor__Extended",
+      "descriptor": "Division",
+      "values": [
+       {
+        "descriptor": "Division: Corporate Affairs & Marketing",
+        "id": "9c1f71183c10016bce1769382401ef75",
+        "count": 2
+       },
+       {
+        "descriptor": "Division: Operations",
+        "id": "9c1f71183c1001f6f29e50382401c775",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Country/Territory",
+        "values": [
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 3
+         }
+        ]
+       },
+       {
+        "facetParameter": "primaryLocation",
+        "descriptor": "Office Location/City",
+        "values": [
+         {
+          "descriptor": "IND-BLR-Divyasree Technopolis",
+          "id": "6723530f60d3476493c6f70873a3918a",
+          "count": 116
+         },
+         {
+          "descriptor": "PHL-Taguig City-CitiPlaza",
+          "id": "505855826a5e100b785d8e0ec0c90000",
+          "count": 59
+         },
+         {
+          "descriptor": "USA-New York-28 Liberty Street",
+          "id": "68ebb4d12581013da33e1d80b600cd2f",
+          "count": 33
+         },
+         {
+          "descriptor": "London - Canada Square",
+          "id": "5afc3d6cf1ac0182e4eef09da9012676",
+          "count": 32
+         },
+         {
+          "descriptor": "IND-Bangalore-TowerE,RMZ Infin",
+          "id": "d7b26a420c6f44f39fde26c2e9bc5886",
+          "count": 28
+         },
+         {
+          "descriptor": "London, United Kingdom",
+          "id": "bfb8731495b201f3b3cdbc0312002102",
+          "count": 25
+         },
+         {
+          "descriptor": "POL-Gdynia-3T Office Park, Tower C",
+          "id": "943cdb4230ec100183d3bd2c17a90000",
+          "count": 24
+         },
+         {
+          "descriptor": "IND-Bangalore-A, RMZ Infinity",
+          "id": "1136a4bcc77543f6b7e4ef3317bc9622",
+          "count": 21
+         },
+         {
+          "descriptor": "Bucharest - Iuliu Maniu Boulevard",
+          "id": "dd23a527968201bae7dd701e12007702",
+          "count": 21
+         },
+         {
+          "descriptor": "GBR-London-5 Canada Square",
+          "id": "6711148db36310e563c5269cfec0102e",
+          "count": 17
+         },
+         {
+          "descriptor": "New York - 28 Liberty Street",
+          "id": "dd23a52796820182006e8b1e12007c02",
+          "count": 15
+         },
+         {
+          "descriptor": "THA-Bangkok-One Bangkok",
+          "id": "0595c8c304464d078fd48e83f50078e9",
+          "count": 14
+         },
+         {
+          "descriptor": "Bucharest, Romania",
+          "id": "51df219f279a01680b0c050012000f02",
+          "count": 13
+         },
+         {
+          "descriptor": "GBR-London-10 Paternoster Square",
+          "id": "4e73033d1b8e01ffe59d2570f001938e",
+          "count": 12
+         },
+         {
+          "descriptor": "USA-St. Louis-795 Office Pkwy",
+          "id": "af1eb6e7836d4544a5437a713a1661f7",
+          "count": 11
+         },
+         {
+          "descriptor": "MEX-Distrito Federal-Blvd Manu",
+          "id": "c6d5cf864e7b4df88f4f19a85ee1ac0c",
+          "count": 11
+         },
+         {
+          "descriptor": "London - Paternoster Square",
+          "id": "51df219f279a01ae1e8a231a12003a02",
+          "count": 10
+         },
+         {
+          "descriptor": "JPN-Tokyo-Akasaka Biz Tower 30",
+          "id": "8342a3246ef2436aa8ff4b2ff5a0983f",
+          "count": 10
+         },
+         {
+          "descriptor": "SGP-Singapore-1 Raffles Quay",
+          "id": "8642e994d1b642ee959ce16eed65bc45",
+          "count": 9
+         },
+         {
+          "descriptor": "IND-Mumbai-One World Center",
+          "id": "5678881b47f61012abcca16c3fb1d435",
+          "count": 9
+         },
+         {
+          "descriptor": "IND-Hyderabad-CapitaLand",
+          "id": "85fcb4c116cc1001ed602e25ce830000",
+          "count": 8
+         },
+         {
+          "descriptor": "GBR-Nottingham-1 Chapel Qtr",
+          "id": "9b48ab504d9246d3a1fa012509242a35",
+          "count": 8
+         },
+         {
+          "descriptor": "Colombo, Sri Lanka",
+          "id": "51df219f279a018651969fff11000502",
+          "count": 8
+         },
+         {
+          "descriptor": "St. Louis-795 Office Pkwy",
+          "id": "4c58e45258be100105e4b99082f00000",
+          "count": 7
+         },
+         {
+          "descriptor": "USA-Allen-700 Central Expressway",
+          "id": "b228cf43ac26013615a9d9299801d026",
+          "count": 6
+         },
+         {
+          "descriptor": "MYS-Penang-One Precinct",
+          "id": "5a66141090cb1021ffe27efb2b5e5c3c",
+          "count": 6
+         },
+         {
+          "descriptor": "DEU-Frankfurt-Messeturm Friedr",
+          "id": "bd2d6398d64a4496b20061b24cc7805c",
+          "count": 6
+         },
+         {
+          "descriptor": "Colombo (Malabe) - Millennium Drive",
+          "id": "51df219f279a01211cc5181a12003202",
+          "count": 6
+         },
+         {
+          "descriptor": "MYS-Kuala Lumpur-Menara Prestige Level 31",
+          "id": "6d2fe10e13cc10013a9ff7a2460d0000",
+          "count": 5
+         },
+         {
+          "descriptor": "London-St Martin's Court",
+          "id": "c7619a6fc6981049df4546b455750000",
+          "count": 5
+         },
+         {
+          "descriptor": "HKG-Hong Kong-ICBC Tower",
+          "id": "4445d3e24f5e10ab83c7ba15dc18914d",
+          "count": 5
+         },
+         {
+          "descriptor": "CHN-Beijing-Zhong Guan Cun No.1",
+          "id": "b784a33c8ebf0101fbfeaed28e019840",
+          "count": 5
+         },
+         {
+          "descriptor": "Paris, France",
+          "id": "51df219f279a01d7894a7a1a12005102",
+          "count": 4
+         },
+         {
+          "descriptor": "Fort Mill - 580 Kingsley Park Dr",
+          "id": "dd23a527968201f08c08ce1e12008102",
+          "count": 4
+         },
+         {
+          "descriptor": "FRA- Paris-18 Rue du 4 septembre",
+          "id": "4289a00705f901019a42ae46ae570000",
+          "count": 4
+         },
+         {
+          "descriptor": "Colombo - Trace Expert City",
+          "id": "bfb8731495b201b0532dc91d12004102",
+          "count": 4
+         },
+         {
+          "descriptor": "ZAF-Cape Town-1st Floor, The Apex",
+          "id": "88c5cbcdfffa10afc7b507446ecb9812",
+          "count": 3
+         },
+         {
+          "descriptor": "Taipei City, Taiwan",
+          "id": "dd23a5279682016912ab601e12007202",
+          "count": 3
+         },
+         {
+          "descriptor": "St. Louis, Missouri",
+          "id": "4c58e45258be100105da51640cc00000",
+          "count": 3
+         },
+         {
+          "descriptor": "New York City, United States",
+          "id": "dd23a5279682012ef986c20412005b02",
+          "count": 3
+         },
+         {
+          "descriptor": "KOR-Seoul-9/F S Tower",
+          "id": "590f775e25d90198f8da0e294331e1d3",
+          "count": 3
+         },
+         {
+          "descriptor": "ITA-Milan-Piazza Armando Diaz 2",
+          "id": "5e8a9e7fbd52100a4f4eeb91b3a5492f",
+          "count": 3
+         },
+         {
+          "descriptor": "EGY- Cairo-Oilibya Building, Plot 187- 90th North St",
+          "id": "e2d9faa1d625011d37a090521534c125",
+          "count": 3
+         },
+         {
+          "descriptor": "CRI-Lagunilla de Heredia-Ultra",
+          "id": "bf44fb3353914691bc39ffe2e46eb82b",
+          "count": 3
+         },
+         {
+          "descriptor": "CHN-Shanghai-Azia Centre 30/F",
+          "id": "0095699a10fc45ffb2603294e19c09c4",
+          "count": 3
+         },
+         {
+          "descriptor": "CAN-Toronto-100 King St West",
+          "id": "828c3305db5a10348698ac754ac70000",
+          "count": 3
+         },
+         {
+          "descriptor": "United Kingdom - Home Based",
+          "id": "dd23a527968201592fb8684012000e03",
+          "count": 2
+         },
+         {
+          "descriptor": "SWE-Stockholm-Kungsgatan 9",
+          "id": "3a750a936d70101ec31caeae2b6d0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Paris - Rue du Quatre-Septembre",
+          "id": "51df219f279a0152fd59c33b1200f702",
+          "count": 2
+         },
+         {
+          "descriptor": "Greater Charlotte Area, United States",
+          "id": "dd23a5279682012b040bad0412005602",
+          "count": 2
+         },
+         {
+          "descriptor": "GBR-Edinburgh-5th Floor, Exchange Tower",
+          "id": "b9702f57909e010b3fc9e650a501c740",
+          "count": 2
+         },
+         {
+          "descriptor": "ESP-Madrid-Paseo de la Castellana",
+          "id": "554a4bd17f9f016c8d96524c9a017d96",
+          "count": 2
+         },
+         {
+          "descriptor": "Cluj - 21 Decembrie 1989 Boulevard",
+          "id": "f2f0c86f4c0e101b0526df2e37e40000",
+          "count": 2
+         },
+         {
+          "descriptor": "AUS-Sydney-60 Margaret St",
+          "id": "584b9a0ae27c42a49cf82e61193ac7c3",
+          "count": 2
+         },
+         {
+          "descriptor": "ARE-Dubai-Dubai Media City",
+          "id": "0f261dfbc35841a9802f1b98a8e85d1a",
+          "count": 2
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  }
+ ]
+}
