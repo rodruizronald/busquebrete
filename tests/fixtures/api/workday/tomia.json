@@ -1,0 +1,126 @@
+{
+ "board_url": "https://luminegrp.wd3.myworkdayjobs.com/en-US/TOMIA",
+ "recorded_on": "2026-12-18",
+ "exchanges": [
+  {
+   "request": {
+    "appliedFacets": {},
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 4,
+    "jobPostings": [
+     {
+      "title": "Financial Controller",
+      "externalPath": "/job/Remote-Bengaluru-India/Financial-Controller_JR108366",
+      "timeType": "Full time",
+      "locationsText": "Remote, Bengaluru, India",
+      "postedOn": "Posted 11 Days Ago",
+      "bulletFields": [
+       "JR108366"
+      ]
+     },
+     {
+      "title": "Software Engineer Intern",
+      "externalPath": "/job/Remote-Bengaluru-India/Software-Engineer-Intern_JR108244",
+      "timeType": "Full time",
+      "locationsText": "Remote, Bengaluru, India",
+      "postedOn": "Posted 17 Days Ago",
+      "bulletFields": [
+       "JR108244"
+      ]
+     },
+     {
+      "title": "Senior Software Engineer",
+      "externalPath": "/job/Remote-Bengaluru-India/Senior-Software-Engineer_JR108300",
+      "timeType": "Full time",
+      "locationsText": "Remote, Bengaluru, India",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "JR108300"
+      ]
+     },
+     {
+      "title": "GSOC Engineer",
+      "externalPath": "/job/Remote-Bengaluru-India/GSOC-Engineer_JR107870",
+      "timeType": "Full time",
+      "locationsText": "Remote, Bengaluru, India",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "JR107870"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+       {
+        "descriptor": "General & Administrative",
+        "id": "8b3a4c28bd551000d48ce6f811f10001",
+        "count": 1
+       },
+       {
+        "descriptor": "Research & Development",
+        "id": "8b3a4c28bd551000d48ce5c378030000",
+        "count": 2
+       },
+       {
+        "descriptor": "Services",
+        "id": "8b3a4c28bd551000d48ce48ecf340000",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Regular",
+        "id": "8b3a4c28bd551000c135c4c4f3fa0001",
+        "count": 3
+       },
+       {
+        "descriptor": "Student/Intern (Fixed Term)",
+        "id": "8b3a4c28bd551000c135c2f3f9590000",
+        "count": 1
+       }
+      ]
+     },
+     {
+      "facetParameter": "timeType",
+      "descriptor": "Full/Part-time",
+      "values": [
+       {
+        "descriptor": "Full time",
+        "id": "b2d70435507210140d4baaf776f70002",
+        "count": 4
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Remote, Bengaluru, India",
+          "id": "b43f724cab7810015f9e763737e40000",
+          "count": 4
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  }
+ ]
+}

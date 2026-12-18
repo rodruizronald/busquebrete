@@ -1,0 +1,4443 @@
+{
+ "board_url": "https://medtronic.wd1.myworkdayjobs.com/es/MedtronicCareers",
+ "recorded_on": "2026-12-18",
+ "exchanges": [
+  {
+   "request": {
+    "appliedFacets": {},
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 671,
+    "jobPostings": [
+     {
+      "title": "Sr. Principal Vascular Sales Rep",
+      "externalPath": "/job/State-of-Illinois-United-States-of-America/Sr-Principal-Vascular-Sales-Rep_R84150-1",
+      "locationsText": "State of Illinois, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R84150"
+      ]
+     },
+     {
+      "title": "Market Development Consultant, Coronary Renal Denervation - Miami, FL",
+      "externalPath": "/job/Miami-Florida-United-States-of-America/Market-Development-Consultant--Coronary-Renal-Denervation---Miami--FL_R83252-1",
+      "locationsText": "Miami, Florida, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R83252"
+      ]
+     },
+     {
+      "title": "Sr Credit Services Supervisor",
+      "externalPath": "/job/Bogot-Bogota-Colombia/Sr-Credit-Services-Supervisor_R84074-2",
+      "locationsText": "Bogotá, Bogota, Colombia",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R84074"
+      ]
+     },
+     {
+      "title": "Operating Room Sales Representative -Acute Care and Monitoring (DC/MD/VA)",
+      "externalPath": "/job/State-of-Virginia-United-States-of-America/Operating-Room-Sales-Representative--Acute-Care-and-Monitoring--DC-MD-VA-_R78604",
+      "locationsText": "3 Locations",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R78604"
+      ]
+     },
+     {
+      "title": "Senior Operating Room Sales Representative - Acute Care and Monitoring (DC/MD/VA)",
+      "externalPath": "/job/State-of-Virginia-United-States-of-America/Senior-Operating-Room-Sales-Representative---Acute-Care-and-Monitoring--DC-MD-VA-_R82358-1",
+      "locationsText": "3 Locations",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R82358"
+      ]
+     },
+     {
+      "title": "Emerging Technology Field Technical Consultant, Deep Brain Stimulation (DBS) - Dallas / San Antonio / Houston, TX",
+      "externalPath": "/job/Dallas-Texas-United-States-of-America/Emerging-Technology-Field-Technical-Consultant--Deep-Brain-Stimulation--DBS----Dallas---San-Antonio---Houston--TX_R84120-1",
+      "locationsText": "3 Locations",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R84120"
+      ]
+     },
+     {
+      "title": "Senior OR Sales Representative - Acute Care and Monitoring (Los Angeles)",
+      "externalPath": "/job/Los-Angeles-California-United-States-of-America/Senior-OR-Sales-Representative---Acute-Care-and-Monitoring--Los-Angeles-_R83642-1",
+      "locationsText": "Los Angeles, California, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R83642"
+      ]
+     },
+     {
+      "title": "Senior Digital Health Sales Engineer - Acute Care and Monitoring (Central US)",
+      "externalPath": "/job/Chicago-Illinois-United-States-of-America/Senior-Digital-Health-Sales-Engineer---Acute-Care-and-Monitoring--Central-US-_R81974",
+      "locationsText": "6 Locations",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R81974"
+      ]
+     },
+     {
+      "title": "Software Engineering Manager, CST",
+      "externalPath": "/job/Lafayette-Colorado-United-States-of-America/Software-Engineering-Manager--CST_R84030-1",
+      "locationsText": "Lafayette, Colorado, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R84030"
+      ]
+     },
+     {
+      "title": "Senior Principal Robotics & AMR Automation Platforms Engineer",
+      "externalPath": "/job/Fridley-Minnesota-United-States-of-America/Senior-Principal-Robotics---AMR-Automation-Platforms-Engineer_R73737-1",
+      "locationsText": "Fridley, Minnesota, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R73737"
+      ]
+     },
+     {
+      "title": "Clinical Specialist Pelvic Health - Inland Empire",
+      "externalPath": "/job/Riverside-California-United-States-of-America/Clinical-Specialist-Pelvic-Health---Inland-Empire_R82480-2",
+      "locationsText": "Riverside, California, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R82480"
+      ]
+     },
+     {
+      "title": "Senior Clinical Specialist, Pain Interventions - Charleston, SC",
+      "externalPath": "/job/Charleston-South-Carolina-United-States-of-America/Senior-Clinical-Specialist--Pain-Interventions---Charleston--SC_R83971",
+      "locationsText": "Charleston, South Carolina, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R83971"
+      ]
+     },
+     {
+      "title": "Clinical Specialist, Deep Brain Stimulation (DBS) - San Antonio, TX",
+      "externalPath": "/job/San-Antonio-Texas-United-States-of-America/Clinical-Specialist--Deep-Brain-Stimulation--DBS----San-Antonio--TX_R84107-1",
+      "locationsText": "San Antonio, Texas, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R84107"
+      ]
+     },
+     {
+      "title": "Market Development Specialist, Cardiovascular Diagnostics & Services",
+      "externalPath": "/job/Eindhoven-Noord-Brabant-Netherlands/Market-Development-Specialist--Cardiovascular-Diagnostics---Services_R82608-1",
+      "locationsText": "Eindhoven, Noord-Brabant, Netherlands",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R82608"
+      ]
+     },
+     {
+      "title": "Sr Principal Field Clinical Research Specialist",
+      "externalPath": "/job/Mounds-View-Minnesota-United-States-of-America/Sr-Principal-Field-Clinical-Research-Specialist_R82514-1",
+      "locationsText": "Mounds View, Minnesota, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R82514"
+      ]
+     },
+     {
+      "title": "Senior IT Technologist Robin Platform",
+      "externalPath": "/job/Bogot-Bogota-Colombia/Senior-IT-Technologist-Robin-Platform_R80438-1",
+      "locationsText": "Bogotá, Bogota, Colombia",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R80438"
+      ]
+     },
+     {
+      "title": "Surgical Onsite Specialist - Sacramento, CA",
+      "externalPath": "/job/Sacramento-California-United-States-of-America/Surgical-Onsite-Specialist---Sacramento--CA_R83736-1",
+      "locationsText": "Sacramento, California, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R83736"
+      ]
+     },
+     {
+      "title": "Associate Product Manager – Carotid Portfolio (Onsite in Irvine, CA)",
+      "externalPath": "/job/Irvine-California-United-States-of-America/Associate-Product-Manager---Carotid-Portfolio--Onsite-in-Irvine--CA-_R82250-1",
+      "locationsText": "Irvine, California, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R82250"
+      ]
+     },
+     {
+      "title": "Hernia Sales Specialist (Los Angeles)",
+      "externalPath": "/job/Los-Angeles-California-United-States-of-America/Hernia-Sales-Specialist--Los-Angeles-_R80503-1",
+      "locationsText": "Los Angeles, California, United States of America",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R80503"
+      ]
+     },
+     {
+      "title": "Senior Training & Education Manager",
+      "externalPath": "/job/Istanbul-Istanbul-Trkiye/Senior-Training---Education-Manager_R78167",
+      "locationsText": "5 Locations",
+      "postedOn": "Posted Today",
+      "bulletFields": [
+       "R78167"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Function",
+      "values": [
+       {
+        "descriptor": "Sales",
+        "id": "3b9e5dd261944d18b3f8d166e2c447bc",
+        "count": 224
+       },
+       {
+        "descriptor": "Engineering",
+        "id": "2fe8588f35e84eb98ef535f4d738f243",
+        "count": 111
+       },
+       {
+        "descriptor": "Direct Sales Support",
+        "id": "dbaf47119668100109f8c75c272b0000",
+        "count": 87
+       },
+       {
+        "descriptor": "Sales & Marketing Support",
+        "id": "a1fac31977894774aedd9a134ec054ad",
+        "count": 34
+       },
+       {
+        "descriptor": "Intern",
+        "id": "be3ab1d7a62801c1c7c82b804a0529d0",
+        "count": 33
+       },
+       {
+        "descriptor": "Manufacturing Operations",
+        "id": "ae3cca7615db4991b6c46b1d1e235e88",
+        "count": 24
+       },
+       {
+        "descriptor": "IT",
+        "id": "9f511399cde0412cb986049830df9cbd",
+        "count": 24
+       },
+       {
+        "descriptor": "Marketing",
+        "id": "521a5de2cfee4fb2b59f864f3dee99d9",
+        "count": 23
+       },
+       {
+        "descriptor": "Supply Chain",
+        "id": "d5575fc80af44949aae34f0770ad3fcf",
+        "count": 18
+       },
+       {
+        "descriptor": "Human Resources",
+        "id": "8cde834a61694d76bf6368a671b31a66",
+        "count": 10
+       },
+       {
+        "descriptor": "Technicians",
+        "id": "e79e0b9165cb48359654bceb06a70b8e",
+        "count": 9
+       },
+       {
+        "descriptor": "Business Analytics & Consulting",
+        "id": "4e8537909ca04133879bbd846eef97bf",
+        "count": 9
+       },
+       {
+        "descriptor": "Clinical",
+        "id": "228ebabf3ac04207ae00c32cd894de24",
+        "count": 8
+       },
+       {
+        "descriptor": "Finance",
+        "id": "5d03e9707876432d93848a9e7146e1ad",
+        "count": 8
+       },
+       {
+        "descriptor": "Regulatory Affairs",
+        "id": "499486f930f0438c897a3c52fdee4c26",
+        "count": 7
+       },
+       {
+        "descriptor": "Quality",
+        "id": "65450a2b28c84dd98a01cdc6eba2c86d",
+        "count": 7
+       },
+       {
+        "descriptor": "Legal",
+        "id": "584c3caf112b4dd18eb345142f7f47a2",
+        "count": 6
+       },
+       {
+        "descriptor": "Office Support",
+        "id": "508772feb2be4f23aa55d9395c6ef5af",
+        "count": 5
+       },
+       {
+        "descriptor": "Health Econ, Policy & Reimbursement",
+        "id": "7cf7a079fe7f48d0927540d1fe545051",
+        "count": 4
+       },
+       {
+        "descriptor": "Medical Affairs",
+        "id": "568cfc077edf423d8b5ea665f8b15d7a",
+        "count": 4
+       },
+       {
+        "descriptor": "Administrative Services",
+        "id": "2df7911d885445ecb54c1ed4670e05e7",
+        "count": 4
+       },
+       {
+        "descriptor": "Strategy & Bus Development",
+        "id": "1aff29bdfacf4fc2becd9b28aba27c75",
+        "count": 3
+       },
+       {
+        "descriptor": "Compliance",
+        "id": "7c6266638abd49ee935561d8c940eb0a",
+        "count": 3
+       },
+       {
+        "descriptor": "Research & Development",
+        "id": "46a4fe85ccfe40b3b1aef9d430a132d0",
+        "count": 3
+       },
+       {
+        "descriptor": "Global Comms & Corp Marketing",
+        "id": "e9aa3bd518d94d609ac7d9057b259925",
+        "count": 3
+       }
+      ]
+     },
+     {
+      "facetParameter": "remoteType",
+      "descriptor": "Remote Type",
+      "values": [
+       {
+        "descriptor": "Remote",
+        "id": "f6537aa6f7dd1001bfe2173acd980000",
+        "count": 268
+       },
+       {
+        "descriptor": "Onsite",
+        "id": "fc96009defeb1023a1bc221bc0660000",
+        "count": 194
+       },
+       {
+        "descriptor": "Flexible Work Arrangement",
+        "id": "f6537aa6f7dd1001bfe2173acd980001",
+        "count": 188
+       }
+      ]
+     },
+     {
+      "facetParameter": "timeType",
+      "descriptor": "Time Type",
+      "values": [
+       {
+        "descriptor": "Full time",
+        "id": "7685fe50c6cf4872af78b98cd2b0fda1",
+        "count": 654
+       },
+       {
+        "descriptor": "Part time",
+        "id": "f8a2e9dd1ff346318c03a7dd5f3d233c",
+        "count": 4
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Regular",
+        "id": "a30d7e666c984cd592d4a0d4e941e4eb",
+        "count": 616
+       },
+       {
+        "descriptor": "Intern",
+        "id": "6726e368deda465eb362a1203261d1e5",
+        "count": 32
+       },
+       {
+        "descriptor": "Temporary",
+        "id": "ba80349a470244879ae39c7731f0fc95",
+        "count": 23
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Location Country/Region",
+        "values": [
+         {
+          "descriptor": "Argentina",
+          "id": "e42ad5eac46d4cc9b367ceaef42577c5",
+          "count": 1
+         },
+         {
+          "descriptor": "Australia",
+          "id": "d903bb3fedad45039383f6de334ad4db",
+          "count": 17
+         },
+         {
+          "descriptor": "Austria",
+          "id": "d004c0d1a6c84511ab048669fcdf9fd7",
+          "count": 1
+         },
+         {
+          "descriptor": "Bangladesh",
+          "id": "db69b9fc446c11de98360015c5e6daf6",
+          "count": 1
+         },
+         {
+          "descriptor": "Belgium",
+          "id": "a04ea128f43a42e59b1e6a19e8f0b374",
+          "count": 3
+         },
+         {
+          "descriptor": "Brazil",
+          "id": "1a29bb1357b240ab99a2fa755cc87c0e",
+          "count": 3
+         },
+         {
+          "descriptor": "Canada",
+          "id": "a30a87ed25634629aa6c3958aa2b91ea",
+          "count": 11
+         },
+         {
+          "descriptor": "Chile",
+          "id": "53fe09ef12b9408682a1d2439823f2e0",
+          "count": 2
+         },
+         {
+          "descriptor": "China",
+          "id": "6cb77610a8a543aea2d6bc10457e35d4",
+          "count": 67
+         },
+         {
+          "descriptor": "Colombia",
+          "id": "e8106cd6a3534f2dba6fdee2d41db89d",
+          "count": 11
+         },
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 2
+         },
+         {
+          "descriptor": "Croatia",
+          "id": "1face6f426c14de9979a134697da0db3",
+          "count": 2
+         },
+         {
+          "descriptor": "Czechia",
+          "id": "fc078443155c4ad294201ecf5a61a499",
+          "count": 7
+         },
+         {
+          "descriptor": "Denmark",
+          "id": "49ab063f422741e2aef271de00efeac8",
+          "count": 1
+         },
+         {
+          "descriptor": "Dominican Republic",
+          "id": "cec6aab2cee74a53a21629cd61000ea5",
+          "count": 6
+         },
+         {
+          "descriptor": "Egypt",
+          "id": "d865e83093ad42319653b08e61f7db49",
+          "count": 2
+         },
+         {
+          "descriptor": "Finland",
+          "id": "0afb2fa656da42e8bfb6d47bd24a26fa",
+          "count": 3
+         },
+         {
+          "descriptor": "France",
+          "id": "54c5b6971ffb4bf0b116fe7651ec789a",
+          "count": 4
+         },
+         {
+          "descriptor": "Germany",
+          "id": "dcc5b7608d8644b3a93716604e78e995",
+          "count": 13
+         },
+         {
+          "descriptor": "Greece",
+          "id": "566388c1eb974c42bd9e3da4c2f57d60",
+          "count": 1
+         },
+         {
+          "descriptor": "Hong Kong",
+          "id": "d4afdeb461d446e4babd204bd102dba8",
+          "count": 4
+         },
+         {
+          "descriptor": "Hungary",
+          "id": "9db257f5937e4421b2fac64eec6832f8",
+          "count": 1
+         },
+         {
+          "descriptor": "India",
+          "id": "c4f78be1a8f14da0ab49ce1162348a5e",
+          "count": 70
+         },
+         {
+          "descriptor": "Ireland",
+          "id": "04a05835925f45b3a59406a2a6b72c8a",
+          "count": 22
+         },
+         {
+          "descriptor": "Israel",
+          "id": "084562884af243748dad7c84c304d89a",
+          "count": 13
+         },
+         {
+          "descriptor": "Italy",
+          "id": "8cd04a563fd94da7b06857a79faaf815",
+          "count": 7
+         },
+         {
+          "descriptor": "Japan",
+          "id": "8b705da2becf43cfaccc091da0988ab2",
+          "count": 50
+         },
+         {
+          "descriptor": "Jordan",
+          "id": "809723fc85024f499ca856efcd8d6b34",
+          "count": 1
+         },
+         {
+          "descriptor": "Kenya",
+          "id": "9e684fd7be1e469d9ee955a4c3b754be",
+          "count": 1
+         },
+         {
+          "descriptor": "Korea, Republic of",
+          "id": "7a5a2aadf9d34086a2bfbfd408bc28da",
+          "count": 17
+         },
+         {
+          "descriptor": "Malaysia",
+          "id": "972dc4ba8d454bc0b893ff84b1529077",
+          "count": 21
+         },
+         {
+          "descriptor": "Mexico",
+          "id": "e2adff9272454660ac4fdb56fc70bb51",
+          "count": 5
+         },
+         {
+          "descriptor": "Morocco",
+          "id": "7aaca3f6fc774f16802a4df4718a5b53",
+          "count": 1
+         },
+         {
+          "descriptor": "Netherlands",
+          "id": "9696868b09c64d52a62ee13b052383cc",
+          "count": 26
+         },
+         {
+          "descriptor": "New Zealand",
+          "id": "55273a1b49934d97ae15342ef51f6b95",
+          "count": 2
+         },
+         {
+          "descriptor": "Norway",
+          "id": "d07f8ca8625e4345b98a91d0558b872a",
+          "count": 2
+         },
+         {
+          "descriptor": "Philippines",
+          "id": "e56f1daf83e04bacae794ba5c5593560",
+          "count": 9
+         },
+         {
+          "descriptor": "Poland",
+          "id": "131d5ac7e3ee4d7b962bdc96e498e412",
+          "count": 7
+         },
+         {
+          "descriptor": "Portugal",
+          "id": "2e8c5034deb045d49315417c347472ca",
+          "count": 6
+         },
+         {
+          "descriptor": "Romania",
+          "id": "f2e609fe92974a55a05fc1cdc2852122",
+          "count": 2
+         },
+         {
+          "descriptor": "Saudi Arabia",
+          "id": "50423b5190ad49bb89e94cd58dfaad69",
+          "count": 1
+         },
+         {
+          "descriptor": "Serbia",
+          "id": "b3f8697442124d6aaeb752a13c1e8491",
+          "count": 3
+         },
+         {
+          "descriptor": "Singapore",
+          "id": "80938777cac5440fab50d729f9634969",
+          "count": 6
+         },
+         {
+          "descriptor": "Slovakia",
+          "id": "d2f29df0c90f4cea9e7d17f2ed8a86ad",
+          "count": 1
+         },
+         {
+          "descriptor": "South Africa",
+          "id": "4db3c26940b944919b83612cc1193eed",
+          "count": 1
+         },
+         {
+          "descriptor": "Spain",
+          "id": "bd34c524a6a04ae6915f5d96fa086199",
+          "count": 8
+         },
+         {
+          "descriptor": "Sweden",
+          "id": "6a800a4736884df5826858d435650f45",
+          "count": 4
+         },
+         {
+          "descriptor": "Switzerland",
+          "id": "187134fccb084a0ea9b4b95f23890dbe",
+          "count": 3
+         },
+         {
+          "descriptor": "Taiwan",
+          "id": "a4e08b475d6a4176853c9d1cb9854e02",
+          "count": 3
+         },
+         {
+          "descriptor": "Thailand",
+          "id": "873d0f604e3b458c990cb4d83a5c0f14",
+          "count": 4
+         },
+         {
+          "descriptor": "Türkiye",
+          "id": "c2e3bac5bbbb47b29dfc6e8b56a1586e",
+          "count": 4
+         },
+         {
+          "descriptor": "United Kingdom",
+          "id": "29247e57dbaf46fb855b224e03170bc7",
+          "count": 15
+         },
+         {
+          "descriptor": "United States of America",
+          "id": "bc33aa3152ec42d4995f4791a106ed09",
+          "count": 215
+         },
+         {
+          "descriptor": "Vietnam",
+          "id": "db69e8c8446c11de98360015c5e6daf6",
+          "count": 10
+         }
+        ]
+       },
+       {
+        "facetParameter": "locationRegionStateProvince",
+        "descriptor": "Location Region/State/Province",
+        "values": [
+         {
+          "descriptor": "Aichi",
+          "id": "9d9ed12bc82a454da2b507f5ee39b7d6",
+          "count": 5
+         },
+         {
+          "descriptor": "Alabama",
+          "id": "31475924e5494080a8a458bf4fa293ed",
+          "count": 4
+         },
+         {
+          "descriptor": "Alajuela",
+          "id": "e077290dfab34cbeb28c8da693936106",
+          "count": 2
+         },
+         {
+          "descriptor": "Alaska",
+          "id": "c8891443252c4c4ea9427be64d755b9f",
+          "count": 2
+         },
+         {
+          "descriptor": "Alberta",
+          "id": "588eb24f950e4c5b93d5ad3f37aebad2",
+          "count": 1
+         },
+         {
+          "descriptor": "Andhra Pradesh",
+          "id": "6422b80614484e959dbf3e672eb838fb",
+          "count": 2
+         },
+         {
+          "descriptor": "Arizona",
+          "id": "c7b20b0d4bc04711a00900569e9afabd",
+          "count": 12
+         },
+         {
+          "descriptor": "Arkansas",
+          "id": "cea6c5355e1b4983b5fd0640310385b5",
+          "count": 3
+         },
+         {
+          "descriptor": "Attikí",
+          "id": "b51bcc2f38f1100ccd133be06c190000",
+          "count": 1
+         },
+         {
+          "descriptor": "Auckland",
+          "id": "3ee128e099f3417fb64d6bfde4072001",
+          "count": 2
+         },
+         {
+          "descriptor": "Australian Capital Territory",
+          "id": "84a282321f50441a8fe36040f9b90027",
+          "count": 1
+         },
+         {
+          "descriptor": "Auvergne-Rhône-Alpes",
+          "id": "b51bcc2f38f1100ccd3f80a6e95d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Baden-Wurttemberg",
+          "id": "fc63a555e1d541379dde6e260bfad7d2",
+          "count": 1
+         },
+         {
+          "descriptor": "Baja California",
+          "id": "3fd33c9f213646438363b317bbc70b1e",
+          "count": 3
+         },
+         {
+          "descriptor": "Bangkok",
+          "id": "9f7476048d3b4903a0af3f257bfc6d2c",
+          "count": 4
+         },
+         {
+          "descriptor": "Barcelona",
+          "id": "606f501c3a4f4fdc92fdc8000fc9be83",
+          "count": 3
+         },
+         {
+          "descriptor": "Bavaria",
+          "id": "bd89fff5ffa6440a9abeaf2c5c1dc37c",
+          "count": 2
+         },
+         {
+          "descriptor": "Beijing",
+          "id": "4b194fc4ae3b4cbe95a1b379454e1775",
+          "count": 4
+         },
+         {
+          "descriptor": "Beograd",
+          "id": "e68d99aa98184c3ab30956226fa1d83c",
+          "count": 3
+         },
+         {
+          "descriptor": "Berlin",
+          "id": "1e39a77dca884da894bb60ca4b51e643",
+          "count": 1
+         },
+         {
+          "descriptor": "Berne",
+          "id": "762469d356ba4d6c92df4cf31b2d033a",
+          "count": 1
+         },
+         {
+          "descriptor": "Birmingham",
+          "id": "8eb743997ae6429ea5bb2ec661f49e16",
+          "count": 1
+         },
+         {
+          "descriptor": "Bratislavský kraj",
+          "id": "8540d642065049f7a174acaffb27ee51",
+          "count": 1
+         },
+         {
+          "descriptor": "Bremen",
+          "id": "3a8f95fe49e8482ea031be55d2436b50",
+          "count": 2
+         },
+         {
+          "descriptor": "Brescia",
+          "id": "99ca988806724b8280ae9b1e6919aacf",
+          "count": 1
+         },
+         {
+          "descriptor": "British Columbia",
+          "id": "cb76ca97a13347548a188f23caa96b17",
+          "count": 1
+         },
+         {
+          "descriptor": "Brussels-Capital Region",
+          "id": "ca9a1a8ff42f47daa68feec7a17f333a",
+          "count": 3
+         },
+         {
+          "descriptor": "Bucureşti",
+          "id": "c1422b7a41c940be8a955e6e1441d29e",
+          "count": 2
+         },
+         {
+          "descriptor": "Budapest",
+          "id": "2b69463cae974907ac1859380f894514",
+          "count": 1
+         },
+         {
+          "descriptor": "Buenos Aires",
+          "id": "758d5939ee334162b54a2ef2d7d29ab6",
+          "count": 1
+         },
+         {
+          "descriptor": "Cairo",
+          "id": "292e38e19a834a79864f0c3c6c3625af",
+          "count": 2
+         },
+         {
+          "descriptor": "California",
+          "id": "ec3d210e4240442e99a28fa70419aec5",
+          "count": 34
+         },
+         {
+          "descriptor": "Canterbury",
+          "id": "0ad1e51c6fef421ab00edace6d263273",
+          "count": 1
+         },
+         {
+          "descriptor": "Capital",
+          "id": "69ba29caa9ec4f2598f8ecbbb9413dfd",
+          "count": 1
+         },
+         {
+          "descriptor": "Casablanca-Settat",
+          "id": "b51bcc2f38f1100ccd3998975bef0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Chandīgarh",
+          "id": "69e85ed3ff5b4271888ea7d43c27084e",
+          "count": 1
+         },
+         {
+          "descriptor": "Chihuahua",
+          "id": "ab032aee6d0f4780bfc6b6988e9c1692",
+          "count": 2
+         },
+         {
+          "descriptor": "Colorado",
+          "id": "a83d6eabae3b49718c4ce09eeb66fd0b",
+          "count": 23
+         },
+         {
+          "descriptor": "Connecticut",
+          "id": "bffb3e4c9a4a4542bc6bd075a4c26247",
+          "count": 13
+         },
+         {
+          "descriptor": "Delaware",
+          "id": "18b4cf9ddb4e4542a39614cb55b4dde7",
+          "count": 3
+         },
+         {
+          "descriptor": "Dhaka",
+          "id": "66d7560ebd7c4e099ada308b60ed08b6",
+          "count": 1
+         },
+         {
+          "descriptor": "District of Columbia",
+          "id": "0d2bcd0308f541938f3ae29e7cc69ae0",
+          "count": 8
+         },
+         {
+          "descriptor": "Distrito Capital de Bogotá",
+          "id": "a2b67cd4a7c742abb74218ef226aef4d",
+          "count": 11
+         },
+         {
+          "descriptor": "Dublin",
+          "id": "deaadda0e7dc4726a28d1221725f3de5",
+          "count": 2
+         },
+         {
+          "descriptor": "Edinburgh, City of",
+          "id": "9fbc2909cd654e75998779734bd45443",
+          "count": 2
+         },
+         {
+          "descriptor": "Ehime",
+          "id": "6fd091e16ada4bf4acdf9cb95b948bc5",
+          "count": 1
+         },
+         {
+          "descriptor": "Firenze",
+          "id": "9fe5ad6682d84b7dbaa933606ae23abc",
+          "count": 1
+         },
+         {
+          "descriptor": "Florida",
+          "id": "9c1a239b35bd4598856e5393b249b8a1",
+          "count": 19
+         },
+         {
+          "descriptor": "Fujian",
+          "id": "36dd74db17974762b59b8105b3c2f4db",
+          "count": 2
+         },
+         {
+          "descriptor": "Fukuoka",
+          "id": "032ff20543634752ad9c5dad0051da60",
+          "count": 3
+         },
+         {
+          "descriptor": "Galway",
+          "id": "2d7df92d17624a658b8093f81b2e0124",
+          "count": 20
+         },
+         {
+          "descriptor": "Georgia",
+          "id": "dec8eabbb13d45bdb159b8e25d896110",
+          "count": 4
+         },
+         {
+          "descriptor": "Grad Zagreb",
+          "id": "c274de30a29e46a9b7301bbbd40602d7",
+          "count": 2
+         },
+         {
+          "descriptor": "Guangdong",
+          "id": "9171988616764d5ba2a87a518af470d6",
+          "count": 1
+         },
+         {
+          "descriptor": "Gujarāt",
+          "id": "6912bdec5bee4e92a3bd9492d6282246",
+          "count": 1
+         },
+         {
+          "descriptor": "Gwangju",
+          "id": "b797000de6524d09ba5e6f6018b5ecd2",
+          "count": 1
+         },
+         {
+          "descriptor": "Haifa District",
+          "id": "f63e2e16b2224e659b7a0b63722cb96c",
+          "count": 7
+         },
+         {
+          "descriptor": "Hamburg",
+          "id": "8752d71cfdcb46cc91bf90d40cebd42d",
+          "count": 3
+         },
+         {
+          "descriptor": "Hà Nội",
+          "id": "6f392179bfd0470db1c36b55df6c238d",
+          "count": 3
+         },
+         {
+          "descriptor": "Haryāna",
+          "id": "110deb52af724949bd6d2b655a3492f0",
+          "count": 7
+         },
+         {
+          "descriptor": "Hawaii",
+          "id": "e7634111501844fe83a0b316b16beb08",
+          "count": 3
+         },
+         {
+          "descriptor": "Hebei",
+          "id": "b1e7460d2ef6470ea14f09201b475a46",
+          "count": 1
+         },
+         {
+          "descriptor": "Hertfordshire",
+          "id": "be3c831db1244515b92a90371402f135",
+          "count": 2
+         },
+         {
+          "descriptor": "Hồ Chí Minh",
+          "id": "0d2948816a92477fad023c84b4fd5a6f",
+          "count": 8
+         },
+         {
+          "descriptor": "Hong Kong Island",
+          "id": "babac0c144424375a4d9fec322aa0176",
+          "count": 4
+         },
+         {
+          "descriptor": "Idaho",
+          "id": "b1c017b8f6294b0e82773aaca1dce33e",
+          "count": 3
+         },
+         {
+          "descriptor": "Île-de-France",
+          "id": "b51bcc2f38f1100ccd3af23f0eaf0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Illinois",
+          "id": "d8bb292ed9fe44a2899a990ad569538c",
+          "count": 7
+         },
+         {
+          "descriptor": "Indiana",
+          "id": "28489665bcac44028a70d0642c932be4",
+          "count": 5
+         },
+         {
+          "descriptor": "Iowa",
+          "id": "a9be12393ccd460ea46d08c249ce6c8b",
+          "count": 6
+         },
+         {
+          "descriptor": "İstanbul",
+          "id": "9468ba471b3c4b2cb14b81564089c68d",
+          "count": 3
+         },
+         {
+          "descriptor": "İzmir",
+          "id": "13fe3f4ac1544675b27529ede742d550",
+          "count": 1
+         },
+         {
+          "descriptor": "Jammu and Kashmīr",
+          "id": "583d10c822f04762a2cccb9ca978a2f0",
+          "count": 1
+         },
+         {
+          "descriptor": "Jiangsu",
+          "id": "8ad3cfa8b4f04b74aff60dbef3b1f9e2",
+          "count": 15
+         },
+         {
+          "descriptor": "Jilin",
+          "id": "3e49f8ef60004f2ab42079ec2bcf7f16",
+          "count": 2
+         },
+         {
+          "descriptor": "Johor",
+          "id": "e86b0fc2d75940a5ace0e97ddd886ab8",
+          "count": 2
+         },
+         {
+          "descriptor": "Kanagawa",
+          "id": "a44690fae5834b4b895b859b8301b02f",
+          "count": 1
+         },
+         {
+          "descriptor": "Kansas",
+          "id": "975ef5fd66c048909a4d64b64b762836",
+          "count": 4
+         },
+         {
+          "descriptor": "Karnātaka",
+          "id": "701eb5584934425d930bc84b9e8b04eb",
+          "count": 1
+         },
+         {
+          "descriptor": "Kedah",
+          "id": "b8d3b13eb22e468fa5a27f3f1efb970b",
+          "count": 11
+         },
+         {
+          "descriptor": "Kentucky",
+          "id": "66d386e70a2946b695835e59cebcd7b2",
+          "count": 5
+         },
+         {
+          "descriptor": "Kerala",
+          "id": "65209da0144c4c0a888940bb289f14bc",
+          "count": 2
+         },
+         {
+          "descriptor": "Kwazulu-Natal",
+          "id": "aacbdb71005f4fc69dd8140ab92ba61c",
+          "count": 1
+         },
+         {
+          "descriptor": "Lanarkshire",
+          "id": "b50aee6181184c2681920548b39fac9d",
+          "count": 1
+         },
+         {
+          "descriptor": "Liaoning",
+          "id": "c7d46c32f719424695cb2b0e1bfa361a",
+          "count": 2
+         },
+         {
+          "descriptor": "Limburg",
+          "id": "6699fe75d8bc4390b6d94ce4fdaf073e",
+          "count": 20
+         },
+         {
+          "descriptor": "Lisbon",
+          "id": "43584f6c76274236a093563b68331b22",
+          "count": 5
+         },
+         {
+          "descriptor": "London, City of",
+          "id": "5d288ad1e2a84e09a32c0954a5946d7f",
+          "count": 8
+         },
+         {
+          "descriptor": "Louisiana",
+          "id": "777facb47a8442bfba79628424812d64",
+          "count": 6
+         },
+         {
+          "descriptor": "Lower Saxony",
+          "id": "1b389072031a463c814c83efc243185b",
+          "count": 1
+         },
+         {
+          "descriptor": "Madrid",
+          "id": "0321ceabe7ca4740bd2d5f2e2e6e5d68",
+          "count": 6
+         },
+         {
+          "descriptor": "Mahārāshtra",
+          "id": "a3c37012f51642f4a7b3dafc8ac37801",
+          "count": 6
+         },
+         {
+          "descriptor": "Maine",
+          "id": "b6d5367355b64eebb870b465d2e72205",
+          "count": 3
+         },
+         {
+          "descriptor": "Makkah",
+          "id": "6c525abdcb2f454c92ac88629a7fb7c0",
+          "count": 1
+         },
+         {
+          "descriptor": "Manchester",
+          "id": "38c97a0780af4c0da71986435063dc84",
+          "count": 1
+         },
+         {
+          "descriptor": "Maryland",
+          "id": "586509e6daa741808206b095fee97e8f",
+          "count": 8
+         },
+         {
+          "descriptor": "Masovian",
+          "id": "318dca06587446ebb6f5f0027e18856b",
+          "count": 7
+         },
+         {
+          "descriptor": "Massachusetts",
+          "id": "c66d738416b74fb180376cf59cc7ec8f",
+          "count": 17
+         },
+         {
+          "descriptor": "Mecklenburg-Western Pomerania",
+          "id": "c06341d62e3c4443be8e8f22eeb748a8",
+          "count": 1
+         },
+         {
+          "descriptor": "Michigan",
+          "id": "b8372eef6b5341a39cdc95ac32790cba",
+          "count": 8
+         },
+         {
+          "descriptor": "Milano",
+          "id": "15666db5b54343c1ac41344d81e951eb",
+          "count": 6
+         },
+         {
+          "descriptor": "Minas Gerais",
+          "id": "91a7d1a582224337b1b9a96456250622",
+          "count": 2
+         },
+         {
+          "descriptor": "Minnesota",
+          "id": "02f3984b69ba450080e456fe733f6741",
+          "count": 44
+         },
+         {
+          "descriptor": "Mississippi",
+          "id": "7c552cab901d4a1aa359a9cfc62850a7",
+          "count": 2
+         },
+         {
+          "descriptor": "Missouri",
+          "id": "790e3c3ddfaa4123905237a05f1df9e9",
+          "count": 8
+         },
+         {
+          "descriptor": "Modena",
+          "id": "fc896634845c4f84b1f449296d6d319e",
+          "count": 1
+         },
+         {
+          "descriptor": "Montana",
+          "id": "d649a916a12e4680887c98d5836d0647",
+          "count": 3
+         },
+         {
+          "descriptor": "Nairobi City",
+          "id": "b51bcc2f38f1100ccd4173c70a2f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "National Capital Region",
+          "id": "aa699087f7cd4868b3e3e1d3d94fc4f6",
+          "count": 9
+         },
+         {
+          "descriptor": "Nebraska",
+          "id": "3a652942d5f84071a48bc94a2b17d331",
+          "count": 5
+         },
+         {
+          "descriptor": "Neuchatel",
+          "id": "97b3c46c217b446c93e639c856adc276",
+          "count": 1
+         },
+         {
+          "descriptor": "Nevada",
+          "id": "33e7c3874e0e4d28a8047926aa4a1d21",
+          "count": 4
+         },
+         {
+          "descriptor": "New Hampshire",
+          "id": "9efc91fd842142a0b0bf455e723b65a0",
+          "count": 3
+         },
+         {
+          "descriptor": "New Jersey",
+          "id": "9b56fe16bdf74b2cbad8b644cdf6015a",
+          "count": 7
+         },
+         {
+          "descriptor": "New Mexico",
+          "id": "32c182efea294964a9000772bc740672",
+          "count": 4
+         },
+         {
+          "descriptor": "New South Wales",
+          "id": "c7cff0e46d864ae49ef40b4ba71e7e5c",
+          "count": 6
+         },
+         {
+          "descriptor": "New York",
+          "id": "9819bf0148e54f89adb255aa7bead635",
+          "count": 16
+         },
+         {
+          "descriptor": "North Brabant",
+          "id": "67bae28e007f4d66b7179a4d04751595",
+          "count": 5
+         },
+         {
+          "descriptor": "North Carolina",
+          "id": "1486a0a4a8464c3b9ec482d4038deb99",
+          "count": 5
+         },
+         {
+          "descriptor": "North Dakota",
+          "id": "0567a9c4e90340e192aa655d387323c6",
+          "count": 3
+         },
+         {
+          "descriptor": "North District",
+          "id": "8f8d2b9062f34cc49e73006ba5449106",
+          "count": 2
+         },
+         {
+          "descriptor": "North East",
+          "id": "19f061015f76410aae943ff265fe3bee",
+          "count": 6
+         },
+         {
+          "descriptor": "North Holland",
+          "id": "0dfdd5ec7da640d292ff45e401b35d2b",
+          "count": 2
+         },
+         {
+          "descriptor": "North Rhine-Westphalia",
+          "id": "6cf824b9142d401090a8e2fcb9e5771c",
+          "count": 6
+         },
+         {
+          "descriptor": "North Yorkshire",
+          "id": "23dbb1fc9afe41d5ac723a32a406e1c9",
+          "count": 1
+         },
+         {
+          "descriptor": "Ohio",
+          "id": "41493c81d9214eb190fd14067c7d974d",
+          "count": 9
+         },
+         {
+          "descriptor": "Okayama",
+          "id": "7da48dc7e184474e9f45cae74b259341",
+          "count": 2
+         },
+         {
+          "descriptor": "Oklahoma",
+          "id": "205ef21c556342268847466c48ec5a8c",
+          "count": 2
+         },
+         {
+          "descriptor": "Ontario",
+          "id": "218a720b28a74c67b5c6d42c00bdadfa",
+          "count": 8
+         },
+         {
+          "descriptor": "Oppland",
+          "id": "ea76eca8b36f4d23bd109815a3331988",
+          "count": 1
+         },
+         {
+          "descriptor": "Oregon",
+          "id": "6fcc4198762c4a7c807486c849fe94dd",
+          "count": 3
+         },
+         {
+          "descriptor": "Osaka",
+          "id": "90d84369498c480895f7c7f495000381",
+          "count": 7
+         },
+         {
+          "descriptor": "Oslo",
+          "id": "f66552d499054b56a67a79e3690f332d",
+          "count": 1
+         },
+         {
+          "descriptor": "Pennsylvania",
+          "id": "f620a79f2dc44473828b42881312de2b",
+          "count": 5
+         },
+         {
+          "descriptor": "Porto",
+          "id": "83a9a944a8a7499ab27a9df484b4548a",
+          "count": 2
+         },
+         {
+          "descriptor": "Praha",
+          "id": "55701e67dea74af99ac52246a20b3812",
+          "count": 7
+         },
+         {
+          "descriptor": "Puerto Rico",
+          "id": "23c0c7a08b674337bd67252e3648f2a9",
+          "count": 5
+         },
+         {
+          "descriptor": "Qinghai",
+          "id": "c35e53dce1624be182b195176bebb151",
+          "count": 1
+         },
+         {
+          "descriptor": "Quebec",
+          "id": "ef8a53af14534128b795fd55d75ec08b",
+          "count": 2
+         },
+         {
+          "descriptor": "Queensland",
+          "id": "fe22ac414d814113b975e4944a564b13",
+          "count": 6
+         },
+         {
+          "descriptor": "Rājasthān",
+          "id": "264a91376c38489d96fef858b7df876b",
+          "count": 1
+         },
+         {
+          "descriptor": "Region Metropolitana de Santiago",
+          "id": "ea75ae953e9d45ce87314070d8c528b0",
+          "count": 2
+         },
+         {
+          "descriptor": "Rhode Island",
+          "id": "4c2f08af9b834f13bf4c2d41679d222d",
+          "count": 4
+         },
+         {
+          "descriptor": "Riyadh",
+          "id": "a9b4429766264ac88ba45046ce44b654",
+          "count": 1
+         },
+         {
+          "descriptor": "Roma",
+          "id": "06665868b6b34a80931a9628313eee91",
+          "count": 1
+         },
+         {
+          "descriptor": "Saitama",
+          "id": "ddf3a50bfc5e4ea6b1f2de2d8fac94f9",
+          "count": 1
+         },
+         {
+          "descriptor": "Santo Domingo",
+          "id": "cc80e353b82f1000025c2910c9ba0000",
+          "count": 6
+         },
+         {
+          "descriptor": "São Paulo",
+          "id": "6177762425c54ca8aa31aac74fb08fad",
+          "count": 1
+         },
+         {
+          "descriptor": "Selangor",
+          "id": "1cd0701fc5b0456399ccf4865051a8e5",
+          "count": 8
+         },
+         {
+          "descriptor": "Seoul",
+          "id": "443e53d4f94a4547af860b67235f9942",
+          "count": 16
+         },
+         {
+          "descriptor": "Shandong",
+          "id": "396ab842754f4087af43c5e9c1d2a993",
+          "count": 2
+         },
+         {
+          "descriptor": "Shanghai",
+          "id": "12022932d53e4131959783deec185438",
+          "count": 32
+         },
+         {
+          "descriptor": "Shanxi",
+          "id": "85cf4bbeea6846c7a9fcb4d9b9858ac6",
+          "count": 1
+         },
+         {
+          "descriptor": "Sichuan",
+          "id": "e8d349befce64b698a7562c13a55bbd2",
+          "count": 4
+         },
+         {
+          "descriptor": "South Australia",
+          "id": "72de81fc3e6c414ebfbc8bb8f7a2c2c8",
+          "count": 1
+         },
+         {
+          "descriptor": "South Carolina",
+          "id": "1d2632a43d204a2799bcd38b57e8a26e",
+          "count": 7
+         },
+         {
+          "descriptor": "South Dakota",
+          "id": "745d76f06d2b41738aecee630c5888a0",
+          "count": 3
+         },
+         {
+          "descriptor": "Stockholm County",
+          "id": "e6ba1942c53645958c2958bbd17e1d1d",
+          "count": 4
+         },
+         {
+          "descriptor": "Taichung City",
+          "id": "a1fecd9c6fd345ee8ad6b5fcde4b187a",
+          "count": 1
+         },
+         {
+          "descriptor": "Taipei City",
+          "id": "c5684b475b7345d0839454b2a03c5d2d",
+          "count": 2
+         },
+         {
+          "descriptor": "Tamil Nādu",
+          "id": "058a7c64f4a043ad9dc148854028f375",
+          "count": 4
+         },
+         {
+          "descriptor": "Tasmania",
+          "id": "e532928533d343429da67e9c7399cdcc",
+          "count": 1
+         },
+         {
+          "descriptor": "Telangāna",
+          "id": "3cfc61cd0cf4100004b86c8483b80007",
+          "count": 39
+         },
+         {
+          "descriptor": "Tel Aviv District",
+          "id": "49914de6235944f18d05f57d58149203",
+          "count": 4
+         },
+         {
+          "descriptor": "Tennessee",
+          "id": "00044a0287144032bca6973ac0eedb3e",
+          "count": 10
+         },
+         {
+          "descriptor": "Texas",
+          "id": "fc77e3a1ab36487f9646d14f7242dd77",
+          "count": 17
+         },
+         {
+          "descriptor": "Tianjin",
+          "id": "c52bffa06ef94a53ac0e90a7708acaad",
+          "count": 1
+         },
+         {
+          "descriptor": "Tokyo",
+          "id": "6534030e79d54ac897646438ed66ac9a",
+          "count": 30
+         },
+         {
+          "descriptor": "Utah",
+          "id": "9bf006cfb5a44c51b84138e1a0e7d805",
+          "count": 12
+         },
+         {
+          "descriptor": "Uusimaa",
+          "id": "f7954aa327894e62bb6101b303c7754a",
+          "count": 3
+         },
+         {
+          "descriptor": "Vaud",
+          "id": "105d5cc97c2b48babd9611dcdc7fa4d4",
+          "count": 3
+         },
+         {
+          "descriptor": "Vermont",
+          "id": "7df7a0cb48724af7891cb70410546897",
+          "count": 3
+         },
+         {
+          "descriptor": "Verona",
+          "id": "0d30d46bb80c4af78b1517cc7b4b85f9",
+          "count": 1
+         },
+         {
+          "descriptor": "Victoria",
+          "id": "ab28d9dc175e444fa11c7c0f28f52e2c",
+          "count": 4
+         },
+         {
+          "descriptor": "Vienna",
+          "id": "eb8327b8071d4011ac36f81ce91c6dea",
+          "count": 1
+         },
+         {
+          "descriptor": "Virginia",
+          "id": "e0889a76c58d4fff9b54b80dadc49000",
+          "count": 10
+         },
+         {
+          "descriptor": "Vizcaya",
+          "id": "660c8e6ff53145a786f8fe090f666dd8",
+          "count": 1
+         },
+         {
+          "descriptor": "Washington",
+          "id": "de9b48948ef8421db97ddf4ea206e931",
+          "count": 4
+         },
+         {
+          "descriptor": "Wellington",
+          "id": "2fdf3084796d475ebc71ed8f1d17c01f",
+          "count": 2
+         },
+         {
+          "descriptor": "West Bengal",
+          "id": "45e48705169d4f589729d2a0190b53bb",
+          "count": 6
+         },
+         {
+          "descriptor": "Western Australia",
+          "id": "176b48f059cc4808b4d5ca033dfa986b",
+          "count": 4
+         },
+         {
+          "descriptor": "Western Cape",
+          "id": "1c99ad414d104c8cb9b55b82c6c42cc8",
+          "count": 1
+         },
+         {
+          "descriptor": "West Virginia",
+          "id": "dc5bc08fd91446bdbd108d98a19ac0ff",
+          "count": 3
+         },
+         {
+          "descriptor": "Wisconsin",
+          "id": "96f29b3353ac4653b1a860751618e36b",
+          "count": 6
+         },
+         {
+          "descriptor": "Wyoming",
+          "id": "0022bee925f740b0a078f707a1868642",
+          "count": 3
+         },
+         {
+          "descriptor": "Zaragoza",
+          "id": "1291aba6891c4736820829bac8ace3da",
+          "count": 1
+         },
+         {
+          "descriptor": "Zhejiang",
+          "id": "10ae0aa3144f4d1e9e3cf7b723439a3c",
+          "count": 1
+         },
+         {
+          "descriptor": "ٰĀmmān",
+          "id": "74de9193e5244e9a9334b6026f80c3cf",
+          "count": 1
+         }
+        ]
+       },
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Adelaide, South Australia, Australia",
+          "id": "ac0815d06a26100157050f7bfec70000",
+          "count": 1
+         },
+         {
+          "descriptor": "Ahmedabad, Gujarat, India",
+          "id": "6781e9a8d92c10015706cbcb88db0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Alajuela Coyol, Alajuela, Costa Rica",
+          "id": "46e16a2894571001570468c110ae0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Albany, New York, United States of America",
+          "id": "ac0815d06a26100156fdb44520530000",
+          "count": 3
+         },
+         {
+          "descriptor": "Albuquerque, New Mexico, United States of America",
+          "id": "729c1e621ebc100157076cc3b25f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Alcala de Henares, Madrid, Madrid, Spain",
+          "id": "ac0815d06a2610015710555de0f30000",
+          "count": 2
+         },
+         {
+          "descriptor": "Amman, Amman, Jordan",
+          "id": "7c3b6792fb8f10015717c49b51450000",
+          "count": 1
+         },
+         {
+          "descriptor": "Amsterdam, Noord-Holland, Netherlands",
+          "id": "729c1e621ebc1001571819ceb21f0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Annapolis, Maryland, United States of America",
+          "id": "6781e9a8d92c100156fb0f1a78b30000",
+          "count": 2
+         },
+         {
+          "descriptor": "Ann Arbor, Michigan, United States of America",
+          "id": "6781e9a8d92c100156fb99bf80ae0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Arlington, Virginia, United States of America",
+          "id": "729c1e621ebc1001570b43ca04000000",
+          "count": 2
+         },
+         {
+          "descriptor": "Athens, Attica, Greece",
+          "id": "29d8607cfa77100157171d2a9c590000",
+          "count": 1
+         },
+         {
+          "descriptor": "Atlanta, Georgia, United States of America",
+          "id": "7c3b6792fb8f1001570361baa7d60000",
+          "count": 1
+         },
+         {
+          "descriptor": "Auckland, Auckland, New Zealand",
+          "id": "7c3b6792fb8f1001570fb0bfbbde0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Augusta, Georgia, United States of America",
+          "id": "46e16a289457100156f9a28ff8c80000",
+          "count": 1
+         },
+         {
+          "descriptor": "Austin, Texas, United States of America",
+          "id": "ac0815d06a2610015700a8ec5a7f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Bakersfield, California, United States of America",
+          "id": "729c1e621ebc100156ffe163eae10000",
+          "count": 1
+         },
+         {
+          "descriptor": "Baltimore, Maryland, United States of America",
+          "id": "6781e9a8d92c100156fb16e82be30000",
+          "count": 2
+         },
+         {
+          "descriptor": "Bangalore , Karnataka, India",
+          "id": "29d8607cfa77100157108415dfa50000",
+          "count": 1
+         },
+         {
+          "descriptor": "Bangkok, Bangkok, Thailand",
+          "id": "200bd9c1fb9d100161967a4964a20000",
+          "count": 4
+         },
+         {
+          "descriptor": "Barcelona, Cataluña, Spain",
+          "id": "729c1e621ebc10015719f5fcc3d80000",
+          "count": 3
+         },
+         {
+          "descriptor": "Beijing, Beijing, China",
+          "id": "6781e9a8d92c100157092eb81f850000",
+          "count": 4
+         },
+         {
+          "descriptor": "Belgrade, Belgrade, Serbia",
+          "id": "46e16a2894571001570fad01b6600000",
+          "count": 3
+         },
+         {
+          "descriptor": "Berlin, Berlin, Germany",
+          "id": "ac0815d06a261001570cd19fd1380000",
+          "count": 1
+         },
+         {
+          "descriptor": "Bern, Canton de Berne, Switzerland",
+          "id": "ac0815d06a261001571098401bf30000",
+          "count": 1
+         },
+         {
+          "descriptor": "Beverly, Massachusetts, United States of America",
+          "id": "5dacafe313fc1001b48a3a419c700000",
+          "count": 1
+         },
+         {
+          "descriptor": "Bielefeld, Nordrhein-Westfalen, Germany",
+          "id": "375ba6d9f0de10019656351996990000",
+          "count": 1
+         },
+         {
+          "descriptor": "Bilbao, Bilbao, Spain",
+          "id": "729c1e621ebc10015719fe6645430000",
+          "count": 1
+         },
+         {
+          "descriptor": "Birmingham, Alabama, United States of America",
+          "id": "ac0815d06a26100156f5453ba9810000",
+          "count": 2
+         },
+         {
+          "descriptor": "Birmingham, West Midlands, United Kingdom",
+          "id": "ac0815d06a2610015711494391880000",
+          "count": 1
+         },
+         {
+          "descriptor": "Bogotá, Bogota, Colombia",
+          "id": "29d8607cfa771001570e2f008c1b0000",
+          "count": 11
+         },
+         {
+          "descriptor": "Boston, Massachusetts, United States of America",
+          "id": "ac0815d06a26100156fb49f74df90000",
+          "count": 6
+         },
+         {
+          "descriptor": "Boulder, Colorado, United States of America",
+          "id": "6781e9a8d92c100156f7ee9560e70000",
+          "count": 1
+         },
+         {
+          "descriptor": "Boxborough, Massachusetts, United States of America",
+          "id": "82f63cc45b8e10031b7e9c0d4ed60000",
+          "count": 4
+         },
+         {
+          "descriptor": "Brampton, Ontario, Canada",
+          "id": "7c3b6792fb8f1001570c9ce2b1d60000",
+          "count": 8
+         },
+         {
+          "descriptor": "Bratislava, Bratislava, Slovakia",
+          "id": "d12c54160d541001623ffa3ef1af0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Brattleboro, Vermont, United States of America",
+          "id": "46e16a289457100157017742a2550000",
+          "count": 1
+         },
+         {
+          "descriptor": "Bremem, Bremen, Germany",
+          "id": "586a24cf22061001965af77d14b60000",
+          "count": 2
+         },
+         {
+          "descriptor": "Brescia, Brescia, Italy",
+          "id": "97a12e6f127a1000b39ba6f6f3330000",
+          "count": 1
+         },
+         {
+          "descriptor": "Brisbane, Queensland, Australia",
+          "id": "729c1e621ebc1001570ec6f1e14a0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Brooklyn Center, Minnesota, United States of America",
+          "id": "ac0815d06a26100156fc04e8cf130000",
+          "count": 1
+         },
+         {
+          "descriptor": "Brooklyn Park, Minnesota, United States of America",
+          "id": "7c3b6792fb8f10015705d2be3eeb0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Brussels, Brussels, Belgium",
+          "id": "46e16a2894571001570bc3296c820000",
+          "count": 3
+         },
+         {
+          "descriptor": "Bucharest, Bucharest, Romania",
+          "id": "6781e9a8d92c1001570f26af2e5a0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Budapest, Budapest, Hungary",
+          "id": "29d8607cfa77100157173f65145f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Buenos Aires El Talar, Buenos Aires , Argentina",
+          "id": "7c3b6792fb8f1001570cf10f57470000",
+          "count": 1
+         },
+         {
+          "descriptor": "Buffalo, New York, United States of America",
+          "id": "ac0815d06a26100156fdd5e80d3a0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Caesarea, Haifa, Israel",
+          "id": "6781e9a8d92c1001570d7863e9220000",
+          "count": 7
+         },
+         {
+          "descriptor": "Cairo, Cairo, Egypt",
+          "id": "6781e9a8d92c1001570c107bb7db0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Canberra, Australian Capital Territory, Australia",
+          "id": "29d8607cfa771001570ee3cea2200000",
+          "count": 1
+         },
+         {
+          "descriptor": "Cape Town, Western Cape, South Africa",
+          "id": "7c3b6792fb8f10015719d287daa70000",
+          "count": 1
+         },
+         {
+          "descriptor": "Casablanca, Grand Casablanca, Morocco",
+          "id": "7c3b6792fb8f100157180e7c91070000",
+          "count": 1
+         },
+         {
+          "descriptor": "Chandigarh, Chandigarh, India",
+          "id": "6781e9a8d92c10015706a255e5d10000",
+          "count": 1
+         },
+         {
+          "descriptor": "Changchun, Jilin, China",
+          "id": "7c3b6792fb8f1001571451c3718f0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Changzhou, Jiangsu, China",
+          "id": "ac0815d06a261001570a398ec3260000",
+          "count": 15
+         },
+         {
+          "descriptor": "Charleston, South Carolina, United States of America",
+          "id": "46e16a289457100157001a53f5dd0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Charlotte, North Carolina, United States of America",
+          "id": "729c1e621ebc10015708283638dd0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Charlottesville, Virginia, United States of America",
+          "id": "6781e9a8d92c1001570185e0bd050000",
+          "count": 2
+         },
+         {
+          "descriptor": "Chengdu, Sichuan, China",
+          "id": "6781e9a8d92c1001570b0b1663cb0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Chennai Kilpaak, Tamil Nadu, India",
+          "id": "7c3b6792fb8f10015711b0f7e2c60000",
+          "count": 2
+         },
+         {
+          "descriptor": "Chicago, Illinois, United States of America",
+          "id": "29d8607cfa7710015703fa39e2110000",
+          "count": 4
+         },
+         {
+          "descriptor": "Christchurch, Canterbury, New Zealand",
+          "id": "6781e9a8d92c10015705eec0945a0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Cincinnati, Ohio, United States of America",
+          "id": "6781e9a8d92c100156febbf020450000",
+          "count": 1
+         },
+         {
+          "descriptor": "Ciudad Juarez, Chihuahua, Mexico",
+          "id": "7c3b6792fb8f1001570e57823d1a0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Cleveland, Ohio, United States of America",
+          "id": "ac0815d06a26100156fec91a32780000",
+          "count": 4
+         },
+         {
+          "descriptor": "Coimbatore, Tamil Nadu, India",
+          "id": "6781e9a8d92c10015707ed1ae3ee0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Columbia, Missouri, United States of America",
+          "id": "46e16a289457100156fc850a50bb0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Columbia, South Carolina, United States of America",
+          "id": "729c1e621ebc10015709e582a6e70000",
+          "count": 2
+         },
+         {
+          "descriptor": "Columbus, Ohio, United States of America",
+          "id": "6781e9a8d92c100156feccc58f230000",
+          "count": 2
+         },
+         {
+          "descriptor": "Concord, New Hampshire, United States of America",
+          "id": "7c3b6792fb8f10015706bdd8c2430000",
+          "count": 1
+         },
+         {
+          "descriptor": "Copenhagen, Hovedstaden, Denmark",
+          "id": "6781e9a8d92c1001570bf1da89910000",
+          "count": 1
+         },
+         {
+          "descriptor": "Dalian, Liaoning, China",
+          "id": "729c1e621ebc100157145cbc57a20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Dallas, Texas, United States of America",
+          "id": "7c3b6792fb8f1001570a805f84a50000",
+          "count": 6
+         },
+         {
+          "descriptor": "Danvers, Massachusetts, United States of America",
+          "id": "6781e9a8d92c100156fb568a31330000",
+          "count": 5
+         },
+         {
+          "descriptor": "Dayton, Ohio, United States of America",
+          "id": "6781e9a8d92c100156fed493fe310000",
+          "count": 1
+         },
+         {
+          "descriptor": "Deggendorf, Bavaria, Germany",
+          "id": "6781e9a8d92c1001570cb3e5a95f0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Des Moines, Iowa, United States of America",
+          "id": "6781e9a8d92c100156fa75e95fb70000",
+          "count": 4
+         },
+         {
+          "descriptor": "Detroit, Michigan, United States of America",
+          "id": "29d8607cfa7710015705a6dbdd560000",
+          "count": 3
+         },
+         {
+          "descriptor": "Dexter, Michigan, United States of America",
+          "id": "f8e6212938021001188d62a101210000",
+          "count": 1
+         },
+         {
+          "descriptor": "Dhaka, Dhaka, Bangladesh",
+          "id": "46e16a289457100157054a99b4560000",
+          "count": 1
+         },
+         {
+          "descriptor": "Dortmund, Nordrhein-Westfalen, Germany",
+          "id": "e3ede9b8e9b21001963c822de5990000",
+          "count": 1
+         },
+         {
+          "descriptor": "Dover, Delaware, United States of America",
+          "id": "729c1e621ebc1001570241a390e00000",
+          "count": 1
+         },
+         {
+          "descriptor": "Dublin, County Dublin, Ireland",
+          "id": "6781e9a8d92c1001570d411bf7fb0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Duluth, Minnesota, United States of America",
+          "id": "29d8607cfa77100157062c4965f70000",
+          "count": 1
+         },
+         {
+          "descriptor": "Durban, Kwz Zulu Natal, South Africa",
+          "id": "d12c54160d541001626a5e0d7e5e0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Düsseldorf, North Rhine Westphalia, Germany",
+          "id": "29d8607cfa7710015716fd57a41a0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Eatontown, New Jersey, United States of America",
+          "id": "29d8607cfa77100157073d66a6050000",
+          "count": 1
+         },
+         {
+          "descriptor": "Edinburgh, Scotland, United Kingdom",
+          "id": "ac0815d06a2610015711615efa720000",
+          "count": 2
+         },
+         {
+          "descriptor": "Edmonton, Alberta, Canada",
+          "id": "29d8607cfa771001570c9cc2408a0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Eindhoven, Noord-Brabant, Netherlands",
+          "id": "729c1e621ebc1001571842b88fa10000",
+          "count": 5
+         },
+         {
+          "descriptor": "El Paso, Texas, United States of America",
+          "id": "46e16a28945710015700cf2a69890000",
+          "count": 2
+         },
+         {
+          "descriptor": "Evansville, Indiana, United States of America",
+          "id": "ac0815d06a26100156fa2b336fd80000",
+          "count": 1
+         },
+         {
+          "descriptor": "Fargo, North Dakota, United States of America",
+          "id": "7c3b6792fb8f100157087811e3870000",
+          "count": 1
+         },
+         {
+          "descriptor": "Fayetteville, Arkansas, United States of America",
+          "id": "ac0815d06a26100156f5da0544e20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Fellbach, Baden Württemberg, Germany",
+          "id": "ac0815d06a261001570cb261ff0a0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Florence, Firenze, Italy",
+          "id": "0516b8f287a4100204a20c1575870000",
+          "count": 1
+         },
+         {
+          "descriptor": "Fort Lauderdale, Florida, United States of America",
+          "id": "7c3b6792fb8f100157028e8dfebb0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Fort Worth, Texas, United States of America",
+          "id": "729c1e621ebc1001570a9c3338200000",
+          "count": 4
+         },
+         {
+          "descriptor": "Freiburg im Breisgau, Baden-Württemberg, Germany",
+          "id": "539777ed785d100196753faa5ca90000",
+          "count": 1
+         },
+         {
+          "descriptor": "Fresno, California, United States of America",
+          "id": "6781e9a8d92c100156f66b46b7460000",
+          "count": 3
+         },
+         {
+          "descriptor": "Fridley, Minnesota, United States of America",
+          "id": "729c1e621ebc10015705fd0d1b3f0000",
+          "count": 8
+         },
+         {
+          "descriptor": "Fukuoka, Fukuoka, Japan",
+          "id": "6781e9a8d92c10015708641880820000",
+          "count": 3
+         },
+         {
+          "descriptor": "Fuzhou, Fujian, China",
+          "id": "729c1e621ebc100157130486428d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Galway, County Galway, Ireland",
+          "id": "729c1e621ebc100157170f05dd6b0000",
+          "count": 20
+         },
+         {
+          "descriptor": "Geelong, Victoria, Australia",
+          "id": "94ccc75a8875101703ea138898f10000",
+          "count": 1
+         },
+         {
+          "descriptor": "Geleen, Limburg, Netherlands",
+          "id": "42fe7c7b6eb810152f876f6bf7b60000",
+          "count": 5
+         },
+         {
+          "descriptor": "Glasgow, Lanarkshire, United Kingdom",
+          "id": "12d5955faeeb1000b3918768fa350000",
+          "count": 1
+         },
+         {
+          "descriptor": "Gold Coast, Queensland, Australia",
+          "id": "f46b194f84bc1001abcbea8176a10000",
+          "count": 1
+         },
+         {
+          "descriptor": "Göttingen, Niedersachsen, Germany",
+          "id": "586a24cf22061001965b4d91e7300000",
+          "count": 1
+         },
+         {
+          "descriptor": "Grand Rapids, Michigan, United States of America",
+          "id": "729c1e621ebc10015705771dd0410000",
+          "count": 1
+         },
+         {
+          "descriptor": "Green Bay, Wisconsin, United States of America",
+          "id": "46e16a2894571001570265111ef60000",
+          "count": 1
+         },
+         {
+          "descriptor": "Greenville, North Carolina, United States of America",
+          "id": "29d8607cfa77100157088bc260e50000",
+          "count": 1
+         },
+         {
+          "descriptor": "Greenville, South Carolina, United States of America",
+          "id": "ac0815d06a26100157003b9934c90000",
+          "count": 2
+         },
+         {
+          "descriptor": "Guangzhou, Guangdong, China",
+          "id": "ac0815d06a2610015709729767810000",
+          "count": 1
+         },
+         {
+          "descriptor": "Gurgaon, Haryana, India",
+          "id": "ac0815d06a2610015706e25722060000",
+          "count": 7
+         },
+         {
+          "descriptor": "Hamburg, Hamburg, Germany",
+          "id": "46e16a2894571001570cd80d159e0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Hangzhou, Zhejiang, China",
+          "id": "ac0815d06a261001570b4940cdea0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Hannover, Niedersachsen, Germany",
+          "id": "375ba6d9f0de10019655e03a9ebc0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Hanoi, Hanoi, Vietnam",
+          "id": "7c3b6792fb8f1001570ffbce8ba30000",
+          "count": 3
+         },
+         {
+          "descriptor": "Hartford, Connecticut, United States of America",
+          "id": "729c1e621ebc1001570216f3a8300000",
+          "count": 3
+         },
+         {
+          "descriptor": "Heerlen, Limburg, Netherlands",
+          "id": "7c3b6792fb8f100157182e58e3300000",
+          "count": 14
+         },
+         {
+          "descriptor": "Heidelberg, Baden-Württemberg, Germany",
+          "id": "d15d62f5587a1001969574ee6f2b0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Helsinki, Uusimaa, Finland",
+          "id": "ac0815d06a261001570c3136dcb60000",
+          "count": 3
+         },
+         {
+          "descriptor": "Herzliya, Tel Aviv, Israel",
+          "id": "6781e9a8d92c1001570d893e9b9a0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Hobart, Tasmania, Australia",
+          "id": "ac0815d06a26100157051fbcf5770000",
+          "count": 1
+         },
+         {
+          "descriptor": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+          "id": "29d8607cfa77100157103f0890580000",
+          "count": 8
+         },
+         {
+          "descriptor": "Hong Kong, Hong Kong",
+          "id": "46e16a2894571001570b7f4149cc0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Honolulu, Hawaii, United States of America",
+          "id": "7c3b6792fb8f100157039552ec600000",
+          "count": 1
+         },
+         {
+          "descriptor": "Houston, Texas, United States of America",
+          "id": "46e16a28945710015700fbae2f850000",
+          "count": 4
+         },
+         {
+          "descriptor": "Hyderabad, Andhra Pradesh, India",
+          "id": "6781e9a8d92c100157064aa839500000",
+          "count": 2
+         },
+         {
+          "descriptor": "Indianapolis, Indiana, United States of America",
+          "id": "7c3b6792fb8f1001570409b8bf720000",
+          "count": 2
+         },
+         {
+          "descriptor": "Iowa City, Iowa, United States of America",
+          "id": "46e16a289457100156fa82e12ad10000",
+          "count": 1
+         },
+         {
+          "descriptor": "Irvine, California, United States of America",
+          "id": "29d8607cfa77100157008100b2f60000",
+          "count": 3
+         },
+         {
+          "descriptor": "Istanbul, Istanbul, Türkiye",
+          "id": "29d8607cfa771001571b05d4ef9e0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Izmir, Izmir, Türkiye",
+          "id": "729c1e621ebc1001571ae0addb6d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Jacksonville, Florida, United States of America",
+          "id": "ac0815d06a26100156f8f0f21e4f0000",
+          "count": 7
+         },
+         {
+          "descriptor": "Jaipur, Rajasthan, India",
+          "id": "46e16a28945710015707d8e822500000",
+          "count": 1
+         },
+         {
+          "descriptor": "Jeddah, Makkah, Saudi Arabia",
+          "id": "46e16a2894571001570f933511560000",
+          "count": 1
+         },
+         {
+          "descriptor": "Johor Bahru, Johor, Malaysia",
+          "id": "ac0815d06a2610015705a65dacd50000",
+          "count": 2
+         },
+         {
+          "descriptor": "Kansas City, Kansas, United States of America",
+          "id": "7c3b6792fb8f100157045bf0a5d90000",
+          "count": 2
+         },
+         {
+          "descriptor": "Kansas City, Missouri, United States of America",
+          "id": "729c1e621ebc100157065b5ea08c0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Knoxville, Tennessee, United States of America",
+          "id": "29d8607cfa771001570a79567a930000",
+          "count": 1
+         },
+         {
+          "descriptor": "Kochi, Kerala, India",
+          "id": "46e16a289457100157072acd1d490000",
+          "count": 2
+         },
+         {
+          "descriptor": "Kolkata, West Bengal, India",
+          "id": "29d8607cfa771001571250f0cb650000",
+          "count": 6
+         },
+         {
+          "descriptor": "Koln, North Rhine Westphalia, Germany",
+          "id": "46e16a2894571001570d0345569e0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Kulim, Kedah, Malaysia",
+          "id": "2393e8c586e71011fb43f1cd5e190000",
+          "count": 11
+         },
+         {
+          "descriptor": "Kwangju, Gwangju, Korea",
+          "id": "46e16a28945710015705839fadd60000",
+          "count": 1
+         },
+         {
+          "descriptor": "Lafayette, Colorado, United States of America",
+          "id": "29d8607cfa771001570229ef565d0000",
+          "count": 19
+         },
+         {
+          "descriptor": "Lansing, Michigan, United States of America",
+          "id": "7c3b6792fb8f1001570597dd23610000",
+          "count": 1
+         },
+         {
+          "descriptor": "Las Vegas, Nevada, United States of America",
+          "id": "729c1e621ebc10015706a978d2e10000",
+          "count": 1
+         },
+         {
+          "descriptor": "Lausanne, Vaud, Switzerland",
+          "id": "46e16a28945710015710b7a5a8d50000",
+          "count": 3
+         },
+         {
+          "descriptor": "Lexington, Kentucky, United States of America",
+          "id": "29d8607cfa7710015704afd341fb0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Lincoln, Nebraska, United States of America",
+          "id": "7c3b6792fb8f100157069dfb61f60000",
+          "count": 1
+         },
+         {
+          "descriptor": "Lisboa, Lisboa, Portugal",
+          "id": "46e16a2894571001570f1a8562870000",
+          "count": 5
+         },
+         {
+          "descriptor": "Lo Barnechea, Santiago , Chile",
+          "id": "29d8607cfa771001570df5e8edfe0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Loma Linda, California, United States of America",
+          "id": "6781e9a8d92c100156f684792e7e0000",
+          "count": 1
+         },
+         {
+          "descriptor": "London, London, United Kingdom",
+          "id": "29d8607cfa771001571b92552e250000",
+          "count": 8
+         },
+         {
+          "descriptor": "Long Island, New York, United States of America",
+          "id": "6781e9a8d92c100156fde110d79e0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Los Angeles, California, United States of America",
+          "id": "46e16a289457100156f69caa5dd00000",
+          "count": 7
+         },
+         {
+          "descriptor": "Louisville, Kentucky, United States of America",
+          "id": "29d8607cfa7710015704b83c49b30000",
+          "count": 3
+         },
+         {
+          "descriptor": "Maastricht, Limburg, Netherlands",
+          "id": "7c3b6792fb8f10015718405ba5780000",
+          "count": 4
+         },
+         {
+          "descriptor": "Macquarie Park, New South Wales, Australia",
+          "id": "ac0815d06a2610015704f50d228d0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Madrid, Madrid, Spain",
+          "id": "29d8607cfa771001571a5e5ddca30000",
+          "count": 4
+         },
+         {
+          "descriptor": "Madurai, Tamil Nadu, India",
+          "id": "46e16a289457100157080088ee520000",
+          "count": 1
+         },
+         {
+          "descriptor": "Manchester, Manchester, United Kingdom",
+          "id": "d62590e251a0100164f09718f36d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Manhattan, New York, United States of America",
+          "id": "29d8607cfa7710015707ee51655b0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Manila, National Capital Region, Philippines",
+          "id": "6781e9a8d92c10015705fe5d9b200000",
+          "count": 1
+         },
+         {
+          "descriptor": "Mannheim, Baden-Württemberg, Germany",
+          "id": "d15d62f5587a10019695865a346d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Matsuyama-shi, Ehime, Japan",
+          "id": "729c1e621ebc10015712229a38da0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Melbourne, Florida, United States of America",
+          "id": "ac0815d06a26100156f90efae40b0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Melbourne, Victoria, Australia",
+          "id": "729c1e621ebc1001570eeb9e292e0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Memphis, Tennessee, United States of America",
+          "id": "ac0815d06a261001570081df56c50000",
+          "count": 3
+         },
+         {
+          "descriptor": "Menlo Park, California, United States of America",
+          "id": "6781e9a8d92c100156f6a1eeca5a0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Mesa, Arizona, United States of America",
+          "id": "6781e9a8d92c100156f59d4cdefd0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Miami, Florida, United States of America",
+          "id": "46e16a289457100156f9170d4dfc0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Milano, Lombardia, Italy",
+          "id": "6781e9a8d92c1001570dc25d2c1e0000",
+          "count": 6
+         },
+         {
+          "descriptor": "Milwaukee, Wisconsin, United States of America",
+          "id": "46e16a2894571001570277190e910000",
+          "count": 4
+         },
+         {
+          "descriptor": "Minneapolis, Minnesota, United States of America",
+          "id": "ac0815d06a26100156fc43f6c3b70000",
+          "count": 18
+         },
+         {
+          "descriptor": "Mirandola, Emilia Romagna, Italy",
+          "id": "729c1e621ebc10015717700785d90000",
+          "count": 1
+         },
+         {
+          "descriptor": "Mollsfeld, Meerbusch, Germany",
+          "id": "729c1e621ebc10015716b553b1910000",
+          "count": 5
+         },
+         {
+          "descriptor": "Montgomery, Alabama, United States of America",
+          "id": "46e16a289457100156f5833b99cb0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Montreal, Quebec, Canada",
+          "id": "6781e9a8d92c10015702f9fec7750000",
+          "count": 1
+         },
+         {
+          "descriptor": "Morgantown, West Virginia, United States of America",
+          "id": "46e16a2894571001570242c192a10000",
+          "count": 1
+         },
+         {
+          "descriptor": "Mounds View, Minnesota, United States of America",
+          "id": "46e16a289457100156fc4b38c99d0000",
+          "count": 13
+         },
+         {
+          "descriptor": "Mountain View, California, United States of America",
+          "id": "729c1e621ebc100157008b150c8b0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Mumbai, Maharashtra, India",
+          "id": "ac0815d06a26100157077e9739370000",
+          "count": 6
+         },
+         {
+          "descriptor": "Nagoya, Aichi, Japan",
+          "id": "729c1e621ebc100157121996529f0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Nairobi, Nairobi, Kenya",
+          "id": "6781e9a8d92c1001570e11b5dc350000",
+          "count": 1
+         },
+         {
+          "descriptor": "Nanakramguda, Hyderabad, India",
+          "id": "7c3b6792fb8f10015710b02713160000",
+          "count": 39
+         },
+         {
+          "descriptor": "Nashville, Tennessee, United States of America",
+          "id": "7c3b6792fb8f1001570a593ea61e0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Neuchatel, Neuenburg, Switzerland",
+          "id": "539777ed785d10019677b7eb01640000",
+          "count": 1
+         },
+         {
+          "descriptor": "New Brunswick, New Jersey, United States of America",
+          "id": "729c1e621ebc10015707387babdd0000",
+          "count": 1
+         },
+         {
+          "descriptor": "New Haven, Connecticut, United States of America",
+          "id": "6781e9a8d92c100156f8613262240000",
+          "count": 1
+         },
+         {
+          "descriptor": "New Orleans, Louisiana, United States of America",
+          "id": "ac0815d06a26100156faf48d4f070000",
+          "count": 2
+         },
+         {
+          "descriptor": "New York, New York, United States of America",
+          "id": "6781e9a8d92c100156fdf9b61fb40000",
+          "count": 2
+         },
+         {
+          "descriptor": "Norfolk, Virginia, United States of America",
+          "id": "29d8607cfa771001570bd87799770000",
+          "count": 1
+         },
+         {
+          "descriptor": "North Haven, Connecticut, United States of America",
+          "id": "729c1e621ebc100157022f9a3c710000",
+          "count": 7
+         },
+         {
+          "descriptor": "Okayama-shi, Okayama, Japan",
+          "id": "6781e9a8d92c10015708cde2769a0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Omaha, Nebraska, United States of America",
+          "id": "729c1e621ebc10015706a10f4faf0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Orlando, Florida, United States of America",
+          "id": "6781e9a8d92c100156f92c99ed4f0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Osaka, Osaka, Japan",
+          "id": "29d8607cfa7710015712dc33d7060000",
+          "count": 7
+         },
+         {
+          "descriptor": "Oslo, Oslo, Norway",
+          "id": "46e16a2894571001570e98237eba0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Palm Springs, California, United States of America",
+          "id": "6781e9a8d92c100156f7065af8cb0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Panama City, Florida, United States of America",
+          "id": "ac0815d06a26100156f943d803bd0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Paris, Île de France, France",
+          "id": "6781e9a8d92c1001570ca4e114dc0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Pensacola, Florida, United States of America",
+          "id": "46e16a289457100156f94bfab2460000",
+          "count": 3
+         },
+         {
+          "descriptor": "Perth, Western Australia, Australia",
+          "id": "46e16a2894571001570539c7994c0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Petaling Jaya, Selangor, Malaysia",
+          "id": "46e16a28945710015705d11c99900000",
+          "count": 8
+         },
+         {
+          "descriptor": "Phoenix, Arizona, United States of America",
+          "id": "7c3b6792fb8f100156ff746139bc0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Pittsburgh, Pennsylvania, United States of America",
+          "id": "ac0815d06a26100156ff9715d7690000",
+          "count": 2
+         },
+         {
+          "descriptor": "Pointe-Claire, Quebec, Canada",
+          "id": "729c1e621ebc1001570cc86935fb0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Ponce, Puerto Rico, United States of America",
+          "id": "6781e9a8d92c100156fff3c16e290000",
+          "count": 3
+         },
+         {
+          "descriptor": "Pont-de-Claix, Rhône Alpes, France",
+          "id": "46e16a2894571001570c835e4ea50000",
+          "count": 1
+         },
+         {
+          "descriptor": "Poppendorf, Mecklenburg-Vorpommern, Germany",
+          "id": "ac0815d06a261001570d0c7f4f330000",
+          "count": 1
+         },
+         {
+          "descriptor": "Portland, Maine, United States of America",
+          "id": "ac0815d06a26100156fb0c9238dc0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Porto, Porto, Portugal",
+          "id": "29d8607cfa7710015719244679ce0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Prague, Hlavni Mesto Praha, Czech Republic",
+          "id": "46e16a2894571001570be5fb4a850000",
+          "count": 6
+         },
+         {
+          "descriptor": "Prosecka, Hlavni Mesto Praha, Czech Republic",
+          "id": "6781e9a8d92c1001570bea0b80a80000",
+          "count": 1
+         },
+         {
+          "descriptor": "Providence, Rhode Island, United States of America",
+          "id": "46e16a2894571001570010b6368a0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Qingdao, Shandong, China",
+          "id": "6781e9a8d92c1001570ae3fdfb420000",
+          "count": 2
+         },
+         {
+          "descriptor": "Rapid City, South Dakota, United States of America",
+          "id": "ac0815d06a26100157004d029a9d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Reno, Nevada, United States of America",
+          "id": "29d8607cfa7710015706f0ff6b5a0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Richmond, Victoria, Australia",
+          "id": "7c3b6792fb8f1001570ef937a8d90000",
+          "count": 1
+         },
+         {
+          "descriptor": "Richmond, Virginia, United States of America",
+          "id": "46e16a28945710015701e1bfa5620000",
+          "count": 1
+         },
+         {
+          "descriptor": "Riverside, California, United States of America",
+          "id": "46e16a289457100156f72f6214870000",
+          "count": 2
+         },
+         {
+          "descriptor": "Riyadh, Riyadh, Saudi Arabia",
+          "id": "6781e9a8d92c1001570fa0947fbe0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Rochester, Minnesota, United States of America",
+          "id": "729c1e621ebc100157061e14dd3e0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Rochester, New York, United States of America",
+          "id": "ac0815d06a26100156fe2534bb600000",
+          "count": 1
+         },
+         {
+          "descriptor": "Rolo, Emilia Romagna, Italy",
+          "id": "6781e9a8d92c1001570db186e8e00000",
+          "count": 1
+         },
+         {
+          "descriptor": "Rome, Lazio, Italy",
+          "id": "46e16a2894571001570dbd8bb3fb0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Rostock, Mecklenburg-Vorpommern, Germany",
+          "id": "586a24cf22061001965b2373e2660000",
+          "count": 1
+         },
+         {
+          "descriptor": "Sacramento, California, United States of America",
+          "id": "46e16a289457100156f7390242540000",
+          "count": 6
+         },
+         {
+          "descriptor": "Salt Lake City, Utah, United States of America",
+          "id": "7c3b6792fb8f1001570b21825c990000",
+          "count": 8
+         },
+         {
+          "descriptor": "San Antonio, Texas, United States of America",
+          "id": "6781e9a8d92c1001570131a9b7c70000",
+          "count": 2
+         },
+         {
+          "descriptor": "San Diego, California, United States of America",
+          "id": "7c3b6792fb8f10015701115b09a60000",
+          "count": 2
+         },
+         {
+          "descriptor": "San Francisco, California, United States of America",
+          "id": "6781e9a8d92c100156f74e61c9ef0000",
+          "count": 5
+         },
+         {
+          "descriptor": "San Isidro, Santo Domingo, Dominican Republic",
+          "id": "6781e9a8d92c100157047b599c460000",
+          "count": 6
+         },
+         {
+          "descriptor": "San Jose, California, United States of America",
+          "id": "7c3b6792fb8f100157012aa424610000",
+          "count": 2
+         },
+         {
+          "descriptor": "San Juan, Puerto Rico, United States of America",
+          "id": "6781e9a8d92c100156fffc2e39c20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Santa Ana, California, United States of America",
+          "id": "729c1e621ebc10015701491c551d0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Sao Paulo, Sao Paulo, Brazil",
+          "id": "200bd9c1fb9d10015e41546263f50000",
+          "count": 1
+         },
+         {
+          "descriptor": "São Sebastião do Paraíso, Minas Gerais, Brazil",
+          "id": "200bd9c1fb9d10015d33c82e66300000",
+          "count": 2
+         },
+         {
+          "descriptor": "Savannah, Georgia, United States of America",
+          "id": "ac0815d06a26100156f9be6295480000",
+          "count": 1
+         },
+         {
+          "descriptor": "Seattle, Washington, United States of America",
+          "id": "6781e9a8d92c1001570206913cf00000",
+          "count": 1
+         },
+         {
+          "descriptor": "Seoul, Seoul, Korea",
+          "id": "46e16a28945710015705935066380000",
+          "count": 16
+         },
+         {
+          "descriptor": "Shanghai, Shanghai, China",
+          "id": "46e16a2894571001570afe0acfac0000",
+          "count": 32
+         },
+         {
+          "descriptor": "Shenyang City, Liaoning, China",
+          "id": "7c3b6792fb8f10015714693257060000",
+          "count": 1
+         },
+         {
+          "descriptor": "Shijiazhuang, Hebei, China",
+          "id": "ac0815d06a2610015709dd0300e40000",
+          "count": 1
+         },
+         {
+          "descriptor": "Shintoshin Meijiyasudaseimeisaitama, Saitama, Japan",
+          "id": "ac0815d06a2610015708e54977820000",
+          "count": 1
+         },
+         {
+          "descriptor": "Shreveport, Louisiana, United States of America",
+          "id": "6781e9a8d92c100156faf70f8fbf0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Singapore, Singapore, Singapore",
+          "id": "46e16a289457100157061b8967e80000",
+          "count": 6
+         },
+         {
+          "descriptor": "Springfield, Massachusetts, United States of America",
+          "id": "46e16a289457100156fb828450a20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Srinagar, Jammu and Kashmir, India",
+          "id": "729c1e621ebc10015710b2fc3e5e0000",
+          "count": 1
+         },
+         {
+          "descriptor": "St. Louis, Missouri, United States of America",
+          "id": "ac0815d06a26100156fcb6b308840000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Alabama, United States of America",
+          "id": "752562537a431000eaf34c9cb5ac0000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Alaska, United States of America",
+          "id": "752562537a431000eaf367284b990000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Arizona, United States of America",
+          "id": "a97babffeeca1000eb007e6071860000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Arkansas, United States of America",
+          "id": "ca40577468c61000eaff3772cff50000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of California, United States of America",
+          "id": "4a3f605dd54b1000eae9a85f00110000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Colorado, United States of America",
+          "id": "84036fd879ae1000eadfacf764910000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Connecticut, United States of America",
+          "id": "c71b736f9fc81000eaa8398465d30000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Delaware, United States of America",
+          "id": "a97babffeeca1000eb010595761a0000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Florida, United States of America",
+          "id": "4a3f605dd54b1000eaea24e8f18c0000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Georgia, United States of America",
+          "id": "84036fd879ae1000eae01f8429190000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Hawaii, United States of America",
+          "id": "84036fd879ae1000eae036ef9f030000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Idaho, United States of America",
+          "id": "a97babffeeca1000eb017411110f0000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Illinois, United States of America",
+          "id": "752562537a431000eaf4885b537a0000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Indiana, United States of America",
+          "id": "4a3f605dd54b1000eaea92fbb6930000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Iowa, United States of America",
+          "id": "4a3f605dd54b1000eaeaa3d30aae0000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Kansas, United States of America",
+          "id": "4a3f605dd54b1000eaeab54254df0000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Kentucky, United States of America",
+          "id": "4a3f605dd54b1000eaeac618ea080000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Louisiana, United States of America",
+          "id": "ca40577468c61000eb007eb7b1a90000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Maine, United States of America",
+          "id": "752562537a431000eaf4f36e80700000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Maryland, United States of America",
+          "id": "4a3f605dd54b1000eaeafd7285c40000",
+          "count": 4
+         },
+         {
+          "descriptor": "State of Massachusetts, United States of America",
+          "id": "c71b736f9fc81000eaa96577a8f00000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Michigan, United States of America",
+          "id": "752562537a431000eaf52a2dc95c0000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Minnesota, United States of America",
+          "id": "84036fd879ae1000eae11c48a87c0000",
+          "count": 4
+         },
+         {
+          "descriptor": "State of Mississippi, United States of America",
+          "id": "ca40577468c61000eb00f1a76ad60000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Missouri, United States of America",
+          "id": "a97babffeeca1000eb02692a4bc20000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Montana, United States of America",
+          "id": "84036fd879ae1000eae15983c64c0000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Nebraska, United States of America",
+          "id": "4a3f605dd54b1000eaeb871d2f100000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Nevada, United States of America",
+          "id": "752562537a431000eaf5a41c572a0000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of New Hampshire, United States of America",
+          "id": "84036fd879ae1000eae1962655db0000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of New Jersey, United States of America",
+          "id": "a97babffeeca1000eb02d1240c7c0000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of New Mexico, United States of America",
+          "id": "4a3f605dd54b1000eaebd98650640000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of New York, United States of America",
+          "id": "ca40577468c61000eb0192f4c4c20000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of North Carolina, United States of America",
+          "id": "84036fd879ae1000eae1e5fae8bd0000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of North Dakota, United States of America",
+          "id": "4a3f605dd54b1000eaec146d4d220000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Ohio, United States of America",
+          "id": "c71b736f9fc81000eaaa7dda701e0000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Oklahoma, United States of America",
+          "id": "4a3f605dd54b1000eaec392283c40000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Oregon, United States of America",
+          "id": "84036fd879ae1000eae2336dc71e0000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Pennsylvania, United States of America",
+          "id": "84036fd879ae1000eae249092bd90000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Rhode Island, United States of America",
+          "id": "c71b736f9fc81000eaaadf33d9d40000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of South Carolina, United States of America",
+          "id": "a97babffeeca1000eb03a5e08ef00000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of South Dakota, United States of America",
+          "id": "4a3f605dd54b1000eaecadb2cdd40000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Tennessee, United States of America",
+          "id": "ca40577468c61000eb02672525f60000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Texas, United States of America",
+          "id": "752562537a431000eaf6db3f3e8c0000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of Utah, United States of America",
+          "id": "c71b736f9fc81000eaab3b09a4220000",
+          "count": 4
+         },
+         {
+          "descriptor": "State of Vermont, United States of America",
+          "id": "752562537a431000eaf6ffe086ff0000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Virginia, United States of America",
+          "id": "ca40577468c61000eb02b236fbce0000",
+          "count": 4
+         },
+         {
+          "descriptor": "State of Washington, United States of America",
+          "id": "4a3f605dd54b1000eaed1cd680b30000",
+          "count": 3
+         },
+         {
+          "descriptor": "State of West Virginia, United States of America",
+          "id": "752562537a431000eaf737dd5bdf0000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Wisconsin, United States of America",
+          "id": "752562537a431000eaf74bb7fa650000",
+          "count": 2
+         },
+         {
+          "descriptor": "State of Wyoming, United States of America",
+          "id": "ca40577468c61000eb02fcb47b2f0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Stockholm, Stockholm, Sweden",
+          "id": "729c1e621ebc1001571a4f8f7a950000",
+          "count": 4
+         },
+         {
+          "descriptor": "Stockton, California, United States of America",
+          "id": "46e16a289457100156f7bf88d1e90000",
+          "count": 1
+         },
+         {
+          "descriptor": "Stuttgart, Baden-Württemberg, Germany",
+          "id": "751413efa5851001967a6dfaca490000",
+          "count": 1
+         },
+         {
+          "descriptor": "Swedesboro, New Jersey, United States of America",
+          "id": "729c1e621ebc100157075bef65df0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Sydney, New South Wales, Australia",
+          "id": "46e16a28945710015704fb455c6a0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Syracuse, New York, United States of America",
+          "id": "729c1e621ebc10015707f655cf250000",
+          "count": 1
+         },
+         {
+          "descriptor": "Taguig City, National Capital Region, Philippines",
+          "id": "29d8607cfa77100157101463be3c0000",
+          "count": 8
+         },
+         {
+          "descriptor": "Taichung, Taichung, Taiwan",
+          "id": "729c1e621ebc100157154ffd69160000",
+          "count": 1
+         },
+         {
+          "descriptor": "Taipei, Taipei, Taiwan",
+          "id": "ac0815d06a261001570b97f88d7e0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Taiyuan, Shanxi, China",
+          "id": "29d8607cfa771001571508fdc0c20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Tallahassee, Florida, United States of America",
+          "id": "6781e9a8d92c100156f96c3d72170000",
+          "count": 2
+         },
+         {
+          "descriptor": "Tempe, Arizona, United States of America",
+          "id": "6781e9a8d92c100156f5b24fc8320000",
+          "count": 3
+         },
+         {
+          "descriptor": "Tianjin, Tianjin, China",
+          "id": "46e16a2894571001570b1741ccd30000",
+          "count": 1
+         },
+         {
+          "descriptor": "Tijuana, Baja California, Mexico",
+          "id": "6781e9a8d92c1001570483c6a0bd0000",
+          "count": 3
+         },
+         {
+          "descriptor": "Tokyo, Tokyo, Japan",
+          "id": "ac0815d06a26100157091a2e90080000",
+          "count": 30
+         },
+         {
+          "descriptor": "Toledo, Ohio, United States of America",
+          "id": "729c1e621ebc10015708ac7c886c0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Trondheim, Trøndelag, Norway",
+          "id": "7c3b6792fb8f10015718676812a20000",
+          "count": 1
+         },
+         {
+          "descriptor": "Tucson, Arizona, United States of America",
+          "id": "ac0815d06a26100156f5c3d1d3280000",
+          "count": 2
+         },
+         {
+          "descriptor": "Vancouver, British Columbia, Canada",
+          "id": "29d8607cfa771001570ca79554430000",
+          "count": 1
+         },
+         {
+          "descriptor": "Verona, Verona, Italy",
+          "id": "0969636e21bd1000b3c1389ecd450000",
+          "count": 1
+         },
+         {
+          "descriptor": "Vienna, Vienna, Austria",
+          "id": "46e16a2894571001570ba524aab30000",
+          "count": 1
+         },
+         {
+          "descriptor": "Villalba, Puerto Rico, United States of America",
+          "id": "7c3b6792fb8f10015709cee5c8580000",
+          "count": 1
+         },
+         {
+          "descriptor": "Warsaw, Indiana, United States of America",
+          "id": "add81effd979100201e41db7d3300000",
+          "count": 1
+         },
+         {
+          "descriptor": "Warsaw, Mazowieckie, Poland",
+          "id": "29d8607cfa7710015718de993f090000",
+          "count": 7
+         },
+         {
+          "descriptor": "Washington, District of Columbia, United States of America",
+          "id": "46e16a289457100156f8941fb3b30000",
+          "count": 8
+         },
+         {
+          "descriptor": "Watford, Hertfordshire, United Kingdom",
+          "id": "7c3b6792fb8f1001571b3f968f630000",
+          "count": 2
+         },
+         {
+          "descriptor": "Wellington, Greater Wellington, New Zealand",
+          "id": "7c3b6792fb8f1001570fc0f52a450000",
+          "count": 2
+         },
+         {
+          "descriptor": "Westchester, New York, United States of America",
+          "id": "46e16a289457100156fe4db197000000",
+          "count": 1
+         },
+         {
+          "descriptor": "West Palm Beach, Florida, United States of America",
+          "id": "729c1e621ebc1001570342ba8a3d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "White Plains, New York, United States of America",
+          "id": "29d8607cfa7710015708577b1bc30000",
+          "count": 2
+         },
+         {
+          "descriptor": "Wilmington, North Carolina, United States of America",
+          "id": "7c3b6792fb8f1001570860a3819f0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Xiamen, Fujian, China",
+          "id": "729c1e621ebc1001571316888abe0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Xining, Qinghai, China",
+          "id": "6781e9a8d92c1001570ac4c299850000",
+          "count": 1
+         },
+         {
+          "descriptor": "Yokohama, Kanagawa, Japan",
+          "id": "6781e9a8d92c10015708afd203e60000",
+          "count": 1
+         },
+         {
+          "descriptor": "Yoqneam Illit, North, Israel",
+          "id": "46e16a2894571001570d74363e130000",
+          "count": 2
+         },
+         {
+          "descriptor": "York, Yorkshire , United Kingdom",
+          "id": "97a12e6f127a1000b39ea436937d0000",
+          "count": 1
+         },
+         {
+          "descriptor": "Zagreb, Zagreb, Croatia",
+          "id": "6781e9a8d92c1001570bd9d2dcda0000",
+          "count": 2
+         },
+         {
+          "descriptor": "Zaragoza, Zaragoza, Spain",
+          "id": "11fc7065ce071000b0443bd23fdc0000",
+          "count": 1
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  },
+  {
+   "request": {
+    "appliedFacets": {
+     "locationCountry": [
+      "99abe7e6bb3f4c108aebebf01a369ec5"
+     ]
+    },
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 2,
+    "jobPostings": [
+     {
+      "title": "Maquinista I.",
+      "externalPath": "/job/Alajuela-Coyol-Alajuela-Costa-Rica/Maquinista-I_R78947-1",
+      "locationsText": "Alajuela Coyol, Alajuela, Costa Rica",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R78947"
+      ]
+     },
+     {
+      "title": "Operador de Maquina I.",
+      "externalPath": "/job/Alajuela-Coyol-Alajuela-Costa-Rica/Operador-de-Maquina-I_R75756-1",
+      "locationsText": "Alajuela Coyol, Alajuela, Costa Rica",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R75756"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Function",
+      "values": [
+       {
+        "descriptor": "Manufacturing Operations",
+        "id": "ae3cca7615db4991b6c46b1d1e235e88",
+        "count": 2
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Regular",
+        "id": "a30d7e666c984cd592d4a0d4e941e4eb",
+        "count": 2
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Location Country/Region",
+        "values": [
+         {
+          "descriptor": "United States of America",
+          "id": "bc33aa3152ec42d4995f4791a106ed09",
+          "count": 213
+         },
+         {
+          "descriptor": "India",
+          "id": "c4f78be1a8f14da0ab49ce1162348a5e",
+          "count": 70
+         },
+         {
+          "descriptor": "China",
+          "id": "6cb77610a8a543aea2d6bc10457e35d4",
+          "count": 67
+         },
+         {
+          "descriptor": "Japan",
+          "id": "8b705da2becf43cfaccc091da0988ab2",
+          "count": 50
+         },
+         {
+          "descriptor": "Netherlands",
+          "id": "9696868b09c64d52a62ee13b052383cc",
+          "count": 26
+         },
+         {
+          "descriptor": "Ireland",
+          "id": "04a05835925f45b3a59406a2a6b72c8a",
+          "count": 22
+         },
+         {
+          "descriptor": "Malaysia",
+          "id": "972dc4ba8d454bc0b893ff84b1529077",
+          "count": 21
+         },
+         {
+          "descriptor": "Australia",
+          "id": "d903bb3fedad45039383f6de334ad4db",
+          "count": 17
+         },
+         {
+          "descriptor": "Korea, Republic of",
+          "id": "7a5a2aadf9d34086a2bfbfd408bc28da",
+          "count": 17
+         },
+         {
+          "descriptor": "United Kingdom",
+          "id": "29247e57dbaf46fb855b224e03170bc7",
+          "count": 15
+         },
+         {
+          "descriptor": "Germany",
+          "id": "dcc5b7608d8644b3a93716604e78e995",
+          "count": 13
+         },
+         {
+          "descriptor": "Israel",
+          "id": "084562884af243748dad7c84c304d89a",
+          "count": 13
+         },
+         {
+          "descriptor": "Colombia",
+          "id": "e8106cd6a3534f2dba6fdee2d41db89d",
+          "count": 11
+         },
+         {
+          "descriptor": "Canada",
+          "id": "a30a87ed25634629aa6c3958aa2b91ea",
+          "count": 11
+         },
+         {
+          "descriptor": "Vietnam",
+          "id": "db69e8c8446c11de98360015c5e6daf6",
+          "count": 10
+         },
+         {
+          "descriptor": "Philippines",
+          "id": "e56f1daf83e04bacae794ba5c5593560",
+          "count": 9
+         },
+         {
+          "descriptor": "Spain",
+          "id": "bd34c524a6a04ae6915f5d96fa086199",
+          "count": 8
+         },
+         {
+          "descriptor": "Czechia",
+          "id": "fc078443155c4ad294201ecf5a61a499",
+          "count": 7
+         },
+         {
+          "descriptor": "Poland",
+          "id": "131d5ac7e3ee4d7b962bdc96e498e412",
+          "count": 7
+         },
+         {
+          "descriptor": "Italy",
+          "id": "8cd04a563fd94da7b06857a79faaf815",
+          "count": 7
+         },
+         {
+          "descriptor": "Dominican Republic",
+          "id": "cec6aab2cee74a53a21629cd61000ea5",
+          "count": 6
+         },
+         {
+          "descriptor": "Portugal",
+          "id": "2e8c5034deb045d49315417c347472ca",
+          "count": 6
+         },
+         {
+          "descriptor": "Singapore",
+          "id": "80938777cac5440fab50d729f9634969",
+          "count": 6
+         },
+         {
+          "descriptor": "Mexico",
+          "id": "e2adff9272454660ac4fdb56fc70bb51",
+          "count": 5
+         },
+         {
+          "descriptor": "Thailand",
+          "id": "873d0f604e3b458c990cb4d83a5c0f14",
+          "count": 4
+         },
+         {
+          "descriptor": "Türkiye",
+          "id": "c2e3bac5bbbb47b29dfc6e8b56a1586e",
+          "count": 4
+         },
+         {
+          "descriptor": "France",
+          "id": "54c5b6971ffb4bf0b116fe7651ec789a",
+          "count": 4
+         },
+         {
+          "descriptor": "Hong Kong",
+          "id": "d4afdeb461d446e4babd204bd102dba8",
+          "count": 4
+         },
+         {
+          "descriptor": "Sweden",
+          "id": "6a800a4736884df5826858d435650f45",
+          "count": 4
+         },
+         {
+          "descriptor": "Finland",
+          "id": "0afb2fa656da42e8bfb6d47bd24a26fa",
+          "count": 3
+         },
+         {
+          "descriptor": "Taiwan",
+          "id": "a4e08b475d6a4176853c9d1cb9854e02",
+          "count": 3
+         },
+         {
+          "descriptor": "Serbia",
+          "id": "b3f8697442124d6aaeb752a13c1e8491",
+          "count": 3
+         },
+         {
+          "descriptor": "Belgium",
+          "id": "a04ea128f43a42e59b1e6a19e8f0b374",
+          "count": 3
+         },
+         {
+          "descriptor": "Brazil",
+          "id": "1a29bb1357b240ab99a2fa755cc87c0e",
+          "count": 3
+         },
+         {
+          "descriptor": "Switzerland",
+          "id": "187134fccb084a0ea9b4b95f23890dbe",
+          "count": 3
+         },
+         {
+          "descriptor": "Croatia",
+          "id": "1face6f426c14de9979a134697da0db3",
+          "count": 2
+         },
+         {
+          "descriptor": "Romania",
+          "id": "f2e609fe92974a55a05fc1cdc2852122",
+          "count": 2
+         },
+         {
+          "descriptor": "Norway",
+          "id": "d07f8ca8625e4345b98a91d0558b872a",
+          "count": 2
+         },
+         {
+          "descriptor": "Chile",
+          "id": "53fe09ef12b9408682a1d2439823f2e0",
+          "count": 2
+         },
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 2
+         },
+         {
+          "descriptor": "Egypt",
+          "id": "d865e83093ad42319653b08e61f7db49",
+          "count": 2
+         },
+         {
+          "descriptor": "New Zealand",
+          "id": "55273a1b49934d97ae15342ef51f6b95",
+          "count": 2
+         },
+         {
+          "descriptor": "Bangladesh",
+          "id": "db69b9fc446c11de98360015c5e6daf6",
+          "count": 1
+         },
+         {
+          "descriptor": "South Africa",
+          "id": "4db3c26940b944919b83612cc1193eed",
+          "count": 1
+         },
+         {
+          "descriptor": "Kenya",
+          "id": "9e684fd7be1e469d9ee955a4c3b754be",
+          "count": 1
+         },
+         {
+          "descriptor": "Jordan",
+          "id": "809723fc85024f499ca856efcd8d6b34",
+          "count": 1
+         },
+         {
+          "descriptor": "Slovakia",
+          "id": "d2f29df0c90f4cea9e7d17f2ed8a86ad",
+          "count": 1
+         },
+         {
+          "descriptor": "Austria",
+          "id": "d004c0d1a6c84511ab048669fcdf9fd7",
+          "count": 1
+         },
+         {
+          "descriptor": "Argentina",
+          "id": "e42ad5eac46d4cc9b367ceaef42577c5",
+          "count": 1
+         },
+         {
+          "descriptor": "Denmark",
+          "id": "49ab063f422741e2aef271de00efeac8",
+          "count": 1
+         },
+         {
+          "descriptor": "Greece",
+          "id": "566388c1eb974c42bd9e3da4c2f57d60",
+          "count": 1
+         },
+         {
+          "descriptor": "Hungary",
+          "id": "9db257f5937e4421b2fac64eec6832f8",
+          "count": 1
+         },
+         {
+          "descriptor": "Saudi Arabia",
+          "id": "50423b5190ad49bb89e94cd58dfaad69",
+          "count": 1
+         },
+         {
+          "descriptor": "Morocco",
+          "id": "7aaca3f6fc774f16802a4df4718a5b53",
+          "count": 1
+         }
+        ]
+       },
+       {
+        "facetParameter": "locationRegionStateProvince",
+        "descriptor": "Location Region/State/Province",
+        "values": [
+         {
+          "descriptor": "Alajuela",
+          "id": "e077290dfab34cbeb28c8da693936106",
+          "count": 2
+         }
+        ]
+       },
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Alajuela Coyol, Alajuela, Costa Rica",
+          "id": "46e16a2894571001570468c110ae0000",
+          "count": 2
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  },
+  {
+   "request": {
+    "appliedFacets": {
+     "locationRegionStateProvince": [
+      "e077290dfab34cbeb28c8da693936106"
+     ]
+    },
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 2,
+    "jobPostings": [
+     {
+      "title": "Maquinista I.",
+      "externalPath": "/job/Alajuela-Coyol-Alajuela-Costa-Rica/Maquinista-I_R78947-1",
+      "locationsText": "Alajuela Coyol, Alajuela, Costa Rica",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R78947"
+      ]
+     },
+     {
+      "title": "Operador de Maquina I.",
+      "externalPath": "/job/Alajuela-Coyol-Alajuela-Costa-Rica/Operador-de-Maquina-I_R75756-1",
+      "locationsText": "Alajuela Coyol, Alajuela, Costa Rica",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R75756"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Function",
+      "values": [
+       {
+        "descriptor": "Manufacturing Operations",
+        "id": "ae3cca7615db4991b6c46b1d1e235e88",
+        "count": 2
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Regular",
+        "id": "a30d7e666c984cd592d4a0d4e941e4eb",
+        "count": 2
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Location Country/Region",
+        "values": [
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 2
+         }
+        ]
+       },
+       {
+        "facetParameter": "locationRegionStateProvince",
+        "descriptor": "Location Region/State/Province",
+        "values": [
+         {
+          "descriptor": "Minnesota",
+          "id": "02f3984b69ba450080e456fe733f6741",
+          "count": 43
+         },
+         {
+          "descriptor": "Telangāna",
+          "id": "3cfc61cd0cf4100004b86c8483b80007",
+          "count": 39
+         },
+         {
+          "descriptor": "California",
+          "id": "ec3d210e4240442e99a28fa70419aec5",
+          "count": 33
+         },
+         {
+          "descriptor": "Shanghai",
+          "id": "12022932d53e4131959783deec185438",
+          "count": 32
+         },
+         {
+          "descriptor": "Tokyo",
+          "id": "6534030e79d54ac897646438ed66ac9a",
+          "count": 30
+         },
+         {
+          "descriptor": "Colorado",
+          "id": "a83d6eabae3b49718c4ce09eeb66fd0b",
+          "count": 22
+         },
+         {
+          "descriptor": "Galway",
+          "id": "2d7df92d17624a658b8093f81b2e0124",
+          "count": 20
+         },
+         {
+          "descriptor": "Limburg",
+          "id": "6699fe75d8bc4390b6d94ce4fdaf073e",
+          "count": 20
+         },
+         {
+          "descriptor": "Florida",
+          "id": "9c1a239b35bd4598856e5393b249b8a1",
+          "count": 18
+         },
+         {
+          "descriptor": "Texas",
+          "id": "fc77e3a1ab36487f9646d14f7242dd77",
+          "count": 16
+         },
+         {
+          "descriptor": "New York",
+          "id": "9819bf0148e54f89adb255aa7bead635",
+          "count": 16
+         },
+         {
+          "descriptor": "Massachusetts",
+          "id": "c66d738416b74fb180376cf59cc7ec8f",
+          "count": 16
+         },
+         {
+          "descriptor": "Seoul",
+          "id": "443e53d4f94a4547af860b67235f9942",
+          "count": 16
+         },
+         {
+          "descriptor": "Jiangsu",
+          "id": "8ad3cfa8b4f04b74aff60dbef3b1f9e2",
+          "count": 15
+         },
+         {
+          "descriptor": "Connecticut",
+          "id": "bffb3e4c9a4a4542bc6bd075a4c26247",
+          "count": 12
+         },
+         {
+          "descriptor": "Utah",
+          "id": "9bf006cfb5a44c51b84138e1a0e7d805",
+          "count": 12
+         },
+         {
+          "descriptor": "Arizona",
+          "id": "c7b20b0d4bc04711a00900569e9afabd",
+          "count": 12
+         },
+         {
+          "descriptor": "Kedah",
+          "id": "b8d3b13eb22e468fa5a27f3f1efb970b",
+          "count": 11
+         },
+         {
+          "descriptor": "Distrito Capital de Bogotá",
+          "id": "a2b67cd4a7c742abb74218ef226aef4d",
+          "count": 11
+         },
+         {
+          "descriptor": "Virginia",
+          "id": "e0889a76c58d4fff9b54b80dadc49000",
+          "count": 9
+         },
+         {
+          "descriptor": "Tennessee",
+          "id": "00044a0287144032bca6973ac0eedb3e",
+          "count": 9
+         },
+         {
+          "descriptor": "Ohio",
+          "id": "41493c81d9214eb190fd14067c7d974d",
+          "count": 9
+         },
+         {
+          "descriptor": "National Capital Region",
+          "id": "aa699087f7cd4868b3e3e1d3d94fc4f6",
+          "count": 9
+         },
+         {
+          "descriptor": "London, City of",
+          "id": "5d288ad1e2a84e09a32c0954a5946d7f",
+          "count": 8
+         },
+         {
+          "descriptor": "Missouri",
+          "id": "790e3c3ddfaa4123905237a05f1df9e9",
+          "count": 8
+         },
+         {
+          "descriptor": "Michigan",
+          "id": "b8372eef6b5341a39cdc95ac32790cba",
+          "count": 8
+         },
+         {
+          "descriptor": "Maryland",
+          "id": "586509e6daa741808206b095fee97e8f",
+          "count": 8
+         },
+         {
+          "descriptor": "Selangor",
+          "id": "1cd0701fc5b0456399ccf4865051a8e5",
+          "count": 8
+         },
+         {
+          "descriptor": "District of Columbia",
+          "id": "0d2bcd0308f541938f3ae29e7cc69ae0",
+          "count": 8
+         },
+         {
+          "descriptor": "Hồ Chí Minh",
+          "id": "0d2948816a92477fad023c84b4fd5a6f",
+          "count": 8
+         },
+         {
+          "descriptor": "Ontario",
+          "id": "218a720b28a74c67b5c6d42c00bdadfa",
+          "count": 8
+         },
+         {
+          "descriptor": "Haryāna",
+          "id": "110deb52af724949bd6d2b655a3492f0",
+          "count": 7
+         },
+         {
+          "descriptor": "Haifa District",
+          "id": "f63e2e16b2224e659b7a0b63722cb96c",
+          "count": 7
+         },
+         {
+          "descriptor": "South Carolina",
+          "id": "1d2632a43d204a2799bcd38b57e8a26e",
+          "count": 7
+         },
+         {
+          "descriptor": "New Jersey",
+          "id": "9b56fe16bdf74b2cbad8b644cdf6015a",
+          "count": 7
+         },
+         {
+          "descriptor": "Masovian",
+          "id": "318dca06587446ebb6f5f0027e18856b",
+          "count": 7
+         },
+         {
+          "descriptor": "Illinois",
+          "id": "d8bb292ed9fe44a2899a990ad569538c",
+          "count": 7
+         },
+         {
+          "descriptor": "Praha",
+          "id": "55701e67dea74af99ac52246a20b3812",
+          "count": 7
+         },
+         {
+          "descriptor": "Osaka",
+          "id": "90d84369498c480895f7c7f495000381",
+          "count": 7
+         },
+         {
+          "descriptor": "West Bengal",
+          "id": "45e48705169d4f589729d2a0190b53bb",
+          "count": 6
+         },
+         {
+          "descriptor": "Mahārāshtra",
+          "id": "a3c37012f51642f4a7b3dafc8ac37801",
+          "count": 6
+         },
+         {
+          "descriptor": "Wisconsin",
+          "id": "96f29b3353ac4653b1a860751618e36b",
+          "count": 6
+         },
+         {
+          "descriptor": "North East",
+          "id": "19f061015f76410aae943ff265fe3bee",
+          "count": 6
+         },
+         {
+          "descriptor": "Santo Domingo",
+          "id": "cc80e353b82f1000025c2910c9ba0000",
+          "count": 6
+         },
+         {
+          "descriptor": "Louisiana",
+          "id": "777facb47a8442bfba79628424812d64",
+          "count": 6
+         },
+         {
+          "descriptor": "Iowa",
+          "id": "a9be12393ccd460ea46d08c249ce6c8b",
+          "count": 6
+         },
+         {
+          "descriptor": "Queensland",
+          "id": "fe22ac414d814113b975e4944a564b13",
+          "count": 6
+         },
+         {
+          "descriptor": "New South Wales",
+          "id": "c7cff0e46d864ae49ef40b4ba71e7e5c",
+          "count": 6
+         },
+         {
+          "descriptor": "North Rhine-Westphalia",
+          "id": "6cf824b9142d401090a8e2fcb9e5771c",
+          "count": 6
+         },
+         {
+          "descriptor": "Milano",
+          "id": "15666db5b54343c1ac41344d81e951eb",
+          "count": 6
+         },
+         {
+          "descriptor": "Madrid",
+          "id": "0321ceabe7ca4740bd2d5f2e2e6e5d68",
+          "count": 6
+         },
+         {
+          "descriptor": "North Brabant",
+          "id": "67bae28e007f4d66b7179a4d04751595",
+          "count": 5
+         },
+         {
+          "descriptor": "Kentucky",
+          "id": "66d386e70a2946b695835e59cebcd7b2",
+          "count": 5
+         },
+         {
+          "descriptor": "Indiana",
+          "id": "28489665bcac44028a70d0642c932be4",
+          "count": 5
+         },
+         {
+          "descriptor": "Aichi",
+          "id": "9d9ed12bc82a454da2b507f5ee39b7d6",
+          "count": 5
+         },
+         {
+          "descriptor": "Alajuela",
+          "id": "e077290dfab34cbeb28c8da693936106",
+          "count": 2
+         }
+        ]
+       },
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Alajuela Coyol, Alajuela, Costa Rica",
+          "id": "46e16a2894571001570468c110ae0000",
+          "count": 2
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  },
+  {
+   "request": {
+    "appliedFacets": {
+     "locations": [
+      "46e16a2894571001570468c110ae0000"
+     ]
+    },
+    "limit": 20,
+    "offset": 0,
+    "searchText": ""
+   },
+   "response": {
+    "total": 2,
+    "jobPostings": [
+     {
+      "title": "Maquinista I.",
+      "externalPath": "/job/Alajuela-Coyol-Alajuela-Costa-Rica/Maquinista-I_R78947-1",
+      "locationsText": "Alajuela Coyol, Alajuela, Costa Rica",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R78947"
+      ]
+     },
+     {
+      "title": "Operador de Maquina I.",
+      "externalPath": "/job/Alajuela-Coyol-Alajuela-Costa-Rica/Operador-de-Maquina-I_R75756-1",
+      "locationsText": "Alajuela Coyol, Alajuela, Costa Rica",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+       "R75756"
+      ]
+     }
+    ],
+    "facets": [
+     {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Function",
+      "values": [
+       {
+        "descriptor": "Manufacturing Operations",
+        "id": "ae3cca7615db4991b6c46b1d1e235e88",
+        "count": 2
+       }
+      ]
+     },
+     {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+       {
+        "descriptor": "Regular",
+        "id": "a30d7e666c984cd592d4a0d4e941e4eb",
+        "count": 2
+       }
+      ]
+     },
+     {
+      "facetParameter": "locationMainGroup",
+      "values": [
+       {
+        "facetParameter": "locationCountry",
+        "descriptor": "Location Country/Region",
+        "values": [
+         {
+          "descriptor": "Costa Rica",
+          "id": "99abe7e6bb3f4c108aebebf01a369ec5",
+          "count": 2
+         }
+        ]
+       },
+       {
+        "facetParameter": "locationRegionStateProvince",
+        "descriptor": "Location Region/State/Province",
+        "values": [
+         {
+          "descriptor": "Alajuela",
+          "id": "e077290dfab34cbeb28c8da693936106",
+          "count": 2
+         }
+        ]
+       },
+       {
+        "facetParameter": "locations",
+        "descriptor": "Locations",
+        "values": [
+         {
+          "descriptor": "Nanakramguda, Hyderabad, India",
+          "id": "7c3b6792fb8f10015710b02713160000",
+          "count": 39
+         },
+         {
+          "descriptor": "Shanghai, Shanghai, China",
+          "id": "46e16a2894571001570afe0acfac0000",
+          "count": 32
+         },
+         {
+          "descriptor": "Tokyo, Tokyo, Japan",
+          "id": "ac0815d06a26100157091a2e90080000",
+          "count": 30
+         },
+         {
+          "descriptor": "Galway, County Galway, Ireland",
+          "id": "729c1e621ebc100157170f05dd6b0000",
+          "count": 20
+         },
+         {
+          "descriptor": "Minneapolis, Minnesota, United States of America",
+          "id": "ac0815d06a26100156fc43f6c3b70000",
+          "count": 18
+         },
+         {
+          "descriptor": "Lafayette, Colorado, United States of America",
+          "id": "29d8607cfa771001570229ef565d0000",
+          "count": 18
+         },
+         {
+          "descriptor": "Seoul, Seoul, Korea",
+          "id": "46e16a28945710015705935066380000",
+          "count": 16
+         },
+         {
+          "descriptor": "Changzhou, Jiangsu, China",
+          "id": "ac0815d06a261001570a398ec3260000",
+          "count": 15
+         },
+         {
+          "descriptor": "Heerlen, Limburg, Netherlands",
+          "id": "7c3b6792fb8f100157182e58e3300000",
+          "count": 14
+         },
+         {
+          "descriptor": "Mounds View, Minnesota, United States of America",
+          "id": "46e16a289457100156fc4b38c99d0000",
+          "count": 12
+         },
+         {
+          "descriptor": "Kulim, Kedah, Malaysia",
+          "id": "2393e8c586e71011fb43f1cd5e190000",
+          "count": 11
+         },
+         {
+          "descriptor": "Bogotá, Bogota, Colombia",
+          "id": "29d8607cfa771001570e2f008c1b0000",
+          "count": 11
+         },
+         {
+          "descriptor": "London, London, United Kingdom",
+          "id": "29d8607cfa771001571b92552e250000",
+          "count": 8
+         },
+         {
+          "descriptor": "Petaling Jaya, Selangor, Malaysia",
+          "id": "46e16a28945710015705d11c99900000",
+          "count": 8
+         },
+         {
+          "descriptor": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+          "id": "29d8607cfa77100157103f0890580000",
+          "count": 8
+         },
+         {
+          "descriptor": "Taguig City, National Capital Region, Philippines",
+          "id": "29d8607cfa77100157101463be3c0000",
+          "count": 8
+         },
+         {
+          "descriptor": "Brampton, Ontario, Canada",
+          "id": "7c3b6792fb8f1001570c9ce2b1d60000",
+          "count": 8
+         },
+         {
+          "descriptor": "Salt Lake City, Utah, United States of America",
+          "id": "7c3b6792fb8f1001570b21825c990000",
+          "count": 8
+         },
+         {
+          "descriptor": "Fridley, Minnesota, United States of America",
+          "id": "729c1e621ebc10015705fd0d1b3f0000",
+          "count": 8
+         },
+         {
+          "descriptor": "Washington, District of Columbia, United States of America",
+          "id": "46e16a289457100156f8941fb3b30000",
+          "count": 8
+         },
+         {
+          "descriptor": "Caesarea, Haifa, Israel",
+          "id": "6781e9a8d92c1001570d7863e9220000",
+          "count": 7
+         },
+         {
+          "descriptor": "Warsaw, Mazowieckie, Poland",
+          "id": "29d8607cfa7710015718de993f090000",
+          "count": 7
+         },
+         {
+          "descriptor": "Osaka, Osaka, Japan",
+          "id": "29d8607cfa7710015712dc33d7060000",
+          "count": 7
+         },
+         {
+          "descriptor": "Gurgaon, Haryana, India",
+          "id": "ac0815d06a2610015706e25722060000",
+          "count": 7
+         },
+         {
+          "descriptor": "Los Angeles, California, United States of America",
+          "id": "46e16a289457100156f69caa5dd00000",
+          "count": 7
+         },
+         {
+          "descriptor": "Milano, Lombardia, Italy",
+          "id": "6781e9a8d92c1001570dc25d2c1e0000",
+          "count": 6
+         },
+         {
+          "descriptor": "Prague, Hlavni Mesto Praha, Czech Republic",
+          "id": "46e16a2894571001570be5fb4a850000",
+          "count": 6
+         },
+         {
+          "descriptor": "Kolkata, West Bengal, India",
+          "id": "29d8607cfa771001571250f0cb650000",
+          "count": 6
+         },
+         {
+          "descriptor": "Mumbai, Maharashtra, India",
+          "id": "ac0815d06a26100157077e9739370000",
+          "count": 6
+         },
+         {
+          "descriptor": "Singapore, Singapore, Singapore",
+          "id": "46e16a289457100157061b8967e80000",
+          "count": 6
+         },
+         {
+          "descriptor": "San Isidro, Santo Domingo, Dominican Republic",
+          "id": "6781e9a8d92c100157047b599c460000",
+          "count": 6
+         },
+         {
+          "descriptor": "Dallas, Texas, United States of America",
+          "id": "7c3b6792fb8f1001570a805f84a50000",
+          "count": 6
+         },
+         {
+          "descriptor": "Jacksonville, Florida, United States of America",
+          "id": "ac0815d06a26100156f8f0f21e4f0000",
+          "count": 6
+         },
+         {
+          "descriptor": "North Haven, Connecticut, United States of America",
+          "id": "729c1e621ebc100157022f9a3c710000",
+          "count": 6
+         },
+         {
+          "descriptor": "Sacramento, California, United States of America",
+          "id": "46e16a289457100156f7390242540000",
+          "count": 6
+         },
+         {
+          "descriptor": "Geleen, Limburg, Netherlands",
+          "id": "42fe7c7b6eb810152f876f6bf7b60000",
+          "count": 5
+         },
+         {
+          "descriptor": "Eindhoven, Noord-Brabant, Netherlands",
+          "id": "729c1e621ebc1001571842b88fa10000",
+          "count": 5
+         },
+         {
+          "descriptor": "Lisboa, Lisboa, Portugal",
+          "id": "46e16a2894571001570f1a8562870000",
+          "count": 5
+         },
+         {
+          "descriptor": "Mollsfeld, Meerbusch, Germany",
+          "id": "729c1e621ebc10015716b553b1910000",
+          "count": 5
+         },
+         {
+          "descriptor": "Nagoya, Aichi, Japan",
+          "id": "729c1e621ebc100157121996529f0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Macquarie Park, New South Wales, Australia",
+          "id": "ac0815d06a2610015704f50d228d0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Brisbane, Queensland, Australia",
+          "id": "729c1e621ebc1001570ec6f1e14a0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Long Island, New York, United States of America",
+          "id": "6781e9a8d92c100156fde110d79e0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Manhattan, New York, United States of America",
+          "id": "29d8607cfa7710015707ee51655b0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Boston, Massachusetts, United States of America",
+          "id": "ac0815d06a26100156fb49f74df90000",
+          "count": 5
+         },
+         {
+          "descriptor": "San Francisco, California, United States of America",
+          "id": "6781e9a8d92c100156f74e61c9ef0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Santa Ana, California, United States of America",
+          "id": "729c1e621ebc10015701491c551d0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Phoenix, Arizona, United States of America",
+          "id": "7c3b6792fb8f100156ff746139bc0000",
+          "count": 5
+         },
+         {
+          "descriptor": "Houston, Texas, United States of America",
+          "id": "46e16a28945710015700fbae2f850000",
+          "count": 4
+         },
+         {
+          "descriptor": "Nashville, Tennessee, United States of America",
+          "id": "7c3b6792fb8f1001570a593ea61e0000",
+          "count": 4
+         },
+         {
+          "descriptor": "Cleveland, Ohio, United States of America",
+          "id": "ac0815d06a26100156fec91a32780000",
+          "count": 4
+         },
+         {
+          "descriptor": "Danvers, Massachusetts, United States of America",
+          "id": "6781e9a8d92c100156fb568a31330000",
+          "count": 4
+         },
+         {
+          "descriptor": "Chicago, Illinois, United States of America",
+          "id": "29d8607cfa7710015703fa39e2110000",
+          "count": 4
+         },
+         {
+          "descriptor": "Des Moines, Iowa, United States of America",
+          "id": "6781e9a8d92c100156fa75e95fb70000",
+          "count": 4
+         },
+         {
+          "descriptor": "Bangkok, Bangkok, Thailand",
+          "id": "200bd9c1fb9d100161967a4964a20000",
+          "count": 4
+         },
+         {
+          "descriptor": "Alajuela Coyol, Alajuela, Costa Rica",
+          "id": "46e16a2894571001570468c110ae0000",
+          "count": 2
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "userAuthenticated": false
+   }
+  }
+ ]
+}

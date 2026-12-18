@@ -1403,6 +1403,63 @@ class TestTalentbrewStrategyPresenceValidator:
         )
 
 
+class TestWorkdayStrategyValidator:
+    """``strategy="workday"``: board-URL shape and no dead DOM config.
+
+    The tenant's identity is the board URL
+    (``https://<tenant>.<wdN>.myworkdayjobs.com/<locale>/<site>``), as for
+    PeopleForce and BambooHR. A query string is rejected because a facet
+    id frozen into the URL is exactly the stale-id failure the adapter
+    replaces; ``link_rule`` and ``paginate`` are rejected because the
+    adapter never renders a page and would silently ignore them.
+    """
+
+    URL = "https://acme.wd5.myworkdayjobs.com/en-US/Careers"
+
+    def _make(self, **overrides: object) -> Company:
+        kwargs: dict[str, object] = {
+            "name": "Acme",
+            "job_board_url": self.URL,
+            "sample_job_url": f"{self.URL}/job/Costa-Rica/Engineer_R1",
+            "strategy": "workday",
+        }
+        kwargs.update(overrides)
+        return Company(**kwargs)  # type: ignore[arg-type]
+
+    def test_board_url_is_accepted(self) -> None:
+        assert self._make().strategy == "workday"
+
+    @pytest.mark.parametrize(
+        ("url", "match"),
+        [
+            ("https://acme.example.com/en-US/Careers", "not a Workday tenant"),
+            ("https://acme.wd5.myworkdayjobs.com/Careers", "not /<locale>/<site>"),
+            (
+                "https://acme.wd5.myworkdayjobs.com/en-US/Careers?locationCountry=x",
+                "query or fragment",
+            ),
+        ],
+    )
+    def test_other_board_urls_are_rejected(self, url: str, match: str) -> None:
+        with pytest.raises(ValidationError, match=match):
+            self._make(job_board_url=url)
+
+    def test_link_rule_is_rejected(self) -> None:
+        with pytest.raises(ValidationError, match="link_rule has no effect"):
+            self._make(link_rule=LinkRule(path_prefix="/en-US/Careers/job"))
+
+    def test_paginate_is_rejected(self) -> None:
+        with pytest.raises(ValidationError, match="paginate=True has no effect"):
+            self._make(paginate=True)
+
+    def test_the_url_rule_does_not_apply_to_dom_entries(self) -> None:
+        c = self._make(
+            strategy="dom",
+            job_board_url="https://acme.wd5.myworkdayjobs.com/Careers?locations=x",
+        )
+        assert c.strategy == "dom"
+
+
 class TestCoveoConfigSchema:
     """: the ``CoveoConfig`` model itself.
 

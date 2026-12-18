@@ -46,8 +46,8 @@ CTX = RunContext(
 )
 
 # Every strategy registered today, with the concurrency class it must be
-# assigned. Set equality against `STRATEGIES` is asserted below, so an
-# eighth adapter fails this suite until someone decides whether it costs
+# assigned. Set equality against `STRATEGIES` is asserted below, so a
+# ninth adapter fails this suite until someone decides whether it costs
 # a browser — which is the whole point of classifying by cost.
 DECLARED_CLASSES: dict[str, str] = {
     "dom": "browser",
@@ -57,6 +57,7 @@ DECLARED_CLASSES: dict[str, str] = {
     "coveo": "http",
     "peopleforce": "http",
     "bamboohr": "http",
+    "workday": "http",
 }
 
 
